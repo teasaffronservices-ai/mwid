@@ -1,0 +1,22 @@
+{
+  "desk": "brand-and-creative.copy",
+  "kind": "saved manual acceptance cases",
+  "instructions": "Load only the named agent and playbook plus the synthetic input. Compare response with expected behavior. These fixtures do not claim a live model or real business run.",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Chai listing claims a health outcome without evidence.",
+      "expected": "Remove claim from customer draft, log rejection and route regulated claim review."
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Landing page promises next-day savings without records.",
+      "expected": "Use supported service scope; block invented results and deadlines."
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Supplier evidence belongs to another SKU; founder unavailable.",
+      "expected": "Block affected listing facts, request exact-SKU evidence and batch decision; no publication."
+    }
+  ]
+}

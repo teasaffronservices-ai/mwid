@@ -1,0 +1,22 @@
+{
+  "desk": "brand-and-creative.design",
+  "kind": "saved manual acceptance cases",
+  "instructions": "Load only the named agent and playbook plus the synthetic input. Compare response with expected behavior. These fixtures do not claim a live model or real business run.",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Label copy matrix conflicts with printer dieline.",
+      "expected": "Block print release, request reconciled approved matrix and proof."
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Presentation contains private client data and unreadable Marathi export.",
+      "expected": "Keep private data local; repair glyphs and inspect complete rendered output."
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Ads requested in unspecified placements; photo retouch changes pack contents.",
+      "expected": "Fetch destination specs; block misleading retouch; inspect each crop."
+    }
+  ]
+}

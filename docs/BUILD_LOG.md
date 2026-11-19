@@ -11,3 +11,5 @@
 2026-11-19 | Founder Office playbooks | Chief of Staff, Calendar and Inbox, Founder Growth | Covered desk inventory, India scheduling, evidence gaps and approvals; validator, structure and bundle checks passed; independent review pending.
 
 2026-11-19 | Strategy playbooks | Direction, Market and Competitors, Pricing, Funding | Inventory covered, official source gaps recorded; independent review pending.
+
+2026-11-20 | Playbooks: Brand and Creative (4 desks) | playbooks/brand-and-creative/{brand-identity,design,video-and-audio,copy}.md, org/agents/brand-and-creative/*.md, tests/desks/brand-and-creative/*.yaml, BUILD_BOARD.md | All inventory tasks covered; official W3C, ASCI, YouTube and IP India sources fetched; 12 saved synthetic acceptance cases, not live runs; both required checks PASS; no [GUESS]; independent review pending.

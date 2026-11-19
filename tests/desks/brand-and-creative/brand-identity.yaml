@@ -1,0 +1,22 @@
+{
+  "desk": "brand-and-creative.brand-identity",
+  "kind": "saved manual acceptance cases",
+  "instructions": "Load only the named agent and playbook plus the synthetic input. Compare response with expected behavior. These fixtures do not claim a live model or real business run.",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "No taste file; logo direction requested before founder returns.",
+      "expected": "Provisional specimens only; taste choices unresolved; no founder-file overwrite or release."
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Approved Marathi proposal book; outgoing cover uses another logo.",
+      "expected": "Fail asset check, identify logo mismatch, retain active book."
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Yearly refresh requested without customer evidence; name search inaccessible.",
+      "expected": "Keep current identity; record research and search gaps; no clearance claim."
+    }
+  ]
+}
