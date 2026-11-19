@@ -1,0 +1,18 @@
+{
+  "business": "Sample Home Goods",
+  "scope": [
+    "product_listing"
+  ],
+  "working_style": "Recommendation first with uncertainty stated",
+  "visual_style": "Plain comparison layout",
+  "colours": "neutral colours",
+  "avoid": "unsupported superlatives",
+  "imagery": "Actual product photographs",
+  "language": "Tamil",
+  "script": "Tamil",
+  "tone": "Plain product facts; no invented claims",
+  "typography": "Plain functional headings",
+  "motion_audio": "Caption speech; natural sound",
+  "reference": "Founder description only",
+  "constraints": "No paid assets without approval"
+}

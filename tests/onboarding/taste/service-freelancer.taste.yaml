@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "business": "Sample Design Studio",
+  "status": "draft",
+  "as_of": "2026-11-19",
+  "scope": [
+    "proposal"
+  ],
+  "working_style": "Recommendation first with uncertainty stated",
+  "visual_style": "Quiet layout with open space",
+  "colours": {
+    "preferred": [
+      "cool restrained colours"
+    ],
+    "avoid": [],
+    "tested_pairs": []
+  },
+  "typography": "Plain functional headings",
+  "tone": {
+    "traits": [
+      "Direct scope and evidence first"
+    ],
+    "avoid": [
+      "jokes"
+    ]
+  },
+  "imagery": "Original diagrams; no stock people",
+  "motion_audio": "Caption speech; natural sound",
+  "languages": [
+    {
+      "channel": "proposal",
+      "language": "English",
+      "script": "Latin",
+      "transliteration": "none"
+    }
+  ],
+  "references": [
+    {
+      "source": "Synthetic interview answer record",
+      "adopt": "Quiet layout with open space",
+      "avoid": "Copying another brand's identity"
+    }
+  ],
+  "constraints": [
+    "No paid assets without approval"
+  ],
+  "channel_overrides": [],
+  "provenance": [
+    {
+      "fields": [
+        "working_style",
+        "visual_style",
+        "colours",
+        "typography",
+        "tone",
+        "imagery",
+        "motion_audio",
+        "languages",
+        "references",
+        "constraints"
+      ],
+      "source": "service-freelancer.answers.json"
+    }
+  ],
+  "conflicts": [],
+  "unresolved": [
+    "actual font rendering",
+    "text colour pair contrast"
+  ],
+  "confirmation": null
+}

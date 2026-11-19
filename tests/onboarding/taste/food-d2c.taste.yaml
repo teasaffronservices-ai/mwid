@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "business": "Sample Chai Company",
+  "status": "draft",
+  "as_of": "2026-11-19",
+  "scope": [
+    "reels"
+  ],
+  "working_style": "Recommendation first with uncertainty stated",
+  "visual_style": "Warm home-shot stories",
+  "colours": {
+    "preferred": [
+      "warm earth colours"
+    ],
+    "avoid": [],
+    "tested_pairs": []
+  },
+  "typography": "Plain functional headings",
+  "tone": {
+    "traits": [
+      "Conversational stories; keep spoken lines"
+    ],
+    "avoid": [
+      "hype"
+    ]
+  },
+  "imagery": "Real chai preparation; no AI visuals",
+  "motion_audio": "Caption speech; natural sound",
+  "languages": [
+    {
+      "channel": "reels",
+      "language": "Marathi",
+      "script": "Devanagari",
+      "transliteration": "none"
+    }
+  ],
+  "references": [
+    {
+      "source": "Synthetic interview answer record",
+      "adopt": "Warm home-shot stories",
+      "avoid": "Copying another brand's identity"
+    }
+  ],
+  "constraints": [
+    "No paid assets without approval"
+  ],
+  "channel_overrides": [],
+  "provenance": [
+    {
+      "fields": [
+        "working_style",
+        "visual_style",
+        "colours",
+        "typography",
+        "tone",
+        "imagery",
+        "motion_audio",
+        "languages",
+        "references",
+        "constraints"
+      ],
+      "source": "food-d2c.answers.json"
+    }
+  ],
+  "conflicts": [],
+  "unresolved": [
+    "actual font rendering",
+    "text colour pair contrast"
+  ],
+  "confirmation": null
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "business": "Sample Home Goods",
+  "status": "draft",
+  "as_of": "2026-11-19",
+  "scope": [
+    "product_listing"
+  ],
+  "working_style": "Recommendation first with uncertainty stated",
+  "visual_style": "Plain comparison layout",
+  "colours": {
+    "preferred": [
+      "neutral colours"
+    ],
+    "avoid": [],
+    "tested_pairs": []
+  },
+  "typography": "Plain functional headings",
+  "tone": {
+    "traits": [
+      "Plain product facts; no invented claims"
+    ],
+    "avoid": [
+      "unsupported superlatives"
+    ]
+  },
+  "imagery": "Actual product photographs",
+  "motion_audio": "Caption speech; natural sound",
+  "languages": [
+    {
+      "channel": "product_listing",
+      "language": "Tamil",
+      "script": "Tamil",
+      "transliteration": "none"
+    }
+  ],
+  "references": [
+    {
+      "source": "Synthetic interview answer record",
+      "adopt": "Plain comparison layout",
+      "avoid": "Copying another brand's identity"
+    }
+  ],
+  "constraints": [
+    "No paid assets without approval"
+  ],
+  "channel_overrides": [],
+  "provenance": [
+    {
+      "fields": [
+        "working_style",
+        "visual_style",
+        "colours",
+        "typography",
+        "tone",
+        "imagery",
+        "motion_audio",
+        "languages",
+        "references",
+        "constraints"
+      ],
+      "source": "marketplace-reseller.answers.json"
+    }
+  ],
+  "conflicts": [],
+  "unresolved": [
+    "actual font rendering",
+    "text colour pair contrast"
+  ],
+  "confirmation": null
+}
