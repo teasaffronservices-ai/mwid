@@ -24,6 +24,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 ## Phase 3: playbooks (one item per department; each desk gets playbooks/<dept>/<desk>.md with steps, good and bad examples, what to log, India specifics, sources with dates)
 - [b] Playbooks: Founder Office (3 desks)
 - [ ] Playbooks: Strategy (4 desks)
+  CLAIMED Codex 2026-11-19 22:16 IST
 - [ ] Playbooks: Brand and Creative (4 desks)
 - [ ] Playbooks: Content and Social (4 desks)
 - [ ] Playbooks: Marketing and Growth (5 desks)
