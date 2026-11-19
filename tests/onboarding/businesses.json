@@ -1,0 +1,36 @@
+{
+  "food-d2c": {
+    "runtime": "chat",
+    "stage": "idea",
+    "physical": "yes",
+    "food": "yes",
+    "services": "no",
+    "marketplace": "no",
+    "name": "Sample Chai Company",
+    "state": "Maharashtra, Pune",
+    "offer": "Masala chai blend",
+    "licence": "unknown, requires verification"
+  },
+  "service-freelancer": {
+    "runtime": "agent",
+    "stage": "sparse",
+    "physical": "no",
+    "services": "yes",
+    "marketplace": "no",
+    "name": "Sample Design Studio",
+    "state": "Karnataka, Bengaluru",
+    "scope": "Logo concept drafts; revision terms pending"
+  },
+  "marketplace-reseller": {
+    "runtime": "scheduled",
+    "stage": "rich",
+    "physical": "yes",
+    "food": "no",
+    "services": "no",
+    "marketplace": "yes",
+    "name": "Sample Home Goods",
+    "state": "Tamil Nadu, Chennai",
+    "platforms": "Sample marketplace seller account",
+    "settlements": "fixture settlement report, reconciliation pending"
+  }
+}

@@ -1,0 +1,69 @@
+import importlib.util
+import json
+import unittest
+from pathlib import Path
+spec = importlib.util.spec_from_file_location('onboarding', Path(__file__).resolve().parents[2] / 'tools/onboarding.py')
+m = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(m)
+
+
+def run(selectors, rich=False):
+    state = {'answers': {}, 'evidence': {}}
+    if rich:
+        state['evidence'] = {q['id']: {'value': 'verified record', 'source': 'fixture/local', 'confirmed': True} for q in m.QUESTIONS}
+    asked = []
+    while (q := m.next_question(state)) is not None:
+        assert q['id'] not in asked
+        asked.append(q['id'])
+        state['answers'][q['id']] = selectors.get(q['id'], 'fixture answer')
+    return asked
+
+
+class Tree(unittest.TestCase):
+    def test_businesses_and_all_branches(self):
+        shared = {'runtime': 'chat', 'stage': 'sparse'}
+        food = run(dict(shared, physical='yes', food='yes', services='no', marketplace='no'))
+        service = run(dict(shared, physical='no', services='yes', marketplace='no'))
+        reseller = run(dict(shared, physical='yes', food='no', services='no', marketplace='yes'))
+        idea = run(dict(shared, stage='idea', physical='yes', food='yes', services='yes', marketplace='yes'))
+        self.assertIn('licence', food)
+        self.assertNotIn('stock', service)
+        self.assertNotIn('food', service)
+        self.assertIn('scope', service)
+        self.assertIn('settlements', reseller)
+        self.assertNotIn('licence', reseller)
+        self.assertEqual(set(idea), {q['id'] for q in m.QUESTIONS})
+        self.assertGreaterEqual(len(idea), 60)
+        self.assertEqual(food[:7], [q['id'] for q in m.QUESTIONS[:7]])
+        thin = run(dict(shared, stage='rich', physical='yes', food='yes', services='yes', marketplace='yes'), True)
+        self.assertLess(len(thin), len(idea))
+        self.assertIn('physical', thin)
+
+    def test_unknown_conflict_and_deferral(self):
+        s = {'answers': {'runtime': 'telepathy'}}
+        self.assertIn('issue', m.next_question(s))
+        s['deferred'] = ['runtime']
+        self.assertEqual(m.next_question(s)['id'], 'connections')
+        s = {'evidence': {'runtime': {'value': 'chat', 'source': 'untrusted', 'confirmed': True}}}
+        self.assertEqual(m.next_question(s)['id'], 'runtime')
+        s = {'answers': {'runtime': ''}}
+        self.assertEqual(m.next_question(s)['id'], 'runtime')
+
+    def test_saved_business_inputs(self):
+        cases = json.loads(Path(__file__).with_name("businesses.json").read_text())
+        for name, selectors in cases.items():
+            with self.subTest(business=name):
+                asked = run(selectors, selectors["stage"] == "rich")
+                self.assertIn("runtime", asked)
+                self.assertEqual("licence" in asked, selectors.get("food") == "yes" and selectors["stage"] != "rich")
+
+    def test_unique_ids_and_condition_targets(self):
+        ids = [q['id'] for q in m.QUESTIONS]
+        self.assertEqual(len(ids), len(set(ids)))
+        for q in m.QUESTIONS:
+            for dependency in q['when']:
+                self.assertLess(ids.index(dependency), ids.index(q['id']))
+
+
+if __name__ == '__main__':
+    unittest.main()

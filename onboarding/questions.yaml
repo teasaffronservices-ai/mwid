@@ -1,0 +1,1001 @@
+{
+  "version": 1,
+  "format": "JSON is a YAML subset; standard-library runner needs no packages.",
+  "sources": {
+    "internal-design": {
+      "path": "docs/PLAN.md#5-onboarding-questions-that-unlock-answers",
+      "checked": "2026-11-19",
+      "kind": "approved product policy, not law"
+    },
+    "security": {
+      "path": "governance/security.md",
+      "checked": "2026-11-19"
+    },
+    "udyam": {
+      "url": "https://udyamregistration.gov.in/",
+      "checked": "2026-11-19",
+      "supports": "Official registration portal; registration is free. No eligibility decision is made during onboarding."
+    }
+  },
+  "questions": [
+    {
+      "id": "runtime",
+      "section": "access",
+      "prompt": "Which runtime can you use: chat, agent, or scheduled?",
+      "when": {},
+      "choices": [
+        "chat",
+        "agent",
+        "scheduled"
+      ],
+      "unlocks": [
+        "profile.access.runtime"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "connections",
+      "section": "access",
+      "prompt": "Which business systems can you access, and which are unavailable?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.access.connections"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "api_setup",
+      "section": "access",
+      "prompt": "Are model credentials configured locally? Give environment variable names only, never values.",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.access.api_setup"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "permissions",
+      "section": "access",
+      "prompt": "Which read and draft folders may this AI use?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.access.permissions"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "approval_contact",
+      "section": "access",
+      "prompt": "Where should private approval requests wait for your reply?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.access.approval_contact"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "data_permission",
+      "section": "access",
+      "prompt": "Which supplied records may be read for this business?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.access.data_permission"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "access_surprise",
+      "section": "access",
+      "prompt": "What access limitation have I missed?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.access.access_surprise"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "stage",
+      "section": "identity",
+      "prompt": "Are you starting from an idea, running with sparse records, or running with rich records?",
+      "when": {},
+      "choices": [
+        "idea",
+        "sparse",
+        "rich"
+      ],
+      "unlocks": [
+        "profile.identity.stage"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "name",
+      "section": "identity",
+      "prompt": "What should we call this business?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.identity.name"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "country",
+      "section": "identity",
+      "prompt": "In which country is the business based?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.identity.country"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "state",
+      "section": "identity",
+      "prompt": "Which Indian state or union territory and city do you operate from?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.identity.state"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "entity",
+      "section": "identity",
+      "prompt": "What is the legal form, or is it undecided?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.identity.entity"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "language",
+      "section": "identity",
+      "prompt": "Which language and script should briefs and customer drafts use?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.identity.language"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "timezone",
+      "section": "identity",
+      "prompt": "Which timezone should schedules use?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.identity.timezone"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "identity_surprise",
+      "section": "identity",
+      "prompt": "What identity or location detail have I missed?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.identity.identity_surprise"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "problem",
+      "section": "idea",
+      "prompt": "What customer problem are you trying to solve?",
+      "when": {
+        "stage": [
+          "idea"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.idea.problem"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "customer",
+      "section": "idea",
+      "prompt": "Who has that problem and how do they handle it today?",
+      "when": {
+        "stage": [
+          "idea"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.idea.customer"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "evidence",
+      "section": "idea",
+      "prompt": "What have real customers said or paid for? Separate evidence from assumptions.",
+      "when": {
+        "stage": [
+          "idea"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.idea.evidence"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "offer",
+      "section": "idea",
+      "prompt": "What would you sell first?",
+      "when": {
+        "stage": [
+          "idea"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.idea.offer"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "advantage",
+      "section": "idea",
+      "prompt": "Why might a customer choose you?",
+      "when": {
+        "stage": [
+          "idea"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.idea.advantage"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "skills",
+      "section": "idea",
+      "prompt": "Which parts can you do yourself?",
+      "when": {
+        "stage": [
+          "idea"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.idea.skills"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "experiment",
+      "section": "idea",
+      "prompt": "What reversible experiment would test demand?",
+      "when": {
+        "stage": [
+          "idea"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.idea.experiment"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "success",
+      "section": "idea",
+      "prompt": "What result would make that experiment worth continuing?",
+      "when": {
+        "stage": [
+          "idea"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.idea.success"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "idea_surprise",
+      "section": "idea",
+      "prompt": "What about the idea have I not asked?",
+      "when": {
+        "stage": [
+          "idea"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.idea.idea_surprise"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "physical",
+      "section": "business",
+      "prompt": "Do you sell physical products? Answer yes or no.",
+      "when": {},
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "unlocks": [
+        "profile.business.physical"
+      ],
+      "removes": [
+        "product",
+        "food"
+      ],
+      "source": "internal-design"
+    },
+    {
+      "id": "food",
+      "section": "business",
+      "prompt": "Do any products contain food or drink? Answer yes or no.",
+      "when": {
+        "physical": [
+          "yes"
+        ]
+      },
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "unlocks": [
+        "profile.business.food"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "services",
+      "section": "business",
+      "prompt": "Do you sell services? Answer yes or no.",
+      "when": {},
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "unlocks": [
+        "profile.business.services"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "marketplace",
+      "section": "business",
+      "prompt": "Do you sell through marketplaces? Answer yes or no.",
+      "when": {},
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "unlocks": [
+        "profile.business.marketplace"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "channels",
+      "section": "business",
+      "prompt": "Where do customers find and buy from you?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.business.channels"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "catalogue",
+      "section": "business",
+      "prompt": "What offers, variants and prices exist, with currency?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.business.catalogue"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "customers",
+      "section": "business",
+      "prompt": "Who are your paying customers and where are they located?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.business.customers"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "goals",
+      "section": "business",
+      "prompt": "What business outcome matters next?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.business.goals"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "business_surprise",
+      "section": "business",
+      "prompt": "What part of the business have I missed?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.business.business_surprise"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "cash",
+      "section": "money",
+      "prompt": "What business cash is available, with an as-of date? Approximate or unknown is acceptable.",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.money.cash"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "expenses",
+      "section": "money",
+      "prompt": "What recurring commitments and renewal dates exist?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.money.expenses"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "receivables",
+      "section": "money",
+      "prompt": "Who owes the business money, and which amounts are disputed?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.money.receivables"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "payables",
+      "section": "money",
+      "prompt": "What approved obligations are due and to whom?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.money.payables"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "records",
+      "section": "money",
+      "prompt": "Where are sales, expense and bank records? Supply redacted copies or local paths.",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.money.records"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "currency",
+      "section": "money",
+      "prompt": "Which currencies are used and how are conversions recorded?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.money.currency"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "money_surprise",
+      "section": "money",
+      "prompt": "What financial uncertainty have I missed?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.money.money_surprise"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "suppliers",
+      "section": "product",
+      "prompt": "Who supplies each product and what is the fallback?",
+      "when": {
+        "physical": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.product.suppliers"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "stock",
+      "section": "product",
+      "prompt": "Where is stock held and how are quantities checked?",
+      "when": {
+        "physical": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.product.stock"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "lead_time",
+      "section": "product",
+      "prompt": "What lead times and minimum orders has each supplier actually quoted?",
+      "when": {
+        "physical": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.product.lead_time"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "delivery",
+      "section": "product",
+      "prompt": "Where do you deliver and which couriers are used?",
+      "when": {
+        "physical": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.product.delivery"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "returns",
+      "section": "product",
+      "prompt": "What return, damage and failed-delivery process has been approved?",
+      "when": {
+        "physical": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.product.returns"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "product_surprise",
+      "section": "product",
+      "prompt": "What physical-product issue have I missed?",
+      "when": {
+        "physical": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.product.product_surprise"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "licence",
+      "section": "food",
+      "prompt": "What food registrations or licences have been verified, and what is still unknown?",
+      "when": {
+        "food": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.food.licence"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "batches",
+      "section": "food",
+      "prompt": "How do you trace batches, ingredients and suppliers?",
+      "when": {
+        "food": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.food.batches"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "shelf_life",
+      "section": "food",
+      "prompt": "What evidence supports shelf life and storage instructions?",
+      "when": {
+        "food": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.food.shelf_life"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "allergens",
+      "section": "food",
+      "prompt": "Which allergens and label claims need verification?",
+      "when": {
+        "food": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.food.allergens"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "food_surprise",
+      "section": "food",
+      "prompt": "What food-safety concern have I missed?",
+      "when": {
+        "food": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.food.food_surprise"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "scope",
+      "section": "service",
+      "prompt": "What deliverables, exclusions and acceptance terms are agreed?",
+      "when": {
+        "services": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.service.scope"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "capacity",
+      "section": "service",
+      "prompt": "What delivery capacity is available?",
+      "when": {
+        "services": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.service.capacity"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "milestones",
+      "section": "service",
+      "prompt": "What milestones, dependencies and customer approvals exist?",
+      "when": {
+        "services": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.service.milestones"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "service_surprise",
+      "section": "service",
+      "prompt": "What service-delivery concern have I missed?",
+      "when": {
+        "services": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.service.service_surprise"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "platforms",
+      "section": "market",
+      "prompt": "Which marketplaces and seller accounts are in scope? Use account aliases only.",
+      "when": {
+        "marketplace": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.market.platforms"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "settlements",
+      "section": "market",
+      "prompt": "Where are settlement reports, fees and deductions recorded?",
+      "when": {
+        "marketplace": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.market.settlements"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "disputes",
+      "section": "market",
+      "prompt": "What marketplace disputes or listing restrictions are open?",
+      "when": {
+        "marketplace": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.market.disputes"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "market_surprise",
+      "section": "market",
+      "prompt": "What marketplace issue have I missed?",
+      "when": {
+        "marketplace": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.market.market_surprise"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "tax_status",
+      "section": "compliance",
+      "prompt": "Which tax registrations and professional advice are confirmed? Do not paste identity numbers.",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.compliance.tax_status"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "filings",
+      "section": "compliance",
+      "prompt": "Which filing dates are supported by current official notices or your adviser?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.compliance.filings"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "people",
+      "section": "compliance",
+      "prompt": "Do employees or contractors work for the business, and in which states?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.compliance.people"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "contracts",
+      "section": "compliance",
+      "prompt": "Which contracts, privacy commitments and permissions constrain work?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.compliance.contracts"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "udyam",
+      "section": "compliance",
+      "prompt": "Do you already have an Udyam registration, want an eligibility check, or prefer to defer?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.compliance.udyam"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "compliance_surprise",
+      "section": "compliance",
+      "prompt": "What legal or compliance uncertainty have I missed?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.compliance.compliance_surprise"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "taste",
+      "section": "finish",
+      "prompt": "Would you like the optional taste test now, later, or never?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.finish.taste"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "availability",
+      "section": "finish",
+      "prompt": "When are you available for approvals and what should wait if you are absent?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.finish.availability"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "automation",
+      "section": "finish",
+      "prompt": "Which existing approved routines may continue? New automation remains manual pending approval.",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.finish.automation"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "priority",
+      "section": "finish",
+      "prompt": "Which unresolved answer would most change the next action?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.finish.priority"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "finish_surprise",
+      "section": "finish",
+      "prompt": "Anything I did not ask that matters?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.finish.finish_surprise"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    }
+  ]
+}

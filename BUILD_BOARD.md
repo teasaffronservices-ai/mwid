@@ -17,7 +17,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [x] Ledger and rollback scripts, structure test (2026-11-19)
 
 ## Phase 2: onboarding
-- [ ] onboarding/questions.yaml: branching tree, idea-only path (deep) and data-rich path (thin), access and API questions first, each answer unlocks follow-ups, handles unexpected answers. Accept: 60+ questions, every branch reachable, tested on the 3 sample businesses.
+- [b] onboarding/questions.yaml: branching tree, idea-only path (deep) and data-rich path (thin), access and API questions first, each answer unlocks follow-ups, handles unexpected answers. Accept: 60+ questions, every branch reachable, tested on the 3 sample businesses.
 - [ ] onboarding/taste_test.md: optional personality and taste test whose results set founder/taste.yaml (visual style, tone, colours, references). Accept: produces a usable taste file for each sample founder.
 - [ ] founder/ templates: profile.md, taste.yaml, thresholds.yaml, decisions.md.
 
