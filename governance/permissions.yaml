@@ -1,0 +1,6 @@
+# Default permissions for every agent. An agent file may narrow these, never widen them.
+default:
+  may_read: [founder/, memory/, playbooks/, rules/]
+  may_write: [drafts/, memory/]
+  may_never: [send_money, sign_documents, delete_files, post_publicly_without_approval, share_founder_data_outside]
+  money_limit_without_approval_inr: 0   # set at onboarding

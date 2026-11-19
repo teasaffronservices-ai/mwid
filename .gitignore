@@ -1,0 +1,6 @@
+governance/snapshots/*/
+governance/ledger/*.jsonl
+scouts/state/
+.env
+__pycache__/
+.DS_Store

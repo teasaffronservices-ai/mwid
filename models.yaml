@@ -1,0 +1,7 @@
+# Map these three tiers to whatever models you have. Agents name a tier, never a model.
+strong: {examples: [claude-opus, claude-fable, gpt-6.2], use_for: [contradiction checks, strategy, legal reading, final reviews]}
+mid: {examples: [claude-sonnet, gpt-mini], use_for: [drafting, playbook runs that need judgement]}
+cheap: {examples: [claude-haiku, groq free models, gemini free tier, local models], use_for: [routing, summaries, formatting, scout summaries]}
+rules:
+  - Scripts before models; cheap before mid; strong only where the agent file says so.
+  - A cheaper model replaces a tier only after it passes that desk's saved tests.

@@ -1,0 +1,313 @@
+# 52 scouts. method: script = zero tokens; script+free = script detects change, free model summarises; free; main.
+- name: "Brand mentions and tagged posts"
+  desk: "Content and Social"
+  cadence: hourly
+  source: "platform API / RSS"
+  method: script
+  enabled: true
+- name: "Negative review or complaint spike"
+  desk: "Sales and Customers"
+  cadence: hourly
+  source: "review sites, marketplace APIs"
+  method: script
+  enabled: true
+- name: "Ad account anomalies (spend spike, rejection)"
+  desk: "Marketing and Growth"
+  cadence: hourly
+  source: "ads API"
+  method: script
+  enabled: true
+- name: "Website down or checkout broken"
+  desk: "Digital and Tech"
+  cadence: hourly
+  source: "uptime ping"
+  method: script
+  enabled: true
+- name: "Payment gateway failures"
+  desk: "Finance"
+  cadence: hourly
+  source: "gateway webhook"
+  method: script
+  enabled: true
+- name: "Shipment exceptions"
+  desk: "Operations"
+  cadence: hourly
+  source: "courier API"
+  method: script
+  enabled: true
+- name: "GST, CBDT, MCA notifications and circulars"
+  desk: "Tax and Compliance"
+  cadence: daily
+  source: "official sites, RSS"
+  method: script+free
+  enabled: true
+- name: "State labour, FSSAI and licence rule changes for founder's state"
+  desk: "Tax and Compliance"
+  cadence: daily
+  source: "official sites"
+  method: script+free
+  enabled: true
+- name: "Trending audio and formats on Reels / Shorts"
+  desk: "Content and Social"
+  cadence: daily
+  source: "platform trend pages"
+  method: script+free
+  enabled: true
+- name: "Trending topics in founder's niche"
+  desk: "Content and Social"
+  cadence: daily
+  source: "Google Trends, news RSS"
+  method: script+free
+  enabled: true
+- name: "Competitor price and offer changes"
+  desk: "Strategy"
+  cadence: daily
+  source: "competitor pages diff"
+  method: script
+  enabled: true
+- name: "Competitor new posts and ads"
+  desk: "Strategy"
+  cadence: daily
+  source: "Meta Ad Library, socials"
+  method: script+free
+  enabled: true
+- name: "Industry news"
+  desk: "Strategy"
+  cadence: daily
+  source: "news RSS"
+  method: script+free
+  enabled: true
+- name: "Raw material and input price moves"
+  desk: "Operations"
+  cadence: daily
+  source: "commodity / mandi price feeds"
+  method: script
+  enabled: true
+- name: "Marketplace policy and fee changes"
+  desk: "Marketing and Growth"
+  cadence: daily
+  source: "seller portals"
+  method: script+free
+  enabled: true
+- name: "Ad platform policy changes"
+  desk: "Marketing and Growth"
+  cadence: daily
+  source: "official blogs"
+  method: script+free
+  enabled: true
+- name: "New tenders, B2B leads and bulk enquiries"
+  desk: "Sales and Customers"
+  cadence: daily
+  source: "tender portals, B2B boards"
+  method: script+free
+  enabled: true
+- name: "Phishing and scams targeting small businesses"
+  desk: "Digital and Tech"
+  cadence: daily
+  source: "CERT-In, news"
+  method: script+free
+  enabled: true
+- name: "AI model releases and price cuts"
+  desk: "Governance"
+  cadence: daily
+  source: "provider changelogs"
+  method: script+free
+  enabled: true
+- name: "Exchange rate and interest rate moves (if relevant)"
+  desk: "Finance"
+  cadence: daily
+  source: "RBI feeds"
+  method: script
+  enabled: true
+- name: "New AI tools and agent skills for each desk"
+  desk: "Governance"
+  cadence: weekly
+  source: "GitHub trending, Product Hunt, skill registries"
+  method: script+free
+  enabled: true
+- name: "New GitHub repos that could replace a playbook step"
+  desk: "Governance"
+  cadence: weekly
+  source: "GitHub search API"
+  method: script+free
+  enabled: true
+- name: "Cheaper or free model that passes the same desk test"
+  desk: "Governance"
+  cadence: weekly
+  source: "model price lists + desk tests"
+  method: free
+  enabled: true
+- name: "Video editing techniques and templates"
+  desk: "Brand and Creative"
+  cadence: weekly
+  source: "creator channels, tutorial RSS"
+  method: script+free
+  enabled: true
+- name: "Design and aesthetic trends"
+  desk: "Brand and Creative"
+  cadence: weekly
+  source: "Behance, Pinterest trends"
+  method: script+free
+  enabled: true
+- name: "New music releases usable for content (licence-safe)"
+  desk: "Brand and Creative"
+  cadence: weekly
+  source: "library feeds"
+  method: script+free
+  enabled: true
+- name: "Marketing strategies and case studies"
+  desk: "Marketing and Growth"
+  cadence: weekly
+  source: "newsletters RSS"
+  method: script+free
+  enabled: true
+- name: "SEO ranking changes and algorithm updates"
+  desk: "Marketing and Growth"
+  cadence: weekly
+  source: "Search Console, Google blog"
+  method: script+free
+  enabled: true
+- name: "Sales scripts, offers and objections that work in the niche"
+  desk: "Sales and Customers"
+  cadence: weekly
+  source: "forums, communities"
+  method: free
+  enabled: true
+- name: "New suppliers and better prices"
+  desk: "Operations"
+  cadence: weekly
+  source: "IndiaMART, trade portals"
+  method: script+free
+  enabled: true
+- name: "Courier rate changes"
+  desk: "Operations"
+  cadence: weekly
+  source: "courier rate cards"
+  method: script
+  enabled: true
+- name: "Government schemes, grants, subsidies"
+  desk: "Strategy"
+  cadence: weekly
+  source: "MSME / Startup India portals"
+  method: script+free
+  enabled: true
+- name: "Events, fairs, exhibitions near the founder"
+  desk: "Marketing and Growth"
+  cadence: weekly
+  source: "event listings"
+  method: script+free
+  enabled: true
+- name: "Collab and influencer candidates"
+  desk: "Content and Social"
+  cadence: weekly
+  source: "platform search"
+  method: free
+  enabled: true
+- name: "Customer comment themes (what people ask for)"
+  desk: "Strategy"
+  cadence: weekly
+  source: "own comments, reviews, DMs"
+  method: free
+  enabled: true
+- name: "Trademark journal for conflicting marks"
+  desk: "Legal and Risk"
+  cadence: weekly
+  source: "IP India journal"
+  method: script+free
+  enabled: true
+- name: "Copycats of products or content"
+  desk: "Legal and Risk"
+  cadence: weekly
+  source: "marketplace and image search"
+  method: script+free
+  enabled: true
+- name: "Org structure optimisation: idle agents, duplicated work"
+  desk: "Governance"
+  cadence: weekly
+  source: "own ledger"
+  method: free
+  enabled: true
+- name: "New business opportunities and adjacent products"
+  desk: "Strategy"
+  cadence: monthly
+  source: "scout digests + market data"
+  method: main
+  enabled: true
+- name: "New sales channels (marketplaces, quick commerce, export)"
+  desk: "Sales and Customers"
+  cadence: monthly
+  source: "platform news"
+  method: free
+  enabled: true
+- name: "Banking, loan and credit offers"
+  desk: "Finance"
+  cadence: monthly
+  source: "bank sites"
+  method: script+free
+  enabled: true
+- name: "Insurance and risk changes"
+  desk: "Legal and Risk"
+  cadence: monthly
+  source: "IRDAI, news"
+  method: script+free
+  enabled: true
+- name: "Tool subscriptions with cheaper equivalents"
+  desk: "Digital and Tech"
+  cadence: monthly
+  source: "own tool register + pricing pages"
+  method: free
+  enabled: true
+- name: "Hiring market rates for roles the founder may need"
+  desk: "People"
+  cadence: monthly
+  source: "job boards"
+  method: script+free
+  enabled: true
+- name: "Consumer law and advertising standard changes"
+  desk: "Legal and Risk"
+  cadence: monthly
+  source: "ASCI, DoCA"
+  method: script+free
+  enabled: true
+- name: "Data protection rule changes (DPDP)"
+  desk: "Legal and Risk"
+  cadence: monthly
+  source: "MeitY"
+  method: script+free
+  enabled: true
+- name: "Market size and segment shifts"
+  desk: "Strategy"
+  cadence: quarterly
+  source: "reports, government data"
+  method: main
+  enabled: true
+- name: "Pricing benchmarks across the category"
+  desk: "Strategy"
+  cadence: quarterly
+  source: "competitor data"
+  method: free
+  enabled: true
+- name: "Full playbook freshness audit (is any desk using outdated advice)"
+  desk: "Governance"
+  cadence: quarterly
+  source: "all playbooks vs scout logs"
+  method: main
+  enabled: true
+- name: "Brand perception check"
+  desk: "Brand and Creative"
+  cadence: half-yearly
+  source: "reviews, social sentiment"
+  method: free
+  enabled: true
+- name: "Business model and strategy re-test"
+  desk: "Strategy"
+  cadence: half-yearly
+  source: "everything"
+  method: main
+  enabled: true
+- name: "Union budget and annual tax changes"
+  desk: "Tax and Compliance"
+  cadence: yearly
+  source: "budget documents"
+  method: main
+  enabled: true

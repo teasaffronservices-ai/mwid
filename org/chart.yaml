@@ -1,0 +1,108 @@
+# MWID organisation chart (generated from task_inventory.json)
+founder:
+  role: board (direction, approvals, signing, paying)
+chief_of_staff: founder-office.chief-of-staff
+departments:
+  founder-office:
+    name: Founder Office
+    head: founder-office.head
+    desks:
+      - founder-office.chief-of-staff
+      - founder-office.calendar-and-inbox
+      - founder-office.founder-growth
+  strategy:
+    name: Strategy
+    head: strategy.head
+    desks:
+      - strategy.direction
+      - strategy.market-and-competitors
+      - strategy.pricing
+      - strategy.funding
+  brand-and-creative:
+    name: Brand and Creative
+    head: brand-and-creative.head
+    desks:
+      - brand-and-creative.brand-identity
+      - brand-and-creative.design
+      - brand-and-creative.video-and-audio
+      - brand-and-creative.copy
+  content-and-social:
+    name: Content and Social
+    head: content-and-social.head
+    desks:
+      - content-and-social.planning
+      - content-and-social.publishing
+      - content-and-social.community
+      - content-and-social.performance
+  marketing-and-growth:
+    name: Marketing and Growth
+    head: marketing-and-growth.head
+    desks:
+      - marketing-and-growth.paid-ads
+      - marketing-and-growth.search-and-listings
+      - marketing-and-growth.email-and-whatsapp
+      - marketing-and-growth.partnerships-and-pr
+      - marketing-and-growth.analytics
+  sales-and-customers:
+    name: Sales and Customers
+    head: sales-and-customers.head
+    desks:
+      - sales-and-customers.pipeline
+      - sales-and-customers.orders
+      - sales-and-customers.support
+      - sales-and-customers.retention
+  operations:
+    name: Operations
+    head: operations.head
+    desks:
+      - operations.sourcing-and-suppliers
+      - operations.inventory-and-production
+      - operations.delivery-and-logistics
+      - operations.service-delivery
+      - operations.process
+  digital-and-tech:
+    name: Digital and Tech
+    head: digital-and-tech.head
+    desks:
+      - digital-and-tech.website-and-apps
+      - digital-and-tech.tools-and-data
+      - digital-and-tech.security
+  finance:
+    name: Finance
+    head: finance.head
+    desks:
+      - finance.bookkeeping
+      - finance.cash-and-payments
+      - finance.reporting
+      - finance.banking-and-credit
+  tax-and-compliance:
+    name: Tax and Compliance
+    head: tax-and-compliance.head
+    desks:
+      - tax-and-compliance.gst
+      - tax-and-compliance.income-tax-and-tds
+      - tax-and-compliance.registrations-and-licences
+      - tax-and-compliance.calendar
+  legal-and-risk:
+    name: Legal and Risk
+    head: legal-and-risk.head
+    desks:
+      - legal-and-risk.contracts
+      - legal-and-risk.policies
+      - legal-and-risk.intellectual-property
+      - legal-and-risk.risk
+  people:
+    name: People
+    head: people.head
+    desks:
+      - people.hiring-and-freelancers
+      - people.team-running
+  governance:
+    name: Governance
+    head: governance.head
+    desks:
+      - governance.ledger-and-rollback
+      - governance.permissions-and-safety
+      - governance.learning-and-automation
+      - governance.cost-control
+      - governance.quality
