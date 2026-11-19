@@ -1,0 +1,46 @@
+"""MWID gate: schemas, structure, sources, dates, secrets, em dashes. CI runs this on every push. Exit 1 on any failure."""
+import json, re, sys, datetime
+from pathlib import Path
+R = Path(__file__).resolve().parents[1]; fail, warn = [], []
+SKIP = {".git", "node_modules", "dist"}
+files = [f for f in R.rglob("*") if f.is_file() and not (set(f.relative_to(R).parts) & SKIP)]
+schema = json.loads((R / "schemas/agent.json").read_text())
+SECRET = re.compile(r"(sk-[A-Za-z0-9_\-]{20,}|gsk_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{30,}|AIza[0-9A-Za-z_\-]{30,}|xox[abp]-[A-Za-z0-9\-]{20,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
+for f in files:
+    if f.suffix not in (".md", ".yaml", ".yml", ".py", ".json", ".mdc", ".txt", ".html"): continue
+    t = f.read_text(errors="ignore"); rel = f.relative_to(R)
+    if chr(0x2014) in t or chr(0x2013) in t: fail.append(f"en or em dash: {rel}")
+    if SECRET.search(t): fail.append(f"possible secret: {rel}")
+# agent files
+for f in (R / "org/agents").rglob("*.md"):
+    t = f.read_text(); fm = t.split("---")[1] if t.startswith("---") else ""
+    keys = {l.split(":")[0].strip() for l in fm.splitlines() if ":" in l}
+    for k in schema["required"]:
+        if k not in keys: fail.append(f"{f.relative_to(R)}: missing {k}")
+    m = re.search(r"model_tier:\s*(\w+)", fm)
+    if m and m.group(1) not in schema["enums"]["model_tier"]: fail.append(f"{f.name}: bad model_tier")
+    st = re.search(r"status:\s*(\w+)", fm)
+    if st and st.group(1) not in schema["enums"]["status"]: fail.append(f"{f.name}: bad status")
+    for k in schema["may_never_must_include"]:
+        if k not in fm: fail.append(f"{f.name}: may_never lacks {k}")
+    pb = re.search(r"playbook:\s*(\S+)", fm)
+    if st and st.group(1) != "skeleton" and pb and not (R / pb.group(1)).exists(): fail.append(f"{f.name}: playbook file missing")
+# playbooks
+need = [l[3:].strip() for l in (R / "schemas/playbook.md").read_text().splitlines() if l.startswith("## ")]
+today = datetime.date.today()
+for f in (R / "playbooks").rglob("*.md"):
+    if f.name == "README.md": continue
+    t = f.read_text()
+    for h in need:
+        if f"## {h}" not in t: fail.append(f"{f.relative_to(R)}: missing section {h}")
+    srcs = re.findall(r"\(checked (\d{4}-\d{2}-\d{2})\)", t)
+    if not srcs: fail.append(f"{f.relative_to(R)}: no dated sources")
+    if re.search(r"\b(TODO|TBD|lorem|placeholder)\b", t, re.I): fail.append(f"{f.relative_to(R)}: placeholder text")
+# rules
+for f in (R / "rules").rglob("*.yaml"):
+    t = f.read_text()
+    if "source:" not in t: fail.append(f"{f.relative_to(R)}: rule without source")
+    for d in re.findall(r"next_check:\s*(\d{4}-\d{2}-\d{2})", t):
+        if datetime.date.fromisoformat(d) < today: warn.append(f"{f.relative_to(R)}: re-check due {d}")
+print("\n".join(["FAIL " + x for x in fail] + ["WARN " + x for x in warn]) or "PASS")
+sys.exit(1 if fail else 0)

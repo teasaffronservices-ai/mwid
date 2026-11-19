@@ -4,3 +4,11 @@ scouts/state/
 .env
 __pycache__/
 .DS_Store
+founder/*
+!founder/README.md
+!founder/templates/
+memory/*
+!memory/README.md
+drafts/*
+!drafts/README.md
+dist/

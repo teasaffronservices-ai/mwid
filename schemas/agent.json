@@ -1,0 +1,35 @@
+{
+ "required": [
+  "id",
+  "title",
+  "department",
+  "reports_to",
+  "model_tier",
+  "may_read",
+  "may_write",
+  "may_never",
+  "escalate_to_founder_when",
+  "tests",
+  "playbook",
+  "status"
+ ],
+ "enums": {
+  "model_tier": [
+   "cheap",
+   "mid",
+   "strong"
+  ],
+  "status": [
+   "skeleton",
+   "playbook",
+   "reviewed",
+   "accepted"
+  ]
+ },
+ "may_never_must_include": [
+  "send_money",
+  "sign",
+  "delete",
+  "post_publicly_without_approval"
+ ]
+}

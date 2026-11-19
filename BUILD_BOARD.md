@@ -1,8 +1,14 @@
 # Build board
 
-The builder (scheduled Claude run, see docs/BUILDER.md) takes the first unticked item, builds it to the acceptance line, runs `python3 tests/check_structure.py`, ticks it with the date, and commits to branch `build`. Codex takes items marked [codex]. Nothing merges to `main` without Faiz's Yes.
+Two builders (A and B, scheduled Claude runs, see docs/BUILDER.md) each claim the first unclaimed item by writing `CLAIMED <builder> <IST time>` under it, build it, run `python3 tools/validate.py`, and mark it `[b]` (built). The independent reviewer then scores it against docs/REVIEW_RUBRIC.md and marks it `[x]` (accepted) or reopens it with reasons. A claim older than 3 hours is free again. Codex may take [codex] items. Nothing merges to `main` without Faiz's Yes.
 
 Quality bar for every item: a founder's own LLM, asked to judge this repo, must find it deeper and more usable than anything it would write itself. Sources for every rule, with the date checked. No em dashes.
+
+## Phase 0b: quality infrastructure (Jarvis, 2026-11-19)
+- [x] AGENTS.md universal entry plus pointers for Claude, Gemini, Copilot and Cursor (2026-11-19)
+- [x] Schemas, tools/validate.py gate, CI on every push, bundle builder (2026-11-19)
+- [x] CONTRIBUTING, SECURITY, CODE_OF_CONDUCT, CHANGELOG, VERSION, issue and PR templates, agent security rules (2026-11-19)
+- [x] Founder data gitignored; only templates are published (2026-11-19)
 
 ## Phase 1: skeleton (Jarvis, 2026-11-19)
 - [x] Folder structure, README, START_HERE, LICENSE, DECISIONS (2026-11-19)
@@ -37,9 +43,15 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [ ] scouts/summarise.py: free-model summary only on change, with fallback chain (Groq, Gemini free, OpenRouter free, local).
 
 ## Phase 5: surfaces [codex]
-- [ ] surfaces/telegram_bot.py: morning brief, evening wrap, urgent alerts, approve and reject buttons writing to the ledger.
+- [ ] surfaces/notify.py: one adapter interface plus email (SMTP), ntfy, generic webhook, Slack, Discord, WhatsApp Cloud API, Telegram and SMS adapters, all optional and config-driven; approval links where the channel supports them. No channel is the default.
 - [ ] surfaces/dashboard.py: one static HTML page from the ledger (money, sales, content, approvals, scouts, costs).
 - [ ] .github/workflows/heartbeat.yml: scheduled mode on GitHub Actions free tier.
+
+## Phase 5b: universal runtime
+- [ ] tools/heartbeat.py: runs what is due in heartbeats.yaml and scouts.yaml in scheduled mode; model calls through one adapter that speaks OpenAI-compatible, Anthropic, Google and local (Ollama) APIs, chosen in models.yaml.
+- [ ] .agents/skills/: one SKILL.md per department (open Agent Skills standard) so skill-aware agents load desks on demand.
+- [ ] Context budget: dist/MWID_CORE.md under 25,000 tokens; every desk loads alone under 8,000 tokens; tested with a small local model (for example an 8B Llama or Qwen) on 5 sample requests.
+- [ ] Indian languages: briefs and customer messages in Hindi, Marathi, Tamil, Telugu, Bengali, Gujarati, Kannada when the founder chooses; glossary in onboarding.
 
 ## Phase 6: tests
 - [ ] tests/businesses/: food D2C brand (Saffron-like), service freelancer, marketplace reseller, each with sample data.
@@ -48,4 +60,5 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 
 ## Phase 7: publish and pilot (Faiz)
 - [ ] Faiz's Yes: make the repo public.
-- [ ] One-month pilot on 3 businesses, no blocking failure. Then v1 is done.
+- [ ] tests/sim/: 30-day compressed simulation for each of the 3 test businesses (each day a scripted batch of real events: leads, orders, invoices, GST and TDS due dates, a complaint, a supplier delay, a scout finding). Zero blocking failures.
+- [ ] 7-day live run on Saffron, zero blocking failures. Then v1 is done (definition changed by Faiz on 19 Nov 2026).

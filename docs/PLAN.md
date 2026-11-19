@@ -207,19 +207,17 @@ Any change in a rule, law, amount or counterparty drops it back to rung 1 (from 
 
 Scouts are configured per founder: each topic can be switched off, sped up or slowed down, and new ones added from the founder's niche.
 
-## 10. Founder screen and notifications
+## 10. Founder screen and notifications (revised 19 Nov 2026: no app is required)
 
-The founder will not always ask, so MWID ships one clean default and lets them choose:
+MWID works with any LLM and any channel. The founder's own LLM is the main screen: it reads the ledger and gives the brief. On top of that:
 
-| Surface | Use | Choice |
-|---|---|---|
-| **Telegram bot** | Morning brief, evening wrap, urgent alerts, **approve/reject buttons** in the message | **Default.** Free, two-way, works on iPhone and Android [INFERRED] |
-| **Local dashboard** | One HTML page built from the ledger: money, sales, content, approvals, scout findings, costs. Opens in any browser | **Default.** "Show me everything on screen" |
-| ntfy | Push-only alerts | Optional, for founders who already use it |
-| Notion | Mirror of the dashboard and approval list | Optional |
-| WhatsApp | Alerts through the WhatsApp Business API | Optional. Paid per conversation, needs a business account [INFERRED] |
+| Surface | Use |
+|---|---|
+| **Brief in the founder's LLM** | Default. Morning brief, evening wrap, approvals asked as plain questions in whatever LLM they use |
+| **Local dashboard** | One static HTML page built from the ledger (money, sales, content, approvals, scouts, costs). Any browser, offline |
+| **Notification adapters** | `surfaces/notify.py`: email, ntfy, webhook, Slack, Discord, WhatsApp, Telegram, SMS. One small adapter each, all optional, approval links where the channel supports them |
 
-Rules: one morning message, one evening message, urgent alerts only for money, legal, angry customers and outages. Everything else waits for the digest.
+Rules: one morning message, one evening message, urgent alerts only for money, legal, angry customers and outages.
 
 ## 11. Models
 
