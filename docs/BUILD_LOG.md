@@ -9,3 +9,5 @@
 2026-11-20 | founder/ templates: profile.md, taste.yaml, thresholds.yaml, decisions.md | founder/README.md, founder/templates/README.md, founder/templates/profile.md, founder/templates/taste.yaml, founder/templates/thresholds.yaml, founder/templates/decisions.md, tests/founder/test_templates.py, BUILD_BOARD.md | Blank public contracts, private activation and provenance workflow; official Git source fetched; 4 template and 4 onboarding tests PASS; both required checks PASS; no [GUESS]; independent review pending.
 
 2026-11-19 | Founder Office playbooks | Chief of Staff, Calendar and Inbox, Founder Growth | Covered desk inventory, India scheduling, evidence gaps and approvals; validator, structure and bundle checks passed; independent review pending.
+
+2026-11-19 | Strategy playbooks | Direction, Market and Competitors, Pricing, Funding | Inventory covered, official source gaps recorded; independent review pending.
