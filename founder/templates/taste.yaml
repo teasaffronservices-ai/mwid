@@ -1,0 +1,27 @@
+# Blank public template. Follow onboarding/taste_test.md before activation.
+# Policy sources and checked dates: founder/templates/README.md.
+schema_version: 1
+business: null
+status: draft
+as_of: null
+scope: []
+working_style: null
+visual_style: null
+colours:
+  preferred: []
+  avoid: []
+  tested_pairs: []
+typography: null
+tone:
+  traits: []
+  avoid: []
+imagery: null
+motion_audio: null
+languages: []
+references: []
+constraints: []
+channel_overrides: []
+provenance: []
+conflicts: []
+unresolved: [optional interview not completed, actual font rendering, text colour pair contrast]
+confirmation: null

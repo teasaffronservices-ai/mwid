@@ -5,3 +5,5 @@
 2026-11-19 | onboarding/questions.yaml | onboarding/questions.yaml, onboarding/README.md, tools/onboarding.py, tests/onboarding/test_tree.py, tests/onboarding/businesses.json | 70 questions; sample business paths and branch reachability tested; no [GUESS]; independent review pending.
 
 2026-11-19 | onboarding/taste_test.md | onboarding/taste_test.md, tests/onboarding/taste/*, BUILD_BOARD.md | Optional preference interview; three synthetic draft taste files and previews replayed; W3C sources fetched; both required checks PASS; synthetic preferences labelled, no [GUESS]; independent review pending.
+
+2026-11-20 | founder/ templates: profile.md, taste.yaml, thresholds.yaml, decisions.md | founder/README.md, founder/templates/README.md, founder/templates/profile.md, founder/templates/taste.yaml, founder/templates/thresholds.yaml, founder/templates/decisions.md, tests/founder/test_templates.py, BUILD_BOARD.md | Blank public contracts, private activation and provenance workflow; official Git source fetched; 4 template and 4 onboarding tests PASS; both required checks PASS; no [GUESS]; independent review pending.

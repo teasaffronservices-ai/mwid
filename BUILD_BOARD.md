@@ -19,7 +19,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 ## Phase 2: onboarding
 - [b] onboarding/questions.yaml: branching tree, idea-only path (deep) and data-rich path (thin), access and API questions first, each answer unlocks follow-ups, handles unexpected answers. Accept: 60+ questions, every branch reachable, tested on the 3 sample businesses.
 - [b] onboarding/taste_test.md: optional personality and taste test whose results set founder/taste.yaml (visual style, tone, colours, references). Accept: produces a usable taste file for each sample founder.
-- [ ] founder/ templates: profile.md, taste.yaml, thresholds.yaml, decisions.md.
+- [b] founder/ templates: profile.md, taste.yaml, thresholds.yaml, decisions.md.
 
 ## Phase 3: playbooks (one item per department; each desk gets playbooks/<dept>/<desk>.md with steps, good and bad examples, what to log, India specifics, sources with dates)
 - [ ] Playbooks: Founder Office (3 desks)
