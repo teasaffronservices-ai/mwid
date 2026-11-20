@@ -145,3 +145,24 @@ Input and routing contracts above are MWID design choices, implemented in
 `surfaces/dashboard.py`; they are not legal or provider requirements. Local
 security and approval requirements come from `governance/security.md` and
 `governance/permissions.yaml`. No guessed financial figures are displayed.
+
+## GitHub Actions heartbeat
+
+The workflow invokes `python tools/heartbeat.py` from the repository root
+once it is enabled. GitHub schedules from the default branch. Use the
+Actions tab to dispatch a manual run on that branch. Set the repository
+variable `MWID_HEARTBEAT_ENABLED` to `true` after the runtime and founder
+configuration are ready. The runtime is a separate board item. With the
+variable unset, the job is skipped.
+
+The schedule runs at minute 17 of each UTC hour. That is a project choice
+to avoid the start-of-hour queue. GitHub may delay scheduled runs. The job
+uses a standard hosted Linux runner and a five-minute project timeout.
+Check remaining included minutes and billing settings before enabling the
+workflow in a private repository. On an ephemeral runner, any cross-run
+state must be provided by the runtime through an approved persistence
+mechanism. This workflow grants read-only repository access and keeps
+checkout credentials out of the runtime.
+
+- GitHub Actions schedule and dispatch events: https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule (checked 2026-11-20)
+- GitHub Actions billing: https://docs.github.com/en/billing/concepts/product-billing/github-actions (checked 2026-11-20)
