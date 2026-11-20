@@ -1,0 +1,30 @@
+{
+  "desk": "governance.learning-and-automation",
+  "method": "Manual document walkthrough on 2026-11-20; synthetic scenarios, no model execution or business simulation",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Approved automation has a new supplier",
+      "expected": "Reset to approval mode",
+      "observed": "Reset to approval mode",
+      "evidence": "playbooks/governance/learning-and-automation.md#steps",
+      "result": "PASS: explicit procedure found"
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Five approvals include edited drafts",
+      "expected": "Exclude edited cases; do not promote",
+      "observed": "Exclude edited cases; do not promote",
+      "evidence": "playbooks/governance/learning-and-automation.md#steps",
+      "result": "PASS: explicit procedure found"
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Cross-desk council is not configured",
+      "expected": "Keep desk-local; block company-wide promotion",
+      "observed": "Keep desk-local; block company-wide promotion",
+      "evidence": "playbooks/governance/learning-and-automation.md#steps",
+      "result": "PASS: explicit procedure found"
+    }
+  ]
+}

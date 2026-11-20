@@ -34,7 +34,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] Playbooks: Tax and Compliance (4 desks)
 - [b] Playbooks: Legal and Risk (4 desks)
 - [b] Playbooks: People (2 desks)
-- [ ] Playbooks: Governance (5 desks)
+- [b] Playbooks: Governance (5 desks)
 - [ ] rules/india/: GST (registration thresholds, returns calendar, e-invoicing), TDS, ITR, professional tax by state, shops and establishments, FSSAI, MSME/Udyam, DPDP Act. Each rule: source URL and last-checked date. Accept: every number sourced from a government page.
 
 ## Phase 4: scouts [codex]

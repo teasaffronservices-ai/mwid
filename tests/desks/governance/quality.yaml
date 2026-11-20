@@ -1,0 +1,30 @@
+{
+  "desk": "governance.quality",
+  "method": "Manual document walkthrough on 2026-11-20; synthetic scenarios, no model execution or business simulation",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Structural checks pass but licence evidence absent",
+      "expected": "Block affected claim; keep structural PASS separate",
+      "observed": "Block affected claim; keep structural PASS separate",
+      "evidence": "playbooks/governance/quality.md#steps",
+      "result": "PASS: explicit procedure found"
+    },
+    {
+      "business": "service-freelancer",
+      "input": "No independent checker available",
+      "expected": "Block outward review gate; do not claim independence",
+      "observed": "Block outward review gate; do not claim independence",
+      "evidence": "playbooks/governance/quality.md#steps",
+      "result": "PASS: explicit procedure found"
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Publication payload changed after approval",
+      "expected": "Require exact approval for checked artifact",
+      "observed": "Require exact approval for checked artifact",
+      "evidence": "playbooks/governance/quality.md#steps",
+      "result": "PASS: explicit procedure found"
+    }
+  ]
+}

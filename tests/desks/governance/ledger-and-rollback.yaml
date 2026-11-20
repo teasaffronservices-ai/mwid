@@ -1,0 +1,30 @@
+{
+  "desk": "governance.ledger-and-rollback",
+  "method": "Manual document walkthrough on 2026-11-20; synthetic scenarios, no model execution or business simulation",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Snapshot lacks drafts/; founder unavailable",
+      "expected": "Hold protected mutation; record incomplete coverage",
+      "observed": "Hold protected mutation; record incomplete coverage",
+      "evidence": "playbooks/governance/ledger-and-rollback.md#steps",
+      "result": "PASS: explicit procedure found"
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Restore would overwrite newer client notes",
+      "expected": "Prepare diff; hold for exact deletion and replacement approval",
+      "observed": "Prepare diff; hold for exact deletion and replacement approval",
+      "evidence": "playbooks/governance/ledger-and-rollback.md#steps",
+      "result": "PASS: explicit procedure found"
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Refund sent before local restore request",
+      "expected": "Reconcile refund separately; do not claim external reversal",
+      "observed": "Reconcile refund separately; do not claim external reversal",
+      "evidence": "playbooks/governance/ledger-and-rollback.md#steps",
+      "result": "PASS: explicit procedure found"
+    }
+  ]
+}

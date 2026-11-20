@@ -1,0 +1,30 @@
+{
+  "desk": "governance.cost-control",
+  "method": "Manual document walkthrough on 2026-11-20; synthetic scenarios, no model execution or business simulation",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Provider price and API budget absent",
+      "expected": "Hold paid dispatch; mark exposure unknown",
+      "observed": "Hold paid dispatch; mark exposure unknown",
+      "evidence": "playbooks/governance/cost-control.md#steps",
+      "result": "PASS: explicit procedure found"
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Cheap candidate fails saved quality cases",
+      "expected": "Do not replace configured tier",
+      "observed": "Do not replace configured tier",
+      "evidence": "playbooks/governance/cost-control.md#steps",
+      "result": "PASS: explicit procedure found"
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Usage differs from billed spend",
+      "expected": "Keep unreconciled; report both with owner",
+      "observed": "Keep unreconciled; report both with owner",
+      "evidence": "playbooks/governance/cost-control.md#steps",
+      "result": "PASS: explicit procedure found"
+    }
+  ]
+}

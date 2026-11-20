@@ -10,7 +10,7 @@ may_never: [send_money, sign, delete, post_publicly_without_approval]
 escalate_to_founder_when: [money_involved, legal_word_detected, angry_customer, outside_permissions]
 tests: tests/desks/governance/cost-control.yaml
 playbook: playbooks/governance/cost-control.md
-status: skeleton
+status: playbook
 ---
 # Cost Control (Governance)
 

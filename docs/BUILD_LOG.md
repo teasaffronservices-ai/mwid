@@ -31,3 +31,5 @@
 2026-11-20 | Legal and Risk playbooks | Contracts, Policies, Intellectual Property, Risk | Inventory covered; official source verification gaps documented; independent review pending.
 
 2026-11-20 | People playbooks | Hiring and Freelancers, Team Running | Inventory covered; PF, ESI and labour source gaps documented; independent review pending.
+
+2026-11-20 | Playbooks: Governance (5 desks) | playbooks/governance/*.md, org/agents/governance/*.md, tests/desks/governance/*.yaml, BUILD_BOARD.md | All inventory tasks covered; 15 synthetic manual document walkthroughs recorded, no live business simulation claimed; local policy read and dated, public raw URLs returned 404; OWASP and Python documentation fetched; existing five-approval threshold retained as [GUESS]; independent review pending.
