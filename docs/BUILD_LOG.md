@@ -29,3 +29,5 @@
 2026-11-20 | Tax and Compliance playbooks | GST, Income Tax and TDS, Registrations and Licences, Calendar | Inventory covered; blocked official portals recorded as verification gaps; independent review pending.
 
 2026-11-20 | Legal and Risk playbooks | Contracts, Policies, Intellectual Property, Risk | Inventory covered; official source verification gaps documented; independent review pending.
+
+2026-11-20 | People playbooks | Hiring and Freelancers, Team Running | Inventory covered; PF, ESI and labour source gaps documented; independent review pending.
