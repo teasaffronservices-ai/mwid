@@ -55,3 +55,5 @@
 2026-11-20 | Department agent skills | All department skills and desk routes verified against the checkout; Agent Skills specification checked 2026-11-20 at https://agentskills.io/specification.
 
 2026-11-20 | Context budget | START_HERE.md, tools/bundle.py, tools/context_budget.py, tools/context_smoke.py, tools/context_smoke_cpu.py, tests/context/, docs/CONTEXT_BUDGET.md, .github/workflows/ci.yml, BUILD_BOARD.md | Core 6224 tokens, all 51 desks below 8000 (max 2009), five local CPU requests recorded; model rejected (1 pass, 1 partial, 3 fail); 14 tests and both required gates PASS; no [GUESS]; no commit or push.
+
+2026-11-20 | Indian language support | Onboarding preference, glossary and paired drafts for all requested languages; independent fluent review and live rendering unverified.
