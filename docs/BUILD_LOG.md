@@ -41,3 +41,5 @@
 2026-11-20 | scouts/sources.yaml: real sources for all 52 scouts | scouts/sources.yaml, scouts/SOURCES.md, tests/scouts/test_sources.py, BUILD_BOARD.md | Live fetch evidence and blocked outcomes recorded; 21 public sources enabled, 31 manual/internal/blocked entries disabled; 3 registry tests PASS, selected-source baseline smoke PASS, validate and structure PASS; no [GUESS]; independent review pending.
 
 2026-11-20 | Scout summariser | Change-only draft summaries with Groq, Gemini, OpenRouter free and local fallback; empty input, stale evidence and fallback tested with synthetic responses. Live verification pending.
+
+2026-11-20 | Notification adapters | SMTP, ntfy, webhooks, Slack, Discord, WhatsApp, Telegram and SMS; mocked route checks passed; live delivery pending account configuration.

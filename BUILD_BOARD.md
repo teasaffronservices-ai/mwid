@@ -43,8 +43,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] scouts/summarise.py: free-model summary only on change, with fallback chain (Groq, Gemini free, OpenRouter free, local).
 
 ## Phase 5: surfaces [codex]
-- [ ] surfaces/notify.py: one adapter interface plus email (SMTP), ntfy, generic webhook, Slack, Discord, WhatsApp Cloud API, Telegram and SMS adapters, all optional and config-driven; approval links where the channel supports them. No channel is the default.
-  CLAIMED Codex 2026-11-20 09:21 IST
+- [b] surfaces/notify.py: one adapter interface plus email (SMTP), ntfy, generic webhook, Slack, Discord, WhatsApp Cloud API, Telegram and SMS adapters, all optional and config-driven; approval links where the channel supports them. No channel is the default.
 - [ ] surfaces/dashboard.py: one static HTML page from the ledger (money, sales, content, approvals, scouts, costs).
 - [ ] .github/workflows/heartbeat.yml: scheduled mode on GitHub Actions free tier.
 
