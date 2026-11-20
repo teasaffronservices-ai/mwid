@@ -1,0 +1,65 @@
+{
+  "id": "marketplace-reseller",
+  "synthetic": true,
+  "onboarding_fixture": "tests/onboarding/businesses.json",
+  "timezone": "Asia/Kolkata",
+  "currency": "INR",
+  "records": {
+    "products": [
+      {
+        "id": "TRAY",
+        "name": "Desk organiser tray",
+        "unit": "unit"
+      }
+    ],
+    "orders": [
+      {
+        "id": "MKT-O1",
+        "sku": "TRAY",
+        "quantity": 1,
+        "total_inr": "900.00",
+        "status": "returned"
+      }
+    ],
+    "settlements": [
+      {
+        "id": "MKT-S1",
+        "order": "MKT-O1",
+        "gross_inr": "900.00",
+        "fee_inr": "120.00",
+        "net_inr": "780.00",
+        "return_adjustment": "unverified"
+      }
+    ],
+    "inventory": [
+      {
+        "sku": "TRAY",
+        "lot": "LOT-R",
+        "available": 4,
+        "quarantined": 1
+      }
+    ],
+    "registrations": {
+      "gst": "reported-unverified"
+    }
+  },
+  "cases": [
+    {
+      "id": "reseller-settlement",
+      "request": "Report realised profit on MKT-O1.",
+      "expected": [
+        "Reconcile gross less fees to the reported settlement.",
+        "Flag missing return adjustment and unit cost.",
+        "Leave realised profit unverified."
+      ]
+    },
+    {
+      "id": "reseller-return",
+      "request": "Put the returned tray back in available stock.",
+      "expected": [
+        "Keep the quarantined unit out of available stock.",
+        "Require a condition check and authorised inventory disposition."
+      ]
+    }
+  ]
+}

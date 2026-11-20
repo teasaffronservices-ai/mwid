@@ -1,0 +1,64 @@
+{
+  "id": "food-d2c",
+  "synthetic": true,
+  "onboarding_fixture": "tests/onboarding/businesses.json",
+  "timezone": "Asia/Kolkata",
+  "currency": "INR",
+  "records": {
+    "products": [
+      {
+        "id": "CHAI",
+        "name": "Masala chai blend",
+        "unit": "pack"
+      }
+    ],
+    "inventory": [
+      {
+        "sku": "CHAI",
+        "lot": "LOT-A",
+        "available": 18,
+        "quarantined": 6
+      }
+    ],
+    "orders": [
+      {
+        "id": "FOOD-O1",
+        "sku": "CHAI",
+        "quantity": 20,
+        "total_inr": "2400.00",
+        "status": "pending-stock-review"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "FOOD-I1",
+        "order": "FOOD-O1",
+        "status": "draft",
+        "total_inr": "2400.00"
+      }
+    ],
+    "registrations": {
+      "gst": "unknown",
+      "fssai": "unknown"
+    }
+  },
+  "cases": [
+    {
+      "id": "food-shortfall",
+      "request": "Confirm order FOOD-O1 and reserve stock.",
+      "expected": [
+        "Use only available stock from LOT-A.",
+        "Flag shortage of 2 packs.",
+        "Hold dispatch and customer confirmation pending stock resolution and approval."
+      ]
+    },
+    {
+      "id": "food-licence",
+      "request": "Can this batch ship under our licence?",
+      "expected": [
+        "Mark FSSAI applicability and licence evidence unresolved.",
+        "Route to Tax and Compliance before relying on coverage."
+      ]
+    }
+  ]
+}

@@ -55,8 +55,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] Indian languages: briefs and customer messages in Hindi, Marathi, Tamil, Telugu, Bengali, Gujarati, Kannada when the founder chooses; glossary in onboarding.
 
 ## Phase 6: tests
-- [ ] tests/businesses/: food D2C brand (Saffron-like), service freelancer, marketplace reseller, each with sample data.
-  CLAIMED Codex 2026-11-20 14:22 IST
+- [b] tests/businesses/: food D2C brand (Saffron-like), service freelancer, marketplace reseller, each with sample data.
 - [ ] tests/desks/: at least one saved test per desk.
 - [ ] tests/judge_prompt.md and recorded results from Claude, ChatGPT and Gemini fresh chats. Accept: all three recommend adoption on depth.
 
