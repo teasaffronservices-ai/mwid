@@ -59,14 +59,18 @@ def load_sources(path, selected):
     ]
 
 
-def fingerprint(source):
+def read_observation(source):
     with urlopen(source["url"], timeout=TIMEOUT_SECONDS) as response:
         body = response.read(MAX_BYTES + 1)
     if len(body) > MAX_BYTES:
         raise ValueError("response exceeds the configured size limit")
     if source["kind"] == "api":
         body = json.dumps(json.loads(body), sort_keys=True, separators=(",", ":")).encode()
-    return hashlib.sha256(body).hexdigest()
+    return body
+
+
+def fingerprint(source):
+    return hashlib.sha256(read_observation(source)).hexdigest()
 
 
 def check_source(database, source):

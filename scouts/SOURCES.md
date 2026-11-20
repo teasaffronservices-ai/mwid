@@ -88,3 +88,27 @@ resolve an earlier content-verification gap.
 The registry implements the local contracts in `scouts/check.py`,
 `governance/security.md`, `docs/PLAN.md` sections 7 to 9 and `DECISIONS.md`,
 read 2026-11-20. It does not claim authenticated integration or live pilot coverage.
+
+## Draft summaries
+
+Run `python scouts/check.py | python scouts/summarise.py` for local Ollama
+summaries. Configure the model with `MWID_SCOUT_LOCAL_MODEL`. Use the
+summariser's `--help` for hosted setup. Enable hosted providers only for
+approved public excerpts and confirm the selected project's free-tier terms.
+Run the commands separately when the scheduler cannot preserve the checker
+exit status through a pipe. Keep changed records that need follow-up.
+
+The summariser re-fetches each changed observation and checks the digest.
+A moving or inaccessible page leaves a verification gap and triggers no model
+call. The result summarises a bounded excerpt of the current observation.
+Review it against the original source before relying on it.
+
+- Groq OpenAI compatibility: https://console.groq.com/docs/openai (checked 2026-11-20)
+- Gemini OpenAI compatibility: https://ai.google.dev/gemini-api/docs/openai (checked 2026-11-20)
+- OpenRouter quickstart: https://openrouter.ai/docs/quickstart (checked 2026-11-20)
+- Ollama OpenAI compatibility: https://docs.ollama.com/api/openai-compatibility (checked 2026-11-20)
+
+Live provider verification gap: direct documentation access was blocked in
+the workspace. The references were reviewed through web retrieval. The
+provider chain was tested with synthetic responses. Live calls require
+configured accounts or a running local model.
