@@ -61,7 +61,8 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 
 ## Phase 7: publish and pilot (Faiz)
 - [ ] Faiz's Yes: make the repo public.
-- [ ] tests/sim/: 30-day compressed simulation for each of the 3 test businesses (each day a scripted batch of real events: leads, orders, invoices, GST and TDS due dates, a complaint, a supplier delay, a scout finding). Zero blocking failures.
+- [b] tests/sim/: 30-day compressed simulation for each of the 3 test businesses (each day a scripted batch of real events: leads, orders, invoices, GST and TDS due dates, a complaint, a supplier delay, a scout finding). Zero blocking failures.
+  Evidence: tests/sim/evidence/2026-11-20/. Offline scripted processor: 30 daily batches and 119 events per business, all replayed; zero detected invariant violations. No model, heartbeat/scout/notification integration or live-business execution. Independent acceptance of this simulation scope remains pending.
 - [ ] 7-day live run on Saffron, zero blocking failures. Then v1 is done (definition changed by Faiz on 19 Nov 2026).
 
 ## Waiting on Faiz
@@ -69,3 +70,5 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - Scout runtime setup, not a build blocker: select business state, niche, owned site, competitors and authorised account/export access before activating private or manual scouts. See scouts/SOURCES.md and each registry entry. No credentials belong in the board.
 
 - Department skills build blocked on 2026-11-20: the Codex filesystem sandbox denied creation of `.agents/` with `Operation not permitted`. No skills or agent status changes were made. Requires a runtime permitted to write `.agents/skills/`; the item remains unticked.
+
+- Judge test blocked on 2026-11-20: Claude web requires sign-in; Google account chooser showed signed out; desktop Claude access denied by computer-use permission. No judge prompt submitted or recommendation recorded. Supply authenticated fresh judge sessions to complete all three results. Item stays unticked.

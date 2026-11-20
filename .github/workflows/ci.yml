@@ -14,3 +14,5 @@ jobs:
       - run: python3 -m unittest discover -s tests/context -v
       - run: curl --fail --location --retry 3 https://huggingface.co/mlx-community/Qwen3-0.6B-4bit/resolve/73e3e38d981303bc594367cd910ea6eb48349da8/tokenizer.json --output /tmp/mwid-tokenizer.json
       - run: python3 tools/context_budget.py --tokenizer /tmp/mwid-tokenizer.json
+      - run: python3 -m unittest discover -s tests/sim -p 'test_*.py'
+      - run: python3 tools/simulate.py --output /tmp/mwid-sim-ci
