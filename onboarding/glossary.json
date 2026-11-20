@@ -1,0 +1,81 @@
+{
+  "status": "draft language aids, not certified translations",
+  "checked": "2026-11-20",
+  "policy_source": "BUILD_BOARD.md#phase-5b-universal-runtime",
+  "preserve_exactly": [
+    "record IDs",
+    "amounts and currency",
+    "absolute dates and timezones",
+    "URLs",
+    "GSTIN",
+    "GST",
+    "TDS",
+    "UPI",
+    "brand names unless founder supplies approved spelling"
+  ],
+  "languages": {
+    "hi": {
+      "name": "Hindi",
+      "native_name": "हिन्दी",
+      "terms": {
+        "approval_pending": "अनुमोदन लंबित",
+        "unconfirmed": "पुष्टि बाकी है"
+      },
+      "customer_acknowledgement": "आपके संदेश के लिए धन्यवाद। हम जाँच करके आपको बताएँगे।"
+    },
+    "mr": {
+      "name": "Marathi",
+      "native_name": "मराठी",
+      "terms": {
+        "approval_pending": "मंजुरी प्रलंबित",
+        "unconfirmed": "पुष्टी बाकी आहे"
+      },
+      "customer_acknowledgement": "तुमच्या संदेशाबद्दल धन्यवाद. आम्ही तपासून तुम्हाला कळवू."
+    },
+    "ta": {
+      "name": "Tamil",
+      "native_name": "தமிழ்",
+      "terms": {
+        "approval_pending": "ஒப்புதல் நிலுவையில் உள்ளது",
+        "unconfirmed": "உறுதிப்படுத்தப்படவில்லை"
+      },
+      "customer_acknowledgement": "உங்கள் செய்திக்கு நன்றி. சரிபார்த்து உங்களுக்குத் தெரிவிப்போம்."
+    },
+    "te": {
+      "name": "Telugu",
+      "native_name": "తెలుగు",
+      "terms": {
+        "approval_pending": "ఆమోదం పెండింగ్‌లో ఉంది",
+        "unconfirmed": "ఇంకా నిర్ధారించలేదు"
+      },
+      "customer_acknowledgement": "మీ సందేశానికి ధన్యవాదాలు. పరిశీలించి మీకు తెలియజేస్తాము."
+    },
+    "bn": {
+      "name": "Bengali",
+      "native_name": "বাংলা",
+      "terms": {
+        "approval_pending": "অনুমোদন বাকি",
+        "unconfirmed": "এখনও নিশ্চিত করা হয়নি"
+      },
+      "customer_acknowledgement": "আপনার বার্তার জন্য ধন্যবাদ। যাচাই করে আপনাকে জানাব।"
+    },
+    "gu": {
+      "name": "Gujarati",
+      "native_name": "ગુજરાતી",
+      "terms": {
+        "approval_pending": "મંજૂરી બાકી છે",
+        "unconfirmed": "હજુ પુષ્ટિ થઈ નથી"
+      },
+      "customer_acknowledgement": "તમારા સંદેશ માટે આભાર. તપાસ કરીને તમને જણાવીશું."
+    },
+    "kn": {
+      "name": "Kannada",
+      "native_name": "ಕನ್ನಡ",
+      "terms": {
+        "approval_pending": "ಅನುಮೋದನೆ ಬಾಕಿ ಇದೆ",
+        "unconfirmed": "ಇನ್ನೂ ದೃಢಪಟ್ಟಿಲ್ಲ"
+      },
+      "customer_acknowledgement": "ನಿಮ್ಮ ಸಂದೇಶಕ್ಕೆ ಧನ್ಯವಾದಗಳು. ಪರಿಶೀಲಿಸಿ ನಿಮಗೆ ತಿಳಿಸುತ್ತೇವೆ."
+    }
+  }
+}

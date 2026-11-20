@@ -10,6 +10,7 @@ Use the founder profile, objectives and thresholds if available, plus permission
 
 ## Steps
 
+- Language: follow `onboarding/languages.md` using the confirmed profile language and `onboarding/glossary.json`. Preserve facts and approval states; leave uncertain translations private for review.
 - Morning brief: take the previous wrap and current owner updates. List what changed since the wrap, decisions due and work due today. Give each entry an owner and next action. If no update arrived from an expected desk, name the missing report.
 - Evening wrap: reconcile morning commitments with completion evidence. List completed work, blockers with owners, and tomorrow's carryovers. Keep an item open until the owner supplies completion evidence.
 - Approval queue: merge duplicates by decision and scope. For each open decision, give its ID, action, recipient, amount and currency where applicable, source, expiry, consequences of waiting, and the choice to approve or decline. If the scope changes, request a fresh decision. Record the exact founder response and time. Silence leaves the action pending. Give the approving founder a private view.

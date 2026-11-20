@@ -14,6 +14,8 @@ Request ticket and order references, issue text, first receipt time, applicable 
 
 ## Steps
 
+Before drafting customer text, follow `onboarding/languages.md` and the confirmed recipient or founder language preference. Preserve the source facts and approval gates.
+
 - Apply the local security policy before every run. Internal preparation may follow an approved pattern; every send, payment, signature, deletion and public reply still needs an explicit yes for that exact action. An inventory row marked auto does not override this gate. Queue the final recipient, channel, content, amount if any, approval scope and expiry through Chief of Staff. Silence leaves it pending. Route execution to the authorised owner and record its result.
 - Work from a private draft record containing ID, source references, current state, proposed next state, reason, owner, next action, due time with timezone, approval ID and completion evidence. A proposed action is not a completed action. On retry, check the owner receipt and stable event ID first; never repeat an outward action just because a response timed out.
 - Hourly, group incoming questions by ticket while preserving each channel's event reference and earliest complaint receipt time. Identify routine FAQ, delivery issue, payment issue, return/replacement, safety concern or legal complaint. Do not restart a complaint clock when it moves channels. Angry, high-value under the founder's recorded threshold, safety and legal cases go to the founder through Chief of Staff. With no value threshold, escalate explicit VIP commitments and leave monetary classification unknown.

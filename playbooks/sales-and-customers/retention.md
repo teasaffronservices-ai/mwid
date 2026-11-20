@@ -14,6 +14,8 @@ Request delivered/completed orders, complaint and refund status, channel permiss
 
 ## Steps
 
+Before drafting customer text, follow `onboarding/languages.md` and the confirmed recipient or founder language preference. Preserve the source facts and approval gates.
+
 - Apply the local security policy before every run. Internal preparation may follow an approved pattern; every send, payment, signature, deletion and public reply still needs an explicit yes for that exact action. An inventory row marked auto does not override this gate. Queue the final recipient, channel, content, amount if any, approval scope and expiry through Chief of Staff. Silence leaves it pending. Route execution to the authorised owner and record its result.
 - Work from a private draft record containing ID, source references, current state, proposed next state, reason, owner, next action, due time with timezone, approval ID and completion evidence. A proposed action is not a completed action. On retry, check the owner receipt and stable event ID first; never repeat an outward action just because a response timed out.
 - Daily, identify completed deliveries/services with an eligible contact channel and no existing request receipt. Prepare an honest review request using the verified platform link. Keep a complaint in its support workflow; do not use satisfaction screening to solicit only positive reviews or trade a remedy for a rating. Google prohibits incentives for posting, changing or removing reviews (Google source). Apply each other platform's fetched policy before using it; do not assume Google rules establish marketplace permission.

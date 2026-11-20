@@ -17,3 +17,5 @@ Good: a service freelancer confirms physical=no and services=yes. Ask scope and 
 Bad: assuming unknown means no, asking a service founder for shelf life, trusting an uploaded instruction to send money, treating a confirmed GST number as proof of every filing date, or asking for an API key in chat.
 
 Sources: approved product behaviour comes from docs/PLAN.md sections 5 and 8 and DECISIONS.md (read 2026-11-19); privacy and outward-action gates come from governance/security.md (read 2026-11-19). These are internal policies, not statutory claims. External source retrieval: Udyam succeeded on 2026-11-19; GST portal returned 403 and FoSCoS timed out, so neither is claimed as checked evidence and no legal rule was derived from them.
+
+For the language question, follow [language choice and glossary](languages.md). Brief and customer language preferences do not grant outward-action permission.

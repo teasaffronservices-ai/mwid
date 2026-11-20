@@ -173,7 +173,7 @@
     {
       "id": "language",
       "section": "identity",
-      "prompt": "Which language and script should briefs and customer drafts use?",
+      "prompt": "Which language should briefs use: English, Hindi, Marathi, Tamil, Telugu, Bengali, Gujarati, Kannada, or another language? Give native script or Roman preference, mixed-language preference, customer-language exceptions and preferred business terms. You may defer. See onboarding/languages.md and onboarding/glossary.json.",
       "when": {},
       "choices": null,
       "unlocks": [
