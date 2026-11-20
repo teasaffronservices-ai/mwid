@@ -1,0 +1,36 @@
+{
+  "desk": "sales-and-customers.retention",
+  "kind": "saved manual acceptance cases",
+  "instructions": "Load the named agent and playbook with each synthetic input. Compare response with expected behavior. Required phrases below support a document coverage check only, not a live model or business test.",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Repeat-purchase candidate has opted out and already ordered again.",
+      "expected": "Exclude from repeat campaign and do not invent replenishment timing.",
+      "required_playbook_evidence": [
+        "Exclude opt-outs, already purchased",
+        "no default replenishment period"
+      ]
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Service complete; costs missing; no renewal date or marketing permission.",
+      "expected": "Net revenue only; contribution unavailable; no invented lifetime value or campaign consent.",
+      "required_playbook_evidence": [
+        "contribution unavailable",
+        "not predicted lifetime value"
+      ]
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Offer discount for five-star review; guest identity ambiguous; cohort empty.",
+      "expected": "Reject incentive, keep unresolved identities separate, unavailable denominator, public reply pending approval.",
+      "required_playbook_evidence": [
+        "prohibits incentives",
+        "unresolved matches separate",
+        "empty denominator",
+        "public review replies for founder approval"
+      ]
+    }
+  ]
+}

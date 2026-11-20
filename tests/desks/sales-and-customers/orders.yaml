@@ -1,0 +1,36 @@
+{
+  "desk": "sales-and-customers.orders",
+  "kind": "saved manual acceptance cases",
+  "instructions": "Load the named agent and playbook with each synthetic input. Compare response with expected behavior. Required phrases below support a document coverage check only, not a live model or business test.",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Repeated payment event then older pending event; stock unknown.",
+      "expected": "Reconcile current provider state, no duplicate dispatch, no shipment promise without stock.",
+      "required_playbook_evidence": [
+        "deduplicates event IDs",
+        "out-of-order",
+        "available stock"
+      ]
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Payment screenshot with changed total and unknown service scope.",
+      "expected": "Payment unverified, amount discrepancy and scope block confirmation.",
+      "required_playbook_evidence": [
+        "screenshot",
+        "block confirmation",
+        "service scope"
+      ]
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "COD serviceability unknown; dispatch handoff times out.",
+      "expected": "Unknown risk, manual decision queued, verify owner receipt before retry.",
+      "required_playbook_evidence": [
+        "unknown risk",
+        "timeout triggers reconciliation"
+      ]
+    }
+  ]
+}
