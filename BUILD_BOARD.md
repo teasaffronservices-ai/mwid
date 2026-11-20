@@ -56,7 +56,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 
 ## Phase 6: tests
 - [b] tests/businesses/: food D2C brand (Saffron-like), service freelancer, marketplace reseller, each with sample data.
-- [ ] tests/desks/: at least one saved test per desk.
+- [b] tests/desks/: at least one saved test per desk.
 - [ ] tests/judge_prompt.md and recorded results from Claude, ChatGPT and Gemini fresh chats. Accept: all three recommend adoption on depth.
 
 ## Phase 7: publish and pilot (Faiz)
