@@ -1,0 +1,1128 @@
+# One registry entry per scout. Read SOURCES.md before enabling or interpreting signals.
+- id: scout-01
+  scout: Brand mentions and tagged posts
+  desk: Content and Social
+  cadence: hourly
+  url: https://developers.facebook.com/docs/instagram-platform/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://developers.facebook.com/documentation/instagram-platform
+    bytes: 1109734
+    sha256: fc0da577cf53ba4b9b2360589af7da38561748d5bb8ca275d955db0b2ecda835
+    content_type: text/html; charset="utf-8"
+    title: Instagram Platform | Meta for Developers
+  setup: Connect the owned Instagram professional account through its authorised API; collect mentions
+    and tags, never scrape private accounts.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-02
+  scout: Negative review or complaint spike
+  desk: Sales and Customers
+  cadence: hourly
+  url: https://developers.google.com/my-business/reference/rest/v4/accounts.locations.reviews
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification: &id001
+    result: fetched
+    status: 200
+    final_url: https://developers.google.com/my-business/reference/rest/v4/accounts.locations.reviews
+    bytes: 211118
+    sha256: e01b405a3e6553c916c557457b9afd3b3df2a37de974a39588613a95ad29e1ec
+    content_type: text/html; charset=utf-8
+    title: 'REST Resource: accounts.locations.reviews &nbsp;|&nbsp; Google Business Profile APIs &nbsp;|&nbsp;
+      Google for Developers'
+  setup: Use authorised Business Profile review exports and seller complaint exports; establish a founder-approved
+    baseline before calling anything a spike.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-03
+  scout: Ad account anomalies (spend spike, rejection)
+  desk: Marketing and Growth
+  cadence: hourly
+  url: https://developers.google.com/google-ads/api/docs/start
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://developers.google.com/google-ads/api/docs/get-started/introduction
+    bytes: 161131
+    sha256: b5af0dcd77b6319e68607ccf5600d512e66c328f8f8729eeb1b96de789c24cc6
+    content_type: text/html; charset=utf-8
+    title: Introduction to the Google Ads API &nbsp;|&nbsp; Google for Developers
+  setup: Read the owned ad account spend and disapproval reports; compare currency, account timezone and
+    approved campaign budgets.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-04
+  scout: Website down or checkout broken
+  desk: Digital and Tech
+  cadence: hourly
+  url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status
+    bytes: 234293
+    sha256: 85aa1dcf9aa6f89e4e8fdb90879b002c4531edc10b04cda86941bb698c04187f
+    content_type: text/html
+    title: HTTP response status codes - HTTP | MDN
+  setup: Configure the owned public storefront URL separately; use a permissioned synthetic checkout without
+    placing or paying for orders. A homepage response cannot prove checkout works.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-05
+  scout: Payment gateway failures
+  desk: Finance
+  cadence: hourly
+  url: https://razorpay.com/docs/webhooks/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://razorpay.com/docs/webhooks
+    bytes: 183432
+    sha256: a2a49e1895a8b97ad7b8be03d4071906c4d54344c07c307d814e495f03628cb8
+    content_type: text/html; charset=utf-8
+    title: About Webhooks - Razorpay
+  setup: Use signature-verified gateway events and owned dashboard reconciliation; this documentation
+    is not a payment-failure feed.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-06
+  scout: Shipment exceptions
+  desk: Operations
+  cadence: hourly
+  url: https://apidocs.shiprocket.in/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://apidocs.shiprocket.in/
+    bytes: 64475
+    sha256: dde9d190507cbc3b508b5fba4409baf915b8ecefad2614c19e35b1f2438eb7d4
+    content_type: text/html; charset=utf-8
+    title: Shiprocket API
+  setup: Connect the owned courier account and reconcile tracking events against order IDs; redact addresses
+    and phone numbers.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-07
+  scout: GST, CBDT, MCA notifications and circulars
+  desk: Tax and Compliance
+  cadence: daily
+  url: https://www.gst.gov.in/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.gst.gov.in/
+    bytes: 35423
+    sha256: 7adecf26f742bff592cec05df10e0c5a6160ddd67467c46e788f69fbd22f4df0
+    content_type: text/html;charset=UTF-8
+    title: Goods & Services Tax (GST) | Home
+  setup: Inspect GST notices alongside https://incometax.gov.in/ and https://www.mca.gov.in/ notices;
+    verify each affected notification and effective date before changing compliance advice.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+  supporting_sources:
+  - url: https://incometax.gov.in/
+    checked: '2026-11-20'
+    verification:
+      result: blocked
+      error: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+  - url: https://www.mca.gov.in/
+    checked: '2026-11-20'
+    verification:
+      result: blocked
+      error: 'HTTP Error 403: Forbidden'
+- id: scout-08
+  scout: State labour, FSSAI and licence rule changes for founder's state
+  desk: Tax and Compliance
+  cadence: daily
+  url: https://www.fssai.gov.in/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.fssai.gov.in/
+    bytes: 754
+    sha256: 22a63c53a055f345a507d9e88f20d4e40c899e39722c581723a09d221d1db941
+    content_type: text/html; charset=UTF-8
+    title: FSSAI - Food Safety and Standards Authority of India
+  setup: Filter food notices for business applicability; also select the official labour and licence portals
+    for the founder state. Do not apply one state rule nationally.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+  supporting_sources:
+  - url: https://labour.gov.in/
+    checked: '2026-11-20'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://www.labour.gov.in/
+      bytes: 8266
+      sha256: 5b0ef23b58bbe5756aec3f8b30e566d7d81a8126176ca5f72f8af3521cc3f275
+      content_type: text/html; charset=utf-8
+- id: scout-09
+  scout: Trending audio and formats on Reels / Shorts
+  desk: Content and Social
+  cadence: daily
+  url: https://www.youtube.com/creators/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.youtube.com/creators/
+    bytes: 1143433
+    sha256: bf6446d61ce6d3750d77bd840c46ae38aa87e56bbf0f1a1d5e25aa3c02fd254b
+    content_type: text/html
+    title: Create, Grow &amp; Earn on YouTube | YouTube for Creators
+  setup: Inspect Shorts and Instagram trends manually in the founder region; save observed date and format.
+    Popular audio is not evidence of commercial music rights.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+  supporting_sources:
+  - url: https://creators.instagram.com/
+    checked: '2026-11-20'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://creators.instagram.com/
+      bytes: 273669
+      sha256: 8ae9ae58891eac130f2d96ad11e97f98cf403c3825483601c53290475cc9d434
+      content_type: text/html; charset="utf-8"
+- id: scout-10
+  scout: Trending topics in founder's niche
+  desk: Content and Social
+  cadence: daily
+  url: https://trends.google.com/trending?geo=IN
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://trends.google.com/trending?geo=IN
+    bytes: 1504241
+    sha256: a7f8fba6c3815009fcd68a348a900a192b429eb856b88e5380de6f363e7c2afe
+    content_type: text/html; charset=utf-8
+    title: Trending Now - Google Trends
+  setup: Choose founder niche, region and language in Google Trends; preserve query and observation window.
+    Trends are relative interest, not sales.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-11
+  scout: Competitor price and offer changes
+  desk: Strategy
+  cadence: daily
+  url: https://www.amazon.in/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification: &id003
+    result: fetched
+    status: 200
+    final_url: https://www.amazon.in/
+    bytes: 1029903
+    sha256: 3e34e83b7018262aa1a4d66053353530dd861249fc4ac89112bc4c3a0c718111
+    content_type: text/html;charset=UTF-8
+    title: 'Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in'
+  setup: Select exact founder-approved competitor public product URLs and SKUs; record pack size, shipping,
+    tax and observation date. This marketplace home is discovery only.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-12
+  scout: Competitor new posts and ads
+  desk: Strategy
+  cadence: daily
+  url: https://www.facebook.com/ads/library/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: blocked
+    error: 'HTTP Error 403: Client challenge'
+  setup: Search selected competitor names in India; save ad IDs and active dates. Library visibility does
+    not establish ad spend or performance.
+  limitation: 'Disabled: fetch blocked; authorised manual check or working official replacement required.'
+- id: scout-13
+  scout: Industry news
+  desk: Strategy
+  cadence: daily
+  url: https://www.pib.gov.in/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.pib.gov.in/index.aspx?reg=48&lang=2
+    bytes: 311134
+    sha256: 59480ceecab3058c33632938e05eaf0d46a64ecb7c22926549c44e0c2910b1af
+    content_type: text/html; charset=utf-8
+    title: \u0939\u094b\u092e \u092a\u0947\u091c:\u092a\u0924\u094d\u0930 \u0938\u0942\u091a\u0928\u093e
+      \u0915\u093e\u0930\u094d\u092f\u093e\u0932\u092f
+  setup: Filter official releases by founder industry and India region; supplement with founder-selected
+    trade publications and distinguish reporting from primary evidence.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-14
+  scout: Raw material and input price moves
+  desk: Operations
+  cadence: daily
+  url: https://agmarknet.gov.in/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://agmarknet.gov.in/
+    bytes: 1003
+    sha256: 25bc5b73ce7cea8c2bec315528e10a0471f791e551a720842f66fa8dd367dd24
+    content_type: text/html
+    title: Agmarknet 2.0
+  setup: Select relevant commodity, variety, market and unit; compare dated mandi observations with actual
+    supplier quotes. Missing data is not a price of zero.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-15
+  scout: Marketplace policy and fee changes
+  desk: Marketing and Growth
+  cadence: daily
+  url: https://sell.amazon.in/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://sell.amazon.in/
+    bytes: 386548
+    sha256: 6f4d266cdcd1881e92df175e81ea1552d6afe61ee97ac6d4ac160969c1564554
+    content_type: text/html; charset=UTF-8
+    title: Amazon
+  setup: Use the selected marketplace seller portal notices and fee schedules; preserve category and effective
+    date. Login-only changes require an authorised export.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-16
+  scout: Ad platform policy changes
+  desk: Marketing and Growth
+  cadence: daily
+  url: https://support.google.com/adspolicy/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://support.google.com/adspolicy/answer/6008942?visit_id=639307574063811967-1428719876&rd=1
+    bytes: 1715825
+    sha256: e10c7361cf2ffb1db32329b2a125a93da92a366f8cefc7ffc753f1254f41fed1
+    content_type: text/html; charset=UTF-8
+    title: Google Ads policies - Advertising Policies Help
+  setup: Inspect official Google Ads policy changes and the owned account notice; also check Meta policies
+    for Meta campaigns. A landing-page diff alone does not establish a policy change.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-17
+  scout: New tenders, B2B leads and bulk enquiries
+  desk: Sales and Customers
+  cadence: daily
+  url: https://eprocure.gov.in/eprocure/app
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://eprocure.gov.in/eprocure/app
+    bytes: 55384
+    sha256: c2c55a2e5b0ed44e9be48366df053785beb2d2fb7bd6f51be1074c72b1164d84
+    content_type: text/html;charset=UTF-8
+    title: eProcurement System Government of India
+  setup: Filter tenders by product, region and eligibility; verify closing time and corrigenda in the
+    actual tender. No bidding, deposit or submission without approval.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-18
+  scout: Phishing and scams targeting small businesses
+  desk: Digital and Tech
+  cadence: daily
+  url: https://www.cert-in.org.in/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.cert-in.org.in/
+    bytes: 447
+    sha256: 056383dd1ceba2678b8cd66facd351e4c6d74229eedf0bdebcba4c459b54272f
+    content_type: text/html;charset=ISO-8859-1
+    title: Indian - Computer Emergency Response Team
+  setup: Inspect advisories for installed software and business exposure; validate remediation against
+    vendor instructions before proposing changes.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-19
+  scout: AI model releases and price cuts
+  desk: Governance
+  cadence: daily
+  url: https://ai.google.dev/gemini-api/docs/changelog
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://aistudio.google.com/docs/changelog
+    bytes: 109746
+    sha256: 526aa7ee5237af275491a011ecfb7bb378910d4c0a21fe03c0c451bf055d63a7
+    content_type: text/html; charset=utf-8
+    title: Release notes - Gemini API | Google AI Studio
+  setup: Track Gemini release notes; also inspect provider pricing references in model-price scout. Announcement
+    does not prove desk quality or free availability.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+  supporting_sources:
+  - url: https://openai.com/api/pricing/
+    checked: '2026-11-20'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://openai.com/business/pricing/#api
+      bytes: 795367
+      sha256: 04baee3568471ab6de677dcacb4a0b03a4daad9454494b9eeb0707188615da56
+      content_type: text/html; charset=utf-8
+      title: Business Pricing | OpenAI
+  - url: https://www.anthropic.com/pricing
+    checked: '2026-11-20'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://claude.com/pricing
+      bytes: 1446012
+      sha256: 456929502a9fc11118f253bafe5fc194683fc9c87c3a05854de95e7e94b0d222
+      content_type: text/html; charset=utf-8
+      title: Plans &amp; pricing | Claude by Anthropic
+- id: scout-20
+  scout: Exchange rate and interest rate moves (if relevant)
+  desk: Finance
+  cadence: daily
+  url: https://www.rbi.org.in/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.rbi.org.in/
+    bytes: 153676
+    sha256: 0f2cdd6978a5cba0183783ad0d66464168234e74e63e5dc7d2cc685d81007fd6
+    content_type: text/html; charset=utf-8
+    title: Home | Official website of Reserve Bank of India
+  setup: Use dated RBI releases for policy rates and reference-rate context; distinguish reference rates
+    from bank conversion quotes and fees.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-21
+  scout: New AI tools and agent skills for each desk
+  desk: Governance
+  cadence: weekly
+  url: https://github.com/topics/ai-agents
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://github.com/topics/ai-agents
+    bytes: 569119
+    sha256: 584c7708c03c614d076e81afff571a160563953e0147c16aff4c10018a92b9bd
+    content_type: text/html; charset=utf-8
+    title: ai-agents \xb7 GitHub Topics \xb7 GitHub
+  setup: Discover tools and skills; inspect licence, maintenance and untrusted code in isolation before
+    recommending any installation.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-22
+  scout: New GitHub repos that could replace a playbook step
+  desk: Governance
+  cadence: weekly
+  url: https://api.github.com/search/repositories?q=topic%3Aautomation&sort=updated&per_page=10
+  kind: api
+  enabled: true
+  access: api
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://api.github.com/search/repositories?q=topic%3Aautomation&sort=updated&per_page=10
+    bytes: 58194
+    sha256: eb0de99b81014e17cf9f3c0e818d1008543a905e67620d88aaa8cf75360aad24
+    content_type: application/json; charset=utf-8
+  setup: Filter candidate repositories for founder tasks; inspect licence and run a saved desk comparison
+    before replacement. Search rank is not quality.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-23
+  scout: Cheaper or free model that passes the same desk test
+  desk: Governance
+  cadence: weekly
+  url: https://ai.google.dev/gemini-api/docs/pricing
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://aistudio.google.com/docs/pricing
+    bytes: 156006
+    sha256: 57fa604d1da798741dd1845604d50a168cd79e1ecf2686121d88da84ec865a9f
+    content_type: text/html; charset=utf-8
+    title: Gemini Developer API pricing - Gemini API | Google AI Studio
+  setup: Compare actual founder region and account eligibility with https://console.groq.com/docs/rate-limits
+    and https://openrouter.ai/models ; saved desk tests must pass before switching. Free limits can change.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+  supporting_sources:
+  - url: https://console.groq.com/docs/rate-limits
+    checked: '2026-11-20'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://console.groq.com/docs/rate-limits
+      bytes: 321036
+      sha256: 1ab890471222275bdbc5f9c6d850c1c96eec3a9a6576e15205970c6613437fdc
+      content_type: text/html; charset=utf-8
+      title: Rate Limits - GroqDocs
+  - url: https://openrouter.ai/models
+    checked: '2026-11-20'
+    verification: &id002
+      result: fetched
+      status: 200
+      final_url: https://openrouter.ai/models
+      bytes: 637706
+      sha256: c655e0a433f9ec1db4fea08c255bfc4ccbb70116b9b8768c289453d89bf730ba
+      content_type: text/html; charset=utf-8
+      title: 'Compare AI Models: Pricing, Context &amp; Benchmarks | OpenRouter'
+- id: scout-24
+  scout: Video editing techniques and templates
+  desk: Brand and Creative
+  cadence: weekly
+  url: https://www.blackmagicdesign.com/products/davinciresolve/training
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.blackmagicdesign.com/products/davinciresolve/training
+    bytes: 383049
+    sha256: beff8a8bbbcfcfc5d70b22bba83e9a38386e50385aff27f67b958f65e4e15558
+    content_type: text/html; charset=utf-8
+    title: DaVinci Resolve \u2013 Training | Blackmagic Design
+  setup: Select techniques relevant to existing footage and editor; test on a copy and retain narration
+    and music licensing requirements.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-25
+  scout: Design and aesthetic trends
+  desk: Brand and Creative
+  cadence: weekly
+  url: https://trends.pinterest.com/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://trends.pinterest.com/
+    bytes: 65721
+    sha256: 24a7bea2297bb20d0345afb6d4d5972c2d70dee0681230c8998562c54f5e8f04
+    content_type: text/html; charset=utf-8
+    title: Pinterest Trends
+  setup: Choose region and category and compare with founder taste; save dated examples. No copying protected
+    designs or assuming global trends apply in India.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-26
+  scout: New music releases usable for content (licence-safe)
+  desk: Brand and Creative
+  cadence: weekly
+  url: https://support.google.com/youtube/answer/3376882
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://support.google.com/youtube/answer/3376882
+    bytes: 1631331
+    sha256: 87dc3fe0ec7567001d7d601d78c2394bc81cb77c57b17410e6c613b1f21e0ac9
+    content_type: text/html; charset=UTF-8
+    title: Use music and sound effects from the Audio Library - YouTube Help
+  setup: Inspect YouTube Audio Library inside the authorised account; record track-specific licence and
+    attribution, plus permitted destination. A library article grants no blanket rights.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-27
+  scout: Marketing strategies and case studies
+  desk: Marketing and Growth
+  cadence: weekly
+  url: https://developers.google.com/search/case-studies
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://developers.google.com/search/case-studies
+    bytes: 122335
+    sha256: 260e85450c30790d85df5df95277f4f4b5efb95e1b85842143749481eab64555
+    content_type: text/html; charset=utf-8
+    title: SEO Case Studies and Success Stories | Google Search Central &nbsp;|&nbsp; Google for Developers
+  setup: Extract case-study context and measurable outcome; label vendor selection bias and test relevance
+    before changing founder marketing.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-28
+  scout: SEO ranking changes and algorithm updates
+  desk: Marketing and Growth
+  cadence: weekly
+  url: https://developers.google.com/search/blog
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://developers.google.com/search/blog
+    bytes: 628777
+    sha256: 0f5c2b9613f603241046c1c5195a468c59698b3273ddc1c0b4700ec595cbabad
+    content_type: text/html; charset=utf-8
+    title: Search and SEO Blog | Google Search Central &nbsp;|&nbsp; Google Search Central Blog &nbsp;|&nbsp;
+      Google for Developers
+  setup: Pair official algorithm announcements with owned Search Console exports; segment page, device
+    and period before attributing a ranking change.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-29
+  scout: Sales scripts, offers and objections that work in the niche
+  desk: Sales and Customers
+  cadence: weekly
+  url: https://www.reddit.com/r/smallbusiness/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.reddit.com/r/smallbusiness/
+    bytes: 8413
+    sha256: 0d528c24b095410e2c82004bfc91a5990eecc636302a84d7e2a7c50ba0177b8c
+    content_type: text/html
+    title: Reddit
+  setup: Read public niche conversations within platform rules; label anecdotes and compare with redacted
+    owned sales objections. Never fabricate results or contact users automatically.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-30
+  scout: New suppliers and better prices
+  desk: Operations
+  cadence: weekly
+  url: https://www.indiamart.com/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.indiamart.com/
+    bytes: 19675
+    sha256: 56e830e924809f22323037755aead98fde785b876b6b8c7cec32f96b75b6f374
+    content_type: text/html; charset=utf-8
+  setup: Search founder material, quantity and region; verify identity, GST details, samples and landed
+    quote directly. Listing presence is not supplier verification.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-31
+  scout: Courier rate changes
+  desk: Operations
+  cadence: weekly
+  url: https://www.indiapost.gov.in/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.indiapost.gov.in/
+    bytes: 394077
+    sha256: 309cf1b5c99324a27cea5da5e95a9b1f93a020b0fc2dd8e223876640cf84469f
+    content_type: text/html; charset=utf-8
+    title: India Post
+  setup: Retrieve applicable service rate card and compare with contracted courier quotes; record zone,
+    weight, volumetric basis, tax, COD and return costs.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-32
+  scout: Government schemes, grants, subsidies
+  desk: Strategy
+  cadence: weekly
+  url: https://www.myscheme.gov.in/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.myscheme.gov.in/
+    bytes: 79035
+    sha256: b5678b4732f2abcc97d4455af6ab4314b5648cf24195aec40f69c7a9f519d542
+    content_type: text/html; charset=utf-8
+    title: myScheme
+  setup: Filter schemes by founder eligibility and state; verify against issuing authority scheme document
+    before recommending an application.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-33
+  scout: Events, fairs, exhibitions near the founder
+  desk: Marketing and Growth
+  cadence: weekly
+  url: https://www.indiatradefair.com/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.indiatradefair.com/
+    bytes: 13928
+    sha256: 99f444f96a7858b2ada8e6343b79e45d20385a6e073b97e73e73761ddc92467d
+    content_type: text/html
+    title: ITPO
+  setup: Select relevant trade fairs and confirm venue and dates with organiser; no registration or payment
+    automatically.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-34
+  scout: Collab and influencer candidates
+  desk: Content and Social
+  cadence: weekly
+  url: https://www.youtube.com/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.youtube.com/
+    bytes: 1031490
+    sha256: 8788426f82dffe2b6b8da7f9fd55c141add9eea70df5eb139f7fbf05f301dec7
+    content_type: text/html; charset=utf-8
+    title: YouTube
+  setup: Search niche creators with India language and region filters; inspect audience relevance and
+    disclosure history. Save public candidate URLs, not inferred private contact data.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-35
+  scout: Customer comment themes (what people ask for)
+  desk: Strategy
+  cadence: weekly
+  url: https://developers.google.com/my-business/reference/rest/v4/accounts.locations.reviews
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification: *id001
+  setup: Use authorised owned comments, support messages and review exports; redact personal data and
+    distinguish unique customers from repeated posts.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-36
+  scout: Trademark journal for conflicting marks
+  desk: Legal and Risk
+  cadence: weekly
+  url: https://ipindia.gov.in/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://ipindia.gov.in/
+    bytes: 970140
+    sha256: 5a4a7db1c7b30cf5f343ce8680a5ff01c104c44bcabaaf5c1f4bbb9dea5d4091
+    content_type: text/html; charset=utf-8
+    title: IP India - Intellectual Property India | Government of India
+  setup: Open current Trade Marks Journal and search founder marks, classes and variants; preserve journal
+    and page references and route possible conflict to qualified counsel.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-37
+  scout: Copycats of products or content
+  desk: Legal and Risk
+  cadence: weekly
+  url: https://lens.google/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://search.google/ways-to-search/lens/
+    bytes: 82912
+    sha256: bf54e137cec7b5b3f792bfa46bfddc891634d25394d74c870e386c6dcbb2f667
+    content_type: text/html
+    title: Lens
+  setup: Use founder-owned product or content images in approved search; preserve match URLs and original
+    evidence. Similarity alone does not prove infringement.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-38
+  scout: 'Org structure optimisation: idle agents, duplicated work'
+  desk: Governance
+  cadence: weekly
+  url: https://github.com/teasaffronservices-ai/mwid
+  kind: page
+  enabled: false
+  access: internal
+  checked: '2026-11-20'
+  verification: &id004
+    result: blocked
+    error: 'HTTP Error 404: Not Found'
+  setup: Use permission-scoped governance/ledger/ and task records locally; compare assignments, completion
+    and dependencies. Public repo is provenance, never an own-ledger substitute.
+  limitation: 'Disabled: fetch blocked; authorised manual check or working official replacement required.'
+  local_inputs:
+  - governance/ledger/
+  - org/chart.yaml
+- id: scout-39
+  scout: New business opportunities and adjacent products
+  desk: Strategy
+  cadence: monthly
+  url: https://www.data.gov.in/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification: &id005
+    result: fetched
+    status: 200
+    final_url: https://www.data.gov.in/
+    bytes: 1365067
+    sha256: 6ceb4350fb4fd9714b828ab11bbd9e95f28b8c034f3fc0bb0f567df40cee8ac7
+    content_type: text/html; charset=utf-8
+    title: Home | Open Government Data (OGD) Platform India
+  setup: Combine relevant dated government datasets with local scout digests and owned demand evidence;
+    label adjacent-product proposals as hypotheses.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-40
+  scout: New sales channels (marketplaces, quick commerce, export)
+  desk: Sales and Customers
+  cadence: monthly
+  url: https://ondc.org/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://ondc.org/
+    bytes: 2489
+    sha256: b6a76895404d214d327af56fe51aecdcdd9c0681dc307e3700c0a8b7e9718a02
+    content_type: text/html
+    title: Open Network for Digital Commerce (ONDC)
+  setup: Inspect seller participation and network news; confirm onboarding requirements and category economics
+    with the selected participant before proposing a channel.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-41
+  scout: Banking, loan and credit offers
+  desk: Finance
+  cadence: monthly
+  url: https://sbi.co.in/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://sbi.co.in/redirect/
+    bytes: 4297
+    sha256: 928c1e2014d7940545b77e107665426eda2a6dce922311358bff9c1096ab35b2
+    content_type: text/html
+    title: State Bank of India
+  setup: Inspect official bank product terms and a personalised written quote; compare total charges and
+    eligibility without applying or sharing financial documents.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-42
+  scout: Insurance and risk changes
+  desk: Legal and Risk
+  cadence: monthly
+  url: https://irdai.gov.in/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://irdai.gov.in/
+    bytes: 369995
+    sha256: 08d9214bd1a735d377d202486cba77f091dc94242b0aebc6a9ea1e0b5d2e0a5a
+    content_type: text/html;charset=UTF-8
+    title: Insurance Regulatory and Development Authority of India (IRDAI) - IRDAI
+  setup: Review official notices and actual insurer policy wording; identify founder exposure and refer
+    coverage questions to the authorised insurer or adviser.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-43
+  scout: Tool subscriptions with cheaper equivalents
+  desk: Digital and Tech
+  cadence: monthly
+  url: https://openrouter.ai/models
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification: *id002
+  setup: Start with the owned subscription register and actual invoices, then selected vendor pricing
+    pages; compare saved task quality and migration costs before recommending cancellation.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-44
+  scout: Hiring market rates for roles the founder may need
+  desk: People
+  cadence: monthly
+  url: https://www.ncs.gov.in/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://ncs.gov.in/
+    bytes: 302444
+    sha256: 2a2420c4227e655696261d1429df26213b804ede14f62e990149a23e0a990e5b
+    content_type: text/html
+    title: NcsNewWebsite
+  setup: Filter comparable roles by city, scope, experience and employment type; retain advertised currency
+    and period. Advertisements are not verified accepted salaries.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-45
+  scout: Consumer law and advertising standard changes
+  desk: Legal and Risk
+  cadence: monthly
+  url: https://consumeraffairs.nic.in/
+  kind: page
+  enabled: false
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: blocked
+    error: <urlopen error timed out>
+  setup: Inspect consumer notices and https://www.ascionline.in/ guidance; distinguish law from self-regulatory
+    guidance and check actual effective dates.
+  limitation: 'Disabled: fetch blocked; authorised manual check or working official replacement required.'
+  supporting_sources:
+  - url: https://www.ascionline.in/
+    checked: '2026-11-20'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://www.ascionline.in/
+      bytes: 110493
+      sha256: b6011dd508cbb65eee771c8bf051254ba2f15f68f495649180d2fac1fc7d4e72
+      content_type: text/html; charset=UTF-8
+      title: Advertising Standards Council of India (ASCI) \u2013 Self-Regulation in Advertising
+- id: scout-46
+  scout: Data protection rule changes (DPDP)
+  desk: Legal and Risk
+  cadence: monthly
+  url: https://www.meity.gov.in/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.meity.gov.in/
+    bytes: 3292
+    sha256: d5c3c5bb50fb2ad48a91fddd84ed35672ce08187c1d15cdb4950c9e985e06a59
+    content_type: text/html; charset=utf-8
+    title: Home
+  setup: Locate DPDP notifications and Gazette text; record commencement and applicability from the actual
+    instrument, never infer enforcement from a news headline.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-47
+  scout: Market size and segment shifts
+  desk: Strategy
+  cadence: quarterly
+  url: https://www.mospi.gov.in/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.mospi.gov.in/
+    bytes: 2644
+    sha256: 73cb24e40467e48a1db02df1800f5a08898bd8ab3b7e62857bebba6e74f530c6
+    content_type: text/html; charset=utf-8
+    title: Ministry of Statistics and Program Implementation | Government Of India
+  setup: Use dated releases and dataset definitions; compare matching category and geography, disclose
+    revisions and avoid invented niche market totals.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.
+- id: scout-48
+  scout: Pricing benchmarks across the category
+  desk: Strategy
+  cadence: quarterly
+  url: https://www.amazon.in/
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification: *id003
+  setup: Select comparable category SKUs on founder-approved competitor sites; normalise quantity, taxes,
+    shipping, channel and offer date before calculating a benchmark.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-49
+  scout: Full playbook freshness audit (is any desk using outdated advice)
+  desk: Governance
+  cadence: quarterly
+  url: https://github.com/teasaffronservices-ai/mwid
+  kind: page
+  enabled: false
+  access: internal
+  checked: '2026-11-20'
+  verification: *id004
+  setup: Audit local playbooks/ and rules/ source dates against dated scout evidence; re-fetch each applicable
+    primary reference. Public repo is provenance only.
+  limitation: 'Disabled: fetch blocked; authorised manual check or working official replacement required.'
+  local_inputs:
+  - playbooks/
+  - rules/
+  - scouts/state/
+- id: scout-50
+  scout: Brand perception check
+  desk: Brand and Creative
+  cadence: half-yearly
+  url: https://developers.google.com/my-business/reference/rest/v4/accounts.locations.reviews
+  kind: page
+  enabled: false
+  access: manual
+  checked: '2026-11-20'
+  verification: *id001
+  setup: Combine authorised owned reviews and social exports using stable coding themes and comparable
+    periods; preserve contradictory feedback and sample limitations.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+- id: scout-51
+  scout: Business model and strategy re-test
+  desk: Strategy
+  cadence: half-yearly
+  url: https://www.data.gov.in/
+  kind: page
+  enabled: false
+  access: internal
+  checked: '2026-11-20'
+  verification: *id005
+  setup: Combine permission-scoped local financial reports, customer cohorts, strategy decisions and scout
+    evidence with relevant government datasets. External data cannot substitute for unit economics.
+  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
+    poll this reference as a live business signal.'
+  local_inputs:
+  - governance/ledger/
+  - founder/decisions.md
+  - drafts/
+- id: scout-52
+  scout: Union budget and annual tax changes
+  desk: Tax and Compliance
+  cadence: yearly
+  url: https://www.indiabudget.gov.in/
+  kind: page
+  enabled: true
+  access: public
+  checked: '2026-11-20'
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.indiabudget.gov.in/
+    bytes: 354821
+    sha256: ed014c3f3b2cbbf1b255699632209e45ef885a91042c910e05da7b1a48e41a94
+    content_type: text/html; charset=UTF-8
+    title: India Budget | Ministry of Finance | Government of India
+  setup: Read the current Budget, Finance Bill and enacted Finance Act separately; verify amendments,
+    assent and commencement before changing tax advice.
+  limitation: Public response changes are discovery signals, not verified business events. Inspect content
+    and applicability before acting.

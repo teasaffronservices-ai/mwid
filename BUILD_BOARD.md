@@ -39,7 +39,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 
 ## Phase 4: scouts [codex]
 - [b] scouts/check.py: zero-token change detector for feeds, pages and APIs, state in scouts/state/, prints only what changed.
-- [ ] scouts/sources.yaml: real sources for all 52 scouts.
+- [b] scouts/sources.yaml: real sources for all 52 scouts.
 - [ ] scouts/summarise.py: free-model summary only on change, with fallback chain (Groq, Gemini free, OpenRouter free, local).
 
 ## Phase 5: surfaces [codex]
@@ -62,3 +62,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [ ] Faiz's Yes: make the repo public.
 - [ ] tests/sim/: 30-day compressed simulation for each of the 3 test businesses (each day a scripted batch of real events: leads, orders, invoices, GST and TDS due dates, a complaint, a supplier delay, a scout finding). Zero blocking failures.
 - [ ] 7-day live run on Saffron, zero blocking failures. Then v1 is done (definition changed by Faiz on 19 Nov 2026).
+
+## Waiting on Faiz
+
+- Scout runtime setup, not a build blocker: select business state, niche, owned site, competitors and authorised account/export access before activating private or manual scouts. See scouts/SOURCES.md and each registry entry. No credentials belong in the board.
