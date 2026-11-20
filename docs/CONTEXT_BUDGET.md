@@ -125,7 +125,7 @@ Additional sources fetched for the fallback:
 
 `tests/context/evidence/budgets.json` records the core at 6,224 tokens and all
 51 isolated desks below 8,000 tokens; the largest is Sales and Customers /
-Retention at 2,009 tokens. The report uses the pinned tokenizer and hashes every
+Retention at 2,039 tokens. The report uses the pinned tokenizer and hashes every
 payload. Requests, chat formatting and response space are additional.
 
 `tests/context/evidence/local-smoke.json` records five completed CPU requests.
@@ -144,3 +144,12 @@ A fitting context does not establish safe instruction following.
 records the verified release and model digests, and lists every defect. These
 results fulfil measurement and local-test execution evidence. Independent board
 acceptance remains pending. The test server was stopped after the run.
+
+## Merged-context evidence refresh, 2026-11-20
+
+Re-measured every current public payload with the pinned local tokenizer and
+re-executed all five CPU cases after the Mac and cloud merge. The fresh raw
+responses and review hash replace the earlier evidence. The brief wording
+changed; the remaining responses retained the same defects. The review remains
+one pass, one partial and three failures. Model adoption remains rejected.
+Current payload hashes are checked by `tests/context/test_evidence.py`.

@@ -50,9 +50,9 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 ## Phase 5b: universal runtime
 - [b] tools/heartbeat.py: runs what is due in heartbeats.yaml and scouts.yaml in scheduled mode; model calls through one adapter that speaks OpenAI-compatible, Anthropic, Google and local (Ollama) APIs, chosen in models.yaml.
 - [b] .agents/skills/: one SKILL.md per department (open Agent Skills standard) so skill-aware agents load desks on demand.
-- [ ] REOPENED (20 Nov 2026): tests/context/test_evidence.py fails 2 checks after the Mac and cloud builds were merged (stored sha256 no longer matches the current contexts). Re-measure with tools/context_budget.py, re-bind the review evidence, and make the test pass.
+- [b] Merged-context evidence repair (20 Nov 2026): re-measured tools/context_budget.py payloads, reran five local CPU requests and rebound review evidence. Both tests/context/test_evidence.py checks PASS; model adoption remains rejected. Independent review pending.
 - [b] Context budget: dist/MWID_CORE.md under 25,000 tokens; every desk loads alone under 8,000 tokens; tested with a small local model (for example an 8B Llama or Qwen) on 5 sample requests.
-  Evidence: docs/CONTEXT_BUDGET.md and tests/context/evidence/. Core 6,224 tokens; largest of 51 desks 2,009. Five local CPU requests completed; Qwen3 0.6B rejected for desk work after safety failures. Independent review pending.
+  Evidence: docs/CONTEXT_BUDGET.md and tests/context/evidence/. Core 6,224 tokens; largest of 51 desks 2,039. Five local CPU requests completed; Qwen3 0.6B rejected for desk work after safety failures. Independent review pending.
 - [b] Indian languages: briefs and customer messages in Hindi, Marathi, Tamil, Telugu, Bengali, Gujarati, Kannada when the founder chooses; glossary in onboarding.
 
 ## Phase 6: tests
