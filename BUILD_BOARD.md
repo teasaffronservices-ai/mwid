@@ -36,6 +36,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] Playbooks: People (2 desks)
 - [b] Playbooks: Governance (5 desks)
 - [ ] rules/india/: GST (registration thresholds, returns calendar, e-invoicing), TDS, ITR, professional tax by state, shops and establishments, FSSAI, MSME/Udyam, DPDP Act. Each rule: source URL and last-checked date. Accept: every number sourced from a government page.
+  CLAIMED Codex 2026-11-20 06:13 IST
 
 ## Phase 4: scouts [codex]
 - [ ] scouts/check.py: zero-token change detector for feeds, pages and APIs, state in scouts/state/, prints only what changed.
