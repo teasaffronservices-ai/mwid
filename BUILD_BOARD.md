@@ -32,6 +32,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] Playbooks: Digital and Tech (3 desks)
 - [b] Playbooks: Finance (4 desks)
 - [ ] Playbooks: Tax and Compliance (4 desks)
+  CLAIMED Codex 2026-11-20 03:16 IST
 - [ ] Playbooks: Legal and Risk (4 desks)
 - [ ] Playbooks: People (2 desks)
 - [ ] Playbooks: Governance (5 desks)
