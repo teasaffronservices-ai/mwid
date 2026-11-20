@@ -29,6 +29,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] Playbooks: Marketing and Growth (5 desks)
 - [b] Playbooks: Sales and Customers (4 desks)
 - [ ] Playbooks: Operations (5 desks)
+  CLAIMED Codex 2026-11-20 01:21 IST
 - [ ] Playbooks: Digital and Tech (3 desks)
 - [ ] Playbooks: Finance (4 desks)
 - [ ] Playbooks: Tax and Compliance (4 desks)
