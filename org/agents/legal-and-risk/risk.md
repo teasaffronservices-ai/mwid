@@ -10,7 +10,7 @@ may_never: [send_money, sign, delete, post_publicly_without_approval]
 escalate_to_founder_when: [money_involved, legal_word_detected, angry_customer, outside_permissions]
 tests: tests/desks/legal-and-risk/risk.yaml
 playbook: playbooks/legal-and-risk/risk.md
-status: skeleton
+status: playbook
 ---
 # Risk (Legal and Risk)
 
