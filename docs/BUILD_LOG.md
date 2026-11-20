@@ -15,3 +15,5 @@
 2026-11-20 | Playbooks: Brand and Creative (4 desks) | playbooks/brand-and-creative/{brand-identity,design,video-and-audio,copy}.md, org/agents/brand-and-creative/*.md, tests/desks/brand-and-creative/*.yaml, BUILD_BOARD.md | All inventory tasks covered; official W3C, ASCI, YouTube and IP India sources fetched; 12 saved synthetic acceptance cases, not live runs; both required checks PASS; no [GUESS]; independent review pending.
 
 2026-11-19 | Content and Social playbooks | Planning, Publishing, Community and Performance | Inventory covered; ASCI source access gap documented; independent review pending.
+
+2026-11-20 | Marketing and Growth playbooks | Paid Ads, Search and Listings, Email and WhatsApp, Partnerships and PR, Analytics | Inventory covered; ASCI and MeitY source gaps recorded; independent review pending.
