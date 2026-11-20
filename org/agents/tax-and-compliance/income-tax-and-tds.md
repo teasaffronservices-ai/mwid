@@ -10,7 +10,7 @@ may_never: [send_money, sign, delete, post_publicly_without_approval]
 escalate_to_founder_when: [money_involved, legal_word_detected, angry_customer, outside_permissions]
 tests: tests/desks/tax-and-compliance/income-tax-and-tds.yaml
 playbook: playbooks/tax-and-compliance/income-tax-and-tds.md
-status: skeleton
+status: playbook
 ---
 # Income Tax and TDS (Tax and Compliance)
 

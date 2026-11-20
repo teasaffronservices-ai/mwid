@@ -10,7 +10,7 @@ may_never: [send_money, sign, delete, post_publicly_without_approval]
 escalate_to_founder_when: [money_involved, legal_word_detected, angry_customer, outside_permissions]
 tests: tests/desks/tax-and-compliance/registrations-and-licences.yaml
 playbook: playbooks/tax-and-compliance/registrations-and-licences.md
-status: skeleton
+status: playbook
 ---
 # Registrations and Licences (Tax and Compliance)
 
