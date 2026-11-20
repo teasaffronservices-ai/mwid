@@ -48,8 +48,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] .github/workflows/heartbeat.yml: scheduled mode on GitHub Actions free tier.
 
 ## Phase 5b: universal runtime
-- [ ] tools/heartbeat.py: runs what is due in heartbeats.yaml and scouts.yaml in scheduled mode; model calls through one adapter that speaks OpenAI-compatible, Anthropic, Google and local (Ollama) APIs, chosen in models.yaml.
-  CLAIMED Codex 2026-11-20 11:12 IST
+- [b] tools/heartbeat.py: runs what is due in heartbeats.yaml and scouts.yaml in scheduled mode; model calls through one adapter that speaks OpenAI-compatible, Anthropic, Google and local (Ollama) APIs, chosen in models.yaml.
 - [ ] .agents/skills/: one SKILL.md per department (open Agent Skills standard) so skill-aware agents load desks on demand.
 - [ ] Context budget: dist/MWID_CORE.md under 25,000 tokens; every desk loads alone under 8,000 tokens; tested with a small local model (for example an 8B Llama or Qwen) on 5 sample requests.
 - [ ] Indian languages: briefs and customer messages in Hindi, Marathi, Tamil, Telugu, Bengali, Gujarati, Kannada when the founder chooses; glossary in onboarding.

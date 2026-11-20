@@ -1,0 +1,188 @@
+"""Run due MWID public scouts and prepare review-only desk drafts."""
+
+import argparse
+from datetime import datetime
+import json
+import os
+from pathlib import Path
+import sqlite3
+import subprocess
+import sys
+from urllib.parse import quote, urlsplit
+from urllib.request import HTTPRedirectHandler, Request, build_opener
+from zoneinfo import ZoneInfo
+
+import yaml
+
+
+ROOT = Path(__file__).resolve().parents[1]
+PERIODIC = (
+    "hourly", "daily", "weekly", "monthly", "quarterly", "half-yearly", "yearly",
+)
+PROMPT = (
+    "Prepare a private draft for human review. Use the approved desk playbook "
+    "as guidance. No business records are supplied. List missing facts and "
+    "evidence rather than inventing results. Do not take or claim any action."
+)
+
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, request, *args):
+        return None
+
+
+def read_yaml(path):
+    return yaml.safe_load(path.read_text(encoding="utf-8"))
+
+
+def periods(now):
+    year, week, _ = now.isocalendar()
+    return dict(zip(PERIODIC, (
+        now.strftime("%Y-%m-%dT%H%z"), now.date().isoformat(), f"{year}-W{week}",
+        now.strftime("%Y-%m"), f"{now.year}-Q{(now.month - 1) // 3 + 1}",
+        f"{now.year}-H{(now.month - 1) // 6 + 1}", str(now.year),
+    )))
+
+
+def model_request(config, prompt):
+    provider = config["provider"]
+    model = config["model"]
+    key = os.environ.get(config.get("key_env", ""), "")
+    headers = {"Content-Type": "application/json"}
+    messages = [{"role": "system", "content": PROMPT}, {"role": "user", "content": prompt}]
+    payload = {"model": model, "messages": messages}
+    if provider == "openai-compatible":
+        url = config["url"]
+        parsed = urlsplit(url)
+        if parsed.scheme != "https" or not parsed.hostname or parsed.username is not None:
+            raise ValueError("OpenAI-compatible endpoint must use HTTPS without user info")
+        headers["Authorization"] = f"Bearer {key}"
+    elif provider == "ollama":
+        url = "http://127.0.0.1:11434/v1/chat/completions"
+    elif provider == "anthropic":
+        url = "https://api.anthropic.com/v1/messages"
+        headers.update({"x-api-key": key, "anthropic-version": "2023-06-01"})
+        payload = {"model": model, "system": PROMPT, "messages": messages[1:],
+                   "max_tokens": config["max_tokens"]}
+    elif provider == "google":
+        url = "https://generativelanguage.googleapis.com/v1beta/models/" + quote(model, safe="") + ":generateContent"
+        headers["x-goog-api-key"] = key
+        payload = {"systemInstruction": {"parts": [{"text": PROMPT}]},
+                   "contents": [{"parts": [{"text": prompt}]}]}
+    else:
+        raise ValueError("unknown model provider")
+    if provider != "ollama" and not key:
+        raise ValueError("model credential is missing")
+    request = Request(url, json.dumps(payload).encode(), headers)
+    with build_opener(NoRedirect()).open(request, timeout=30) as response:
+        result = json.load(response)
+    if provider == "anthropic":
+        draft = "\n".join(part["text"] for part in result["content"] if part.get("type") == "text")
+    elif provider == "google":
+        draft = "\n".join(part.get("text", "") for part in result["candidates"][0]["content"]["parts"])
+    else:
+        draft = result["choices"][0]["message"]["content"]
+    if not isinstance(draft, str) or not draft.strip():
+        raise ValueError("model returned an empty draft")
+    return draft.strip()
+
+
+def scout_result(source_id, state):
+    result = subprocess.run([
+        sys.executable, str(ROOT / "scouts/check.py"), "--source", source_id,
+        "--state-dir", str(state),
+    ], check=True, capture_output=True, text=True)
+    return [json.loads(line) for line in result.stdout.splitlines() if line.strip()]
+
+
+def desk_agents():
+    agents = {}
+    for path in (ROOT / "org/agents").glob("*/*.md"):
+        metadata = yaml.safe_load(path.read_text(encoding="utf-8").split("---", 2)[1])
+        agents[metadata["id"]] = metadata
+    return agents
+
+
+def due_jobs(config, tasks, scouts, sources):
+    allowed = config.get("enabled_desks", [])
+    jobs = []
+    agents = desk_agents() if allowed else {}
+    for cadence in PERIODIC:
+        for task in tasks.get(cadence, []):
+            desk, title = task.split(": ", 1)
+            if desk in allowed:
+                metadata = agents[desk]
+                jobs.append(("desk", task, cadence, (metadata, title)))
+    by_name = {source["scout"]: source for source in sources}
+    for scout in scouts:
+        source = by_name.get(scout["name"])
+        if (scout.get("enabled") and source and source.get("enabled")
+                and source.get("access") == "public" and scout["method"].startswith("script")
+                and scout["cadence"] in PERIODIC):
+            jobs.append(("scout", source["id"], scout["cadence"], source["id"]))
+    return jobs
+
+
+def run_job(kind, item, models, state):
+    if kind == "scout":
+        changes = scout_result(item, state)
+        return {"changes": changes} if changes else None
+    metadata, title = item
+    selection = models[metadata["model_tier"]]["runtime"]
+    playbook = (ROOT / metadata["playbook"]).read_text(encoding="utf-8")
+    draft = model_request(selection, f"Task: {title}\n\n{playbook}")
+    return {"draft": draft, "status": "review required"}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--models", type=Path, default=ROOT / "models.yaml")
+    parser.add_argument("--state-dir", type=Path, default=ROOT / "scouts/state")
+    args = parser.parse_args()
+    try:
+        models = read_yaml(args.models)
+        config = models.get("heartbeat", {})
+        buckets = periods(datetime.now(ZoneInfo(config.get("timezone", "Asia/Kolkata"))))
+        jobs = due_jobs(config, read_yaml(ROOT / "heartbeats.yaml"),
+                        read_yaml(ROOT / "scouts/scouts.yaml"), read_yaml(ROOT / "scouts/sources.yaml"))
+        args.state_dir.mkdir(parents=True, exist_ok=True)
+        connection = sqlite3.connect(args.state_dir / "heartbeat.sqlite3", timeout=35)
+        failed = False
+        try:
+            connection.execute(
+                "CREATE TABLE IF NOT EXISTS runs (kind TEXT, id TEXT, cadence TEXT, "
+                "period TEXT, result TEXT, PRIMARY KEY (kind, id, cadence, period))"
+            )
+            for kind, job_id, cadence, item in jobs:
+                key = (kind, job_id, cadence, buckets[cadence])
+                try:
+                    with connection:
+                        connection.execute("BEGIN IMMEDIATE")
+                        claimed = connection.execute(
+                            "INSERT OR IGNORE INTO runs VALUES (?, ?, ?, ?, NULL)", key
+                        ).rowcount
+                        if not claimed:
+                            continue
+                        result = run_job(kind, item, models, args.state_dir)
+                        if result:
+                            connection.execute(
+                                "UPDATE runs SET result = ? WHERE kind = ? AND id = ? "
+                                "AND cadence = ? AND period = ?", (json.dumps(result), *key)
+                            )
+                    if result:
+                        # Drafts stay in local state and out of CI logs.
+                        print(json.dumps({"kind": kind, "id": job_id, "period": key[-1]}), flush=True)
+                except (OSError, ValueError, KeyError, IndexError, TypeError,
+                        sqlite3.Error, subprocess.SubprocessError):
+                    print(f"heartbeat: {kind} job failed: {job_id}", file=sys.stderr)
+                    failed = True
+        finally:
+            connection.close()
+    except (OSError, ValueError, KeyError, TypeError, sqlite3.Error, yaml.YAMLError):
+        print("heartbeat: cannot load configuration or open state", file=sys.stderr)
+        return 1
+    return int(failed)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

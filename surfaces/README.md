@@ -166,3 +166,42 @@ checkout credentials out of the runtime.
 
 - GitHub Actions schedule and dispatch events: https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule (checked 2026-11-20)
 - GitHub Actions billing: https://docs.github.com/en/billing/concepts/product-billing/github-actions (checked 2026-11-20)
+
+## Heartbeat runtime
+
+Run `python tools/heartbeat.py` in the checkout. Use `--state-dir` to point
+to an existing private persistent location on scheduled hosts. The default
+is the ignored `scouts/state/` directory. The runtime runs enabled public
+script scouts and records changed observations. Disabled, manual and
+event-only jobs stay outside the clock schedule. For current-excerpt scout
+summaries, use the separate workflow in `scouts/SOURCES.md`.
+
+Add a `heartbeat` mapping in a private copy of `models.yaml`, set
+`enabled_desks` to the approved list of desk IDs, and pass the file with
+`--models`. Before enabling a desk, check the configured provider, costs
+and approved endpoint. Optionally set `heartbeat.timezone` to the founder's
+IANA timezone. India time is the default. Jobs are due on the first
+invocation per local hour, day, ISO week, month, quarter, half-year or year.
+The runtime retries failures on later invocations in the same period and
+does not backfill missed periods.
+
+Set the desk's tier `runtime` mapping to `provider`, `model` and, for hosted
+providers, `key_env`. Use `openai-compatible` with a full HTTPS chat
+completions `url`, `anthropic` with `max_tokens`, `google` with a Gemini
+model ID, or `ollama` with a model already available on loopback. Store
+only credential variable names in configuration. Desk jobs create private
+drafts from the configured playbook and task label. Live business data,
+approval, tool execution, dispatch and payment require separate authorised
+workflows.
+
+Results are stored in the SQLite `runs` table. Stdout contains job IDs and
+periods when a result was stored. Keep the database private. A runner
+without persistent state cannot retain a scout baseline or cadence history.
+Live provider calls and persistence on GitHub-hosted runners remain
+unverified. Leave the GitHub workflow disabled until the founder-approved
+private state mechanism is available.
+
+- OpenAI chat API: https://platform.openai.com/docs/api-reference/chat/create (checked 2026-11-20)
+- Anthropic Messages API: https://docs.anthropic.com/en/api/messages (checked 2026-11-20)
+- Google GenerateContent API: https://ai.google.dev/api/generate-content (checked 2026-11-20)
+- Ollama OpenAI compatibility: https://docs.ollama.com/api/openai-compatibility (checked 2026-11-20)

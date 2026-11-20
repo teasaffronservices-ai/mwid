@@ -47,3 +47,5 @@
 - 2026-11-20, surfaces/dashboard.py: private offline ledger dashboard for money, sales, content, approvals, scouts and costs; files: surfaces/dashboard.py, surfaces/README.md, tests/surfaces/test_dashboard.py, BUILD_BOARD.md; six offline tests PASS, validate PASS, structure PASS, real local ledger render PASS; metrics deliberately unverified where ledger provides no schema; no [GUESS].
 
 2026-11-20 | Scheduled heartbeat workflow | Hourly GitHub Actions workflow with read-only permissions and manual dispatch; runtime and live execution verification pending.
+
+2026-11-20 | Heartbeat runtime | Periodic public scouts and opt-in desk drafts with SQLite cadence state and four provider formats; live credentials and hosted persistence unverified.
