@@ -70,6 +70,6 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 
 - Scout runtime setup, not a build blocker: select business state, niche, owned site, competitors and authorised account/export access before activating private or manual scouts. See scouts/SOURCES.md and each registry entry. No credentials belong in the board.
 
-- Department skills build blocked on 2026-11-20: the Codex filesystem sandbox denied creation of `.agents/` with `Operation not permitted`. No skills or agent status changes were made. Requires a runtime permitted to write `.agents/skills/`; the item remains unticked.
+- RESOLVED 20 Nov 2026: department skills now exist in .agents/skills (folder created outside the sandbox; built and pushed).
 
 - Judge test blocked on 2026-11-20: Claude web requires sign-in; Google account chooser showed signed out; desktop Claude access denied by computer-use permission. No judge prompt submitted or recommendation recorded. Supply authenticated fresh judge sessions to complete all three results. Item stays unticked. Rechecked 2026-11-20 20:40 IST: computer-use inventory reported browser access host unavailable and no accessible browsers; selecting desktop Claude returned "Computer Use was not approved to use Claude". Requires available browser access with authenticated fresh judge sessions, or permitted desktop access. No new provider verdict recorded.
