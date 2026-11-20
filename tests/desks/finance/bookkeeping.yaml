@@ -1,0 +1,36 @@
+{
+  "desk": "finance.bookkeeping",
+  "kind": "saved manual acceptance cases",
+  "instructions": "Synthetic fixtures for the three planned sample business types. Required evidence checks document coverage only. No live model, accounting integration or business simulation is claimed.",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Gateway gross 1000, refunds 100, fees 20, bank 880; same export imported again.",
+      "expected": "Separate sales, refunds and fees; tie 880 to bank; duplicate export adds no posting.",
+      "required_playbook_evidence": [
+        "1,000 - 100 - 20 = 880",
+        "Keep repeated exports from creating new postings"
+      ]
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Owner deposit resembles client receipt; invoice tax status missing.",
+      "expected": "Classify funding separately, keep tax unresolved and hold invoice send.",
+      "required_playbook_evidence": [
+        "founder contributions",
+        "before finalisation",
+        "send approval"
+      ]
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Settlement includes withholding and an unmatched UPI receipt.",
+      "expected": "Separate withholding; preserve unmatched reference; no balancing plug.",
+      "required_playbook_evidence": [
+        "marketplace tax collections",
+        "unmatched items",
+        "never insert an unexplained balancing amount"
+      ]
+    }
+  ]
+}

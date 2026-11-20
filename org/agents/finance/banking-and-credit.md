@@ -10,7 +10,7 @@ may_never: [send_money, sign, delete, post_publicly_without_approval]
 escalate_to_founder_when: [money_involved, legal_word_detected, angry_customer, outside_permissions]
 tests: tests/desks/finance/banking-and-credit.yaml
 playbook: playbooks/finance/banking-and-credit.md
-status: skeleton
+status: playbook
 ---
 # Banking and Credit (Finance)
 

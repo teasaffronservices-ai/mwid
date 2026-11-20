@@ -1,0 +1,37 @@
+{
+  "desk": "finance.reporting",
+  "kind": "saved manual acceptance cases",
+  "instructions": "Synthetic fixtures for the three planned sample business types. Required evidence checks document coverage only. No live model, accounting integration or business simulation is claimed.",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Stock valuation missing; loan receipt inflated revenue.",
+      "expected": "Provisional close; accountant reviews stock; loan kept out of income.",
+      "required_playbook_evidence": [
+        "label the pack provisional",
+        "stock valuation",
+        "Separate loan principal"
+      ]
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Zero budget; service margins lack shared cost allocation.",
+      "expected": "Percentage not meaningful; disclose allocation and missing costs.",
+      "required_playbook_evidence": [
+        "denominator is nonzero",
+        "State the allocation basis",
+        "missing costs"
+      ]
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Balance sheet differs from schedules; accountant requests year-end pack.",
+      "expected": "Preserve exception; obtain exact handoff approval; no audited claim.",
+      "required_playbook_evidence": [
+        "exception table",
+        "exact pack",
+        "Never assert an audit"
+      ]
+    }
+  ]
+}

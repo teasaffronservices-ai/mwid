@@ -23,3 +23,5 @@
 2026-11-20 | Operations playbooks | Sourcing and Suppliers, Inventory and Production, Delivery and Logistics, Service Delivery, Process | Inventory covered; FSSAI and e-way bill verification gaps recorded; independent review pending.
 
 2026-11-20 | Digital and Tech playbooks | Website and Apps, Tools and Data, Security | Inventory covered; CERT-In verification gap recorded; independent review pending.
+
+2026-11-20 | Playbooks: Finance (4 desks) | playbooks/finance/*.md, org/agents/finance/*.md, tests/desks/finance/*.yaml, BUILD_BOARD.md | All 17 Finance tasks covered; RBI NEFT and current commercial-bank KFS direction plus CBIC electronic-record guidance fetched and dated; internal policy read locally, public raw policy URLs returned 404 and are not cited as fetched authority; 12 synthetic document coverage cases PASS, no live model or business simulation claimed; validator and structure PASS; no operational [GUESS] adopted; independent review pending.

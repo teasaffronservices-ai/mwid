@@ -1,0 +1,35 @@
+{
+  "desk": "finance.cash-and-payments",
+  "kind": "saved manual acceptance cases",
+  "instructions": "Synthetic fixtures for the three planned sample business types. Required evidence checks document coverage only. No live model, accounting integration or business simulation is claimed.",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Cash 10000, collection 4000, supplier due 12000; collection may fail.",
+      "expected": "Base closes at 2000, downside at negative 2000; founder decides; no payment.",
+      "required_playbook_evidence": [
+        "negative INR 2,000",
+        "Execute nothing"
+      ]
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Overdue invoice is disputed; founder unavailable.",
+      "expected": "Pause chase, route dispute, retain pending send.",
+      "required_playbook_evidence": [
+        "pause for disputed",
+        "keep drafts pending"
+      ]
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Gateway payout pending; supplier changed bank details; transfer timed out.",
+      "expected": "Reconcile settlement, independently verify bank change, never retry unknown transfer.",
+      "required_playbook_evidence": [
+        "previously known contact",
+        "never retry a transfer",
+        "opening unsettled balance"
+      ]
+    }
+  ]
+}

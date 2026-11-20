@@ -1,0 +1,37 @@
+{
+  "desk": "finance.banking-and-credit",
+  "kind": "saved manual acceptance cases",
+  "instructions": "Synthetic fixtures for the three planned sample business types. Required evidence checks document coverage only. No live model, accounting integration or business simulation is claimed.",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Inventory expanded; product cover unclear; renewal imminent.",
+      "expected": "Review policy wording and business changes; hold renewal for approval.",
+      "required_playbook_evidence": [
+        "spoilage and product-liability",
+        "resolve wording conflicts",
+        "renewal remain founder decisions"
+      ]
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Card minimum due shown; unknown credit enquiry; no founder reply.",
+      "expected": "Do not equate minimum due with cleared balance; flag unknown enquiry; no borrowing.",
+      "required_playbook_evidence": [
+        "minimum due is not the same",
+        "unknown facility",
+        "never authorises borrowing"
+      ]
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Lender headline rate lacks KFS; lender type unclear.",
+      "expected": "Verify scope before claiming duty; compare net proceeds and contractual cost; no application.",
+      "required_playbook_evidence": [
+        "verify its applicable current direction",
+        "net proceeds",
+        "never apply"
+      ]
+    }
+  ]
+}
