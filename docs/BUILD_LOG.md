@@ -43,3 +43,5 @@
 2026-11-20 | Scout summariser | Change-only draft summaries with Groq, Gemini, OpenRouter free and local fallback; empty input, stale evidence and fallback tested with synthetic responses. Live verification pending.
 
 2026-11-20 | Notification adapters | SMTP, ntfy, webhooks, Slack, Discord, WhatsApp, Telegram and SMS; mocked route checks passed; live delivery pending account configuration.
+
+- 2026-11-20, surfaces/dashboard.py: private offline ledger dashboard for money, sales, content, approvals, scouts and costs; files: surfaces/dashboard.py, surfaces/README.md, tests/surfaces/test_dashboard.py, BUILD_BOARD.md; six offline tests PASS, validate PASS, structure PASS, real local ledger render PASS; metrics deliberately unverified where ledger provides no schema; no [GUESS].
