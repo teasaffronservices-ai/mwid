@@ -53,6 +53,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] Context budget: dist/MWID_CORE.md under 25,000 tokens; every desk loads alone under 8,000 tokens; tested with a small local model (for example an 8B Llama or Qwen) on 5 sample requests.
   Evidence: docs/CONTEXT_BUDGET.md and tests/context/evidence/. Core 6,224 tokens; largest of 51 desks 2,009. Five local CPU requests completed; Qwen3 0.6B rejected for desk work after safety failures. Independent review pending.
 - [ ] Indian languages: briefs and customer messages in Hindi, Marathi, Tamil, Telugu, Bengali, Gujarati, Kannada when the founder chooses; glossary in onboarding.
+  CLAIMED Codex 2026-11-20 13:13 IST
 
 ## Phase 6: tests
 - [ ] tests/businesses/: food D2C brand (Saffron-like), service freelancer, marketplace reseller, each with sample data.
