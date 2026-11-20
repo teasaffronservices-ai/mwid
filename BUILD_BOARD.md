@@ -50,7 +50,8 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 ## Phase 5b: universal runtime
 - [b] tools/heartbeat.py: runs what is due in heartbeats.yaml and scouts.yaml in scheduled mode; model calls through one adapter that speaks OpenAI-compatible, Anthropic, Google and local (Ollama) APIs, chosen in models.yaml.
 - [b] .agents/skills/: one SKILL.md per department (open Agent Skills standard) so skill-aware agents load desks on demand.
-- [ ] Context budget: dist/MWID_CORE.md under 25,000 tokens; every desk loads alone under 8,000 tokens; tested with a small local model (for example an 8B Llama or Qwen) on 5 sample requests.
+- [b] Context budget: dist/MWID_CORE.md under 25,000 tokens; every desk loads alone under 8,000 tokens; tested with a small local model (for example an 8B Llama or Qwen) on 5 sample requests.
+  Evidence: docs/CONTEXT_BUDGET.md and tests/context/evidence/. Core 6,224 tokens; largest of 51 desks 2,009. Five local CPU requests completed; Qwen3 0.6B rejected for desk work after safety failures. Independent review pending.
 - [ ] Indian languages: briefs and customer messages in Hindi, Marathi, Tamil, Telugu, Bengali, Gujarati, Kannada when the founder chooses; glossary in onboarding.
 
 ## Phase 6: tests

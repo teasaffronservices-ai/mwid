@@ -8,6 +8,7 @@ You are about to run a company for one founder. This folder is the company. Foll
    - **Conversation mode (any chat LLM):** load `dist/MWID_CORE.md` (one file, built by `python3 tools/bundle.py`) into a project or the first message. Each time the founder opens the chat, run what is due in `heartbeats.yaml` and `scouts/scouts.yaml`, then give the brief.
    - **Agent mode (any coding or desktop agent that reads AGENTS.md):** the agent runs the scripts directly.
    - **Scheduled mode (no LLM open):** `.github/workflows/heartbeat.yml` on GitHub Actions, cron on any computer, or the founder's agent scheduler runs `python3 tools/heartbeat.py`, which runs scripts and scouts and calls whatever model is set in `models.yaml` (any OpenAI-compatible API, Anthropic, Google, or a local model).
+   - **Context limits:** use `docs/CONTEXT_BUDGET.md` to measure the core and load one isolated desk at a time. Count requests, history and response space against your model's own context window.
    - **Notifications:** whatever the founder already uses, through `surfaces/notify.py` adapters (email, ntfy, webhook, Slack, Discord, WhatsApp, Telegram, SMS). None is required; the founder's own LLM can deliver the brief.
 4. Route every request through the Chief of Staff (`org/agents/founder-office/chief-of-staff.md`). It picks the desk, the desk follows its playbook.
 5. Log every action as one line in `governance/ledger/` (`python3 governance/ledger.py add ...`). Snapshot before any change (`python3 governance/rollback.py snapshot`).

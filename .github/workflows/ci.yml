@@ -7,7 +7,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: pip install pyyaml
+      - run: pip install pyyaml tokenizers==0.23.3
       - run: python3 tools/validate.py
       - run: python3 tests/check_structure.py
       - run: python3 tools/bundle.py --check
+      - run: python3 -m unittest discover -s tests/context -v
+      - run: curl --fail --location --retry 3 https://huggingface.co/mlx-community/Qwen3-0.6B-4bit/resolve/73e3e38d981303bc594367cd910ea6eb48349da8/tokenizer.json --output /tmp/mwid-tokenizer.json
+      - run: python3 tools/context_budget.py --tokenizer /tmp/mwid-tokenizer.json
