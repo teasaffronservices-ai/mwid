@@ -21,3 +21,5 @@
 2026-11-20 | Playbooks: Sales and Customers (4 desks) | playbooks/sales-and-customers/{pipeline,orders,support,retention}.md, org/agents/sales-and-customers/*.md, tests/desks/sales-and-customers/*.yaml, BUILD_BOARD.md | Covered all 18 desk tasks; fetched official Consumer Affairs grievance guidance, WhatsApp policy, Google review policy and Razorpay event guidance; internal policy read locally, proposed public raw URLs returned 404 and are not claimed as fetched sources; 12 saved synthetic document coverage cases PASS, no live model/business run claimed; validator and structure PASS; no operational [GUESS] adopted; independent review pending.
 
 2026-11-20 | Operations playbooks | Sourcing and Suppliers, Inventory and Production, Delivery and Logistics, Service Delivery, Process | Inventory covered; FSSAI and e-way bill verification gaps recorded; independent review pending.
+
+2026-11-20 | Digital and Tech playbooks | Website and Apps, Tools and Data, Security | Inventory covered; CERT-In verification gap recorded; independent review pending.

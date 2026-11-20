@@ -10,7 +10,7 @@ may_never: [send_money, sign, delete, post_publicly_without_approval]
 escalate_to_founder_when: [money_involved, legal_word_detected, angry_customer, outside_permissions]
 tests: tests/desks/digital-and-tech/tools-and-data.yaml
 playbook: playbooks/digital-and-tech/tools-and-data.md
-status: skeleton
+status: playbook
 ---
 # Tools and Data (Digital and Tech)
 
