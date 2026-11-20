@@ -66,3 +66,5 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 ## Waiting on Faiz
 
 - Scout runtime setup, not a build blocker: select business state, niche, owned site, competitors and authorised account/export access before activating private or manual scouts. See scouts/SOURCES.md and each registry entry. No credentials belong in the board.
+
+- Department skills build blocked on 2026-11-20: the Codex filesystem sandbox denied creation of `.agents/` with `Operation not permitted`. No skills or agent status changes were made. Requires a runtime permitted to write `.agents/skills/`; the item remains unticked.

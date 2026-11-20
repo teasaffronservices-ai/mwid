@@ -49,3 +49,5 @@
 2026-11-20 | Scheduled heartbeat workflow | Hourly GitHub Actions workflow with read-only permissions and manual dispatch; runtime and live execution verification pending.
 
 2026-11-20 | Heartbeat runtime | Periodic public scouts and opt-in desk drafts with SQLite cadence state and four provider formats; live credentials and hosted persistence unverified.
+
+2026-11-20 | Department skills blocked, not built | BUILD_BOARD.md, docs/BUILD_LOG.md | Baseline validation PASS; sandbox denied mkdir .agents; no skill files changed; claim released; no [GUESS].
