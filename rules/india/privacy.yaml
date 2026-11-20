@@ -1,0 +1,13 @@
+- rule: "DPDP Act phased commencement"
+  applies_to: "Workflows assessing obligations under the DPDP Act"
+  value: "Notification 843(E) phases statutory commencement at publication, one year and eighteen months. Match the specific section and subsection to the notification rather than using a single date for the Act."
+  source: "https://egazette.gov.in/WriteReadData/2025/267647.pdf"
+  checked: "2026-11-20"
+  next_check: "2026-12-01"
+
+- rule: "DPDP Rules phased commencement"
+  applies_to: "Workflows assessing the DPDP Rules"
+  value: "Rules 1, 2 and 17 through 21 commence at publication. Rule 4 follows one year after publication. Rules 3, 5 through 16, 22 and 23 follow eighteen months after publication. Check any corrigenda and the applicable Act provision."
+  source: "https://egazette.gov.in/WriteReadData/2025/267650.pdf?v=20261014102521"
+  checked: "2026-11-20"
+  next_check: "2026-12-01"

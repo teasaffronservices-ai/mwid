@@ -1,0 +1,13 @@
+- rule: "Maharashtra profession tax schedule"
+  applies_to: "Persons within Maharashtra Profession Tax Act scope"
+  value: "Use the class-specific rates in the Schedule to section 3. Determine employer registration and enrolment separately. Check current amendments and period-specific orders before calculating."
+  source: "https://www.mahagst.gov.in/public/uploads/mvatservices/1760346808Maharashtra%20Profession%20Tax%20Act%201975.pdf"
+  checked: "2026-11-20"
+  next_check: "2026-12-01"
+
+- rule: "Maharashtra shops registration or intimation"
+  applies_to: "Covered Maharashtra establishments in the official consolidated text as on 2025-12-31"
+  value: "Section 6 sets registration for establishments with at least 10 workers and section 7 sets intimation below 10. Verify later amendments and exemptions before applying to a current site."
+  source: "https://old-lj.maharashtra.gov.in/Site/Upload/Acts/Mah_Act_No_61_of_2017_02-03-26.pdf"
+  checked: "2026-11-20"
+  next_check: "2026-12-01"

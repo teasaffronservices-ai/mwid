@@ -1,0 +1,13 @@
+- rule: "TDS transition"
+  applies_to: "Transactions with a TDS credit or payment trigger spanning the statutory change"
+  value: "Use the earlier credit or payment event. Up to 2026-03-31 use the Income-tax Act, 1961 framework. From 2026-04-01 use the Income-tax Act, 2025 framework. Verify transaction-specific sections and rates."
+  source: "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tds-compliance"
+  checked: "2026-11-20"
+  next_check: "2026-12-01"
+
+- rule: "ITR transition"
+  applies_to: "Returns spanning the change of Acts"
+  value: "AY 2026-27 covers FY 2025-26 under the old framework. Tax Year 2026-27 covers FY 2026-27 under the new framework. Match the filing form and deadline to the taxpayer category and verify extensions."
+  source: "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq"
+  checked: "2026-11-20"
+  next_check: "2026-12-01"
