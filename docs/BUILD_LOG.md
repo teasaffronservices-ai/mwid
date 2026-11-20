@@ -35,3 +35,5 @@
 2026-11-20 | Playbooks: Governance (5 desks) | playbooks/governance/*.md, org/agents/governance/*.md, tests/desks/governance/*.yaml, BUILD_BOARD.md | All inventory tasks covered; 15 synthetic manual document walkthroughs recorded, no live business simulation claimed; local policy read and dated, public raw URLs returned 404; OWASP and Python documentation fetched; existing five-approval threshold retained as [GUESS]; independent review pending.
 
 2026-11-20 | India rules | GST, TDS, ITR, Maharashtra profession tax and shops, FSSAI, Udyam, DPDP | Government sources checked and coverage gaps documented. Independent review pending.
+
+2026-11-20 | Scout change detector | Feed, page and JSON API baselines, change-only stdout and persistent SQLite state; source catalog is a separate board item. MWID plan source checked 2026-11-20: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/docs/PLAN.md

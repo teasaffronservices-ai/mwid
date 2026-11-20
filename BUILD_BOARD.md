@@ -38,8 +38,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] rules/india/: GST (registration thresholds, returns calendar, e-invoicing), TDS, ITR, professional tax by state, shops and establishments, FSSAI, MSME/Udyam, DPDP Act. Each rule: source URL and last-checked date. Accept: every number sourced from a government page.
 
 ## Phase 4: scouts [codex]
-- [ ] scouts/check.py: zero-token change detector for feeds, pages and APIs, state in scouts/state/, prints only what changed.
-  CLAIMED Codex 2026-11-20 07:18 IST
+- [b] scouts/check.py: zero-token change detector for feeds, pages and APIs, state in scouts/state/, prints only what changed.
 - [ ] scouts/sources.yaml: real sources for all 52 scouts.
 - [ ] scouts/summarise.py: free-model summary only on change, with fallback chain (Groq, Gemini free, OpenRouter free, local).
 
