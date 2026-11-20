@@ -39,6 +39,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 
 ## Phase 4: scouts [codex]
 - [ ] scouts/check.py: zero-token change detector for feeds, pages and APIs, state in scouts/state/, prints only what changed.
+  CLAIMED Codex 2026-11-20 07:18 IST
 - [ ] scouts/sources.yaml: real sources for all 52 scouts.
 - [ ] scouts/summarise.py: free-model summary only on change, with fallback chain (Groq, Gemini free, OpenRouter free, local).
 
