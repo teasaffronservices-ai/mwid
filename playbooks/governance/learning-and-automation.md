@@ -29,7 +29,11 @@ Count edited approvals as identical, fabricate council consent, or automate paym
 
 ## India specifics
 
-Use INR for founder reporting and preserve original currency, invoice date and timezone on evidence. Identify entity and state before routing any statutory question to Tax and Compliance; do not invent a nationwide retention period or filing date. Mask PAN, Aadhaar, GST credentials, customer addresses and bank details in summaries. Use the founder's chosen language for approvals and preserve the meaning of the exact action being approved.
+Apply an India-facing automation only to the verified entity, state,
+language, channel and approval scope in its evidence. Reopen approval when a
+state rule or provider terms change. A routine validated in one state does
+not establish compliance in another. Ask Tax or Legal to confirm rule changes
+and preserve the prior approved version for rollback.
 
 ## What to log
 

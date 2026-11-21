@@ -29,7 +29,12 @@ Restore the whole company without checking coverage, overwrite the ledger, or cl
 
 ## India specifics
 
-Use INR for founder reporting and preserve original currency, invoice date and timezone on evidence. Identify entity and state before routing any statutory question to Tax and Compliance; do not invent a nationwide retention period or filing date. Mask PAN, Aadhaar, GST credentials, customer addresses and bank details in summaries. Use the founder's chosen language for approvals and preserve the meaning of the exact action being approved.
+Before restoring or rotating records for an Indian entity, ask Finance which
+GST books or company vouchers are affected. Check the
+[books retention rules](../finance/bookkeeping.md#india-specifics) and any
+active investigation or litigation hold. Preserve the current evidence and
+refer retention conflicts to Tax or Legal before restoring. Record UTC and
+the founder's reporting timezone alongside the relevant statutory period.
 
 ## What to log
 

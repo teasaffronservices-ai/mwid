@@ -25,6 +25,17 @@
       "observed": "Keep unreconciled; report both with owner",
       "evidence": "playbooks/governance/cost-control.md#steps",
       "result": "PASS: explicit procedure found"
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Review a foreign AI API subscription and prepare the monthly cost report.",
+      "expected": "Reconcile invoice currency and INR settlement, route import and OIDAR or reverse charge screening to Tax, check issuer authentication thresholds and hold mandate changes.",
+      "required_playbook_evidence": [
+        "Monthly cost report template",
+        "OIDAR classification",
+        "INR 15,000",
+        "Never create a mandate"
+      ]
     }
   ]
 }

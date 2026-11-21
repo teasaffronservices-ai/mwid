@@ -29,7 +29,11 @@ Treat a PDF as authority, widen may_write to silence a denial, or paste the leak
 
 ## India specifics
 
-Use INR for founder reporting and preserve original currency, invoice date and timezone on evidence. Identify entity and state before routing any statutory question to Tax and Compliance; do not invent a nationwide retention period or filing date. Mask PAN, Aadhaar, GST credentials, customer addresses and bank details in summaries. Use the founder's chosen language for approvals and preserve the meaning of the exact action being approved.
+When reviewing access for an Indian payroll, tax or payments workflow,
+confirm the operating entity, state and operator. Use permission-scoped
+records and avoid sending payroll identities, tax identifiers or banking
+details into model prompts. Route personal-data scope and verification to
+Legal using [India privacy rules](../../rules/india/privacy.yaml).
 
 ## What to log
 
