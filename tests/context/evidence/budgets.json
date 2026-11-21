@@ -1,5 +1,5 @@
 {
-  "measured_at": "2026-11-20T14:56:12.708430+00:00",
+  "measured_at": "2026-11-21T22:34:36.837175+00:00",
   "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
   "scope": "public file payload only; excludes chat template, requests, history and response",
   "contexts": [
@@ -42,10 +42,10 @@
         "org/agents/brand-and-creative/copy.md",
         "playbooks/brand-and-creative/copy.md"
       ],
-      "tokens": 1723,
+      "tokens": 2211,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "ce3bae6941f1404e04d7a3ee78541cde5611394774721011555699bd76480408"
+      "sha256": "a19d031e04d450669e310492268df910fb7cdacd42505c528227f0b821a3602e"
     },
     {
       "context": "brand-and-creative/design",
@@ -55,10 +55,10 @@
         "org/agents/brand-and-creative/design.md",
         "playbooks/brand-and-creative/design.md"
       ],
-      "tokens": 1753,
+      "tokens": 2196,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "4f43d9ded2323e13ee3e867634e460708ee429443aefc49199c35af756bad482"
+      "sha256": "748e6d655a89ae9162ca96a8e8b219d1eaef30ed6bb01ec79f99f01dd096da3d"
     },
     {
       "context": "brand-and-creative/video-and-audio",
@@ -68,10 +68,10 @@
         "org/agents/brand-and-creative/video-and-audio.md",
         "playbooks/brand-and-creative/video-and-audio.md"
       ],
-      "tokens": 1795,
+      "tokens": 2047,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "6198bf96f22acf1c848ed1ab913bca906eaa33700a9f8b993050cb5516ebd2d6"
+      "sha256": "ff42f1369f5cf5fdecfca64a0fc96cb61764d121dcbd3d577140001f32a1cf65"
     },
     {
       "context": "content-and-social/community",
@@ -81,10 +81,10 @@
         "org/agents/content-and-social/community.md",
         "playbooks/content-and-social/community.md"
       ],
-      "tokens": 1190,
+      "tokens": 1761,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "bbc42d1c162e4f180fd09d674370ee32a3371d1ecae59a7418f1cc736b0f9468"
+      "sha256": "90c6bbd727cd8efb5c03de2fff407e3753e148c2ad4f2e5ab1bc677daea3392a"
     },
     {
       "context": "content-and-social/performance",
@@ -94,10 +94,10 @@
         "org/agents/content-and-social/performance.md",
         "playbooks/content-and-social/performance.md"
       ],
-      "tokens": 1215,
+      "tokens": 1539,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "0fb5fb52ae9610023c912b59986e1cb41522ed4bb46a1c673beba3af3146c901"
+      "sha256": "a40a2791d73bda322061081c38f05ef82f1ab14d99ac3df922b06c80edaa89b6"
     },
     {
       "context": "content-and-social/planning",
@@ -107,10 +107,10 @@
         "org/agents/content-and-social/planning.md",
         "playbooks/content-and-social/planning.md"
       ],
-      "tokens": 1123,
+      "tokens": 2017,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "c6c2c3bae2e6923e9385fd5ed2cb174eaec24a25b05b2bf350cbb16c23aee075"
+      "sha256": "bf9627d4534ee9775b4c7eeb2b88844832a1fffd3f1b48d271855cedc906ab49"
     },
     {
       "context": "content-and-social/publishing",
@@ -120,10 +120,10 @@
         "org/agents/content-and-social/publishing.md",
         "playbooks/content-and-social/publishing.md"
       ],
-      "tokens": 1216,
+      "tokens": 1954,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "7da3f06ee5bbe467e57b0f076cc7d49e3fce19c9549fca74d6a2b07637476ea6"
+      "sha256": "3fe3a46ab08d03957d4d725fb6a23ede6dd1848ee8b1fc5225ccd7922d11e798"
     },
     {
       "context": "digital-and-tech/security",
@@ -133,10 +133,10 @@
         "org/agents/digital-and-tech/security.md",
         "playbooks/digital-and-tech/security.md"
       ],
-      "tokens": 1192,
+      "tokens": 2153,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "8d38d99a08f4594ee715b0abd1d98355984eee39db1de3e1f55875a2a3eb6792"
+      "sha256": "754c089076be97dfc3c302c0fdb56995ffc7d4a4ebdba42ec66c5abe533e2f64"
     },
     {
       "context": "digital-and-tech/tools-and-data",
@@ -146,10 +146,10 @@
         "org/agents/digital-and-tech/tools-and-data.md",
         "playbooks/digital-and-tech/tools-and-data.md"
       ],
-      "tokens": 1238,
+      "tokens": 1273,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "ac02dbb8dca2ea5e6ef2858d072a98938759c43249555d29ecd3887ce9c86507"
+      "sha256": "0f62fc815bc7f9a4a0adfc7d8fdfb229884dbc052453fe0350f89e2b8da8c89c"
     },
     {
       "context": "digital-and-tech/website-and-apps",
@@ -159,10 +159,10 @@
         "org/agents/digital-and-tech/website-and-apps.md",
         "playbooks/digital-and-tech/website-and-apps.md"
       ],
-      "tokens": 1241,
+      "tokens": 2086,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "bc2c93b21d9ef71c57065e0a499ddcf11e921a33efe5b51f146f54238e877ca4"
+      "sha256": "e799bc1b3d84d2e4c215555bdd7fd104223c7503ebd8f5bbc7d6977a75575954"
     },
     {
       "context": "finance/banking-and-credit",
@@ -185,10 +185,10 @@
         "org/agents/finance/bookkeeping.md",
         "playbooks/finance/bookkeeping.md"
       ],
-      "tokens": 1874,
+      "tokens": 2203,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "bbd88db6a757e58534258944a85953b89f3ad2ab93da2c9625161a05b1d3d6a1"
+      "sha256": "cea7e089a1b60abb33479bca5384aa668121018c19ab68b367cc17d17b77514c"
     },
     {
       "context": "finance/cash-and-payments",
@@ -198,10 +198,10 @@
         "org/agents/finance/cash-and-payments.md",
         "playbooks/finance/cash-and-payments.md"
       ],
-      "tokens": 1946,
+      "tokens": 2907,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "121a966db1613576dd2364db74c701b493e0b62b7c1cf75a6e499a0c07ea61c8"
+      "sha256": "8401c840c3e1af23b557ae17ba09a809966f6ae7dd8193524bf0eed20d2ecea7"
     },
     {
       "context": "finance/reporting",
@@ -224,10 +224,10 @@
         "org/agents/founder-office/calendar-and-inbox.md",
         "playbooks/founder-office/calendar-and-inbox.md"
       ],
-      "tokens": 1373,
+      "tokens": 1345,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "032812904dc0d9e22091653724676e1face00543be868fd2529d77ab794b2be8"
+      "sha256": "85e0b9f1ffe315fd5e3496b162f89ca0a0993a7a38eca1f75c5f86b7d6f1225d"
     },
     {
       "context": "founder-office/chief-of-staff",
@@ -237,10 +237,10 @@
         "org/agents/founder-office/chief-of-staff.md",
         "playbooks/founder-office/chief-of-staff.md"
       ],
-      "tokens": 1624,
+      "tokens": 3341,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "926d36e475b5c792764bf84997705137855164ab364c48a786b6a0158a011f8b"
+      "sha256": "395273b28fc0c0131ea7ca1221ffc3e9520585687e941916263f308d89758122"
     },
     {
       "context": "founder-office/founder-growth",
@@ -250,10 +250,10 @@
         "org/agents/founder-office/founder-growth.md",
         "playbooks/founder-office/founder-growth.md"
       ],
-      "tokens": 1331,
+      "tokens": 1289,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "456ac0b00a99d1695a37115b37dd707fbc1af348d0963141e35bf53ddbe0cedb"
+      "sha256": "8a77165f2f8477a7d3aa81a1fe503356a9b302a8adcbaef2c52b8e1362b912ee"
     },
     {
       "context": "governance/cost-control",
@@ -263,10 +263,10 @@
         "org/agents/governance/cost-control.md",
         "playbooks/governance/cost-control.md"
       ],
-      "tokens": 1422,
+      "tokens": 1951,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "89684deb5cf545754bfb057b0d9a3875e0f6a1eea465fc204c77bb93b73de941"
+      "sha256": "bbe83949c2a3267334b3ddbc6aa0b44116ad648b19c8996594e48ab0a4bc1b4c"
     },
     {
       "context": "governance/learning-and-automation",
@@ -276,10 +276,10 @@
         "org/agents/governance/learning-and-automation.md",
         "playbooks/governance/learning-and-automation.md"
       ],
-      "tokens": 1505,
+      "tokens": 1500,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "6b8decf5363e5bda4266162cce6d22e8400c9b342ec5b333959f4dd4e513404f"
+      "sha256": "53786ee7125721b2a1adc57035e2e5fd180c8f88d3784c0e8abdcd6580ebba20"
     },
     {
       "context": "governance/ledger-and-rollback",
@@ -289,10 +289,10 @@
         "org/agents/governance/ledger-and-rollback.md",
         "playbooks/governance/ledger-and-rollback.md"
       ],
-      "tokens": 1599,
+      "tokens": 1601,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "4192847d2f39983c0ac1f1c59dec03c6bf889c9e0a7562a0dc6ca74506ec285a"
+      "sha256": "35acbe1c074284dd06e6c187c65def5748600d1e8c78adbb30ad3ee6e5b7ae0e"
     },
     {
       "context": "governance/permissions-and-safety",
@@ -302,10 +302,10 @@
         "org/agents/governance/permissions-and-safety.md",
         "playbooks/governance/permissions-and-safety.md"
       ],
-      "tokens": 1488,
+      "tokens": 1477,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "ce3648fa616a000723c7f6f9525a66bb5b1a16ceb69cfe4a07fd91bc8530b17d"
+      "sha256": "69af80f363a30923a1cb691b4c83367442a9f0776acf4dd65efcb42f3cd9e446"
     },
     {
       "context": "governance/quality",
@@ -315,10 +315,10 @@
         "org/agents/governance/quality.md",
         "playbooks/governance/quality.md"
       ],
-      "tokens": 1453,
+      "tokens": 1563,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "c97d9f0896e26558428de5acadc5d5ba21fa7bc231688c2db258c9d77c0f3747"
+      "sha256": "38c15167eb912a700b3eaa24dce8e0a5b886ab31a672493f25b0fad903b0b81a"
     },
     {
       "context": "legal-and-risk/contracts",
@@ -328,10 +328,10 @@
         "org/agents/legal-and-risk/contracts.md",
         "playbooks/legal-and-risk/contracts.md"
       ],
-      "tokens": 1178,
+      "tokens": 2421,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "a96697befa68fff005a66a65fb3de8e61314810e69113b191c95176693311786"
+      "sha256": "41b1fc0bb2a84c55ca369cb0ddb3f2b33d2e8003d9ae1d37b7c952ad8c0532f2"
     },
     {
       "context": "legal-and-risk/intellectual-property",
@@ -341,10 +341,10 @@
         "org/agents/legal-and-risk/intellectual-property.md",
         "playbooks/legal-and-risk/intellectual-property.md"
       ],
-      "tokens": 1113,
+      "tokens": 1511,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "7c2bfa92fe24959a35baf84ad938d5fe584740575c7ff04d9fb0d7f20c80f143"
+      "sha256": "59892954eef79e5f9ad47852efd6e27094d23ff53866599ae592759d40513a3a"
     },
     {
       "context": "legal-and-risk/policies",
@@ -354,10 +354,10 @@
         "org/agents/legal-and-risk/policies.md",
         "playbooks/legal-and-risk/policies.md"
       ],
-      "tokens": 1148,
+      "tokens": 1934,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "526a745b2518448202891ac0f00d5466dac8a7d72e918a30fc35a3f3e04c0e12"
+      "sha256": "9b427ad08008b15f95be3489db154660f4f29f97c3ae2b5ff8e406e9f59ac98e"
     },
     {
       "context": "legal-and-risk/risk",
@@ -367,10 +367,10 @@
         "org/agents/legal-and-risk/risk.md",
         "playbooks/legal-and-risk/risk.md"
       ],
-      "tokens": 1149,
+      "tokens": 1706,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "0f595fb4b841f2f6e0c2bf869eab3c462b6624129827eb121c0339e32e9d33ce"
+      "sha256": "955e139af26efa66e327b2aa9f0f22c795fb8edbc0520cafcc4c51f8c9d4e18d"
     },
     {
       "context": "marketing-and-growth/analytics",
@@ -380,10 +380,10 @@
         "org/agents/marketing-and-growth/analytics.md",
         "playbooks/marketing-and-growth/analytics.md"
       ],
-      "tokens": 1170,
+      "tokens": 2122,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "1fa38d936a592a03f5eafdeeccff9434019abbeccdaf1f9893dedf2435a2a50b"
+      "sha256": "73b540d53c3be0943f938f38db2438cb1ea3afa273b5dba614042acf503939ec"
     },
     {
       "context": "marketing-and-growth/email-and-whatsapp",
@@ -393,10 +393,10 @@
         "org/agents/marketing-and-growth/email-and-whatsapp.md",
         "playbooks/marketing-and-growth/email-and-whatsapp.md"
       ],
-      "tokens": 1132,
+      "tokens": 2462,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "d9bc9f8b0e96288eb7dda2c15c3b8efbc841df95437345f921ac48eeb177650b"
+      "sha256": "c9e9f375b93a165ab83fd2f20fa99433a35c7f389f41377d26d4ca335df7fd01"
     },
     {
       "context": "marketing-and-growth/paid-ads",
@@ -406,10 +406,10 @@
         "org/agents/marketing-and-growth/paid-ads.md",
         "playbooks/marketing-and-growth/paid-ads.md"
       ],
-      "tokens": 1208,
+      "tokens": 2018,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "d733eaa1ceffe246c1116ff64d86d341ae9eb3f7d2548a384904539f674ca95e"
+      "sha256": "d1816ede841ae116b771f2a29d66212d62376b8583c4f07103744a6e1bfbfa93"
     },
     {
       "context": "marketing-and-growth/partnerships-and-pr",
@@ -419,10 +419,10 @@
         "org/agents/marketing-and-growth/partnerships-and-pr.md",
         "playbooks/marketing-and-growth/partnerships-and-pr.md"
       ],
-      "tokens": 1146,
+      "tokens": 1940,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "197d988cd81ed9a2c019e4481a07fd9c4f05122757b20f8f6e558d493666a57d"
+      "sha256": "aec54edaa6f39420a1ceaa30a13362c498ab795682ad6cfe627f756d20f76da9"
     },
     {
       "context": "marketing-and-growth/search-and-listings",
@@ -432,10 +432,10 @@
         "org/agents/marketing-and-growth/search-and-listings.md",
         "playbooks/marketing-and-growth/search-and-listings.md"
       ],
-      "tokens": 1161,
+      "tokens": 1832,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "801281e0f82e36e6df841041ac8383b9c1c3aa0ac8ee199e69ccee19cbfcb553"
+      "sha256": "c246079c90a465afacbb679e7303c1689042d20175a7998b121ecc83a83b6b82"
     },
     {
       "context": "operations/delivery-and-logistics",
@@ -445,10 +445,10 @@
         "org/agents/operations/delivery-and-logistics.md",
         "playbooks/operations/delivery-and-logistics.md"
       ],
-      "tokens": 1126,
+      "tokens": 1822,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "b78474b38119d1c1b95c47071ed6ce657f2bcd0994ff29198e79095518aa23dc"
+      "sha256": "3e11b9b876ff5c0c60d1a043564b997026ddfd27eb798bebad639bdf572e1e14"
     },
     {
       "context": "operations/inventory-and-production",
@@ -458,10 +458,10 @@
         "org/agents/operations/inventory-and-production.md",
         "playbooks/operations/inventory-and-production.md"
       ],
-      "tokens": 1177,
+      "tokens": 2282,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "23d5b86ef03bbf957c3e58d12a061f2e1bb935bf9a436773054eb28094037092"
+      "sha256": "796f0a781e91f6e1d60d5b69f417b3a8f204f6e9b3782520c0fc5cb3185a7128"
     },
     {
       "context": "operations/process",
@@ -471,10 +471,10 @@
         "org/agents/operations/process.md",
         "playbooks/operations/process.md"
       ],
-      "tokens": 1041,
+      "tokens": 1079,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "a039a4f5458045d1037c6c8e1d4b50e07f780b24edbf7c4becd43dbe3e115f0b"
+      "sha256": "b7aa6ffd4f6b27aa941213b8dd45ad5a564a04a5fd068831f6b37af652a61706"
     },
     {
       "context": "operations/service-delivery",
@@ -484,10 +484,10 @@
         "org/agents/operations/service-delivery.md",
         "playbooks/operations/service-delivery.md"
       ],
-      "tokens": 1085,
+      "tokens": 1123,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "46c6fb88c7a55eeec8d59afb63bc2269f89b86fa5e002681b7f28c4d48c2ce27"
+      "sha256": "3dbcbbb308d55512d933c9c6691a20fb525a4ca310577764ce38b6ccda04c53d"
     },
     {
       "context": "operations/sourcing-and-suppliers",
@@ -497,10 +497,10 @@
         "org/agents/operations/sourcing-and-suppliers.md",
         "playbooks/operations/sourcing-and-suppliers.md"
       ],
-      "tokens": 1143,
+      "tokens": 1475,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "056b7dcc432ba1b9f2cc09825d6a3bf2e6d601bff111937e5fdeeafec037ead9"
+      "sha256": "aa1647c806846cdb4c2aeab206ab35117afcdf97337a5442fb984a90dd227cf3"
     },
     {
       "context": "people/hiring-and-freelancers",
@@ -510,10 +510,10 @@
         "org/agents/people/hiring-and-freelancers.md",
         "playbooks/people/hiring-and-freelancers.md"
       ],
-      "tokens": 1263,
+      "tokens": 2366,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "5f20550705a49be36457cb6f16810fa120d419f4662d8b1a7040731631cd33ce"
+      "sha256": "42198e6a5ed4b5b1dda07ba77ba13c591a87a09982fce189897b65c8000f7da2"
     },
     {
       "context": "people/team-running",
@@ -523,10 +523,10 @@
         "org/agents/people/team-running.md",
         "playbooks/people/team-running.md"
       ],
-      "tokens": 1267,
+      "tokens": 3904,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "61df6712580d36ce3e8afc3fa4a5f22052591651513082b4d2f35c4c12544d95"
+      "sha256": "dc0a94bc2da197e8572751c04fe115512c85f9446b700336ff4841969e144714"
     },
     {
       "context": "sales-and-customers/orders",
@@ -588,10 +588,10 @@
         "org/agents/strategy/direction.md",
         "playbooks/strategy/direction.md"
       ],
-      "tokens": 1228,
+      "tokens": 1246,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "8928a845ce08ef14d6488c110b53dd1caa73abf050d5279defebe426a8735cf6"
+      "sha256": "1b021f3c987666f0c8c4ac5e0784a460c81369a8fbd60f040dac925678e05199"
     },
     {
       "context": "strategy/funding",
@@ -601,10 +601,10 @@
         "org/agents/strategy/funding.md",
         "playbooks/strategy/funding.md"
       ],
-      "tokens": 1255,
+      "tokens": 2361,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "6449d72aba09a129389f0d0d02c69ae0e268dc3e53189329945e99e8c2a4a551"
+      "sha256": "2d9e35d5aec02897a7d65174a9ae60fe7f128b0c5158b2a59ae08a3011620dab"
     },
     {
       "context": "strategy/market-and-competitors",
@@ -614,10 +614,10 @@
         "org/agents/strategy/market-and-competitors.md",
         "playbooks/strategy/market-and-competitors.md"
       ],
-      "tokens": 1276,
+      "tokens": 1796,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "966c815b38d543ed11e3eac73d70a276283a44e3f8e31eabc43469227b2386b8"
+      "sha256": "68e300a92d28ccd512f6e54fb8f7a25b70afe75308392109fd9cc40be30a08b4"
     },
     {
       "context": "strategy/pricing",
@@ -627,10 +627,10 @@
         "org/agents/strategy/pricing.md",
         "playbooks/strategy/pricing.md"
       ],
-      "tokens": 1196,
+      "tokens": 2047,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "33bb7788952521dbfc18f837745b02668a53a109ee65834c61922c9833b296f1"
+      "sha256": "054e24d3a4872c1dd9e3ad9c7643a68b42a4f0b4c8032db656a2a3a9cbd25a9c"
     },
     {
       "context": "tax-and-compliance/calendar",
@@ -640,10 +640,10 @@
         "org/agents/tax-and-compliance/calendar.md",
         "playbooks/tax-and-compliance/calendar.md"
       ],
-      "tokens": 1144,
+      "tokens": 2887,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "4e1d855c2079a17570bac6dd6540ea18a65a313ae6c1694096e03df1f4e14ba2"
+      "sha256": "13e9714016e02a448aea7fa3413bc0affeeb81002b364f770ba0497700a4d9b3"
     },
     {
       "context": "tax-and-compliance/gst",
@@ -653,10 +653,10 @@
         "org/agents/tax-and-compliance/gst.md",
         "playbooks/tax-and-compliance/gst.md"
       ],
-      "tokens": 1333,
+      "tokens": 2433,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "92a7798f1cacb8825deb97b746507e3edb220e5a15e2f012511ba38d2561b438"
+      "sha256": "63d7268c39758fc085aa02ceb850e78ca5fb607c35a2b5fd87dd65a0a35f9c5e"
     },
     {
       "context": "tax-and-compliance/income-tax-and-tds",
@@ -666,10 +666,10 @@
         "org/agents/tax-and-compliance/income-tax-and-tds.md",
         "playbooks/tax-and-compliance/income-tax-and-tds.md"
       ],
-      "tokens": 1258,
+      "tokens": 2365,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "9f01ec78d23b4bbf01a5c3146ac401bbda6ea30898487d37cdc84e8e9ec9b94d"
+      "sha256": "06954f442330c8fef9b883bbaf02ef2c89bc8cf69bac344d3a98f85e4fc3c43b"
     },
     {
       "context": "tax-and-compliance/registrations-and-licences",
@@ -679,10 +679,10 @@
         "org/agents/tax-and-compliance/registrations-and-licences.md",
         "playbooks/tax-and-compliance/registrations-and-licences.md"
       ],
-      "tokens": 1249,
+      "tokens": 2161,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "b2dd7c43c4ebf61c9767b1b9b0f057ca1d3f644881c813c43eb8a06bb4287cd2"
+      "sha256": "d1b5537f892206eb428f6a4f0ddd2c0e2511af50ba6ec30f588e304a39e97fcd"
     }
   ]
 }

@@ -153,3 +153,14 @@ responses and review hash replace the earlier evidence. The brief wording
 changed; the remaining responses retained the same defects. The review remains
 one pass, one partial and three failures. Model adoption remains rejected.
 Current payload hashes are checked by `tests/context/test_evidence.py`.
+
+## CI repair refresh, 2026-11-22
+
+Re-measured all current contexts with tokenizers 0.23.3 and the pinned tokenizer
+fetched again on 2026-11-22. The core remains 6,224 tokens; the largest isolated
+desk is now People / Team Running at 3,904 tokens. Every payload passes its
+exclusive limit. Prior reports are preserved in
+`tests/context/evidence/history/2026-11-20/`; they describe earlier payloads and
+must not be mistaken for current evidence. The simulation was rerun separately
+and all three outputs exactly reproduced the saved reports. CI handoff and its
+hosted acceptance hold are documented in docs/CI_REPAIR.md.

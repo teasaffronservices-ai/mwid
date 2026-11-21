@@ -1,9 +1,11 @@
 """Exercise queue failures using isolated synthetic repositories."""
 import json
+import datetime
 from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'tools'))
 from hole_validation import check_holes
@@ -33,6 +35,24 @@ class HoleValidationTests(unittest.TestCase):
     def test_open_count_is_not_a_failure(self):
         self.write()
         self.assertEqual(check_holes(self.root), (1, []))
+
+    def test_ist_checked_date_at_utc_day_boundary(self):
+        # The same instant is the next calendar day on the build board.
+        instant = datetime.datetime(2026, 11, 21, 20, tzinfo=datetime.timezone.utc)
+
+        class FixedDatetime(datetime.datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return instant.astimezone(tz) if tz else instant.replace(tzinfo=None)
+
+        self.row['checked'] = '2026-11-22'
+        self.write()
+        with patch('hole_validation.datetime.datetime', FixedDatetime):
+            self.assertEqual(check_holes(self.root), (1, []))
+            self.row['checked'] = '2026-11-23'
+            self.write()
+            self.assertTrue(any('invalid checked' in error
+                                for error in check_holes(self.root)[1]))
 
     def test_second_record_cannot_hide_missing_alternative(self):
         bad = dict(self.row, id='second')
