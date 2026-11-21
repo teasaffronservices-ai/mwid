@@ -34,8 +34,6 @@ idea:
   runway: null
   experiment: null
   success: null
-  budget: null
-  runway: null
   idea_surprise: null
 business:
   physical: null
@@ -87,9 +85,6 @@ compliance:
   shops_establishments: null
   contracts: null
   udyam: null
-  professional_tax: null
-  payroll_setup: null
-  shops_establishments: null
   compliance_surprise: null
 finish:
   taste: null

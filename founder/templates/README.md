@@ -19,6 +19,8 @@ These blank templates implement docs/PLAN.md sections 5 and 8, DECISIONS.md, STA
 
 ## Field contracts
 
+`field_sources.json` is the exhaustive field source contract (internal product policy, checked 2026-11-21). Each leaf in profile, thresholds and taste names its filling question ID or is explicitly marked derived with its workflow and authority. Lists are single fields whose entry contracts remain below. Update this contract with every template change; tests reject missing or extra paths, mismatched question unlocks and duplicate YAML keys. Decision record fields are derived from the append-only decision workflow in step 9 and the labelled record contract in decisions.md; they are not onboarding answers.
+
 Profile uses a YAML data block inside Markdown with the exact onboarding section and field names. Keep explanatory prose outside it. Provenance entries use `fields`, `source`, `checked`, `evidence_status`, `as_of` and `uncertainty`. Conflicts name fields, competing sources and the question blocking resolution. Unresolved lists field paths or selector dependencies. Keep provenance private. Use explicit null rather than invented sample values in all public templates.
 
 Taste matches onboarding/taste_test.md's output contract. Its provenance uses that interview's `fields` and `source` keys; add checked dates when recording actual references. Tested colour pairs and rendering checks stay empty or unresolved until performed. Threshold entries include unit, scope and confirmation, so a draft limit cannot be mistaken for active authority. Decision records distinguish proposed, confirmed, rejected and superseded states.

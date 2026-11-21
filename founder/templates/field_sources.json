@@ -1,0 +1,396 @@
+{
+  "checked": "2026-11-21",
+  "authority": "Internal template contract: onboarding/questions.yaml, onboarding/taste_test.md, founder/templates/README.md and DECISIONS.md, read 2026-11-21. No statutory rules.",
+  "fields": {
+    "profile.schema_version": {
+      "derived": "Derived from this template format version, not an interview answer."
+    },
+    "profile.status": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "profile.as_of": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "profile.access.runtime": {
+      "question": "runtime"
+    },
+    "profile.access.connections": {
+      "question": "connections"
+    },
+    "profile.access.api_setup": {
+      "question": "api_setup"
+    },
+    "profile.access.permissions": {
+      "question": "permissions"
+    },
+    "profile.access.approval_contact": {
+      "question": "approval_contact"
+    },
+    "profile.access.data_permission": {
+      "question": "data_permission"
+    },
+    "profile.access.access_surprise": {
+      "question": "access_surprise"
+    },
+    "profile.identity.stage": {
+      "question": "stage"
+    },
+    "profile.identity.name": {
+      "question": "name"
+    },
+    "profile.identity.country": {
+      "question": "country"
+    },
+    "profile.identity.state": {
+      "question": "state"
+    },
+    "profile.identity.entity": {
+      "question": "entity"
+    },
+    "profile.identity.language": {
+      "question": "language"
+    },
+    "profile.identity.timezone": {
+      "question": "timezone"
+    },
+    "profile.identity.identity_surprise": {
+      "question": "identity_surprise"
+    },
+    "profile.idea.problem": {
+      "question": "problem"
+    },
+    "profile.idea.customer": {
+      "question": "customer"
+    },
+    "profile.idea.evidence": {
+      "question": "evidence"
+    },
+    "profile.idea.offer": {
+      "question": "offer"
+    },
+    "profile.idea.advantage": {
+      "question": "advantage"
+    },
+    "profile.idea.skills": {
+      "question": "skills"
+    },
+    "profile.idea.budget": {
+      "question": "idea_budget"
+    },
+    "profile.idea.runway": {
+      "question": "idea_runway"
+    },
+    "profile.idea.experiment": {
+      "question": "experiment"
+    },
+    "profile.idea.success": {
+      "question": "success"
+    },
+    "profile.idea.idea_surprise": {
+      "question": "idea_surprise"
+    },
+    "profile.business.physical": {
+      "question": "physical"
+    },
+    "profile.business.food": {
+      "question": "food"
+    },
+    "profile.business.services": {
+      "question": "services"
+    },
+    "profile.business.marketplace": {
+      "question": "marketplace"
+    },
+    "profile.business.channels": {
+      "question": "channels"
+    },
+    "profile.business.catalogue": {
+      "question": "catalogue"
+    },
+    "profile.business.customers": {
+      "question": "customers"
+    },
+    "profile.business.goals": {
+      "question": "goals"
+    },
+    "profile.business.business_surprise": {
+      "question": "business_surprise"
+    },
+    "profile.money.cash": {
+      "question": "cash"
+    },
+    "profile.money.expenses": {
+      "question": "expenses"
+    },
+    "profile.money.receivables": {
+      "question": "receivables"
+    },
+    "profile.money.payables": {
+      "question": "payables"
+    },
+    "profile.money.records": {
+      "question": "records"
+    },
+    "profile.money.currency": {
+      "question": "currency"
+    },
+    "profile.money.money_surprise": {
+      "question": "money_surprise"
+    },
+    "profile.product.suppliers": {
+      "question": "suppliers"
+    },
+    "profile.product.stock": {
+      "question": "stock"
+    },
+    "profile.product.lead_time": {
+      "question": "lead_time"
+    },
+    "profile.product.delivery": {
+      "question": "delivery"
+    },
+    "profile.product.returns": {
+      "question": "returns"
+    },
+    "profile.product.product_surprise": {
+      "question": "product_surprise"
+    },
+    "profile.food.licence": {
+      "question": "licence"
+    },
+    "profile.food.batches": {
+      "question": "batches"
+    },
+    "profile.food.shelf_life": {
+      "question": "shelf_life"
+    },
+    "profile.food.allergens": {
+      "question": "allergens"
+    },
+    "profile.food.food_surprise": {
+      "question": "food_surprise"
+    },
+    "profile.service.scope": {
+      "question": "scope"
+    },
+    "profile.service.capacity": {
+      "question": "capacity"
+    },
+    "profile.service.milestones": {
+      "question": "milestones"
+    },
+    "profile.service.service_surprise": {
+      "question": "service_surprise"
+    },
+    "profile.market.platforms": {
+      "question": "platforms"
+    },
+    "profile.market.settlements": {
+      "question": "settlements"
+    },
+    "profile.market.disputes": {
+      "question": "disputes"
+    },
+    "profile.market.market_surprise": {
+      "question": "market_surprise"
+    },
+    "profile.compliance.tax_status": {
+      "question": "tax_status"
+    },
+    "profile.compliance.filings": {
+      "question": "filings"
+    },
+    "profile.compliance.people": {
+      "question": "people"
+    },
+    "profile.compliance.payroll_setup": {
+      "question": "payroll_setup"
+    },
+    "profile.compliance.professional_tax": {
+      "question": "professional_tax"
+    },
+    "profile.compliance.shops_establishments": {
+      "question": "shops_establishments"
+    },
+    "profile.compliance.contracts": {
+      "question": "contracts"
+    },
+    "profile.compliance.udyam": {
+      "question": "udyam"
+    },
+    "profile.compliance.compliance_surprise": {
+      "question": "compliance_surprise"
+    },
+    "profile.finish.taste": {
+      "question": "taste"
+    },
+    "profile.finish.availability": {
+      "question": "availability"
+    },
+    "profile.finish.automation": {
+      "question": "automation"
+    },
+    "profile.finish.priority": {
+      "question": "priority"
+    },
+    "profile.finish.finish_surprise": {
+      "question": "finish_surprise"
+    },
+    "profile.provenance": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "profile.conflicts": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "profile.unresolved": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "profile.confirmation": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "thresholds.schema_version": {
+      "derived": "Derived from this template format version, not an interview answer."
+    },
+    "thresholds.status": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "thresholds.as_of": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "thresholds.currency": {
+      "derived": "Derived from confirmed profile.money.currency; remain null until that source is confirmed."
+    },
+    "thresholds.money_limit_without_approval": {
+      "question": "approval_money_limit"
+    },
+    "thresholds.limits.deal_review.amount": {
+      "question": "deal_review"
+    },
+    "thresholds.limits.deal_review.currency": {
+      "question": "deal_review"
+    },
+    "thresholds.limits.deal_review.scope": {
+      "question": "deal_review"
+    },
+    "thresholds.limits.deal_review.confirmation": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "thresholds.limits.spending_alert.amount": {
+      "question": "spending_alert"
+    },
+    "thresholds.limits.spending_alert.currency": {
+      "question": "spending_alert"
+    },
+    "thresholds.limits.spending_alert.period": {
+      "question": "spending_alert"
+    },
+    "thresholds.limits.spending_alert.scope": {
+      "question": "spending_alert"
+    },
+    "thresholds.limits.spending_alert.confirmation": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "thresholds.exact_yes_required": {
+      "derived": "Derived safety default from governance/permissions.yaml and founder/templates/README.md step 8; no answer widens authority."
+    },
+    "thresholds.automation.default_mode": {
+      "derived": "Derived safety default from governance/permissions.yaml and founder/templates/README.md step 8; no answer widens authority."
+    },
+    "thresholds.automation.approved_routines": {
+      "derived": "Derived only from separately confirmed routine scope under governance/automation_ladder.md; an onboarding preference grants no automation authority."
+    },
+    "thresholds.availability.timezone": {
+      "derived": "Derived from confirmed profile.identity.timezone; resolve any conflict with the availability answer before activation."
+    },
+    "thresholds.availability.approval_channel": {
+      "derived": "Derived from confirmed profile.access.approval_contact; retain only the authorised channel reference."
+    },
+    "thresholds.availability.windows": {
+      "question": "availability"
+    },
+    "thresholds.availability.when_unavailable": {
+      "derived": "Derived safety default from governance/permissions.yaml and founder/templates/README.md step 8; no answer widens authority."
+    },
+    "thresholds.provenance": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "thresholds.conflicts": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "thresholds.unresolved": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "thresholds.confirmation": {
+      "derived": "Derived from the preview, evidence and exact-version confirmation workflow in founder/templates/README.md steps 5 to 7; never inferred from the presence of an answer."
+    },
+    "taste.schema_version": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.business": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.status": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.as_of": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.scope": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.working_style": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.visual_style": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.colours.preferred": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.colours.avoid": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.colours.tested_pairs": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.typography": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.tone.traits": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.tone.avoid": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.imagery": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.motion_audio": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.languages": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.references": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.constraints": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.channel_overrides": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.provenance": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.conflicts": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.unresolved": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    },
+    "taste.confirmation": {
+      "derived": "Derived through the optional onboarding/taste_test.md interview and its output contract; keep unknown or skipped values unresolved. Never infer taste from business type."
+    }
+  }
+}

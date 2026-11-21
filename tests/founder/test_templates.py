@@ -40,6 +40,55 @@ class FounderTemplates(unittest.TestCase):
         )
         self.assertIsNone(thresholds['currency'])
 
+    def test_every_template_field_has_a_question_or_explicit_derivation(self):
+        class UniqueKeys(yaml.SafeLoader):
+            pass
+
+        def unique_mapping(loader, node):
+            result = {}
+            for key_node, value_node in node.value:
+                key = loader.construct_object(key_node)
+                if key in result:
+                    raise ValueError(f'duplicate template key: {key}')
+                result[key] = loader.construct_object(value_node)
+            return result
+
+        UniqueKeys.add_constructor(
+            yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, unique_mapping)
+
+        def leaves(value, prefix):
+            if isinstance(value, dict):
+                for key, child in value.items():
+                    yield from leaves(child, f'{prefix}.{key}')
+            else:
+                yield prefix
+
+        paths = set()
+        for name in ('profile', 'thresholds', 'taste'):
+            suffix = '.md' if name == 'profile' else '.yaml'
+            text = (TEMPLATES / (name + suffix)).read_text()
+            if name == 'profile':
+                text = text.split('```yaml\n')[1].split('```')[0]
+            paths.update(leaves(yaml.load(text, Loader=UniqueKeys), name))
+        contract = json.loads((TEMPLATES / 'field_sources.json').read_text())
+        self.assertRegex(contract['checked'], r'^\d{4}-\d{2}-\d{2}$')
+        self.assertEqual(paths, set(contract['fields']))
+        questions = {q['id']: q for q in json.loads(
+            (ROOT / 'onboarding/questions.yaml').read_text())['questions']}
+        for path, source in contract['fields'].items():
+            with self.subTest(field=path):
+                self.assertIn(set(source), ({'question'}, {'derived'}))
+                if 'question' in source:
+                    self.assertIn(source['question'], questions)
+                    self.assertTrue(any(
+                        path == target or path.startswith(target + '.')
+                        for target in questions[source['question']]['unlocks']))
+                else:
+                    self.assertTrue(source['derived'].startswith('Derived '))
+                    self.assertGreater(len(source['derived'].split()), 8)
+        with self.assertRaisesRegex(ValueError, 'duplicate template key'):
+            yaml.load('currency: null\ncurrency: INR\n', Loader=UniqueKeys)
+
     def test_profession_tax_selector_matches_sourced_screening_rules(self):
         questions = json.loads((ROOT / 'onboarding/questions.yaml').read_text())['questions']
         question = next(q for q in questions if q['id'] == 'professional_tax')
