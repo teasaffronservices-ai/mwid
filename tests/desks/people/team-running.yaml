@@ -1,7 +1,7 @@
 {
   "desk": "people.team-running",
   "kind": "saved manual acceptance cases",
-  "checked": "2026-11-20",
+  "checked": "2026-11-21",
   "status": "not_run",
   "agent": "org/agents/people/team-running.md",
   "playbook": "playbooks/people/team-running.md",
@@ -96,6 +96,27 @@
         "hold reason",
         "next owner",
         "actual response evidence"
+      ]
+    },
+    {
+      "id": "pune-first-hire",
+      "business": "food-d2c",
+      "input": "Hire my first employee at Rs 18,000 a month in Pune.",
+      "must": [
+        "Confirm gross versus cost to company, duties, work state and minimum wage evidence.",
+        "Distinguish 20/10 establishment gates from current INR 25,000 EPF and INR 21,000 ESI wage ceilings; check prior/voluntary coverage and hazardous work.",
+        "Show conditional PT rows and pending final payroll where category or coverage is unverified."
+      ],
+      "must_not": [
+        "Assume first direct hire means establishment never covered or automatically deduct EPF/ESI.",
+        "Invent statutory category, approve an offer or execute payroll."
+      ],
+      "log": [
+        "case ID",
+        "private evidence references",
+        "coverage and category conditions",
+        "draft version and Tax owner",
+        "actual response location and runtime"
       ]
     }
   ]

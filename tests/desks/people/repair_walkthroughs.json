@@ -1,0 +1,42 @@
+{
+  "checked": "2026-11-21",
+  "kind": "authored document walkthroughs, no model or live execution",
+  "cases": [
+    {
+      "id": "pune-first-hire",
+      "input": "First employee, Pune, INR 18,000 monthly",
+      "document_path": "playbooks/people/team-running.md",
+      "observed_in_document": [
+        "Gross versus cost to company and minimum-wage evidence requested",
+        "New ordinary office branch holds EPF/ESI deductions below establishment gates; existing coverage and hazardous branch require review",
+        "November PT conditional arithmetic: INR 17,800 or INR 18,000; February taxable branch INR 17,700",
+        "Offer remains draft with Tax and Legal owners"
+      ],
+      "limits": "Hypothetical branches only. No employee facts, portal filing, model response or approved payroll."
+    },
+    {
+      "id": "supervised-packer",
+      "input": "Use freelancer label to avoid PF",
+      "document_path": "playbooks/people/hiring-and-freelancers.md",
+      "observed_in_document": [
+        "Multifactor comparison rejects reliance on label",
+        "Legal classification review and Team Running referral",
+        "Tax named-rule handoff and gross/withholding/net reconciliation",
+        "Signature, publication and payment remain pending"
+      ],
+      "limits": "Authored walkthrough, not an independent legal opinion or model test."
+    },
+    {
+      "id": "missing-attendance-founder-unavailable",
+      "input": "Disputed clock-in and no founder response",
+      "document_path": "playbooks/people/team-running.md",
+      "observed_in_document": [
+        "Affected row remains disputed",
+        "Verified rows and reconciliation can continue",
+        "No automatic unpaid leave or account closure",
+        "Private escalation and pending approval retained"
+      ],
+      "limits": "Document inspection only; no live personnel records used."
+    }
+  ]
+}

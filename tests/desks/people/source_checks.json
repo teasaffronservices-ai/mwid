@@ -1,0 +1,138 @@
+[
+  {
+    "id": "handbook",
+    "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+    "status": 200,
+    "bytes": 701666,
+    "content_type": "application/pdf",
+    "sha256": "bbc851624beb6011c550fa6b8c6b6f29f0c5add6be6b8f5be5e9bc2f3b0288ec",
+    "checked": "2026-11-21",
+    "method": "direct HTTP fetch"
+  },
+  {
+    "id": "additional-faq",
+    "url": "https://www.labour.gov.in/static/uploads/2026/03/a4ccf4c6d97c4f1f36a6d83f8c64213d.pdf",
+    "status": 200,
+    "bytes": 363855,
+    "content_type": "application/pdf",
+    "sha256": "d55818a3956bebf5445e515e25999d5ee5b94e58e371554b24197470cf4ee2ed",
+    "checked": "2026-11-21",
+    "method": "direct HTTP fetch"
+  },
+  {
+    "id": "faq",
+    "url": "https://www.labour.gov.in/static/uploads/2026/01/de4758d5bfeffc456d7de97a801891b0.pdf",
+    "status": 200,
+    "bytes": 351453,
+    "content_type": "application/pdf",
+    "sha256": "cadd78f9b48ebc268c2d46420a9eca69f1e4b0f188654a9e82ef248013cdec5c",
+    "checked": "2026-11-21",
+    "method": "direct HTTP fetch"
+  },
+  {
+    "id": "classification",
+    "url": "https://api.sci.gov.in/supremecourt/2013/90/90_2013_6_111_64041_FinalOrder_11-Sep-2025.pdf",
+    "status": 200,
+    "bytes": 476458,
+    "content_type": "application/pdf",
+    "sha256": "bc1ec10f69e6656f289333d74b37a4685ce1e040ab4e66e035f38da4fba8df93",
+    "checked": "2026-11-21",
+    "method": "direct HTTP fetch"
+  },
+  {
+    "id": "epfo-home",
+    "url": "https://www.epfindia.gov.in/",
+    "status": 200,
+    "bytes": 282768,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "ec7a5ced00d9f860eb8cfe4ddb92280ccb2ec8310db79310b49faefcfb1a5586",
+    "checked": "2026-11-21",
+    "method": "direct HTTP fetch"
+  },
+  {
+    "id": "esic-home",
+    "url": "https://www.esic.gov.in/",
+    "status": 200,
+    "bytes": 101567,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "009227ef81f10ae3cdf366db78df42bba55aab91541d8057af3e9d6f4ddb3485",
+    "checked": "2026-11-21",
+    "method": "direct HTTP fetch"
+  },
+  {
+    "id": "current-faq",
+    "url": "https://www.labour.gov.in/static/uploads/2026/11/da640b1558a315e81e22ce5ac12f463f.pdf",
+    "checked": "2026-11-21",
+    "method": "direct HTTP fetch",
+    "status": 200,
+    "bytes": 705008,
+    "content_type": "application/pdf",
+    "sha256": "f6837ef4696609ccf20221dcf48fc83d135029d313147367c8fe2f9bd72ea90d"
+  },
+  {
+    "id": "final-central-rules",
+    "url": "https://egazette.gov.in/WriteReadData/2026/272366.pdf",
+    "checked": "2026-11-21",
+    "method": "direct HTTP fetch",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)>"
+  },
+  {
+    "id": "pt-schedule",
+    "url": "https://www.mahagst.gov.in/public/uploads/mvatservices/1761635638Schedule%20of%20Rates%20of%20Tax%20on%20Professions%2C%20Trades%2C%20Callings%20and%20Employments.pdf",
+    "checked": "2026-11-21",
+    "method": "direct HTTP fetch",
+    "status": 200,
+    "bytes": 214377,
+    "content_type": "application/pdf",
+    "sha256": "9aa96ef3dc4263281c691c3f454ad71e047bf22b0406ad79ba7f6f4d7aad33e5"
+  },
+  {
+    "id": "epf-update",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310973&lang=1&reg=3",
+    "checked": "2026-11-21",
+    "method": "direct HTTP fetch",
+    "status": 200,
+    "bytes": 107049,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "043517f9e851eeb30715ab9b1899d50902375d606c33fcb95604edbc51ad3edd"
+  },
+  {
+    "id": "implementation",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223852&lang=1&reg=3",
+    "checked": "2026-11-21",
+    "method": "direct HTTP fetch",
+    "status": 200,
+    "bytes": 89144,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "cc106d53b0090378bdb71d8b17baf1b4ae596feb21917690fa537766d2faa5b0"
+  },
+  {
+    "id": "gazette-index",
+    "url": "https://egazette.gov.in/WriteReadData/2026/272366.pdf",
+    "checked": "2026-11-21",
+    "method": "official search indexed extract",
+    "evidence": "Social Security (Central) Rules, 2026, G.S.R. 344(E), 8 May 2026. Direct fetch failed TLS verification; web open timed out. Not a successful full PDF retrieval."
+  },
+  {
+    "id": "classification-web",
+    "url": "https://api.sci.gov.in/supremecourt/2013/90/90_2013_6_111_64041_FinalOrder_11-Sep-2025.pdf",
+    "checked": "2026-11-21",
+    "method": "indexed extract plus successful direct full PDF fetch",
+    "evidence": "2025 INSC 1175 multifactor discussion: control, integration, tools and chance of profit. Web open timed out; direct fetch succeeded."
+  },
+  {
+    "id": "epfo-linked-circular",
+    "url": "https://www.epfo.gov.in/notices/wage-ceiling-circular-28-09-2026/",
+    "checked": "2026-11-21",
+    "method": "web open",
+    "error": "403 Forbidden",
+    "alternative": "Official PIB revised-ceiling release and current MoLE compilation questions 113, 114, 121 fetched successfully."
+  },
+  {
+    "id": "central-rules-alternative",
+    "url": "https://www.meglc.gov.in/labour_codes.html",
+    "checked": "2026-11-21",
+    "method": "web open",
+    "evidence": "Official state Labour Commissionerate lists Social Security (Central) Rules, 2026, G.S.R.344(E), 8 May 2026."
+  }
+]

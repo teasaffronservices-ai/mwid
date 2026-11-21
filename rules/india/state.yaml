@@ -1,8 +1,8 @@
 - rule: "Maharashtra profession tax schedule"
   applies_to: "Persons within Maharashtra Profession Tax Act scope"
-  value: "Use the class-specific rates in the Schedule to section 3. Determine employer registration and enrolment separately. Check current amendments and period-specific orders before calculating."
-  source: "https://www.mahagst.gov.in/public/uploads/mvatservices/1760346808Maharashtra%20Profession%20Tax%20Act%201975.pdf"
-  checked: "2026-11-20"
+  value: "Schedule I entry 1 from 2023-04-01: men monthly salary up to INR 7,500 nil; above INR 7,500 through INR 10,000 INR 175 monthly; above INR 10,000 INR 200 monthly except INR 300 in February. Women up to INR 25,000 nil; above INR 25,000 INR 200 monthly except INR 300 in February. Verify section 27A exemptions, amendments and employer registration separately from enrolment before deduction."
+  source: "https://www.mahagst.gov.in/public/uploads/mvatservices/1761635638Schedule%20of%20Rates%20of%20Tax%20on%20Professions%2C%20Trades%2C%20Callings%20and%20Employments.pdf"
+  checked: "2026-11-21"
   next_check: "2026-12-01"
 
 - rule: "Maharashtra shops registration or intimation"
