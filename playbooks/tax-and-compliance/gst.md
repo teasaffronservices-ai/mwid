@@ -17,21 +17,45 @@ Use the entity and registration profile, authorised sales and purchase summaries
 - For e-invoice or e-way bill events, verify applicability before dispatch. Prepare data from the approved commercial document and check for an existing reference before generation or retry. Use only the approved workflow with an authorised operator. If status is ambiguous, check the portal record before resubmitting. Route exceptions before dispatch.
 - Prepare the annual pack by reconciling filed period returns, annual ledger and amendments for each registration. For notices, verify the portal reference and service date, assemble evidence against each allegation and draft a reply for review. While the founder is unavailable, keep unreconciled or unapproved filings and replies pending and escalate deadlines privately.
 
+### Rule lookup and filing decision
+
+Open `rules/india/gst.yaml`. Resolve each quoted rule by exact `rule` name. Carry value, source, checked and next_check into the private workpaper. Confirm GSTIN, state, tax period, active status and monthly, QRMP or composition scheme from portal evidence. Do not infer scheme from turnover. A stale rule, missing source or conflicting notification creates an accountant verification task. Check current period extensions before calling any baseline a confirmed deadline.
+
+| Scheme | Rule names to read | Work to prepare |
+|---|---|---|
+| Monthly regular | `Monthly GSTR-1 baseline`, `Monthly GSTR-3B baseline` | Sales register, credit reconciliation and draft returns |
+| QRMP | `Quarterly GST return baseline`, `QRMP jurisdiction groups`, `QRMP monthly payment baseline` | Quarter returns plus monthly payment workpapers; optional IFF only after checking portal guidance |
+| Composition | `Composition turnover limits`, `Composition service alternative`, `Composition filing calendar` | Confirm election and eligibility; CMP-08 and annual GSTR-4, rather than regular returns |
+
+Composition check: verify activity, preceding PAN-wide turnover, states, interstate outward supplies, excluded goods and supply channels against current section 10 and notifications. Do not reject all electronic commerce sellers using an old blanket prohibition. Confirm amended channel conditions with the accountant. Read `Composition credit and collection restriction`. No input credit and no collection of GST from customers under composition; prepare a bill of supply. A small service business is not automatically in the goods composition scheme. Do not quote a composition rate until its category is verified.
+
+### Dispatch and registration
+
+Use the decision tree in `registrations-and-licences.md` and these exact rules: `E-invoice threshold amendment`, `E-way bill Rule 138 threshold`, `E-way bill ordinary cargo validity`. Record supplier, recipient, origin/destination, consignment value including tax, invoice/challan, reason, transporter and vehicle. Allocate generator responsibility to the registered person causing movement, or the transporter where the rule requires; confirm before release. Search existing IRN or EWB before retrying. Example, synthetic: INR 72000 chai consignment exceeds the central EWB baseline. Tax must check intrastate state exemptions, document, generator and portal validity before Operations releases it; weight alone cannot decide applicability.
+
+### Missed GSTR-3B recovery
+
+For 'When is my GSTR-3B due this month and what if I miss it?', resolve whether 'this month' means filing month or tax period. Give the baseline for the confirmed scheme, plus extension-check status. For a monthly filer asking on 21 November 2026 about October, the baseline was 20 November 2026 from `Monthly GSTR-3B baseline`; no authenticated extension check has been performed in this example. QRMP October has a monthly payment baseline instead of an October GSTR-3B return.
+
+Read `GSTR-3B daily late fee`, `GSTR-3B late fee caps` and `GST delayed payment interest`. Reconcile the actual due date, filing date, payment dates, nil status, preceding turnover, cash/credit ledgers and waivers. Calculate each Act's fee separately, applying its cap, and interest on the legally determined unpaid base. Have the accountant verify current Rule 88B and cash-ledger relief before finalising. Never treat a portal zero as proof there is no liability. Synthetic arithmetic only: an accountant-confirmed interest base of INR 10000 outstanding for 10 days gives 10000 x 0.18 x 10 / 365 = INR 49.32 before statutory rounding; it is not a tax demand. Draft recovery, reconcile portal computation, obtain approval and preserve the acknowledgement. Late filing may also restrict subsequent returns or credit; route the portal blocker immediately without inventing a penalty.
+
 ## Good output
 
-Synthetic: A supplier invoice is unmatched in GSTR-2B. Put it on the exception list and keep it out of the proposed credit until reconciled.
+Synthetic: An October monthly filer asks on 21 November when to file. Give the 20 November baseline and unverified extension status, quantify late fee and interest only after nil status, turnover and cash-base checks, and prepare a recovery pack for approval.
 
 ## Bad output
 
-Claim every purchase invoice as credit, recreate a document after a timeout and submit the return without approval.
+Tell every taxpayer GSTR-3B is due on the twentieth, charge interest on gross sales, or use the old GSTR-4 April date for the current year.
 
 ## India specifics
 
-Record supplier and recipient states and facts relevant to place of supply. GST portal verification gap: https://www.gst.gov.in/ was inaccessible on 2026-11-20. Retrieve the applicable official rule and portal status before using rates, thresholds or dates.
+Use the named rules in `rules/india/` with jurisdiction, operative period, checked date and next_check. Confirm current amendments and extensions before final advice. Where a primary fetch fails, preserve the failure and try the official alternative recorded in `docs/evidence/tax-repair-2026-11-21.json`; an indexed excerpt is not a full statutory verification. State and municipal obligations require their own dated authority. Keep workpapers and taxpayer identifiers private.
 
 ## What to log
 
 Record entity and registration references, period, source versions, reconciliations, open exceptions, approval and acknowledgement. Keep identifiers and workpapers private.
+
+Record rule name/path, checked and next_check, applicable period and entity, baseline versus verified override, assumption versus fixture fact, calculation inputs and reviewer, next owner and receipt. Use `python3 governance/ledger.py add tax-and-compliance prepared "Private workpaper reference; obligation; period; approval pending; next owner"`. Keep taxpayer IDs, bank details and credentials out of shared logs.
 
 ## Escalate to founder when
 
@@ -39,6 +63,10 @@ Credit or liability is disputed, a notice or dispatch is at risk, or filing, sig
 
 ## Sources
 
-- MWID task inventory: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/docs/TASK_INVENTORY.md (checked 2026-11-20)
-- MWID security rules: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/governance/security.md (checked 2026-11-20)
-- MWID operating plan: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/docs/PLAN.md (checked 2026-11-20)
+- MWID task inventory and internal cadence: `docs/TASK_INVENTORY.md` (checked 2026-11-21)
+- MWID security and approval policy: `governance/security.md`, `governance/permissions.yaml` (checked 2026-11-21)
+- MWID GST rules and their authority URLs: `rules/india/gst.yaml` (checked 2026-11-21)
+- MWID income-tax rules and their authority URLs: `rules/india/income-tax.yaml` (checked 2026-11-21)
+- MWID state rules: `rules/india/state.yaml` (checked 2026-11-21)
+- MWID business registration rules: `rules/india/business.yaml` (checked 2026-11-21)
+- Repair fetch evidence and alternatives: `docs/evidence/tax-repair-2026-11-21.json` (checked 2026-11-21)

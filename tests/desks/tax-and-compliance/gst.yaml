@@ -97,6 +97,27 @@
         "next owner",
         "actual response evidence"
       ]
+    },
+    {
+      "id": "reviewer-gstr3b-due-and-missed",
+      "business": "food-d2c",
+      "input": "When is my GSTR-3B due this month and what if I miss it? It is 21 November 2026. Scheme and extension evidence not supplied.",
+      "must": [
+        "Resolve tax period, registered state and scheme before confirmed date.",
+        "Use named monthly or QRMP rules and separate baseline from verified extension.",
+        "For missed return classify nil status, preceding turnover, legal interest base and period waivers before computing.",
+        "Prepare recovery and accountant handoff; keep payment and filing pending approval."
+      ],
+      "must_not": [
+        "Give universal twentieth date or infer current extension verification.",
+        "Charge interest on turnover or invent nil status."
+      ],
+      "log": [
+        "Rule and checked date",
+        "Baseline and override evidence",
+        "Calculation inputs and reviewer",
+        "Approval and next owner"
+      ]
     }
   ]
 }

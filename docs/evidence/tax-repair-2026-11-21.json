@@ -1,0 +1,180 @@
+{
+  "checked": "2026-11-21",
+  "kind": "Official source retrieval evidence, not a tax opinion or live filing",
+  "local_http_fetches": [
+    {
+      "id": "composition",
+      "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-14-central-tax-english-2019.pdf",
+      "status": 200,
+      "bytes": 357935,
+      "sha256": "1e615acc164d2ba8ffb02d1f35182988dd88813ee75467f21f83638a1de35ec4",
+      "content_type": "application/pdf",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "fees",
+      "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-76-central-tax-english-2018.pdf",
+      "status": 200,
+      "bytes": 347422,
+      "sha256": "8b2018141a859600e44a6ee8ac42feaf3bac8c6e79c60e4d64ab4999545c6b0d",
+      "content_type": "application/pdf",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "caps",
+      "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-19-central-tax-english-2021.pdf",
+      "status": 200,
+      "bytes": 319850,
+      "sha256": "af7db76e2786bba46527c54a704b4328d21f20d2fb6b312997ed8385472261a7",
+      "content_type": "application/pdf",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "interest",
+      "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-04/notfctn-13-central-tax-english.pdf",
+      "status": 200,
+      "bytes": 82087,
+      "sha256": "c160b1029ec69fbbae2bc048f12831ccb561832e4ae59c6256e0d82df85a1bd7",
+      "content_type": "application/pdf",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "qrmp",
+      "url": "https://tutorial.gst.gov.in/offlineutilities/returns/QRMP_Advisory.pdf",
+      "status": 200,
+      "bytes": 174781,
+      "sha256": "0d3526d716177bbd335ec69b31267be8bf158a280448f787e0e55523f062271e",
+      "content_type": "application/pdf",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "rules",
+      "url": "https://cbic-gst.gov.in/pdf/10112020_CGST-Rules-2017_Part-A_Rules.pdf",
+      "status": 200,
+      "bytes": 1712107,
+      "sha256": "f8a15a34eaa40671ad7176897599b04acf096074c4fe3f81407d25077ae4913e",
+      "content_type": "application/pdf",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "section393",
+      "url": "https://www.incometaxindia.gov.in/documents/20117/42998/Section-393_2026-03-27_10-53-24_00f77b_en.pdf/e3e175fc-b0b9-b1b1-b533-083cff93fcbd?t=1774632229010&version=12.0",
+      "error": "HTTP Error 403: Forbidden",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "gsthandbook",
+      "url": "https://nacin.gov.in/Documents/e-Books/GST%20Handbook%203rd%20Edition%20-%20August%202025%20-%20NACIN%20Visakhapatnam.pdf",
+      "status": 200,
+      "bytes": 8058781,
+      "sha256": "882d065a417d62f6aca2b0b786b609ecf2e5581d992d4f9ba4c16c8deb17b2de",
+      "content_type": "application/pdf",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "fullact",
+      "url": "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf",
+      "error": "HTTP Error 403: Forbidden",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "payments",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tax-payments",
+      "status": 200,
+      "bytes": 146104,
+      "sha256": "ab11a5c8b8ab748164d8acc71c1dbfd2e05f33fd93a3867199891dae52ec3c8b",
+      "content_type": "text/html; charset=UTF-8",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "transition",
+      "url": "https://www.incometaxindia.gov.in/documents/20117/43120/Updated-FQAs-on-Interplay%26Transitions.pdf/dda21cfd-28be-d931-ad5c-6459ecbd2ea7?download=true&t=1775128133037&version=2.0",
+      "error": "HTTP Error 403: Forbidden",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "eway",
+      "url": "https://docs.ewaybillgst.gov.in/html/faq_new.html",
+      "status": 200,
+      "bytes": 279846,
+      "sha256": "069fabff103a89cdfbfe90970717af111368771e6350c690d20a4455017b804c",
+      "content_type": "text/html",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "goods",
+      "url": "https://www.gstcouncil.gov.in/en/node/4096",
+      "status": 200,
+      "bytes": 33242,
+      "sha256": "76dcf7970a10b06d21d757369121452e88f7761414a8a3842af6fda4b73851c5",
+      "content_type": "text/html; charset=UTF-8",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "itrfaq",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq",
+      "status": 200,
+      "bytes": 139174,
+      "sha256": "945a9d7d05d69ce1ba014d580c48631774aa29ea58c4c8d3ede66f820140a5f5",
+      "content_type": "text/html; charset=UTF-8",
+      "checked": "2026-11-21"
+    },
+    {
+      "id": "ecommerce",
+      "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf",
+      "status": 200,
+      "bytes": 115068,
+      "sha256": "d4a12f8d62d717758f9829eed4bd2893d8557661d47a069bb97e3ef1b7211e06",
+      "content_type": "application/pdf",
+      "checked": "2026-11-21"
+    }
+  ],
+  "web_reader_checks": [
+    {
+      "url": "https://www.incometaxindia.gov.in/documents/20117/42998/Section-393_2026-03-27_10-53-24_00f77b_en.pdf/e3e175fc-b0b9-b1b1-b533-083cff93fcbd?t=1774632229010&version=12.0",
+      "result": "Web reader retrieved ten-page PDF and text; local HTTP returned 403. Read resident contractor, professional and goods rows and Note 1."
+    },
+    {
+      "url": "https://www.incometaxindia.gov.in/documents/20117/43120/Updated-FQAs-on-Interplay%26Transitions.pdf/dda21cfd-28be-d931-ad5c-6459ecbd2ea7?download=true&t=1775128133037&version=2.0",
+      "result": "Official indexed excerpt read for transition forms and Q1 statement date. Full web fetch timed out and local HTTP returned 403. Alternative TRACES official FAQ retrieved for quarterly statement dates; accountant must confirm current form and extensions."
+    },
+    {
+      "url": "https://traces61contents.tdscpc.gov.in/en/faq-general-tds.html",
+      "result": "Full web reader page, Q13: ordinary quarterly statement dates. Page last updated 2026-03-31; old form names not used for new periods."
+    },
+    {
+      "url": "https://wmstatic-prd.incometaxindia.gov.in/web/guest/w/section-408-6",
+      "result": "Official indexed full section read for cumulative instalments and section 58(2) Table 1 or 3 exception; direct web reader 403. Alternative official Tax Payments FAQ fetched in full confirms applicability and presumptive branch."
+    },
+    {
+      "url": "https://www.incometaxindia.gov.in/w/section-263-72",
+      "result": "Direct fetch failed 403. Official individual taxpayer page indexed category table read; official Budget 2026 FAQ indexed text confirms 31 August non-audit change. Official Income Tax Returns FAQ retrieved for audit dates, transition and delayed returns. Treat annual extensions separately."
+    },
+    {
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Circular-7-2026.pdf",
+      "result": "Full one-page PDF retrieved via web reader; AY 2026-27 category 2 extension to 21 November 2026, audit report to 21 October 2026."
+    },
+    {
+      "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/gstc-news-letter-april2019.pdf",
+      "result": "Official indexed text read for INR 50 lakh service alternative and combined 6% rate. Special-state goods list in newsletter conflicts with Notification 14/2019; notification controls, and Assam and Himachal Pradesh are not copied into that list."
+    },
+    {
+      "url": "https://cbic-gst.gov.in/pdf/01062019-GST-An-Update.pdf",
+      "result": "Official indexed text read for service threshold states. Historical baseline only; no assertion of current amendment sweep for every state."
+    },
+    {
+      "url": "https://tgct.gov.in/tgportal/GST/GstHandbook/Composition_GST_%28Feb%2026%29.pdf",
+      "result": "Official indexed excerpt read for section 10(4) credit and collection restrictions. Full web fetch timed out; alternative official CBIC composition rules and GST Council FAQ also checked for bill-of-supply requirement."
+    },
+    {
+      "url": "https://thc.nic.in/Central%20Governmental%20Acts/Income%20Tax%20Act%2C%202025.pdf",
+      "result": "Official court-hosted 2025 Gazette PDF retrieved by web reader; targeted searches timed out. Not used to assert current 2026 amended payer definitions. Payer qualification remains a documented precondition."
+    }
+  ],
+  "limits": [
+    "No authenticated taxpayer portal, model-run or live filing was used.",
+    "Historical notifications are baselines checked on this date, not evidence of a complete current legal opinion. Extension and applicability verification remains part of execution.",
+    "next_check 2026-12-01 is an internal review reminder, not a statutory date.",
+    "Existing business/state rules retain earlier checked dates; this repair links them rather than claiming a fresh fetch of every local obligation."
+  ]
+}

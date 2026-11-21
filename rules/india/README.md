@@ -4,8 +4,8 @@ Select the rule by legal entity, activity, registration, state, period and trans
 
 ## Verification gaps
 
-- GST: complete the monthly GSTR-3B and annual return calendar, goods exemption jurisdiction and product matrix, and e-invoice lookback and exclusions from the applicable notifications. Direct account-specific dates and eligibility were unavailable. Start with https://www.gst.gov.in/ and the sources in gst.yaml.
-- TDS and ITR: transaction-specific rates, exceptions, statement and deposit dates, and taxpayer-specific filing deadlines still need verification. Match the Act and taxpayer category before checking https://www.incometax.gov.in/.
+- GST: monthly, QRMP and composition baseline dates, e-way bill, GSTR-3B fee and interest rules were added on 2026-11-21. Annual regular return applicability, goods exemption jurisdiction/product matrix and full e-invoice exclusions still need entity-specific verification. Start with gst.yaml and https://www.gst.gov.in/.
+- TDS and ITR: common resident supplier rules, deposit/statement baseline dates, advance-tax instalments and ITR category dates were added on 2026-11-21. Check exact payer scope, exceptions and period-specific extensions before execution. Fetch results and official alternatives are in docs/evidence/tax-repair-2026-11-21.json. Match the Act and taxpayer category before checking https://www.incometax.gov.in/.
 - Profession tax and shops and establishments: the Maharashtra entries have limited scope. Other state and local rules, current Maharashtra amendments, rate tables and filing schedules remain unverified. Obtain the applicable state gazette or department publication before entering values into the compliance calendar.
 - FSSAI: separately verify activity-specific exceptions, continuing conditions and licence or registration status in https://foscos.fssai.gov.in/.
 - DPDP: confirm current corrigenda, the provision that governs the actual processing and the applicable commencement stage before assigning an obligation.

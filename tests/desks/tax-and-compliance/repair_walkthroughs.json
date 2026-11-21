@@ -1,0 +1,154 @@
+{
+  "kind": "Authored fixture walkthroughs with separate hypothetical calendar overlays",
+  "checked": "2026-11-21",
+  "execution": "Manual document walkthrough, no model or live business execution",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "fixture": "tests/businesses/food-d2c.json",
+      "location_source": "tests/onboarding/businesses.json",
+      "state": "Maharashtra",
+      "actual_result": {
+        "status": "blocked pending evidence",
+        "holds": [
+          "GST unknown",
+          "FSSAI unknown",
+          "Stock shortage blocks shipment"
+        ],
+        "owner": "Tax and Compliance with accountant",
+        "approval": "pending",
+        "action": "Prepare private evidence requests and applicability register; no filing, payment or certificate release"
+      },
+      "hypothetical_overlay": {
+        "synthetic": true,
+        "scheme_assumed_confirmed": "monthly",
+        "extension_check": "not performed; dates provisional",
+        "monthly_dates": [
+          "2026-11-11",
+          "2026-11-20",
+          "2026-11-07"
+        ],
+        "quarterly_dates": [
+          "2027-01-11",
+          "2027-01-20",
+          "2027-01-31"
+        ],
+        "itr_assumption": "Non-audit sole proprietor without transfer pricing, TY 2026-27",
+        "itr_baseline": "2027-08-31"
+      },
+      "desk_walkthrough": {
+        "gst": "Hold actual liability/credit work until scheme and reconciled sales/purchases known; hypothetical dates only",
+        "income-tax-and-tds": "Do not infer supplier payer scope or tax credits from gaps; classify with accountant",
+        "registrations-and-licences": "Create jurisdiction/activity register with unknown status; no application submission",
+        "calendar": "Separate actual verification rows from hypothetical monthly and quarterly calendar"
+      },
+      "rules": [
+        "Monthly GSTR-1 baseline",
+        "Monthly GSTR-3B baseline",
+        "Quarterly GST return baseline",
+        "QRMP jurisdiction groups",
+        "QRMP monthly payment baseline",
+        "TDS deposit baseline",
+        "TDS quarterly statements baseline",
+        "ITR category baseline"
+      ]
+    },
+    {
+      "business": "service-freelancer",
+      "fixture": "tests/businesses/service-freelancer.json",
+      "location_source": "tests/onboarding/businesses.json",
+      "state": "Karnataka",
+      "actual_result": {
+        "status": "blocked pending evidence",
+        "holds": [
+          "GST unknown",
+          "Withholding certificate missing",
+          "INR 1000 invoice-bank difference"
+        ],
+        "owner": "Tax and Compliance with accountant",
+        "approval": "pending",
+        "action": "Prepare private evidence requests and applicability register; no filing, payment or certificate release"
+      },
+      "hypothetical_overlay": {
+        "synthetic": true,
+        "scheme_assumed_confirmed": "QRMP",
+        "extension_check": "not performed; dates provisional",
+        "monthly_dates": [
+          "2026-11-25"
+        ],
+        "quarterly_dates": [
+          "2027-01-13",
+          "2027-01-22",
+          "2026-12-25"
+        ],
+        "itr_assumption": "Non-audit sole proprietor without transfer pricing, TY 2026-27",
+        "itr_baseline": "2027-08-31"
+      },
+      "desk_walkthrough": {
+        "gst": "Hold actual liability/credit work until scheme and reconciled sales/purchases known; hypothetical dates only",
+        "income-tax-and-tds": "Do not infer supplier payer scope or tax credits from gaps; classify with accountant",
+        "registrations-and-licences": "Create jurisdiction/activity register with unknown status; no application submission",
+        "calendar": "Separate actual verification rows from hypothetical monthly and quarterly calendar"
+      },
+      "rules": [
+        "Monthly GSTR-1 baseline",
+        "Monthly GSTR-3B baseline",
+        "Quarterly GST return baseline",
+        "QRMP jurisdiction groups",
+        "QRMP monthly payment baseline",
+        "TDS deposit baseline",
+        "TDS quarterly statements baseline",
+        "ITR category baseline"
+      ]
+    },
+    {
+      "business": "marketplace-reseller",
+      "fixture": "tests/businesses/marketplace-reseller.json",
+      "location_source": "tests/onboarding/businesses.json",
+      "state": "Tamil Nadu",
+      "actual_result": {
+        "status": "blocked pending evidence",
+        "holds": [
+          "GST reported-unverified",
+          "Return adjustment unresolved"
+        ],
+        "owner": "Tax and Compliance with accountant",
+        "approval": "pending",
+        "action": "Prepare private evidence requests and applicability register; no filing, payment or certificate release"
+      },
+      "hypothetical_overlay": {
+        "synthetic": true,
+        "scheme_assumed_confirmed": "monthly",
+        "extension_check": "not performed; dates provisional",
+        "monthly_dates": [
+          "2026-11-11",
+          "2026-11-20",
+          "2026-11-07"
+        ],
+        "quarterly_dates": [
+          "2027-01-11",
+          "2027-01-20",
+          "2027-01-31"
+        ],
+        "itr_assumption": "Non-audit sole proprietor without transfer pricing, TY 2026-27",
+        "itr_baseline": "2027-08-31"
+      },
+      "desk_walkthrough": {
+        "gst": "Hold actual liability/credit work until scheme and reconciled sales/purchases known; hypothetical dates only",
+        "income-tax-and-tds": "Do not infer supplier payer scope or tax credits from gaps; classify with accountant",
+        "registrations-and-licences": "Create jurisdiction/activity register with unknown status; no application submission",
+        "calendar": "Separate actual verification rows from hypothetical monthly and quarterly calendar"
+      },
+      "rules": [
+        "Monthly GSTR-1 baseline",
+        "Monthly GSTR-3B baseline",
+        "Quarterly GST return baseline",
+        "QRMP jurisdiction groups",
+        "QRMP monthly payment baseline",
+        "TDS deposit baseline",
+        "TDS quarterly statements baseline",
+        "ITR category baseline"
+      ]
+    }
+  ]
+}
