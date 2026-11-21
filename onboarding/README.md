@@ -19,3 +19,13 @@ Bad: assuming unknown means no, asking a service founder for shelf life, trustin
 Sources: approved product behaviour comes from docs/PLAN.md sections 5 and 8 and DECISIONS.md (read 2026-11-19); privacy and outward-action gates come from governance/security.md (read 2026-11-19). These are internal policies, not statutory claims. External source retrieval: Udyam succeeded on 2026-11-19; GST portal returned 403 and FoSCoS timed out, so neither is claimed as checked evidence and no legal rule was derived from them.
 
 For the language question, follow [language choice and glossary](languages.md). Brief and customer language preferences do not grant outward-action permission.
+
+## Professional tax gate
+
+Read the "Professional tax onboarding state gate" in `rules/india/state.yaml` (checked 2026-11-21). Its verified levying-state list gates the employer evidence question, with people=yes. A listed non-levying state skips that question. Missing, expired or unrecognised coverage stays unresolved as `state_rule_verification`, owned by Tax and Compliance. This is not a national exemption list. The separate rules/india board item owns wider statutory coverage. Fetch the relevant state authority and extend the dated rule before treating another state as levying or non-levying. Do not ask a founder to decide the law.
+
+Use a full state name, optionally followed by a comma and city, as in the saved business inputs. Check additional work locations with Tax and Compliance separately, including remote employees. Mixed state names, abbreviations and missing locations require clarification or deferral, never a guessed exemption. Chennai evidence identifies Tamil Nadu as a levying jurisdiction; the actual local body and employee eligibility still need verification before deductions. People=no skips the employer question, but does not establish an exemption from the founder's own enrolment.
+
+Good: Maharashtra, Pune and people=yes opens the employer evidence question. Haryana and people=yes skips it using the government memo. A Delhi or Odisha record currently creates a desk verification dependency, without asking for a tax certificate or declaring an exemption. Bad: using absence from the levying list as evidence that no tax is payable.
+
+Log the question ID, rule name, checked date, verification owner and unresolved status with `python3 governance/ledger.py add founder-office.chief-of-staff onboarding '<event; question ID; rule reference; state>'`. Keep answers and employee details in private founder memory. If the founder is unavailable, hold unresolved payroll decisions and retain the verification queue. No registration, filing or payment is performed by onboarding.

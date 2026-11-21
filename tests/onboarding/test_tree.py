@@ -13,6 +13,8 @@ def run(selectors, rich=False):
         state['evidence'] = {q['id']: {'value': 'verified record', 'source': 'fixture/local', 'confirmed': True} for q in m.QUESTIONS}
     asked = []
     while (q := m.next_question(state)) is not None:
+        if q.get('complete'):
+            break
         assert q['id'] not in asked
         asked.append(q['id'])
         state['answers'][q['id']] = selectors.get(q['id'], {'country': 'india', 'people': 'yes', 'state': 'Maharashtra'}.get(q['id'], 'fixture answer'))
@@ -84,6 +86,33 @@ class Tree(unittest.TestCase):
         blocked = {entry['id']: entry['blocked_by'] for entry in result['unresolved']}
         for key in ('state', 'udyam', 'professional_tax', 'shops_establishments'):
             self.assertEqual(blocked[key], ['country'])
+
+
+    def test_professional_tax_state_gate_and_unknowns(self):
+        options = dict(runtime='chat', stage='sparse', physical='no',
+                       services='yes', marketplace='no', people='yes')
+        for state in ('Maharashtra, Pune', ' kArNaTaKa , Bengaluru', 'Tamil Nadu, Chennai'):
+            self.assertIn('professional_tax', run(dict(options, state=state)))
+        self.assertNotIn('professional_tax', run(dict(options, state='Haryana')))
+        for state in ('Delhi', 'Odisha', 'unrecognised', 'Maharashtra and Karnataka', 'Maharashtra, Karnataka'):
+            answers = {q['id']: q['choices'][0] if q['choices'] else 'fixture'
+                       for q in m.QUESTIONS}
+            answers.update(options, country='india', state=state)
+            result = m.next_question({'answers': answers})
+            self.assertTrue(result['complete'])
+            self.assertIn({'id': 'professional_tax', 'blocked_by': ['state_rule_verification']},
+                          result['unresolved'])
+
+    def test_expired_missing_or_conflicting_state_rules_hold(self):
+        import datetime
+        from unittest.mock import patch
+        self.assertIsNone(m.professional_tax_gate('Maharashtra', datetime.date(2027, 1, 1)))
+        for text in ('', '- rule: "Professional tax onboarding state gate"\n  value: invalid',
+                     '- rule: "Professional tax onboarding state gate"\n'
+                     '  value: {"levying_states": ["haryana"], "non_levying_states": ["haryana"]}\n'
+                     '  next_check: "2099-01-01"'):
+            with patch.object(Path, 'read_text', return_value=text):
+                self.assertIsNone(m.professional_tax_gate('Haryana'))
 
     def test_unique_ids_and_condition_targets(self):
         ids = [q['id'] for q in m.QUESTIONS]

@@ -30,6 +30,8 @@ idea:
   offer: null
   advantage: null
   skills: null
+  budget: null
+  runway: null
   experiment: null
   success: null
   budget: null
@@ -85,6 +87,9 @@ compliance:
   shops_establishments: null
   contracts: null
   udyam: null
+  professional_tax: null
+  payroll_setup: null
+  shops_establishments: null
   compliance_surprise: null
 finish:
   taste: null
