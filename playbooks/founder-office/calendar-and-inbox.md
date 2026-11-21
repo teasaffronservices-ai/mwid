@@ -39,6 +39,6 @@ A message involves money, a signature, a legal issue, an angry customer, suspect
 
 ## Sources
 
-- MWID task inventory: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/docs/TASK_INVENTORY.md (checked 2026-11-19)
-- MWID security rules: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/governance/security.md (checked 2026-11-19)
-- Time Zone Database Asia data: https://raw.githubusercontent.com/eggert/tz/main/asia (checked 2026-11-19)
+- MWID task inventory: `docs/TASK_INVENTORY.md` (checked 2026-11-21)
+- MWID security rules: `governance/security.md` (checked 2026-11-21)
+- Time Zone Database Asia data: https://raw.githubusercontent.com/eggert/tz/main/asia (checked 2026-11-21)

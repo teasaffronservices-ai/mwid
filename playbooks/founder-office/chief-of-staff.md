@@ -20,6 +20,100 @@ Use the founder profile, objectives and thresholds if available, plus permission
 - New capability: if no desk covers the request, send it to Strategy for research. Prepare a proposed desk with owner, permission scope, playbook and a sample-business test. Attach test evidence and submit for founder approval. Record approval and the rollback reference before the authorised owner adds it to the org chart.
 - Apply the repository's approval rules to any resulting outward action. Keep money, signature, deletion and publication requests pending until the exact action is approved. Route execution to the authorised actor.
 
+### Fixed reporting contract
+
+Internal editorial policy adopted for this repair, source: BUILD_BOARD.md Founder Office review dated 2026-11-21, checked 2026-11-21. These are output limits, not legal deadlines. Use the literal headings and order below with any model. Replace angle-bracket fields from verified records. Count words by whitespace, including headings. Morning and evening reports each have a 150-word cap, an approval batch a 300-word cap, and a weekly review a 400-word cap. Keep the full private queue linked if it exceeds the cap; show urgent decisions first, then earliest confirmed deadline, then decision ID. Never hide the omitted count or its nearest deadline. Do not truncate approval scope to fit: link the complete decision record and keep it pending.
+
+Each report starts with its ID, exact reporting period, timezone and as-of time. Each item names an accountable desk, next action and source reference with verification time. Use `None verified` for an empty section; use `Unknown` plus owner and retrieval action for missing data. A missing report is not zero activity. Conflicting figures stay side by side, with a reconciliation owner. If the founder is unavailable, record that fact, keep approvals pending and use the private escalation route for verified urgent risks. Do not turn a report into an outward send.
+
+Morning brief, literal template:
+
+```text
+MORNING BRIEF | <id> | <period> | <timezone> | as of <time>
+Changed: <fact; owner; next action; source and verified time>
+Decisions: <decision ID; pending scope; owner; due or Unknown; private queue ref>
+Due today: <deliverable; owner; due time; evidence needed; source>
+Gaps: <missing/conflicting report; owner; retrieval action; source>
+```
+
+Evening wrap, literal template:
+
+```text
+EVENING WRAP | <id> | <period> | <timezone> | as of <time>
+Done: <completed commitment; owner; completion evidence and verified time>
+Blocked: <open commitment; owner; blocker; next action; source>
+Tomorrow: <carryover; owner; due time or Unknown; acceptance evidence; source>
+Decisions: <pending IDs; owner; next action; private queue ref>
+```
+
+Approval queue, literal template. Repeat the Decision through Choice fields for each decision, retaining this order:
+
+```text
+APPROVAL QUEUE | <id> | <period> | <timezone> | as of <time>
+Coverage: <shown count; remaining count; full private queue ref; nearest omitted deadline or None>
+Decision: <stable ID; pending; accountable owner>
+Scope: <exact action; recipient; amount and currency or Not applicable; scope version>
+Evidence: <private record ref; verified time; unresolved conflicts or None>
+Timing: <expiry with timezone or Unknown; consequence of waiting>
+Choice: <approve exact ID and version / decline / request changes; executor; next action>
+```
+
+Weekly review, literal template:
+
+```text
+WEEKLY REVIEW | <id> | <period> | <timezone> | as of <time>
+Numbers: <metric; definition; current and comparison periods; values and units; owner; source and verified time>
+Wins: <outcome; owner; completion evidence>
+Misses: <target versus actual; owner; cause evidence or Unknown; next action>
+Priorities: <three proposed priorities; each with owner, due time or Unknown and acceptance evidence>
+Decisions: <pending IDs; owner; next action; private queue ref>
+Gaps: <missing/conflicting inputs; owner; retrieval action>
+```
+
+The three-priority count comes from docs/TASK_INVENTORY.md, checked 2026-11-21. If evidence supports fewer, retain three numbered slots and mark the rest `Unassigned: Chief of Staff to obtain founder direction`; do not invent goals. Approval wording is a requested choice, never an approval already given. Record the founder's exact response, decision ID, version and timestamp privately; expired or changed scope needs a new yes.
+
+### Worked reporting cycle
+
+All amounts, IDs, owners' updates and deadlines below are synthetic training data, not live business facts. Private source `demo/ops-A` confirms a batch delay at 08:45; `demo/fin-A` and `demo/fin-B` conflict at INR 12,000 and INR 14,000 at 08:50. Finance owns reconciliation. `demo/dispatch-A` later confirms dispatch at 17:30. The proposed supplier recipient is Demo Packaging.
+
+```text
+MORNING BRIEF | M1 | 2026-11-21 | Asia/Kolkata | as of 09:00
+Changed: Batch delayed; Operations to recover; demo/ops-A verified 08:45.
+Decisions: P1 v1 pending payment to Demo Packaging; Finance; due Unknown; demo/queue.
+Due today: Dispatch batch; Operations; 18:00; dispatch receipt needed; demo/ops-A.
+Gaps: INR 12,000 versus INR 14,000 invoice totals; Finance to reconcile demo/fin-A and demo/fin-B, verified 08:50.
+```
+
+```text
+EVENING WRAP | E1 | 2026-11-21 | Asia/Kolkata | as of 18:00
+Done: Batch dispatched; Operations; demo/dispatch-A verified 17:30.
+Blocked: Invoice totals conflict; Finance to reconcile demo/fin-A and demo/fin-B.
+Tomorrow: Reconciliation; Finance; due Unknown; matched invoice required; demo/fin-A.
+Decisions: P1 v1 pending; Finance to resolve amount before founder choice; demo/queue.
+```
+
+```text
+APPROVAL QUEUE | A1 | 2026-11-21 | Asia/Kolkata | as of 18:00
+Coverage: 1 shown; 0 remaining; demo/queue; nearest omitted deadline None.
+Decision: P1; pending; Finance.
+Scope: Proposed payment to Demo Packaging; INR 12,000 versus INR 14,000 unresolved; v1.
+Evidence: demo/fin-A and demo/fin-B verified 08:50; conflicting totals.
+Timing: Expiry Unknown; supplier delay possible, not verified.
+Choice: Request changes to P1 v1; Finance to reconcile and prepare a new exact scope for founder approval; founder executes payment only after yes.
+```
+
+```text
+WEEKLY REVIEW | W1 | 2026-11-16 to 2026-11-21 | Asia/Kolkata | as of 18:00
+Numbers: Dispatched batches, count from receipts; current 1, previous week Unknown; Operations; demo/dispatch-A verified 17:30. Invoice payable INR 12,000 versus INR 14,000 unresolved; Finance; demo/fin-A and demo/fin-B verified 08:50.
+Wins: Batch dispatched; Operations; demo/dispatch-A.
+Misses: Payment proposal unresolved versus planned decision today; Finance; conflicting invoice evidence; reconcile next.
+Priorities: 1. Reconcile invoice; Finance; due Unknown; matched invoice. 2. Confirm next dispatch slot; Operations; due Unknown; confirmed booking. 3. Unassigned: Chief of Staff to obtain founder direction.
+Decisions: P1 v1 pending; Finance to prepare corrected scope; demo/queue.
+Gaps: Previous-week receipts absent; Operations to retrieve; founder unavailable, decisions remain pending.
+```
+
+Before returning any report, compare it with its template, word cap and source records. Log the report path, contract version (2026-11-21), source verification times, omitted count, next owner and approval state. Saved checks in tests/desks/test_founder_office_reports.py validate produced synthetic reports and reject missing sections, missing provenance and fabricated clearance. They are contract checks, not evidence of a model or live-business run.
+
 ## Good output
 
 Synthetic example: “The dispatch desk reports a delayed batch in dispatch record A. Operations owns the recovery. Finance has two different invoice totals for that batch, so payment decision P stays pending until its owner reconciles them.”
@@ -42,8 +136,9 @@ A decision involves money, legal commitments, an angry customer, scope outside d
 
 ## Sources
 
-- MWID task inventory: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/docs/TASK_INVENTORY.md (checked 2026-11-19)
-- MWID capability procedure: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/docs/PLAN.md (checked 2026-11-19)
-- MWID org chart: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/org/chart.yaml (checked 2026-11-19)
-- MWID security rules: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/governance/security.md (checked 2026-11-19)
-- Time Zone Database Asia data: https://raw.githubusercontent.com/eggert/tz/main/asia (checked 2026-11-19)
+- MWID task inventory: `docs/TASK_INVENTORY.md` (checked 2026-11-21)
+- MWID capability procedure: `docs/PLAN.md` (checked 2026-11-21)
+- MWID org chart: `org/chart.yaml` (checked 2026-11-21)
+- MWID security rules: `governance/security.md` (checked 2026-11-21)
+- Time Zone Database Asia data: https://raw.githubusercontent.com/eggert/tz/main/asia (checked 2026-11-21)
+- MWID reporting contract review: `BUILD_BOARD.md`, Founder Office (checked 2026-11-21)
