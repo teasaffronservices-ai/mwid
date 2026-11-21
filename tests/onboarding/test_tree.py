@@ -114,6 +114,27 @@ class Tree(unittest.TestCase):
             with patch.object(Path, 'read_text', return_value=text):
                 self.assertIsNone(m.professional_tax_gate('Haryana'))
 
+    def test_dated_gate_boundaries_conflicts_and_missing_sources(self):
+        from datetime import date
+        from unittest.mock import patch
+        import yaml
+        valid = {"rule": "fixture", "screening_states": ["Maharashtra"],
+                 "non_levying_states": ["Haryana"], "source": "https://example.gov.in/rule",
+                 "checked": "2026-11-22", "next_check": "2026-12-01"}
+        for day in (date(2026, 11, 22), date(2026, 12, 1)):
+            with patch.object(Path, "read_text", return_value=yaml.safe_dump([valid])):
+                self.assertIs(m.professional_tax_gate("Maharashtra, Pune", day), True)
+                self.assertIs(m.professional_tax_gate("Haryana", day), False)
+        for day in (date(2026, 11, 21), date(2026, 12, 2)):
+            with patch.object(Path, "read_text", return_value=yaml.safe_dump([valid])):
+                self.assertIsNone(m.professional_tax_gate("Maharashtra", day))
+        for change in ({"source": ""}, {"checked": "invalid"},
+                       {"non_levying_states": ["Maharashtra"]}):
+            with patch.object(Path, "read_text", return_value=yaml.safe_dump([dict(valid, **change)])):
+                self.assertIsNone(m.professional_tax_gate("Maharashtra", date(2026, 11, 22)))
+        with patch.object(Path, "read_text", side_effect=OSError("unavailable")):
+            self.assertIsNone(m.professional_tax_gate("Maharashtra"))
+
     def test_unique_ids_and_condition_targets(self):
         ids = [q['id'] for q in m.QUESTIONS]
         self.assertEqual(len(ids), len(set(ids)))
