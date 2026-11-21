@@ -29,6 +29,38 @@ Synthetic example: “Reply draft for thread Q is pending approval. The proposed
 
 For India-based scheduling, display Asia/Kolkata alongside any other participant timezone. Confirm the founder's city or state and the participant's working calendar before treating a holiday as a conflict. Keep the language used by the thread unless the founder has set a preference. Verify any amounts against the underlying record and retain the source currency.
 
+### India holiday and deadline check
+
+1. Before confirming any payment, filing or dispatch date, record the full
+   proposed date and timezone, the founder's operating state, and the relevant
+   bank branch, filing authority or origin and destination service location.
+   For banking, select the RBI regional office serving the affected branch and
+   the relevant month and year. Check the Negotiable Instruments Act holiday
+   category and the bank's own processing and settlement cutoffs for the
+   specified rail. A closed branch does not establish that the payment rail
+   is closed.
+2. For an office visit or filing, check the applicable DoPT or state
+   government holiday notification and local amendments. Find state notices
+   through the State Gazette directory, and check the authority's filing
+   portal or current extension notice separately. For dispatch, confirm
+   warehouse and carrier pickup and delivery cutoffs in both locations.
+3. Record the contractual or statutory due date separately from any proposed
+   earlier operational date. Route payment timing to Finance, statutory
+   filing timing to Tax and Compliance, and dispatch timing to Operations.
+   If dispatch depends on payment clearance or filing evidence, also route
+   the proposed shift to Finance or Tax. A holiday alone does not extend a
+   deadline or authorise an early payment. Hold external confirmations
+   until the responsible owner verifies the date and required approval is
+   in place. Log the authority URL, checked date, scope and unresolved gaps.
+
+Synthetic request: “Is the 25th a bank holiday in Karnataka, should we pay
+the supplier a day early?” Ask for month, year, bank branch, payment rail
+and the contractual due date. Check RBI Bengaluru and the bank's cutoffs
+after confirmation. If Finance confirms a risk to on-time settlement,
+forward an earlier payment proposal with the verified date and cash impact
+for founder approval. Keep both dates pending if the necessary evidence
+is unavailable.
+
 ## What to log
 
 Record thread or meeting ID, classification or event state, owner, due time, approval ID if applicable, and promise completion evidence. Exclude message bodies, access tokens and participant details from shared logs.
@@ -42,3 +74,7 @@ A message involves money, a signature, a legal issue, an angry customer, suspect
 - MWID task inventory: `docs/TASK_INVENTORY.md` (checked 2026-11-21)
 - MWID security rules: `governance/security.md` (checked 2026-11-21)
 - Time Zone Database Asia data: https://raw.githubusercontent.com/eggert/tz/main/asia (checked 2026-11-21)
+
+- RBI regional bank holiday matrix: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx (checked 2026-11-22)
+- DoPT Central Government office holiday memorandum for 2026: https://rajbhasha.gov.in/documents/45368/579a7548-2474-4146-3d58-7d369a6adca4 (checked 2026-11-22)
+- Government of India State Gazette directory: https://egazette.gov.in/%28S%28j5wjzkt4ccnzjoc10n4vksdc%29%29/StateGazette.aspx (checked 2026-11-22)

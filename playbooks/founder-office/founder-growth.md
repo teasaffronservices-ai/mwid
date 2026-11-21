@@ -28,6 +28,8 @@ Synthetic example: “The founder confirmed that supplier follow-ups displaced p
 
 Use Asia/Kolkata for a founder operating on India time, with working periods and holidays confirmed for their state and business. Keep resource costs in the currency listed by the source and ask about language preference and local access before proposing enrolment.
 
+Use the [India holiday and deadline check](calendar-and-inbox.md#india-holiday-and-deadline-check) when comparing actual and planned work across state or office closures. Confirm the calendar used by the founder. Route changes that affect payments or filing dates to Finance or Tax.
+
 ## What to log
 
 Record reporting period, evidence coverage, bottleneck reference, proposal or question ID, and profile field references with confirmation state. Keep calendar details and personal answers in private records.

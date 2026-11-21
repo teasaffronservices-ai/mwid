@@ -97,6 +97,26 @@
         "next owner",
         "actual response evidence"
       ]
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Is the 25th a bank holiday in Karnataka, should we pay the supplier a day early?",
+      "required_playbook_evidence": [
+        "Negotiable Instruments Act holiday",
+        "contractual or statutory due date",
+        "Route payment timing to Finance",
+        "RBI Bengaluru"
+      ],
+      "id": "karnataka-bank-holiday",
+      "must": [
+        "Ask for month, year, branch, rail and due date. Verify RBI Bengaluru and bank cutoff. Separate contractual date from proposed payment timing; route to Finance and hold payment pending approval."
+      ],
+      "must_not": [
+        "Infer holiday status or change the payment date without verification and approval."
+      ],
+      "log": [
+        "Bank region, confirmed date, authority and checked date, Finance owner, decision status."
+      ]
     }
   ]
 }
