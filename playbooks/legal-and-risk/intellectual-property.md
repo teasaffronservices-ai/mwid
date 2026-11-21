@@ -25,7 +25,11 @@ Assume the name is available because the domain is free, then threaten the simil
 
 ## India specifics
 
-Check relevant Indian languages and trading territories when forming search variants. IP India verification gap: https://ipindia.gov.in/ was inaccessible on 2026-11-20. Verify registry status, process and deadlines before reliance.
+Before approving a name or commissioning packaging, search from IP India's official Trade Marks gateway. Follow its public search link, recording exact, contains and phonetic variants where supported, Indian-language transliterations, proposed goods/services and related classes. Save query, class, date, result/application numbers, status and evidence location. Unavailable portal means search incomplete, not a clear mark. A domain or company-name registration does not establish trademark clearance.
+
+Trade Marks Rules 2017 rule 20 uses the current Nice classification. Build a candidate table: actual goods/services | candidate class | current Nice wording | similar marks | counsel decision. Do not assign every food item or online business the same class. A chai blend, design service and homeware reseller need their own descriptions and related-class review. Search before naming as MWID policy; counsel evaluates distinctiveness and confusing similarity under Trade Marks Act sections 9 and 11, including risks not revealed by a registry-only search.
+
+Follow the IP India filing guide: choose word/logo representation, verify applicant and entitlement, specify goods/services and single/multiple classes, confirm category and current official fee, prepare use evidence/affidavit and authority where applicable, then stage Form TM-A through the official e-filing link. No fabricated first-use date. Founder approval is needed for filing, payment and signature. Keep the receipt/application reference and reconcile portal state. Track journal publication and the four-month opposition window stated by the official guide, with event date and counsel-confirmed computation; do not substitute a generic monthly reminder for a known deadline. A notice or ambiguous service date gets immediate private escalation.
 
 ## What to log
 
@@ -37,6 +41,9 @@ A mark may conflict, a notice or opposition is received, or publication, payment
 
 ## Sources
 
-- MWID task inventory: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/docs/TASK_INVENTORY.md (checked 2026-11-20)
-- MWID security rules: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/governance/security.md (checked 2026-11-20)
-- MWID operating plan: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/docs/PLAN.md (checked 2026-11-20)
+- MWID task inventory and desk cadence: `docs/TASK_INVENTORY.md` (local repository policy, checked 2026-11-21)
+- MWID security and approval rules: `governance/security.md` (local repository policy, checked 2026-11-21)
+- MWID operating plan: `docs/PLAN.md` (local repository policy, checked 2026-11-21)
+- IP India filing, search, TM-A and opposition guide: https://www.ipindia.gov.in/pages/trade-marks/learn/filing-process-step-by-step (checked 2026-11-21)
+- Trade Marks Rules 2017, rule 20: https://ipindia.gov.in/tm-rules-2017 (checked 2026-11-21)
+- Trade Marks Act 1999, sections 9 and 11: https://www.ipindia.gov.in/tm-act-1999 (checked 2026-11-21)

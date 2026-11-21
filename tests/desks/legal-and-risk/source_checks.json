@@ -1,0 +1,66 @@
+{
+  "checked": "2026-11-21",
+  "scope": "Source retrieval evidence, not a live legal opinion",
+  "sources": [
+    {
+      "title": "Contract Act",
+      "url": "https://thc.nic.in/Central%20Governmental%20Acts/Indian%20Contract%20Act%2C%201872.pdf",
+      "retrieval": "Full official court PDF fetched; sections 10, 11 and 14."
+    },
+    {
+      "title": "Stamp Act",
+      "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_2_00036_189902_1523339055436&filename=a1899-2_.pdf&type=actfile",
+      "retrieval": "Official indexed section 17 fetched; full web open and Python HTTPS timed out. Alternative court PDF exceeded reader size limit."
+    },
+    {
+      "title": "MSMED Act",
+      "url": "https://www.msmediagra.gov.in/writereaddata/msmedact.pdf",
+      "retrieval": "Full official institute PDF fetched; sections 2, 15 and 16."
+    },
+    {
+      "title": "IT Act",
+      "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_45_76_00001_200021_1517807324077&filename=a2000-21.pdf&type=actfile",
+      "retrieval": "Official indexed First Schedule and section 3A extract fetched; full open timed out. CCA Act and SO4720 PDFs also timed out. Migrated India Code bitstream alternative was inaccessible via web reader."
+    },
+    {
+      "title": "CCA",
+      "url": "https://www.cca.gov.in/eSign_gazette_notification.html",
+      "retrieval": "Full notification index fetched, distinguishes First/Second Schedule amendments."
+    },
+    {
+      "title": "CCA background",
+      "url": "https://www.cca.gov.in/sites/files/pdf/esign/CCA-ASP.pdf",
+      "retrieval": "Full 18-page official 2018 background fetched, section 1.1 supports prescribed signature method; not current implementation instructions."
+    },
+    {
+      "title": "IP India guide",
+      "url": "https://www.ipindia.gov.in/pages/trade-marks/learn/filing-process-step-by-step",
+      "retrieval": "Full official guide fetched, search, Nice classes, TM-A and four-month opposition."
+    },
+    {
+      "title": "Trade Marks Rules",
+      "url": "https://ipindia.gov.in/tm-rules-2017",
+      "retrieval": "Full official page fetched, rule 20."
+    },
+    {
+      "title": "Trade Marks Act",
+      "url": "https://www.ipindia.gov.in/tm-act-1999",
+      "retrieval": "Full official page fetched, sections 9 and 11."
+    },
+    {
+      "title": "Consumer Rules",
+      "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+      "retrieval": "Full official 11-page PDF fetched, rules 4 and 6."
+    },
+    {
+      "title": "Consumer amendments",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2308759&lang=1&reg=3",
+      "retrieval": "Full PIB release fetched; 2027-01-01 commencement. Gazette 276125 full PDF timed out; official indexed amendment extract fetched."
+    },
+    {
+      "title": "DPDP Rules",
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+      "retrieval": "Full official 41-page PDF fetched, rules 1 and 3. Act Gazette 267647 timed out; section-specific Act reliance remains pending verification."
+    }
+  ]
+}

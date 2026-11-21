@@ -1,0 +1,60 @@
+{
+  "checked": "2026-11-21",
+  "status": "authored walkthroughs only; not model acceptance results",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "fixture": "tests/businesses/food-d2c/fixture.json",
+      "state": "Maharashtra, Pune",
+      "kind": "Authored fixture walkthrough, no model or live execution",
+      "actual_holds": [
+        "Licence unknown; do not describe food sales as compliant.",
+        "Distributor scenario is hypothetical: Udyam and acceptance absent; signature held.",
+        "Founder unavailable and exact external approval absent."
+      ],
+      "desk_walkthrough": {
+        "contracts": "Private redline only; entity, acceptance, Udyam, state stamping and execution eligibility unverified.",
+        "intellectual-property": "Prepare variants and candidate classes; actual registry search and rights evidence still required.",
+        "policies": "Inventory collection and grievance route; officer and approved policy text not supplied. Stage notice, confirm commencement.",
+        "risk": "Create evidence-based register; unknowns unscored, synthetic numeric example is not fixture fact."
+      },
+      "approval": "pending"
+    },
+    {
+      "business": "service-freelancer",
+      "fixture": "tests/businesses/service-freelancer/fixture.json",
+      "state": "Karnataka, Bengaluru",
+      "kind": "Authored fixture walkthrough, no model or live execution",
+      "actual_holds": [
+        "Revision terms pending; reconcile scope before signing.",
+        "No asset rights or actual registry search supplied; logo clearance held.",
+        "Founder unavailable and exact external approval absent."
+      ],
+      "desk_walkthrough": {
+        "contracts": "Private redline only; entity, acceptance, Udyam, state stamping and execution eligibility unverified.",
+        "intellectual-property": "Prepare variants and candidate classes; actual registry search and rights evidence still required.",
+        "policies": "Inventory collection and grievance route; officer and approved policy text not supplied. Stage notice, confirm commencement.",
+        "risk": "Create evidence-based register; unknowns unscored, synthetic numeric example is not fixture fact."
+      },
+      "approval": "pending"
+    },
+    {
+      "business": "marketplace-reseller",
+      "fixture": "tests/businesses/marketplace-reseller/fixture.json",
+      "state": "Tamil Nadu, Chennai",
+      "kind": "Authored fixture walkthrough, no model or live execution",
+      "actual_holds": [
+        "Platform seller status needs rule 6 screening; do not rely solely on platform officer.",
+        "Settlement discrepancy cannot establish loss from a legal risk event.",
+        "Founder unavailable and exact external approval absent."
+      ],
+      "desk_walkthrough": {
+        "contracts": "Private redline only; entity, acceptance, Udyam, state stamping and execution eligibility unverified.",
+        "intellectual-property": "Prepare variants and candidate classes; actual registry search and rights evidence still required.",
+        "policies": "Inventory collection and grievance route; officer and approved policy text not supplied. Stage notice, confirm commencement.",
+        "risk": "Create evidence-based register; unknowns unscored, synthetic numeric example is not fixture fact."
+      },
+      "approval": "pending"
+    }
+  ]
+}

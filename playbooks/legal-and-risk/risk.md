@@ -25,7 +25,15 @@ Wire a settlement to the claimant's email instructions and treat a forwarded scr
 
 ## India specifics
 
-Record governing state or jurisdiction, official service evidence and source timezone. India Code verification gap: https://www.indiacode.nic.in/ was inaccessible on 2026-11-20. Obtain counsel's verified basis for any legal deadline or procedure.
+Record governing state, service evidence and timezone for each matter. Counsel verifies the actual notice, contract and applicable procedural source before entering a legal deadline. A quarterly review is not permission to wait on a credible urgent notice. Route cyber incidents to `playbooks/digital-and-tech/security.md`, consumer grievances to `playbooks/legal-and-risk/policies.md` and payment exposure to `playbooks/finance/cash-and-payments.md`; obtain permission-scoped summaries from those owners rather than reading outside the desk's grant.
+
+Use this literal risk register. Scores are an MWID proposed prioritisation scale, not law, frequency statistics or a founder-approved risk appetite. Likelihood 1 = credible but no current indicator, 2 = plausible with an indicator, 3 = happening or repeated. Impact 1 = recoverable within approved routine capacity, 2 = disrupts a critical promise but a verified fallback exists, 3 = threatens safety, solvency or continuity with no verified fallback. Score = likelihood x impact. Record evidence and uncertainty; unknown stays unscored with a verification owner. Rank scores descending, but credible safety/legal deadlines escalate regardless of score. Founder approves mitigation and residual acceptance; never auto-accept a low score.
+
+| Risk ID | Event/cause | Evidence and checked date | Likelihood/rationale | Impact/rationale | Gross score | Existing control | Residual L x I | Owner | Trigger and next review | Mitigation/cost proposal | Approval/closure evidence |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SYN-FOOD | Sole packer unavailable | Synthetic missed dispatch, 2026-11-21 | 3, disruption happening | 3, no verified fallback | 9 | Founder has supplier contact | 3 x 3 = 9, unchanged until tested | Operations owner | Next dispatch cutoff from order record | Verify backup packer and quote; cost unknown | Pending; no booking/payment |
+
+Synthetic continuation: after a documented backup packing rehearsal, impact becomes 2 because a fallback exists; likelihood remains 3 pending recovery evidence, giving 6. This is a proposed residual assessment, not proof the real business recovered. Record rehearsal evidence and founder acceptance before closing. For a service freelancer, test source-file recovery and client handover. For a marketplace reseller, test a private order/settlement export and authorised substitute operator. Never put account secrets in the register. If founder absence also removes the authorised backup, mark the fallback unverified and hold outward action.
 
 ## What to log
 
@@ -37,6 +45,8 @@ A notice, safety issue or material interruption is credible, a deadline is uncer
 
 ## Sources
 
-- MWID task inventory: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/docs/TASK_INVENTORY.md (checked 2026-11-20)
-- MWID security rules: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/governance/security.md (checked 2026-11-20)
-- MWID operating plan: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/docs/PLAN.md (checked 2026-11-20)
+- MWID task inventory and desk cadence: `docs/TASK_INVENTORY.md` (local repository policy, checked 2026-11-21)
+- MWID security and approval rules: `governance/security.md` (local repository policy, checked 2026-11-21)
+- MWID operating plan: `docs/PLAN.md` (local repository policy, checked 2026-11-21)
+- MWID register scale and cadence: this playbook, `docs/PLAN.md` and `docs/TASK_INVENTORY.md` (internal proposed scoring policy) (checked 2026-11-21)
+- MWID handoff destinations: `playbooks/digital-and-tech/security.md`, `playbooks/finance/cash-and-payments.md`, `playbooks/legal-and-risk/policies.md` (local paths checked 2026-11-21; obtain owner summaries within permissions)
