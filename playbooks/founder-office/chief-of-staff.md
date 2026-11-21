@@ -124,6 +124,9 @@ Synthetic example: “The dispatch desk reports a delayed batch in dispatch reco
 
 ## India specifics
 
+Before a payment, filing or dispatch deadline enters a brief, have Calendar and Inbox apply its Holiday and deadline check using the founder's state, full date and relevant RBI regional bank calendar. Route the proposed earlier action date to Finance, statutory-date verification to Tax and dispatch changes to Operations. Show original due date, confirmed action date or Unknown, source and owner. Never report a holiday as an automatic legal extension.
+
+
 Use the founder's reporting timezone. When the founder uses India time, label deadlines Asia/Kolkata and retain the sender's timezone on cross-border commitments. Use INR only where the source confirms the currency. Route state-specific questions to the relevant desk with the state and effective date. Leave the deadline unconfirmed if the governing reference cannot be verified.
 
 ## What to log

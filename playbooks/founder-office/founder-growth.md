@@ -26,6 +26,9 @@ Synthetic example: “The founder confirmed that supplier follow-ups displaced p
 
 ## India specifics
 
+For holiday adjustments, use the Holiday and deadline check in `playbooks/founder-office/calendar-and-inbox.md`: fetch the RBI regional bank matrix and the applicable central and state government holiday notifications linked below, then confirm the founder's own business working calendar. Do not count a planned holiday as observed leave or infer lost productivity from an office closure. Preserve conflicting time records. Before a proposed learning or working block displaces a payment, filing or dispatch deadline, ask Calendar and Inbox to check the founder's state bank holidays and route a proposed earlier action date to Finance, a filing question to Tax, and dispatch timing to Operations. Keep the original due date and pending approval visible; holidays do not automatically extend statutory deadlines. Missing year, jurisdiction or current notification leaves the proposal tentative.
+
+
 Use Asia/Kolkata for a founder operating on India time, with working periods and holidays confirmed for their state and business. Keep resource costs in the currency listed by the source and ask about language preference and local access before proposing enrolment.
 
 Use the [India holiday and deadline check](calendar-and-inbox.md#india-holiday-and-deadline-check) when comparing actual and planned work across state or office closures. Confirm the calendar used by the founder. Route changes that affect payments or filing dates to Finance or Tax.
@@ -44,3 +47,7 @@ A profile conflict changes an active decision, a proposal requires money or exte
 - MWID founder profile workflow: `founder/README.md` (checked 2026-11-21)
 - MWID security rules: `governance/security.md` (checked 2026-11-21)
 - Time Zone Database Asia data: https://raw.githubusercontent.com/eggert/tz/main/asia (checked 2026-11-21)
+
+- RBI regional bank holiday matrix: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx (checked 2026-11-22)
+- Central government offices in Karnataka, general and restricted holidays: https://gstkarnataka.gov.in/media/pdf/notifications/public-notices/2025-12-31_Holiday_List_for_the_year_2026_20251231_120602.pdf (checked 2026-11-22)
+- Maharashtra government public holiday notification: https://maharashtra.gov.in/site/Upload/pdf/Public-Holiday-2026.pdf (checked 2026-11-22)
