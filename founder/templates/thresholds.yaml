@@ -3,18 +3,18 @@
 schema_version: 1
 status: draft
 as_of: null
-currency: INR
+currency: null
 money_limit_without_approval: 0
 # Zero is a safety default, not founder approval. Nonzero conflicts with governance.
 limits:
   deal_review:
     amount: null
-    currency: INR
+    currency: null
     scope: null
     confirmation: null
   spending_alert:
     amount: null
-    currency: INR
+    currency: null
     period: null
     scope: null
     confirmation: null

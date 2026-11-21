@@ -5,6 +5,8 @@ import re
 import subprocess
 import unittest
 
+import yaml
+
 ROOT = Path(__file__).resolve().parents[2]
 TEMPLATES = ROOT / 'founder/templates'
 
@@ -22,7 +24,28 @@ class FounderTemplates(unittest.TestCase):
                 paths.add(f'profile.{section}.{match[1]}')
         questions = json.loads((ROOT / 'onboarding/questions.yaml').read_text())['questions']
         expected = {field for q in questions for field in q['unlocks']}
-        self.assertEqual(paths, expected)
+        self.assertEqual(paths, {path for path in expected if path.startswith('profile.')})
+        thresholds = yaml.safe_load((TEMPLATES / 'thresholds.yaml').read_text())
+        for path in expected - paths:
+            parts = path.split('.')
+            self.assertEqual(parts[0], 'thresholds')
+            destination = thresholds
+            for field in parts[1:]:
+                self.assertIn(field, destination, path)
+                destination = destination[field]
+        self.assertEqual(
+            expected - paths,
+            {'thresholds.money_limit_without_approval', 'thresholds.limits.deal_review',
+             'thresholds.limits.spending_alert', 'thresholds.availability.windows'},
+        )
+        self.assertIsNone(thresholds['currency'])
+
+    def test_profession_tax_selector_matches_sourced_screening_rules(self):
+        questions = json.loads((ROOT / 'onboarding/questions.yaml').read_text())['questions']
+        question = next(q for q in questions if q['id'] == 'professional_tax')
+        rules = yaml.safe_load((ROOT / 'rules/india/state.yaml').read_text())
+        states = {state for rule in rules for state in rule.get('screening_states', [])}
+        self.assertEqual(set(question['when']['state']), states)
 
     def test_blank_templates_are_never_active_authority(self):
         for name in ('profile.md', 'taste.yaml', 'thresholds.yaml'):

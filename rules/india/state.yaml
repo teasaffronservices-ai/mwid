@@ -11,3 +11,35 @@
   source: "https://old-lj.maharashtra.gov.in/Site/Upload/Acts/Mah_Act_No_61_of_2017_02-03-26.pdf"
   checked: "2026-11-20"
   next_check: "2026-12-01"
+
+- rule: "Reported profession tax jurisdictions for screening"
+  applies_to: "Onboarding screening for employers"
+  value: "Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption."
+  screening_states: ["Andhra Pradesh", "Assam", "Bihar", "Gujarat", "Karnataka", "Kerala", "Madhya Pradesh", "Maharashtra", "Meghalaya", "Odisha", "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "West Bengal"]
+  source: "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2026/1767684664236_1084.pdf"
+  checked: "2026-11-21"
+  next_check: "2026-12-01"
+
+- rule: "Jharkhand profession tax screening"
+  applies_to: "Onboarding screening for employers"
+  value: "Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption."
+  screening_states: ["Jharkhand"]
+  source: "https://ctax.jharkhand.gov.in/documents/10231/0/A%2BGiant%2BLeap%2B-%2BRevenue%2BAugmentation/7074ea1d-d15d-4840-8171-3eaefbc2b05f"
+  checked: "2026-11-21"
+  next_check: "2026-12-01"
+
+- rule: "Manipur profession tax screening"
+  applies_to: "Onboarding screening for employers"
+  value: "Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption."
+  screening_states: ["Manipur"]
+  source: "https://www.professionaltax.mn.gov.in/Files/FAQ_PTax_08032019.pdf"
+  checked: "2026-11-21"
+  next_check: "2026-12-01"
+
+- rule: "Nagaland profession tax screening"
+  applies_to: "Onboarding screening for employers"
+  value: "Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption."
+  screening_states: ["Nagaland"]
+  source: "https://nagaland.gov.in/storage/actRules/A9AmtfE27n6JFe0dptN1Uof7p9NCNJLnJY5NArC5.pdf"
+  checked: "2026-11-21"
+  next_check: "2026-12-01"

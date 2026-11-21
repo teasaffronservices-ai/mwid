@@ -19,6 +19,11 @@
     "founder-decisions": {
       "url": "https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/DECISIONS.md",
       "checked": "2026-11-21"
+    },
+    "profession-tax-jurisdictions": {
+      "path": "rules/india/state.yaml",
+      "checked": "2026-11-21",
+      "supports": "Sourced positive screening list, not a determination for unlisted states."
     }
   },
   "questions": [
@@ -1048,7 +1053,24 @@
       "prompt": "For the confirmed Indian state, does the compliance owner have verified professional tax employer registration or withholding evidence? Record the state source or mark unknown.",
       "when": {
         "state": [
-          "*"
+          "Andhra Pradesh",
+          "Assam",
+          "Bihar",
+          "Gujarat",
+          "Jharkhand",
+          "Karnataka",
+          "Kerala",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Manipur",
+          "Meghalaya",
+          "Nagaland",
+          "Odisha",
+          "Sikkim",
+          "Tamil Nadu",
+          "Telangana",
+          "Tripura",
+          "West Bengal"
         ],
         "people": [
           "yes"
@@ -1059,7 +1081,7 @@
         "profile.compliance.professional_tax"
       ],
       "removes": [],
-      "source": "internal-design"
+      "source": "profession-tax-jurisdictions"
     },
     {
       "id": "shops_establishments",

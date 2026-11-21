@@ -32,6 +32,8 @@ idea:
   skills: null
   experiment: null
   success: null
+  budget: null
+  runway: null
   idea_surprise: null
 business:
   physical: null
@@ -78,6 +80,9 @@ compliance:
   tax_status: null
   filings: null
   people: null
+  payroll_setup: null
+  professional_tax: null
+  shops_establishments: null
   contracts: null
   udyam: null
   compliance_surprise: null

@@ -15,7 +15,7 @@ def run(selectors, rich=False):
     while (q := m.next_question(state)) is not None:
         assert q['id'] not in asked
         asked.append(q['id'])
-        state['answers'][q['id']] = selectors.get(q['id'], {'country': 'india', 'people': 'yes'}.get(q['id'], 'fixture answer'))
+        state['answers'][q['id']] = selectors.get(q['id'], {'country': 'india', 'people': 'yes', 'state': 'Maharashtra'}.get(q['id'], 'fixture answer'))
     return asked
 
 
@@ -69,6 +69,8 @@ class Tree(unittest.TestCase):
         self.assertTrue({'state', 'udyam', 'professional_tax', 'shops_establishments',
                          'licence'}.isdisjoint(foreign))
         self.assertIn('shops_establishments', domestic)
+        self.assertIn('professional_tax', run(dict(options, state='Karnataka, Bengaluru', people='yes')))
+        self.assertNotIn('professional_tax', run(dict(options, state='Delhi', people='yes')))
         self.assertNotIn('professional_tax', domestic)
         self.assertTrue({'approval_money_limit', 'deal_review', 'spending_alert',
                          'availability'}.issubset(domestic))

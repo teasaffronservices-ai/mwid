@@ -30,8 +30,13 @@ def next_question(state):
                 blockers.update(unresolved[dependency])
             elif dependency_status == "pending":
                 applicable = False
-            elif "*" not in allowed and answers[dependency] not in allowed:
-                applicable = False
+            elif "*" not in allowed:
+                value = answers[dependency]
+                if dependency == "state" and isinstance(value, str):
+                    value = value.split(",", 1)[0].strip().casefold()
+                    allowed = [entry.casefold() for entry in allowed]
+                if value not in allowed:
+                    applicable = False
         if not applicable:
             status[key] = "inactive"
             continue
