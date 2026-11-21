@@ -1,6 +1,7 @@
 # Run onboarding
 
 Use the Chief of Staff in conversation mode or `python3 tools/onboarding.py /private/path/state.json` in agent mode. The runner reads only local data and prints a question; it does not store answers or take business actions. The founder controls the private state path. Do not commit that file.
+ The Python runner requires PyYAML to read the sourced India rules.
 
 For founder and customer language choices, see [Language choices and glossary](languages.md).
 

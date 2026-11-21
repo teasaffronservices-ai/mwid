@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "format": "JSON is a YAML subset; standard-library runner needs no packages.",
+  "format": "JSON is a YAML subset. The runner uses PyYAML to read sourced India rules.",
   "sources": {
     "internal-design": {
       "path": "docs/PLAN.md#5-onboarding-questions-that-unlock-answers",
@@ -1053,24 +1053,7 @@
       "prompt": "For the confirmed Indian state, does the compliance owner have verified professional tax employer registration or withholding evidence? Record the state source or mark unknown.",
       "when": {
         "state": [
-          "Andhra Pradesh",
-          "Assam",
-          "Bihar",
-          "Gujarat",
-          "Jharkhand",
-          "Karnataka",
-          "Kerala",
-          "Madhya Pradesh",
-          "Maharashtra",
-          "Manipur",
-          "Meghalaya",
-          "Nagaland",
-          "Odisha",
-          "Sikkim",
-          "Tamil Nadu",
-          "Telangana",
-          "Tripura",
-          "West Bengal"
+          "*"
         ],
         "people": [
           "yes"

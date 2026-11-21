@@ -12,7 +12,7 @@ def run(selectors, rich=False):
     if rich:
         state['evidence'] = {q['id']: {'value': 'verified record', 'source': 'fixture/local', 'confirmed': True} for q in m.QUESTIONS}
     asked = []
-    while (q := m.next_question(state)) is not None:
+    while (q := m.next_question(state)) is not None and not q.get('complete'):
         if q.get('complete'):
             break
         assert q['id'] not in asked

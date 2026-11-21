@@ -82,6 +82,7 @@
 - rule: "Haryana no profession tax"
   applies_to: "Haryana employers and employees; non-levy list entry"
   value: "Official state memo confirms no profession tax levy or employer registration for this tax. Check later changes before payroll; another-state workplace can create separate liability. This says nothing about other employment taxes."
+  non_levying_states: ["Haryana"]
   source: "https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf"
   checked: "2026-11-22"
   next_check: "2026-12-01"

@@ -3,11 +3,46 @@ Usage: python3 tools/onboarding.py /path/to/state.json
 State: {"answers": {"stage": "idea"}, "evidence": {}, "deferred": []}
 Evidence fields contain {"value": ..., "source": ..., "confirmed": true}.
 """
+from datetime import date, datetime
 import json
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import yaml
 ROOT = Path(__file__).resolve().parents[1]
 QUESTIONS = json.loads((ROOT / 'onboarding/questions.yaml').read_text())['questions']
+
+
+def professional_tax_gate(state, today=None):
+    """Return True for verified levy, False for verified non-levy, or None."""
+    if not isinstance(state, str):
+        return None
+    today = today or datetime.now(ZoneInfo("Asia/Kolkata")).date()
+    try:
+        rules = yaml.safe_load((ROOT / "rules/india/state.yaml").read_text())
+        positive, negative = set(), set()
+        for rule in rules or []:
+            if not any(key in rule for key in ("screening_states", "non_levying_states")):
+                continue
+            if not rule.get("source") or not (
+                date.fromisoformat(str(rule["checked"])) <= today
+                <= date.fromisoformat(str(rule["next_check"]))
+            ):
+                continue
+            positive.update(value.casefold() for value in rule.get("screening_states", []))
+            negative.update(value.casefold() for value in rule.get("non_levying_states", []))
+    except (OSError, ValueError, KeyError, TypeError, AttributeError, yaml.YAMLError):
+        return None
+
+    primary, *locations = [value.strip().casefold() for value in state.split(",")]
+    if any(location in positive | negative for location in locations):
+        return None
+    if primary in positive and primary not in negative:
+        return True
+    if primary in negative and primary not in positive:
+        return False
+    return None
 
 
 def next_question(state):
@@ -30,16 +65,18 @@ def next_question(state):
                 blockers.update(unresolved[dependency])
             elif dependency_status == "pending":
                 applicable = False
-            elif "*" not in allowed:
-                value = answers[dependency]
-                if dependency == "state" and isinstance(value, str):
-                    value = value.split(",", 1)[0].strip().casefold()
-                    allowed = [entry.casefold() for entry in allowed]
-                if value not in allowed:
-                    applicable = False
+            elif "*" not in allowed and answers[dependency] not in allowed:
+                applicable = False
         if not applicable:
             status[key] = "inactive"
             continue
+        if key == "professional_tax" and not blockers:
+            gate = professional_tax_gate(answers.get("state"))
+            if gate is False:
+                status[key] = "inactive"
+                continue
+            if gate is None:
+                blockers.add("state_rule_verification")
         if key in deferred:
             blockers.add(key)
         if blockers:

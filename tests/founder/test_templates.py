@@ -1,4 +1,4 @@
-"""Check public/private separation and onboarding contract coverage without packages."""
+"""Check public/private separation and onboarding contract coverage."""
 import json
 from pathlib import Path
 import re
@@ -94,7 +94,9 @@ class FounderTemplates(unittest.TestCase):
         question = next(q for q in questions if q['id'] == 'professional_tax')
         rules = yaml.safe_load((ROOT / 'rules/india/state.yaml').read_text())
         states = {state for rule in rules for state in rule.get('screening_states', [])}
-        self.assertEqual(set(question['when']['state']), states)
+        self.assertEqual(question['when']['state'], ['*'])
+        self.assertTrue({'Maharashtra', 'Karnataka', 'Tamil Nadu'}.issubset(states))
+        self.assertNotIn('Odisha', states)
 
     def test_blank_templates_are_never_active_authority(self):
         for name in ('profile.md', 'taste.yaml', 'thresholds.yaml'):
