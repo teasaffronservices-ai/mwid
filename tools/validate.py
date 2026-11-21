@@ -47,9 +47,13 @@ for f in (R / "playbooks").rglob("*.md"):
     if re.search(r"\b(TODO|TBD|lorem|placeholder)\b", t, re.I): fail.append(f"{f.relative_to(R)}: placeholder text")
 # rules: a valid neighbour must never hide missing provenance in another block.
 from rule_validation import validate_rules
+from hole_validation import check_holes
+open_holes, hole_errors = check_holes(R)
+fail.extend(hole_errors)
 for f in (R / "rules").rglob("*.yaml"):
     errors, warnings = validate_rules(f.read_text(), str(f.relative_to(R)))
     fail.extend(errors)
     warn.extend(warnings)
+print(f"INFO open verification holes: {open_holes} (HOLES.md)")
 print("\n".join(["FAIL " + x for x in fail] + ["WARN " + x for x in warn]) or "PASS")
 sys.exit(1 if fail else 0)

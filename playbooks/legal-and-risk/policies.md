@@ -6,6 +6,10 @@ Align customer-facing promises and privacy workpapers with verified business pra
 
 ## Inputs
 
+Verification hole: privacy-act-retrieval. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+Verification hole: consumer-amendment-full. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+Verification hole: privacy-act-commencement. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+
 Use approved checkout and service terms, fulfilment and refund practices, a data inventory, authorised consent summaries and dated counsel or authority evidence.
 
 ## Steps
@@ -49,4 +53,4 @@ Personal data scope changes, a claim may mislead, a dispute involves consumer ha
 - Consumer Protection E-Commerce Rules 2020, rules 4 and 6: https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf (checked 2026-11-21)
 - PIB 2026 amendments and commencement: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2308759&lang=1&reg=3 (checked 2026-11-21)
 - DPDP Rules 2025, rules 1 and 3, MeitY official alternative: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf (checked 2026-11-21)
-- Privacy rule names and source registry: `rules/india/privacy.yaml` (local registry read 2026-11-21; Act Gazette full fetch timed out, section-specific reliance pending verification)
+- Privacy rule names and source registry: `rules/india/privacy.yaml` (local registry read 2026-11-21; earlier Act full-fetch limitation superseded by full MeitY Act and Rules reads recorded in docs/evidence/india-rules-repair-2026-11-22.md; check applicable commencement)

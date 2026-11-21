@@ -1,0 +1,116 @@
+[
+  {
+    "id": "hces-primary",
+    "url": "https://esankhyiki.mospi.gov.in/catalogue-main/catalogue?page=0&product=HCES",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "status": 200,
+    "bytes": 1198,
+    "sha256": "7e4b09883cb26d5f83a2bd1ace1cef822163642ad6fd2fa5d527ff639723d0e7",
+    "content_type": "text/html"
+  },
+  {
+    "id": "hces-alternative",
+    "url": "https://www.mospi.gov.in/household-consumption-expenditure-survey-2023-24",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "status": 200,
+    "bytes": 2644,
+    "sha256": "73cb24e40467e48a1db02df1800f5a08898bd8ab3b7e62857bebba6e74f530c6",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "id": "karnataka-alternative",
+    "url": "https://labour.karnataka.gov.in/",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)>"
+  },
+  {
+    "id": "odisha-alternative",
+    "url": "https://www.odishatax.gov.in/opt_notification.php?lang=en",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "status": 200,
+    "bytes": 75497,
+    "sha256": "0f149903eb489bffb1bdc30b2eb3e2b48f5f517ac261954d7173ec01cee04080",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "id": "labour-primary",
+    "url": "https://egazette.gov.in/WriteReadData/2026/272366.pdf",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)>"
+  },
+  {
+    "id": "labour-alternative",
+    "url": "https://www.meglc.gov.in/labour_codes.html",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "status": 200,
+    "bytes": 8691,
+    "sha256": "c0b5802d3a87936576b9eb6e851550c97d49e0887d3635ec73e2003e6f1635bc",
+    "content_type": "text/html"
+  },
+  {
+    "id": "gst-alternative",
+    "url": "https://www.gst.gov.in/",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "status": 200,
+    "bytes": 35423,
+    "sha256": "7adecf26f742bff592cec05df10e0c5a6160ddd67467c46e788f69fbd22f4df0",
+    "content_type": "text/html;charset=UTF-8"
+  },
+  {
+    "id": "gst-primary",
+    "url": "https://cbic-gst.gov.in/pdf/10112020_CGST-Rules-2017_Part-A_Rules.pdf",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "status": 200,
+    "bytes": 1712107,
+    "sha256": "f8a15a34eaa40671ad7176897599b04acf096074c4fe3f81407d25077ae4913e",
+    "content_type": "application/pdf"
+  },
+  {
+    "id": "tds-alternative",
+    "url": "https://traces61contents.tdscpc.gov.in/en/faq-general-tds.html",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "status": 200,
+    "bytes": 63068,
+    "sha256": "924dd46008db162c5761a6e43dfbef6ffddab574d61925c29424f74701714e0c",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "id": "funding-alternative",
+    "url": "https://www.myscheme.gov.in/",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "status": 200,
+    "bytes": 79035,
+    "sha256": "b5678b4732f2abcc97d4455af6ab4314b5648cf24195aec40f69c7a9f519d542",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "id": "privacy-alternative",
+    "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "status": 200,
+    "bytes": 182082,
+    "sha256": "4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15",
+    "content_type": "application/pdf"
+  },
+  {
+    "id": "funding-primary",
+    "url": "https://seedfund.startupindia.gov.in/",
+    "checked": "2026-11-22",
+    "method": "direct HTTPS, certificate verification enabled",
+    "status": 200,
+    "bytes": 5478,
+    "sha256": "be2d4986c12474be47aa166e215eb621cb80978ea895e1bfebe6137151924c07",
+    "content_type": "text/html"
+  }
+]

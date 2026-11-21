@@ -6,6 +6,8 @@ Forecast cash needs and prepare evidence-backed funding decisions without commit
 
 ## Inputs
 
+Verification hole: scheme-live-window. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+
 Use approved Finance summaries for unrestricted cash, collections, obligations and forecast assumptions, plus founder-confirmed funding objectives and entity facts. Exclude secrets and restrict sensitive source references to private records.
 
 ## Steps

@@ -48,3 +48,9 @@ These are document checks, not model runs or live compliance execution. Actual f
 ### Retrieval limits
 
 See `docs/evidence/india-rules-repair-2026-11-22.md`. Some official sources were read as indexed text, with full retrieval failures recorded. Karnataka's older consolidated shops text and the assembly's newer Bill are not proof of current consolidated law; current renewal/exemption application stays held pending the enacted gazette. Tamil Nadu's official registration procedure was fetched directly and read in full after web timeouts. These limits must travel with a compliance proposal.
+
+Verification hole: karnataka-amendments. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+
+Verification hole: odisha-continuity. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+
+Verification hole: gst-coverage. See `HOLES.md` for owner, official alternative, evidence and closure condition.

@@ -6,6 +6,8 @@ Prepare defensible payroll and people records, and coordinate approved transitio
 
 ## Inputs
 
+Verification hole: labour-full-rules. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+
 Use permission-scoped personnel, attendance, leave, compensation, payroll and access summaries. Obtain verified jurisdiction and rule references through the compliance owner.
 
 ## Steps

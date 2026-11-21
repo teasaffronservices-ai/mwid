@@ -6,6 +6,8 @@ Assemble reviewable withholding, advance tax and income tax workpapers.
 
 ## Inputs
 
+Verification hole: tds-transition. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+
 Use permission-scoped ledgers, contracts, payee evidence, filed statements, challans and approved 26AS and AIS summaries. Keep taxpayer data private.
 
 ## Steps

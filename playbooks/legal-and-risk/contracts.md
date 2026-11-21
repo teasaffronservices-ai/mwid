@@ -6,6 +6,9 @@ Prepare contract decisions and keep signed commitments traceable.
 
 ## Inputs
 
+Verification hole: contract-stamping. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+Verification hole: contract-esign. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+
 Use approved templates, verified entity and signer details, scope, pricing, incoming versions and permission-scoped signed copies.
 
 ## Steps

@@ -6,6 +6,9 @@ Prepare reviewable releases and detect failures in the journeys customers use.
 
 ## Inputs
 
+Verification hole: consumer-amendment-full. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+Verification hole: privacy-act-commencement. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+
 Use approved product copy and assets, owned URLs, sandbox accounts, monitoring summaries, release history, and verified registrar and hosting records.
 
 ## Steps
