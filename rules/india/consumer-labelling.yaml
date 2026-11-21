@@ -7,10 +7,11 @@
     quantity, applicable manufacture/packing date, tax-inclusive MRP and consumer care details; imported
     country of origin where applicable. Compliance must confirm current amendments, unit sale price, lettering,
     placement and exemptions before print. A regional translation does not replace the required statutory
-    language.
+    language. For covered retail sales, Rule 18(2) prohibits sale above declared MRP.
   source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602472
   checked: '2026-11-22'
   next_check: '2026-12-01'
+  supporting_source: https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/FAQs_on_Packaged_Commodities%2C_Rules_2011_whatsnews.pdf
 - rule: FSSAI food labelling and display
   applies_to: Pre-packaged food; Food Safety and Standards (Labelling and Display) Regulations 2020, with
     applicable amendments and category exceptions

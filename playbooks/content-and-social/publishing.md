@@ -30,7 +30,7 @@ Retry immediately after a timeout, use any trending song in a paid post and omit
 
 ## India specifics
 
-Use the endorsement, food claim and dark patterns entries in the [India consumer protection and labelling rules](../../rules/india/consumer-protection.yaml).
+Use the endorsement, food claim and dark patterns entries in the [India consumer protection and labelling rules](../../rules/india/consumer-labelling.yaml).
 
 Use the confirmed audience language and location, and Asia/Kolkata for India slots unless configured otherwise.
 

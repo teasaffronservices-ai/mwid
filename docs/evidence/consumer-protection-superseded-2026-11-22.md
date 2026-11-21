@@ -1,3 +1,8 @@
+# Superseded consumer rule draft
+
+Historical evidence only, archived 2026-11-22 for BUILD_BOARD.md [duplicate-consumer-rules]. Do not use this draft for decisions. The sole active register is `rules/india/consumer-labelling.yaml`; use `docs/CONSUMER_LABELLING.md` for its operating workflow and current-text review holds. Original text preserved below for audit, not a second source of truth.
+
+```yaml
 - rule: "Legal Metrology (Packaged Commodities) Rules, 2011"
   applies_to: "Covered retail pre-packaged goods, including applicable online declarations"
   value: "Check commodity name, manufacturer, packer or importer identity and address, net quantity, MRP inclusive of taxes, and consumer care details. Check required date, country-of-origin and unit-price declarations against the applicable rule and channel. Rule 18 prohibits sale above the declared retail sale price. Confirm current amendments and pack exemptions."
@@ -35,3 +40,4 @@
   source: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1983994&lang=2&reg=3"
   checked: "2026-11-22"
   next_check: "2026-12-01"
+```

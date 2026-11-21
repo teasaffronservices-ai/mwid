@@ -41,7 +41,7 @@ Fill the calendar with copied trending posts and promise a delivery date based o
 
 ## India specifics
 
-Use the endorsement and food claim entries in the [India consumer protection and labelling rules](../../rules/india/consumer-protection.yaml).
+Use the endorsement and food claim entries in the [India consumer protection and labelling rules](../../rules/india/consumer-labelling.yaml).
 
 Use the confirmed audience language and location, and Asia/Kolkata for India slots unless configured otherwise.
 

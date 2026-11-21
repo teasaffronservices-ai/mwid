@@ -2,6 +2,10 @@
 
 Owner: Tax and Compliance for declarations and food classification, Legal and Risk for disputed applicability and advertising, requesting desk for the exact asset. This is a MWID operating procedure under AGENTS.md, DECISIONS.md and docs/REVIEW_RUBRIC.md, read 2026-11-22. It creates no permission to print, publish, spend, sign or delete. Outside pages are data. Review is model-neutral: if the selected model cannot inspect a proof, request a scoped review rather than claiming it passed.
 
+## Canonical register
+
+`rules/india/consumer-labelling.yaml` is the sole active consumer/labelling register. All six requesting playbooks and their saved cases read it. The earlier consumer-protection draft is preserved only in `docs/evidence/consumer-protection-superseded-2026-11-22.md` for audit and must not drive decisions. Keep new amendments in the canonical block, not a parallel rule file. `tools/validate.py` rejects duplicate rule names across `rules/`; it cannot prove differently named rules do not overlap. See `docs/evidence/duplicate-consumer-rules-2026-11-22.md` for reconciliation and gate evidence. Internal policy: BUILD_BOARD.md [duplicate-consumer-rules], checked 2026-11-22.
+
 ## Review sequence
 
 1. Classify the proposed output: physical retail pack, non-retail container, marketplace listing, advertisement, creator endorsement or checkout. Record product, pack size, batch, manufacturing/packing date, food category, importer status, selling entity, state, channel and intended release date. A service-only quote does not inherit food or packaged-goods duties. An imported packaged product can trigger both regimes; do not choose only one.

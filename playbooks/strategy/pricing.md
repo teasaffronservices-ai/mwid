@@ -28,7 +28,7 @@ The list price rose, so margin improved. Enable a sale on every SKU.
 
 ## India specifics
 
-Use the Legal Metrology and CCPA dark patterns entries in the [India consumer protection and labelling rules](../../rules/india/consumer-protection.yaml).
+Use the Legal Metrology and CCPA dark patterns entries in the [India consumer protection and labelling rules](../../rules/india/consumer-labelling.yaml).
 
 Apply this preflight before recommending any packaged retail price change, including marketplace listings. Sources below were fetched 2026-11-21; the Legal Metrology FAQ is older guidance and must be rechecked for amendments at execution.
 
