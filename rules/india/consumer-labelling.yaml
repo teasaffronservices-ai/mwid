@@ -1,0 +1,68 @@
+# Summaries require product-specific current-text review before release.
+# next_check is internal MWID policy, not a statutory deadline.
+- rule: Legal Metrology packaged commodity declarations
+  applies_to: Pre-packaged retail commodities in India; Legal Metrology (Packaged Commodities) Rules 2011,
+    subject to product and package exemptions
+  value: Match the exact pack to manufacturer/packer/importer identity and address, commodity name, net
+    quantity, applicable manufacture/packing date, tax-inclusive MRP and consumer care details; imported
+    country of origin where applicable. Compliance must confirm current amendments, unit sale price, lettering,
+    placement and exemptions before print. A regional translation does not replace the required statutory
+    language.
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602472
+  checked: '2026-11-22'
+  next_check: '2026-12-01'
+- rule: FSSAI food labelling and display
+  applies_to: Pre-packaged food; Food Safety and Standards (Labelling and Display) Regulations 2020, with
+    applicable amendments and category exceptions
+  value: 'Build a product-specific declaration matrix: food identity, ingredients/additives, nutrition
+    where required, allergens, veg/non-veg mark, responsible business identity, FSSAI logo and licence
+    number, lot/batch, date marking and applicable use/storage directions. Obtain formulation and approved
+    label evidence. Check amendment commencement, packaging date and category before releasing artwork;
+    do not infer a shelf life or nutrition panel from a similar product.'
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227420
+  checked: '2026-11-22'
+  next_check: '2026-12-01'
+  authoritative_text: https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf
+- rule: FSSAI food advertising and claims
+  applies_to: Food labels, product names, captions, creator scripts and listings; Food Safety and Standards
+    (Advertising and Claims) Regulations 2018
+  value: Match each express or implied claim to product composition, scientific evidence and applicable
+    schedule conditions. Regulatory approval is required where the applicable claim route demands it,
+    not for every scheduled claim. Do not make disease prevention or cure promises without a specifically
+    permitted legal basis. A testimonial or FSSAI licence is not claim approval. The official reconstituted-juice
+    enforcement example rejects a 100% fruit juice claim; do not generalise this into a ban on every percentage
+    declaration.
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2022681
+  checked: '2026-11-22'
+  next_check: '2026-12-01'
+  authoritative_text: https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_14_12_2022.pdf
+- rule: CCPA misleading advertisements and endorsements
+  applies_to: Goods and services advertisements; Guidelines for Prevention of Misleading Advertisements
+    and Endorsements for Misleading Advertisements 2022
+  value: Verify overall impression, objective statements, bait/free offers and material terms. A disclaimer
+    must not hide material information or repair a misleading headline. Obtain adequate product information
+    or experience for a genuine endorsement and clearly disclose material connections. Route child-targeted,
+    surrogate or disputed claims to Legal before release.
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1897389
+  checked: '2026-11-22'
+  next_check: '2026-12-01'
+  supporting_source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832906
+- rule: CCPA dark patterns
+  applies_to: Digital offers and interfaces; Guidelines for Prevention and Regulation of Dark Patterns
+    2023
+  value: Inspect the complete journey for false urgency, basket sneaking, confirm shaming, forced action,
+    subscription trap, interface interference, bait and switch, drip pricing, disguised advertisements,
+    nagging, trick wording, SaaS billing and rogue malware. Capture listing, basket, checkout, cancellation
+    and renewal states. Do not preselect paid extras or fabricate scarcity. The June 2025 self-audit advisory
+    is historical, not a new rolling deadline from today.
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146813
+  checked: '2026-11-22'
+  next_check: '2026-12-01'
+- rule: Imported product origin filter
+  applies_to: E-commerce entities selling imported products; Legal Metrology Rule 6(10A)
+  value: Effective 1 July 2026, provide imported-product listings in a searchable and sortable filter
+    specifying country of origin. A marketplace seller obtains platform evidence or records a platform-owner
+    dependency; an origin field alone does not prove the filter exists.
+  source: https://consumeraffairs.gov.in/public/upload/files/2026.02.13%20PCR%201st%20COO%20Filter%20on%20e-commerce%20websites_1771231030.pdf
+  checked: '2026-11-22'
+  next_check: '2026-12-01'

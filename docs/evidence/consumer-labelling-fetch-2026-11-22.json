@@ -1,0 +1,151 @@
+[
+  {
+    "key": "lm_pib",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602472",
+    "final_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602472&reg=48&lang=2",
+    "status": 200,
+    "bytes": 74154,
+    "sha256": "7c51b387d4b196e2f7e364b11927666e6db7993c8c901e337f14e9d879211cde",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "label_pib",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227420",
+    "final_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227420&reg=48&lang=2",
+    "status": 200,
+    "bytes": 87927,
+    "sha256": "478dc0e1e4cf65d59892c5756a9f76b417bc000fdf1a0770e26eee6d510535f5",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "claims_pib",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2022681",
+    "final_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2022681&reg=48&lang=2",
+    "status": 200,
+    "bytes": 87776,
+    "sha256": "deec36ca4edec962b25bd870bcda9343c4e83992bec711c307e15a6052b0567d",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "ccpa_pib",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1897389",
+    "final_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1897389&reg=48&lang=2",
+    "status": 200,
+    "bytes": 83184,
+    "sha256": "b0f806ac449c52f5058cbbe315342315640617a632cd39073313fb5ec398a59e",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "dark_pib",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146813",
+    "final_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146813&reg=48&lang=2",
+    "status": 200,
+    "bytes": 91104,
+    "sha256": "0f4f1c3edc7af2d6b091ef7add8f0cf8a635496a7a4e58a17bdb365f83ac4760",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "claims_text",
+    "url": "https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_14_12_2022.pdf",
+    "final_url": "https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_14_12_2022.pdf",
+    "status": 200,
+    "bytes": 787091,
+    "sha256": "4bfe17ba6fe59a3a8ffc7326ad723014b19d69b68cebffdc68717cdfff5cb191",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "label_index",
+    "url": "https://fssai.gov.in/food-law/regulations/amendments/labelling-display",
+    "final_url": "https://fssai.gov.in/food-law/regulations/amendments/labelling-display",
+    "status": 200,
+    "bytes": 754,
+    "sha256": "35c3a3669a5420d094c14ebea97b5582d89f332b20ff72fb9f57298833e2f442",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "claims_index",
+    "url": "https://fssai.gov.in/food-law/regulations/amendments/advertising-claims",
+    "final_url": "https://fssai.gov.in/food-law/regulations/amendments/advertising-claims",
+    "status": 200,
+    "bytes": 754,
+    "sha256": "35c3a3669a5420d094c14ebea97b5582d89f332b20ff72fb9f57298833e2f442",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "lm_index",
+    "url": "https://consumeraffairs.gov.in/pages/legal-metrology-act/",
+    "final_url": "https://consumeraffairs.gov.in/pages/legal-metrology-act/",
+    "status": 200,
+    "bytes": 225076,
+    "sha256": "7c6cb34f2a11b8418c12a0ee68244e62544a5fa92d4214a6426b2f7f46245a26",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "lm_faq",
+    "url": "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/FAQs_on_Packaged_Commodities%2C_Rules_2011_whatsnews.pdf",
+    "final_url": "https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/FAQs_on_Packaged_Commodities%2C_Rules_2011_whatsnews.pdf",
+    "status": 200,
+    "bytes": 724783,
+    "sha256": "e6d61ebed612f4e42b6ebde3553ed36d4e999028747b91ec0234fc86575e8474",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "label_text",
+    "url": "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf",
+    "final_url": "https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf",
+    "status": 200,
+    "bytes": 1378187,
+    "sha256": "0d0af8f6e6a6f4b96618624bed5089400f2f268eb4c46e826ebee6aaead7a71e",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "ccpa_detail",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832906",
+    "final_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832906&reg=48&lang=2",
+    "status": 200,
+    "bytes": 103631,
+    "sha256": "1f22b54d670512f0798153f50f62fd292cc08a1850adac3ce6b98c6d1111d50a",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "lm_2026",
+    "url": "https://consumeraffairs.gov.in/public/upload/files/2026.02.13%20PCR%201st%20COO%20Filter%20on%20e-commerce%20websites_1771231030.pdf",
+    "final_url": "https://consumeraffairs.gov.in/public/upload/files/2026.02.13%20PCR%201st%20COO%20Filter%20on%20e-commerce%20websites_1771231030.pdf",
+    "status": 200,
+    "bytes": 656329,
+    "sha256": "f33b364a475165c4cb6705333405b507fa6eac2b9c78ad5f14ad3d90617ee660",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "label_2026",
+    "url": "https://fssai.gov.in/docs/whatsnew/gazette/69cca2b3f3ce9Notification%20dt%2024.03.2026_NRC.pdf",
+    "status": 200,
+    "bytes": 892023,
+    "sha256": "34ea9ddef5a8c25c0bc6cf7353d042c80285f549962815210019880eaa68dcc9",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "lm_spot",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602472",
+    "status": 200,
+    "bytes": 74153,
+    "sha256": "f6803cd49257e92b4e3e5c58eb5aeeac247573cc505b3f04e6b0eba0c05d7578",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "label_spot",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227420",
+    "status": 200,
+    "bytes": 87927,
+    "sha256": "4c5c36f4f04f3551ea64dd0236c0c99ab023fe5294a306ca6119bce71290aba8",
+    "checked": "2026-11-22"
+  },
+  {
+    "key": "dark_spot",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146813",
+    "status": 200,
+    "bytes": 91104,
+    "sha256": "5e77e40b9e778bbe0df138a66a8cba670d90bad56b15129ce00f011011483f91",
+    "checked": "2026-11-22"
+  }
+]
