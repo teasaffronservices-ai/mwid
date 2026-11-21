@@ -15,7 +15,8 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [x] Org chart and 51 agent files from the inventory (2026-11-19)
 - [x] Heartbeats, scouts list, models, permissions, automation ladder (2026-11-19)
 - [x] Ledger and rollback scripts, structure test (2026-11-19)
-- [ ] Structure review 2026-11-21: CI ran only validate, structure, context and sim; tests/onboarding, founder, desks, businesses, scouts, surfaces and languages were never run in CI. Reviewer added them to .github/workflows/ci.yml on 2026-11-21. Accept: CI green with every tests/ subfolder, and tests/check_structure.py fails when a tests/ subfolder with test_*.py is missing from ci.yml.
+- [b] Structure review 2026-11-21: CI ran only validate, structure, context and sim; tests/onboarding, founder, desks, businesses, scouts, surfaces and languages were never run in CI. Reviewer added them to .github/workflows/ci.yml on 2026-11-21. Accept: CI green with every tests/ subfolder, and tests/check_structure.py fails when a tests/ subfolder with test_*.py is missing from ci.yml.
+  BUILT repair 2026-11-22 codex, pending independent review: explicit CI discovery commands and tests/check_structure.py coverage gate, including nested test folders; six regression tests PASS, both required checks PASS. Acceptance remains open: full local CI suite found existing onboarding (2 errors), founder (1 failure), context (2 stale evidence failures), simulation (3 stale evidence failures). No hosted CI green claim. See docs/BUILD_LOG.md.
 - [ ] Structure review 2026-11-21: build commits are titled "build codex: work in progress" with no item named (five such commits 20 to 21 Nov). Accept: a commit-msg check or validate.py rule that build commits name the board item, and BUILD_LOG lines name files changed.
 
 ## Phase 2: onboarding
