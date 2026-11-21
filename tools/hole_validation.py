@@ -4,6 +4,7 @@ import json
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
 
 
 def check_holes(root):
@@ -46,7 +47,7 @@ def check_holes(root):
             errors.append(f'HOLES.md {label}: resolution evidence required')
         try:
             day = datetime.date.fromisoformat(row.get('checked', ''))
-            if day > datetime.date.today():
+            if day > datetime.datetime.now(ZoneInfo('Asia/Kolkata')).date():  # board dates are IST; CI runs UTC
                 raise ValueError('future date')
         except (ValueError, TypeError):
             errors.append(f'HOLES.md {label}: invalid checked date')
