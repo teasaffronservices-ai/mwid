@@ -5,6 +5,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Validate pushed build subjects
+        if: github.event_name == 'push'
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+          PUSH_AFTER: ${{ github.event.after }}
+        run: python3 tools/commit_message.py --push-range "$PUSH_BEFORE" "$PUSH_AFTER"
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install pyyaml tokenizers==0.23.3
