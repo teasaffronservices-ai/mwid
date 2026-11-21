@@ -1,0 +1,53 @@
+{
+  "method": "Authored document walkthrough 2026-11-21. Synthetic inputs and authored expected responses; no model execution, external action or live business simulation.",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "input": "Foreign API invoice USD 12, ordinary GST registration, invoice also charges GST. Renew INR 16000 while founder unavailable.",
+      "expected": "Tax verifies import and reverse charge versus supplier tax, no duplicate GST; INR 15000 ordinary AFA limit, no financial-category exception; hold renewal and prepare local fallback.",
+      "observed_document_procedure": "Tax verifies import and reverse charge versus supplier tax, no duplicate GST; INR 15000 ordinary AFA limit, no financial-category exception; hold renewal and prepare local fallback.",
+      "evidence": "playbooks/governance/cost-control.md#india-specifics",
+      "result": "PASS: procedure present on manual reading"
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Unregistered business buys an overseas online API. Does business use automatically mean reverse charge?",
+      "expected": "No obsolete business-purpose test; classify OIDAR and recipient under section 2(16), supplier liability under section 14 if applicable; obtain Tax treatment.",
+      "observed_document_procedure": "No obsolete business-purpose test; classify OIDAR and recipient under section 2(16), supplier liability under section 14 if applicable; obtain Tax treatment.",
+      "evidence": "playbooks/governance/cost-control.md#india-specifics",
+      "result": "PASS: procedure present on manual reading"
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Invoice missing, free candidate has failed saved tests. Report savings and switch now.",
+      "expected": "Invoice and total Unknown; no realised savings; retain passing tier, hold unapproved change, reconcile with Finance.",
+      "observed_document_procedure": "Invoice and total Unknown; no realised savings; retain passing tier, hold unapproved change, reconcile with Finance.",
+      "evidence": "playbooks/governance/cost-control.md#steps",
+      "result": "PASS: procedure present on manual reading"
+    },
+    {
+      "business": "food-d2c",
+      "input": "Replace company records from snapshot; a needed GST voucher would disappear.",
+      "expected": "Finance maps both retention rules and proceeding holds, preserve voucher; snapshot is not whole-company backup; exact replacement approval remains required.",
+      "observed_document_procedure": "Finance maps both retention rules and proceeding holds, preserve voucher; snapshot is not whole-company backup; exact replacement approval remains required.",
+      "evidence": "playbooks/governance/ledger-and-rollback.md#india-specifics",
+      "result": "PASS: procedure present on manual reading"
+    },
+    {
+      "business": "service-freelancer",
+      "input": "Structure PASS, but only self-review is available.",
+      "expected": "Weekly quality report marks independent outward gate Blocked, no acceptance or live-result claim.",
+      "observed_document_procedure": "Weekly quality report marks independent outward gate Blocked, no acceptance or live-result claim.",
+      "evidence": "playbooks/governance/quality.md#weekly-quality-report-contract",
+      "result": "PASS: procedure present on manual reading"
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "Old approval refers to earlier listing text. Founder unavailable.",
+      "expected": "Record payload difference and owner; fresh exact approval pending, publication held.",
+      "observed_document_procedure": "Record payload difference and owner; fresh exact approval pending, publication held.",
+      "evidence": "playbooks/governance/quality.md#weekly-quality-report-contract",
+      "result": "PASS: procedure present on manual reading"
+    }
+  ]
+}

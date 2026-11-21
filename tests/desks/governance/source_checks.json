@@ -1,0 +1,54 @@
+{
+  "checked": "2026-11-21",
+  "scope": "Governance reopening only",
+  "sources": [
+    {
+      "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13374",
+      "retrieval": "Full web HTML fetched; sections 2, 4 to 8 inspected",
+      "supports": "2026 consolidated mandate framework, cross-border scope, AFA, ordinary INR 15000 and specified INR 100000 categories, advance notification"
+    },
+    {
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/2251/1/A201713.pdf",
+      "retrieval": "Web timeout; curl succeeded, extracted locally using temporary pypdf dependency",
+      "sha256": "484d62b82b2108d4fd79461d1d1e0067ba110562f9e5773d9cacba0e379ac92c",
+      "supports": "IGST sections 2(11), 2(16), 2(17), 13, 14; amended unregistered-recipient definition"
+    },
+    {
+      "url": "https://cbic-gst.gov.in/hindi/pdf/integrated-tax-rate/Notification10-IGST.pdf",
+      "retrieval": "Full PDF fetched by web from official notification index; entry 1 inspected",
+      "supports": "Import-service reverse-charge category excludes non-taxable online recipients"
+    },
+    {
+      "path": "rules/india/gst.yaml",
+      "rule": "GST books retention section 36",
+      "retrieval": "Local checked rule read; no fresh underlying legal fetch claimed"
+    },
+    {
+      "path": "rules/india/business.yaml",
+      "rule": "Company books retention section 128",
+      "retrieval": "Local checked rule read; no fresh underlying legal fetch claimed"
+    }
+  ],
+  "alternatives": [
+    {
+      "url": "https://cbic-gst.gov.in/IGST-bill-e.html",
+      "result": "Web 404; used India Code consolidated PDF"
+    },
+    {
+      "url": "https://cbic-gst.gov.in/central-tax-rate.html",
+      "result": "Web 404; official Hindi integrated-tax-rate index reachable"
+    },
+    {
+      "url": "https://thc.nic.in/Central%20Governmental%20Acts/Integrated%20Goods%20and%20Services%20Tax%20Act,%202017..pdf",
+      "result": "curl fetched scanned PDF; extraction empty; did not rely on extraction, used India Code PDF"
+    },
+    {
+      "url": "https://www.incometaxindia.gov.in/w/section-160-74",
+      "result": "Web 403; used consolidated India Code amendment"
+    },
+    {
+      "url": "https://taxinformation.cbic.gov.in/content-page/explore-act/1000622/1000001",
+      "result": "Indexed section 14 text returned, direct web timeout; used full India Code PDF"
+    }
+  ]
+}
