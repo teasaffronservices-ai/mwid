@@ -86,7 +86,8 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] surfaces/notify.py: one adapter interface plus email (SMTP), ntfy, generic webhook, Slack, Discord, WhatsApp Cloud API, Telegram and SMS adapters, all optional and config-driven; approval links where the channel supports them. No channel is the default.
 - [b] surfaces/dashboard.py: one static HTML page from the ledger (money, sales, content, approvals, scouts, costs).
 - [b] .github/workflows/heartbeat.yml: scheduled mode on GitHub Actions free tier.
-- [ ] Structure review 2026-11-21: scheduled mode on GitHub Actions keeps scouts/state/heartbeat.sqlite3 on the throwaway runner with contents: read and no cache, so every hourly run starts with empty state: scouts cannot detect change, due-work bookkeeping resets and drafts are lost. Accept: state persisted (actions/cache keyed per run or a state branch written by a narrowly scoped token), with a test that two consecutive runs see the first run's state.
+- [b] [scheduled-state] Structure review 2026-11-21: scheduled mode on GitHub Actions keeps scouts/state/heartbeat.sqlite3 on the throwaway runner with contents: read and no cache, so every hourly run starts with empty state: scouts cannot detect change, due-work bookkeeping resets and drafts are lost. Accept: state persisted (actions/cache keyed per run or a state branch written by a narrowly scoped token), with a test that two consecutive runs see the first run's state.
+  BUILT 2026-11-22 codex, pending independent review: whole-directory cache restore/save with per-run and attempt keys, explicit storage approval, manual-only cold starts, and partial-progress save on runtime failure. Two offline tests verify replacement-runner draft retention, completed-period skip, scout change detection and workflow contracts. Recovery and cache access/eviction limits in docs/SCHEDULED_STATE.md. Both required gates and structure regression tests PASS. No hosted Actions run, activation, commit or push claimed.
 - [ ] Structure review 2026-11-21: heartbeat.yml installs unpinned pyyaml and uses tag-pinned actions. Accept: requirements file with pinned hash, actions pinned to commit SHA, Dependabot config.
 
 ## Phase 5b: universal runtime
@@ -109,6 +110,8 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [ ] 7-day live run on Saffron, zero blocking failures. Then v1 is done (definition changed by Faiz on 19 Nov 2026).
 
 ## Waiting on Faiz
+
+- [scheduled-state] Before hosted activation, approve GitHub cache storage for the reviewed public scout/draft scope and follow docs/SCHEDULED_STATE.md to set cache approval and perform the initial manual cold start. Local implementation and tests are complete; no repository variables changed or workflow dispatched.
 
 - Scout runtime setup, not a build blocker: select business state, niche, owned site, competitors and authorised account/export access before activating private or manual scouts. See scouts/SOURCES.md and each registry entry. No credentials belong in the board.
 

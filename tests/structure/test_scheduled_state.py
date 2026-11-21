@@ -1,0 +1,98 @@
+"""Offline runner replacement tests, not a hosted Actions execution."""
+from contextlib import redirect_stdout
+import importlib.util
+import io
+import json
+from pathlib import Path
+import shutil
+import sqlite3
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def load(name, path):
+    spec = importlib.util.spec_from_file_location(name, ROOT / path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+heartbeat = load('scheduled_heartbeat', 'tools/heartbeat.py')
+scouts = load('scheduled_scouts', 'scouts/check.py')
+
+
+class ScheduledStateTests(unittest.TestCase):
+    def test_replaced_runner_retains_drafts_due_work_and_scout_baseline(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            first, archive, second = [root / part for part in ('runner1/state', 'cache', 'runner2/state')]
+            sources = root / 'sources.yaml'
+            sources.write_text(yaml.safe_dump([{'id': 'public', 'url': 'https://example.org', 'kind': 'page'}]))
+            jobs = [('desk', 'synthetic draft', 'daily', None)]
+
+            def run_heartbeat(state):
+                with patch.object(sys, 'argv', ['heartbeat', '--state-dir', str(state)]), \
+                     patch.object(heartbeat, 'read_yaml', return_value={}), \
+                     patch.object(heartbeat, 'due_jobs', return_value=jobs), \
+                     patch.object(heartbeat, 'run_job', return_value={'draft': 'Synthetic INR review draft'}) as worker, \
+                     redirect_stdout(io.StringIO()):
+                    self.assertEqual(heartbeat.main(), 0)
+                    return worker.call_count
+
+            def run_scout(state, body):
+                output = io.StringIO()
+                with patch.object(sys, 'argv', ['check', '--sources', str(sources), '--state-dir', str(state)]), \
+                     patch.object(scouts, 'read_observation', return_value=body), redirect_stdout(output):
+                    self.assertEqual(scouts.main(), 0)
+                return output.getvalue()
+
+            self.assertEqual(run_heartbeat(first), 1)
+            self.assertEqual(run_scout(first, b'first public page'), '')
+            # Model the workflow's whole-directory save and subsequent restore.
+            shutil.copytree(first, archive)
+            shutil.copytree(archive, second)
+            self.assertEqual(run_heartbeat(second), 0)
+            with sqlite3.connect(second / 'heartbeat.sqlite3') as database:
+                rows = database.execute('SELECT result FROM runs').fetchall()
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(json.loads(rows[0][0])['draft'], 'Synthetic INR review draft')
+            changed = json.loads(run_scout(second, b'changed public page'))
+            self.assertNotEqual(changed['previous_sha256'], changed['sha256'])
+            self.assertEqual(run_scout(second, b'changed public page'), '')
+
+    def test_workflow_restores_before_work_and_saves_partial_progress(self):
+        workflow = yaml.safe_load((ROOT / '.github/workflows/heartbeat.yml').read_text())
+        self.assertEqual(workflow['permissions'], {'contents': 'read'})
+        self.assertFalse(workflow['concurrency']['cancel-in-progress'])
+        job = workflow['jobs']['heartbeat']
+        self.assertIn('MWID_HEARTBEAT_CACHE_APPROVED', job['if'])
+        steps = job['steps']
+        restore = next(i for i, s in enumerate(steps) if s.get('id') == 'state')
+        work = next(i for i, s in enumerate(steps) if s.get('id') == 'heartbeat')
+        save = next(i for i, s in enumerate(steps) if 'actions/cache/save@' in s.get('uses', ''))
+        self.assertLess(restore, work)
+        self.assertLess(work, save)
+        self.assertEqual(steps[restore]['with']['path'], 'scouts/state')
+        self.assertEqual(steps[save]['with']['path'], 'scouts/state')
+        key = steps[restore]['with']['key']
+        self.assertIn('github.run_id', key)
+        self.assertIn('github.run_attempt', key)
+        self.assertTrue(key.startswith(steps[restore]['with']['restore-keys'].strip()))
+        self.assertEqual(steps[save]['with']['key'], '${{ steps.state.outputs.cache-primary-key }}')
+        self.assertIn("steps.heartbeat.outcome == 'failure'", steps[save]['if'])
+        self.assertNotIn('continue-on-error', steps[work])
+        gate = steps[restore + 1]
+        self.assertIn('cache-matched-key', gate['if'])
+        self.assertIn('workflow_dispatch', gate['run'])
+        self.assertIn('exit 1', gate['run'])
+        self.assertIn('MWID_HEARTBEAT_ALLOW_COLD_START', gate['env']['ALLOW_COLD_START'])
+
+
+if __name__ == '__main__':
+    unittest.main()
