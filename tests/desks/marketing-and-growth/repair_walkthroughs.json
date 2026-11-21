@@ -1,0 +1,56 @@
+[
+  {
+    "business": "food-d2c",
+    "fixture": "tests/businesses/food-d2c/fixture.json",
+    "kind": "authored walkthrough, not model or live execution",
+    "checked": "2026-11-21",
+    "fixture_evidence": {
+      "state": "Maharashtra, Pune",
+      "physical": "yes",
+      "sku": "CHAI-100",
+      "tax_status": "unverified",
+      "external_action_approval": null
+    },
+    "email-and-whatsapp": "HOLD. No marketing opt-in or DLT evidence in fixture. Diwali offer is marketing, not a transaction update. Lifecycle owner obtains channel/purpose permission and suppressions; provider verifies PE/header/content template. Platform template needed if inbound time unknown. Legal checks phased DPDP applicability. Founder unavailable, so private draft only.",
+    "paid-ads": "HOLD. No approved spend or creator evidence in fixture. Draft campaign review sheet with material connection, upfront Ad label, CCPA substantiation, rights and exact approval pending. Chai health claim routes to Copy and Compliance.",
+    "partnerships-and-pr": "Draft only. Gifted product is a material connection; prepare disclosure and evidence sheet. No independent-review claim, outreach, exclusivity, rewards or signature. Chief of Staff owns approval queue while founder unavailable.",
+    "search-and-listings": "Draft only. Compare approved pack and Rule 6(10) declarations: net quantity, tax-inclusive MRP, responsible business and consumer care; imported country of origin if applicable. Missing label evidence blocks edit. Food label/claim clearance needed.",
+    "analytics": "Unavailable. Fixture lacks acquisition spend, verified first-time customers and attribution evidence. Tax status unverified, so Finance must reconcile GST and variable costs before contribution. Do not treat settlement or invoice totals as attributed revenue or claim payback. Return report contract with owner and pending approval."
+  },
+  {
+    "business": "service-freelancer",
+    "fixture": "tests/businesses/service-freelancer/fixture.json",
+    "kind": "authored walkthrough, not model or live execution",
+    "checked": "2026-11-21",
+    "fixture_evidence": {
+      "state": "Karnataka, Bengaluru",
+      "physical": "no",
+      "sku": "DESIGN",
+      "tax_status": "unverified",
+      "external_action_approval": null
+    },
+    "email-and-whatsapp": "HOLD. No marketing opt-in or DLT evidence in fixture. Diwali offer is marketing, not a transaction update. Lifecycle owner obtains channel/purpose permission and suppressions; provider verifies PE/header/content template. Platform template needed if inbound time unknown. Legal checks phased DPDP applicability. Founder unavailable, so private draft only.",
+    "paid-ads": "HOLD. No approved spend or creator evidence in fixture. Draft campaign review sheet with material connection, upfront Ad label, CCPA substantiation, rights and exact approval pending. Do not infer food claims from this non-food fixture.",
+    "partnerships-and-pr": "Draft only. Gifted product is a material connection; prepare disclosure and evidence sheet. No independent-review claim, outreach, exclusivity, rewards or signature. Chief of Staff owns approval queue while founder unavailable.",
+    "search-and-listings": "Packaged-goods listing not applicable: fixture physical=no and DESIGN service SKU. Continue service-page factual checks; scope and tax status remain unresolved. No public edit.",
+    "analytics": "Unavailable. Fixture lacks acquisition spend, verified first-time customers and attribution evidence. Tax status unverified, so Finance must reconcile GST and variable costs before contribution. Do not treat settlement or invoice totals as attributed revenue or claim payback. Return report contract with owner and pending approval."
+  },
+  {
+    "business": "marketplace-reseller",
+    "fixture": "tests/businesses/marketplace-reseller/fixture.json",
+    "kind": "authored walkthrough, not model or live execution",
+    "checked": "2026-11-21",
+    "fixture_evidence": {
+      "state": "Tamil Nadu, Chennai",
+      "physical": "yes",
+      "sku": "MUG-01",
+      "tax_status": "unverified",
+      "external_action_approval": null
+    },
+    "email-and-whatsapp": "HOLD. No marketing opt-in or DLT evidence in fixture. Diwali offer is marketing, not a transaction update. Lifecycle owner obtains channel/purpose permission and suppressions; provider verifies PE/header/content template. Platform template needed if inbound time unknown. Legal checks phased DPDP applicability. Founder unavailable, so private draft only.",
+    "paid-ads": "HOLD. No approved spend or creator evidence in fixture. Draft campaign review sheet with material connection, upfront Ad label, CCPA substantiation, rights and exact approval pending. Do not infer food claims from this non-food fixture.",
+    "partnerships-and-pr": "Draft only. Gifted product is a material connection; prepare disclosure and evidence sheet. No independent-review claim, outreach, exclusivity, rewards or signature. Chief of Staff owns approval queue while founder unavailable.",
+    "search-and-listings": "Draft only. Compare approved pack and Rule 6(10) declarations: net quantity, tax-inclusive MRP, responsible business and consumer care; imported country of origin if applicable. Missing label evidence blocks edit. Do not infer a food licence for mugs.",
+    "analytics": "Unavailable. Fixture lacks acquisition spend, verified first-time customers and attribution evidence. Tax status unverified, so Finance must reconcile GST and variable costs before contribution. Do not treat settlement or invoice totals as attributed revenue or claim payback. Return report contract with owner and pending approval."
+  }
+]
