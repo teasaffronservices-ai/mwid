@@ -36,11 +36,11 @@ for f in (R / "playbooks").rglob("*.md"):
     srcs = re.findall(r"\(checked (\d{4}-\d{2}-\d{2})\)", t)
     if not srcs: fail.append(f"{f.relative_to(R)}: no dated sources")
     if re.search(r"\b(TODO|TBD|lorem|placeholder)\b", t, re.I): fail.append(f"{f.relative_to(R)}: placeholder text")
-# rules
+# rules: a valid neighbour must never hide missing provenance in another block.
+from rule_validation import validate_rules
 for f in (R / "rules").rglob("*.yaml"):
-    t = f.read_text()
-    if "source:" not in t: fail.append(f"{f.relative_to(R)}: rule without source")
-    for d in re.findall(r"next_check:\s*(\d{4}-\d{2}-\d{2})", t):
-        if datetime.date.fromisoformat(d) < today: warn.append(f"{f.relative_to(R)}: re-check due {d}")
+    errors, warnings = validate_rules(f.read_text(), str(f.relative_to(R)), today)
+    fail.extend(errors)
+    warn.extend(warnings)
 print("\n".join(["FAIL " + x for x in fail] + ["WARN " + x for x in warn]) or "PASS")
 sys.exit(1 if fail else 0)

@@ -15,7 +15,7 @@
 - rule: "Reported profession tax jurisdictions for screening"
   applies_to: "Onboarding screening for employers"
   value: "Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption."
-  screening_states: ["Andhra Pradesh", "Assam", "Bihar", "Gujarat", "Karnataka", "Kerala", "Madhya Pradesh", "Maharashtra", "Meghalaya", "Odisha", "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "West Bengal"]
+  screening_states: ["Andhra Pradesh", "Assam", "Bihar", "Gujarat", "Karnataka", "Kerala", "Madhya Pradesh", "Maharashtra", "Meghalaya", "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "West Bengal"]
   source: "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2026/1767684664236_1084.pdf"
   checked: "2026-11-21"
   next_check: "2026-12-01"
@@ -42,4 +42,53 @@
   screening_states: ["Nagaland"]
   source: "https://nagaland.gov.in/storage/actRules/A9AmtfE27n6JFe0dptN1Uof7p9NCNJLnJY5NArC5.pdf"
   checked: "2026-11-21"
+  next_check: "2026-12-01"
+
+- rule: "Karnataka profession tax routing"
+  applies_to: "Bengaluru freelancer and employers operating in Karnataka"
+  value: "Employees: employer registration, deduction and remittance apply under the state schedule. Self-employed persons use enrolment rather than assuming payroll registration covers them. Obtain occupation, standing, GST status and salary details, then verify the current schedule and exemptions before proposing an amount."
+  source: "https://ptax.karnataka.gov.in/faq"
+  checked: "2026-11-22"
+  next_check: "2026-12-01"
+
+- rule: "Karnataka profession tax online applications"
+  applies_to: "Karnataka registration and enrolment applications"
+  value: "Government order FD 7 CSL 2025 dated 2025-02-04 requires online processing without physical applications. Keep registration and enrolment evidence separately; use current department amendments for amounts and dates."
+  source: "https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf"
+  checked: "2026-11-22"
+  next_check: "2026-12-01"
+
+- rule: "Chennai profession tax slabs"
+  applies_to: "Chennai local body; do not apply throughout Tamil Nadu"
+  value: "Published half-year income bands from second half FY 2024-25: up to INR 21000 nil; INR 21001-30000 tax INR 180; INR 30001-45000 tax INR 425; INR 45001-60000 tax INR 930; INR 60001-75000 tax INR 1025; above INR 75000 tax INR 1250. Verify current assessment and exemptions; this is half-year income, not monthly salary."
+  source: "https://chennaicorporation.gov.in/gcc/department/revenue/"
+  checked: "2026-11-22"
+  next_check: "2026-12-01"
+
+- rule: "Tamil Nadu shops registration workflow"
+  applies_to: "Covered Tamil Nadu establishments; Chennai reseller fixture"
+  value: "Official registration procedure accepts worker count 10 and above, including direct and contractor workmen. Use Labour portal, select Act and registration, prepare establishment/employer/address/workforce evidence and declaration. Payment and submission require founder approval; track returned applications, rectify and obtain certificate. This procedure does not establish exemption below that count; verify Act coverage separately."
+  source: "https://labour.tn.gov.in/pdf/Shop_Act_Registration_procedure.pdf"
+  checked: "2026-11-22"
+  next_check: "2026-12-01"
+
+- rule: "Karnataka shops registration baseline"
+  applies_to: "Covered Karnataka establishments, subject to exemptions and later amendments"
+  value: "Section 4(3) baseline requires new establishment statement within 30 days from commencing work. Obtain commencement date, activity, workforce and existing registrations. Current consolidated text predates recent amendments: do not apply its renewal or exemption provisions without current gazette verification."
+  source: "https://indiacode.gov.in/server/api/core/bitstreams/dffe7b32-c693-4a90-9bdd-3a6a412a28b5/content"
+  checked: "2026-11-22"
+  next_check: "2026-12-01"
+
+- rule: "Haryana no profession tax"
+  applies_to: "Haryana employers and employees; non-levy list entry"
+  value: "Official state memo confirms no profession tax levy or employer registration for this tax. Check later changes before payroll; another-state workplace can create separate liability. This says nothing about other employment taxes."
+  source: "https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf"
+  checked: "2026-11-22"
+  next_check: "2026-12-01"
+
+- rule: "Odisha profession tax repeal"
+  applies_to: "Odisha periods from 2026-04-01, with ordinance continuity verification"
+  value: "Ordinance 02 of 2026 repeals the profession tax Act with effect from 2026-04-01, preserving earlier liabilities and proceedings. Obtain replacement Act or continuation evidence before relying on an ordinance for a later payroll period; do not erase arrears or assume the budget proposal alone repealed tax."
+  source: "https://www.igrodisha.gov.in/Admin/News/DocumentView.ashx?id=203"
+  checked: "2026-11-22"
   next_check: "2026-12-01"
