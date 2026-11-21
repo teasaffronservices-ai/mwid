@@ -1,9 +1,12 @@
 """Check public/private separation and onboarding contract coverage."""
 import json
+import importlib.util
+from datetime import date
 from pathlib import Path
 import re
 import subprocess
 import unittest
+from unittest.mock import patch
 
 import yaml
 
@@ -93,10 +96,27 @@ class FounderTemplates(unittest.TestCase):
         questions = json.loads((ROOT / 'onboarding/questions.yaml').read_text())['questions']
         question = next(q for q in questions if q['id'] == 'professional_tax')
         rules = yaml.safe_load((ROOT / 'rules/india/state.yaml').read_text())
-        states = {state for rule in rules for state in rule.get('screening_states', [])}
         self.assertEqual(question['when']['state'], ['*'])
-        self.assertTrue({'Maharashtra', 'Karnataka', 'Tamil Nadu'}.issubset(states))
-        self.assertNotIn('Odisha', states)
+        spec = importlib.util.spec_from_file_location('founder_onboarding', ROOT / 'tools/onboarding.py')
+        onboarding = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(onboarding)
+        # Geography belongs to the dated rule registry, never a second test list.
+        for rule in rules:
+            for key, expected in (('screening_states', True), ('non_levying_states', False)):
+                for state in rule.get(key, []):
+                    with self.subTest(rule=rule['rule'], state=state):
+                        self.assertTrue(rule['source'].startswith('https://'))
+                        self.assertLessEqual(str(rule['checked']), str(rule['next_check']))
+                        self.assertIs(onboarding.professional_tax_gate(
+                            state, date.fromisoformat(str(rule['checked']))), expected)
+        # A changed registry must change routing without a template or code edit.
+        fixture = [{'rule': 'synthetic jurisdiction', 'screening_states': ['Demo State'],
+                    'source': 'https://example.gov.in/synthetic',
+                    'checked': '2026-11-22', 'next_check': '2026-12-01'}]
+        with patch.object(Path, 'read_text', return_value=yaml.safe_dump(fixture)):
+            self.assertIs(onboarding.professional_tax_gate('Demo State', date(2026, 11, 22)), True)
+            self.assertIsNone(onboarding.professional_tax_gate('Unknown State', date(2026, 11, 22)))
+        self.assertIn('rules/india/state.yaml', (TEMPLATES / 'README.md').read_text())
 
     def test_blank_templates_are_never_active_authority(self):
         for name in ('profile.md', 'taste.yaml', 'thresholds.yaml'):
