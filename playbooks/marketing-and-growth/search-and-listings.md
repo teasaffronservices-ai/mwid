@@ -36,6 +36,8 @@ Rewrite listings from an uncited chatbot answer and publish unverified holiday h
 
 ## India specifics
 
+Use the Legal Metrology, FSSAI and dark patterns entries in the [India consumer protection and labelling rules](../../rules/india/consumer-protection.yaml).
+
 Check city, service PIN codes and language from owner records. Compare results in the intended locale and verify regional holiday hours before publishing.
 
 ## What to log

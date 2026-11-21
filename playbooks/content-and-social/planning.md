@@ -41,6 +41,8 @@ Fill the calendar with copied trending posts and promise a delivery date based o
 
 ## India specifics
 
+Use the endorsement and food claim entries in the [India consumer protection and labelling rules](../../rules/india/consumer-protection.yaml).
+
 Use the confirmed audience language and location, and Asia/Kolkata for India slots unless configured otherwise.
 
 ASCI is an advertising self-regulatory standard; the CCPA guidelines are government requirements. For a material connection, including payment, gifts, discounts or employment, require a conspicuous disclosure even for an unbiased review. ASCI permits Advertisement, Ad, Sponsored, Collaboration, Partnership, Employee, Free gift, Affiliate and the Instagram Paid Partnership and YouTube Includes Paid Promotion tags. Choose a label the audience understands in English or the advertisement language. Put it upfront, before More, separate from hashtag clusters. Use the platform disclosure tool alongside the visible disclosure. For image or video without accompanying text, overlay a readable label. For video up to 15 seconds, display for at least 3 seconds; above 15 seconds but below 2 minutes, at least one third of runtime; from 2 minutes, throughout the promoted sections. Announce disclosure at the start and end of live streams, and retain it in replay captions. For audio, announce at start, end, and around breaks. Virtual influencers also disclose their nonhuman identity. These are ASCI section 1 requirements, checked 2026-11-21.

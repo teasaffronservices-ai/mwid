@@ -28,6 +28,8 @@ The list price rose, so margin improved. Enable a sale on every SKU.
 
 ## India specifics
 
+Use the Legal Metrology and CCPA dark patterns entries in the [India consumer protection and labelling rules](../../rules/india/consumer-protection.yaml).
+
 Apply this preflight before recommending any packaged retail price change, including marketplace listings. Sources below were fetched 2026-11-21; the Legal Metrology FAQ is older guidance and must be rechecked for amendments at execution.
 
 1. Obtain the exact SKU, 250 g or other pack size, batch, printed MRP photograph, current listing and checkout capture. Under the Legal Metrology (Packaged Commodities) Rules 2011, MRP includes all taxes; Rule 18(2) prohibits sale above that retail sale price. Selling below MRP is permitted. Missing or conflicting MRP evidence blocks the change.

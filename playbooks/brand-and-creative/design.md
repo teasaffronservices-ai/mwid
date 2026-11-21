@@ -30,6 +30,8 @@ Synthetic reseller example: supplied product photography is cropped without chan
 
 ## India specifics
 
+Use the Legal Metrology and FSSAI labelling entries in the [India consumer protection and labelling rules](../../rules/india/consumer-protection.yaml).
+
 Check regional font shaping in the final export. For Indian retail packages,
 send the following preflight to Tax and Compliance before printing:
 

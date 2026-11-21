@@ -30,6 +30,8 @@ Synthetic freelancer example: "Book a discovery call to discuss your bookkeeping
 
 ## India specifics
 
+Use the CCPA endorsement and FSSAI food claim entries in the [India consumer protection and labelling rules](../../rules/india/consumer-protection.yaml).
+
 Use the approved language and commercial terms. Under the CCPA misleading
 advertisement and endorsement guidelines, check the overall impression
 against evidence and actual offer terms. Keep qualifications next to the

@@ -1,5 +1,5 @@
 """MWID gate: schemas, structure, sources, dates, secrets, em dashes. CI runs this on every push. Exit 1 on any failure."""
-import json, re, sys, datetime
+import json, re, sys
 from pathlib import Path
 import argparse
 from commit_message import check_file
@@ -37,7 +37,6 @@ for f in (R / "org/agents").rglob("*.md"):
     if st and st.group(1) != "skeleton" and pb and not (R / pb.group(1)).exists(): fail.append(f"{f.name}: playbook file missing")
 # playbooks
 need = [l[3:].strip() for l in (R / "schemas/playbook.md").read_text().splitlines() if l.startswith("## ")]
-today = datetime.date.today()
 for f in (R / "playbooks").rglob("*.md"):
     if f.name == "README.md": continue
     t = f.read_text()
@@ -49,7 +48,7 @@ for f in (R / "playbooks").rglob("*.md"):
 # rules: a valid neighbour must never hide missing provenance in another block.
 from rule_validation import validate_rules
 for f in (R / "rules").rglob("*.yaml"):
-    errors, warnings = validate_rules(f.read_text(), str(f.relative_to(R)), today)
+    errors, warnings = validate_rules(f.read_text(), str(f.relative_to(R)))
     fail.extend(errors)
     warn.extend(warnings)
 print("\n".join(["FAIL " + x for x in fail] + ["WARN " + x for x in warn]) or "PASS")

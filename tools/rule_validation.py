@@ -1,11 +1,16 @@
 """Validate each sourced rule independently, including typed YAML dates."""
 import datetime
+from zoneinfo import ZoneInfo
 from urllib.parse import urlparse
 import yaml
 
 
+def india_today():
+    return datetime.datetime.now(ZoneInfo('Asia/Kolkata')).date()
+
+
 def validate_rules(text, label, today=None):
-    today = today or datetime.date.today()
+    today = today or india_today()
     errors, warnings = [], []
     try:
         blocks = yaml.safe_load(text)
