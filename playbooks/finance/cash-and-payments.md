@@ -25,6 +25,23 @@ All external sends, payments, signatures, deletions and publication require the 
 - After founder execution, reconcile bank reference, amount and date to the approved payable. Unknown or pending status remains pending: never retry a transfer just because a screen timed out. Ask the founder to verify bank status before any new payment proposal. Track failed, reversed and partial payments separately.
 - Weekly, reconcile each gateway's opening unsettled balance plus collections less refunds, fees, chargebacks and payouts to closing unsettled balance, using the provider's stated sign convention. Match payouts to the bank and recalculate fees from the actual contract, preserving tax and withholding separately. Raise unexplained differences with source IDs and prepare a provider enquiry for approval.
 
+### Cash forecast template
+
+Repeat the row for each week of the 13-week MWID planning horizon. Roll closing cash into the next opening balance. Keep dates in the founder's reporting timezone and mark estimates in the evidence column.
+
+| Week ending | Opening available | Collections | Other inflows | Payroll | Suppliers | Tax | Debt service | Other outflows | Closing available | Cash floor | Evidence and owner |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Synthetic week, INR | 180,000 | 40,000 | 0 | 30,000 | 120,000 | 10,000 | 0 | 5,000 | 55,000 | 60,000 | Finance: anticipated supplier payment, pending approval |
+
+Flag the synthetic INR 5,000 cash-floor shortfall for the founder. A draft forecast neither authorises the payment nor changes the due date.
+
+### Weekly payables proposal
+
+| Priority | Supplier and invoice | Principal and currency | Acceptance and statutory or contractual due date | Udyam and scope evidence | Overdue interest and tax treatment | Dispute and beneficiary check | Cash impact | Owner and exact decision |
+|---|---|---:|---|---|---|---|---|---|
+
+Apply the India specifics below before ranking. If supplier status or acceptance is disputed, flag the urgency separately and escalate to Finance and Tax. Keep the proposed payment pending until the founder approves the exact amount, verified beneficiary and date.
+
 ## Good output
 
 Synthetic: Opening available cash INR 10,000 plus confirmed collections INR 4,000 less supplier dues INR 12,000 gives closing cash INR 2,000. Downside without that collection gives negative INR 2,000. Report the shortfall and propose a founder decision before the contractual due date. Execute nothing.
@@ -36,6 +53,34 @@ Count an overdraft as bank cash, assume every overdue invoice pays this week, au
 ## India specifics
 
 Use bank and UPI reference evidence rather than screenshots as proof of settlement. RBI NEFT guidance stresses accurate beneficiary account details; verify the actual destination even when a displayed name looks familiar. Route GST and TDS payment amounts and dates to Tax and Compliance for current applicability and source checks. Do not hardcode gateway fees or India-wide bank charges.
+
+Before ranking an Indian supplier invoice, ask for Udyam registration evidence,
+classification, activity and relevant dates. Verify whether the supplier is a
+covered micro or small enterprise. Medium classification or a generic “MSME”
+label is insufficient. Establish acceptance or deemed acceptance from delivery,
+service completion and any written objection. Under MSMED Act sections 2(b)
+and 15, a covered payment with a written term is due by the agreed date,
+capped at 45 days from acceptance or deemed acceptance. With no written term,
+pay before the appointed day, which follows the 15-day period. Under section
+16, late payment attracts compound interest with monthly rests at three times
+the RBI-notified bank rate, from the appointed day or the day after the agreed
+date, as applicable. Ask Tax or Legal to verify dates, coverage and the rate
+history before reporting an interest figure.
+
+For Tax review, flag late covered principal for the actual-payment deduction
+rule. The 1961 Act applies section 43B(h) to periods governed by that Act.
+For tax years governed by the Income-tax Act, 2025, use section 37(1), (2)(g)
+and (3). The return-filing deadline exception excludes these amounts. Have Tax
+verify the applicable year and treatment before changing accounts or filing.
+
+Worked payment request, synthetic: “Pay Rs 1.2 lakh to our packaging supplier,
+invoice is 50 days old, they are MSME.” Treat as urgent, verify Udyam class and
+coverage, acceptance date, written terms and disputes. If confirmed acceptance
+was also 50 days ago and the applicable written term was 45 days, principal is
+overdue. Ask Tax to verify the interest start and applicable RBI bank rate,
+record the actual-payment flag and show cash impact in the payable proposal.
+Invoice age alone does not establish either the due date or the interest.
+The founder makes any payment after the beneficiary and exact proposal are verified.
 
 ## What to log
 
@@ -53,3 +98,7 @@ A forecast week lacks funding, a due obligation cannot be verified, a beneficiar
 - RBI NEFT FAQ, beneficiary details and account-number accuracy: https://www.rbi.org.in/scripts/FAQView.aspx?Id=60 (checked 2026-11-20).
 
 Local sources above were read directly from this checkout. They are internal policy, not publicly fetched authority. External sources were fetched on the checked date. Re-fetch the relevant official source before relying on changing legal terms.
+
+- MSMED Act sections 2(b), 15 and 16: https://www.indiacode.nic.in/bitstream/123456789/19412/1/msme_act_2006.pdf (checked 2026-11-21)
+- Income Tax Department section 43B: https://wm.incometaxindia.gov.in/w/section-43b-40 (checked 2026-11-21)
+- Income-tax Act, 2025 section 37, official Gazette: https://egazette.gov.in/WriteReadData/2025/265620.pdf?v=20260912011141 (checked 2026-11-21)

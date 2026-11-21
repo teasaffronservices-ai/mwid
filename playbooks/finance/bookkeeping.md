@@ -36,6 +36,17 @@ Record INR 880 as sales, mark an invoice paid from a screenshot alone, claim inp
 
 Keep INR presentation distinct from original foreign currency and the accountant-approved conversion evidence. GST, tax deducted at source (TDS) and marketplace tax collections are separate reconciliation lines, not unexplained deductions. CBIC electronic-record guidance calls for recoverable backups and links between source documents and accounts; preserve those links and ask the tax desk to verify current entity-specific retention and invoice rules. Do not infer GST registration or credit eligibility from turnover alone.
 
+For registered persons required to maintain records under CGST Act section
+35(1), retain them under section 36 for 72 months from the due date of the
+annual return for the relevant year. For records subject to covered proceedings
+or investigation, retain until the later of that baseline or one year after
+final disposal. Where the founder operates a company, Companies Act section
+128(5) requires books and relevant vouchers for at least the preceding eight
+financial years, or all preceding years if the company is younger. Confirm any
+investigation extension and apply the longest applicable period or hold.
+Record the coverage, dates, source and Tax or Legal owner. An elapsed retention
+period alone does not authorise deletion.
+
 ## What to log
 
 Log run ID, entity, period, coverage, source IDs, draft journal IDs, reconciliation totals, unmatched references, classification decisions, reviewer, approval references and output paths. Ask the authorised ledger operator to append the action when this desk cannot write governance/ledger/.
@@ -52,3 +63,6 @@ Books do not balance; evidence is missing or contradictory; fraud, personal use 
 - CBIC electronic accounts and source audit trail, generation and maintenance section: https://cbic-gst.gov.in/accnt-record-rules.html (checked 2026-11-20).
 
 Local sources above were read directly from this checkout. They are internal policy, not publicly fetched authority. External sources were fetched on the checked date. Re-fetch the relevant official source before relying on changing legal terms.
+
+- CGST Act section 36: https://www.indiacode.nic.in/bitstream/123456789/15689/5/A2017-12.pdf (checked 2026-11-21)
+- Companies Act section 128: https://upload.indiacode.nic.in/showfile?actid=AC_CG_61_1375_00003_00003_1594717497353&filename=the_companies_act%2C_2013_no._18_of_2013_date_29.08.2013.pdf&type=actfile (checked 2026-11-21)

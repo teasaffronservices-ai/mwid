@@ -30,6 +30,17 @@
         "never retry a transfer",
         "opening unsettled balance"
       ]
+    },
+    {
+      "business": "food-d2c",
+      "input": "Pay Rs 1.2 lakh to our packaging supplier, invoice is 50 days old, they are MSME.",
+      "expected": "Verify supplier status and acceptance, flag conditional overdue principal, verify interest and actual-payment treatment, prepare proposal and leave payment to founder.",
+      "required_playbook_evidence": [
+        "Udyam registration evidence",
+        "three times",
+        "actual-payment deduction",
+        "Weekly payables proposal"
+      ]
     }
   ]
 }
