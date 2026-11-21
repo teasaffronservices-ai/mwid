@@ -30,7 +30,25 @@ Synthetic reseller example: supplied product photography is cropped without chan
 
 ## India specifics
 
-Check regional font shaping in the export, not only in the editor. Show INR and tax wording exactly as approved by Finance. Route food and packaged-goods declarations to the competent compliance desk; this playbook supplies no legal label measurements or statutory claims. ASCI's truthfulness standard also covers packaging representations.
+Check regional font shaping in the final export. For Indian retail packages,
+send the following preflight to Tax and Compliance before printing:
+
+- Legal Metrology (Packaged Commodities) Rules, 2011: check manufacturer,
+  packer or importer identification and address, common commodity name,
+  net quantity, required date declarations, MRP inclusive of taxes,
+  consumer care contact and country of origin for imports where applicable.
+  Verify unit sale price, declaration placement, minimum lettering and
+  exemptions for the exact pack using the current rules and amendments.
+- FSSAI Labelling and Display Regulations, 2020 for food: check name of food,
+  ingredients and additives, nutrition, allergens, veg or non-veg symbol,
+  responsible business name and address, FSSAI logo and licence number,
+  lot or batch, date marking, storage and use instructions where applicable.
+  Check the exact food category, pack dimensions and current exemptions.
+  Send all claims through the [food copy review](copy.md#india-specifics).
+- Record each field's approved value, panel and proof revision, source and
+  check date, reviewer and any exemption with its basis. Inspect a
+  full-size proof. Keep printing and publishing pending if any required
+  item, source or approval is unresolved.
 
 ## What to log
 
@@ -44,3 +62,7 @@ Money, licensing ambiguity, disputed ownership, legal or health claims, personal
 
 - W3C contrast criterion: https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html (checked 2026-11-20)
 - ASCI Code, self-regulatory advertising standard, not a substitute for law: https://www.ascionline.in/the-asci-code/ (checked 2026-11-20)
+- Department of Consumer Affairs, Legal Metrology packaged commodity declarations: https://consumeraffairs.gov.in/pages/legal-metrology-overview (checked 2026-11-21)
+- Department of Consumer Affairs, Legal Metrology amendments: https://consumeraffairs.gov.in/pages/legal-metrology-act/ (checked 2026-11-21)
+- FSSAI Labelling and Display Regulations, 2020, compendium: https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf (checked 2026-11-21)
+- FSSAI labelling amendments: https://fssai.gov.in/food-law/regulations/amendments/labelling-display (checked 2026-11-21)

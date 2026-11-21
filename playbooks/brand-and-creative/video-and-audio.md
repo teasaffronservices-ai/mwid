@@ -30,7 +30,21 @@ Synthetic food-brand example: the original chai narration remains intact. The ed
 
 ## India specifics
 
-Preserve code-switching when transcribing Hindi, English and regional speech. Confirm whether the founder wants local script or transliteration. Never turn food storytelling into an unsupported health promise. Rights for a track or voice must cover the intended use; language and geography are part of the brief, not assumptions.
+Preserve the confirmed language and script. Check rights for the platform,
+territory and commercial use. Send food claims through the
+[food copy review](copy.md#india-specifics).
+
+For paid partnerships, gifts or other material connections, prepare a clear
+ASCI disclosure such as Ad or Sponsored. Use a label that matches the
+relationship in English or the language of the advertisement. Keep it
+upfront and visible without expanding the caption. For visual-only video
+or a story, superimpose a legible disclosure on the asset. Check the
+guidance's duration by format and verify it in the actual export. For
+audio and live formats use the spoken disclosure placement specified in
+the guidelines. Preview crops, captions and overlays on the destination.
+Use the platform paid-partnership feature where supported alongside a
+clear disclosure in the asset or caption as appropriate. Apply the CCPA
+endorsement check before delivering the approval draft.
 
 ## What to log
 
@@ -44,3 +58,5 @@ Money, licensing ambiguity, disputed ownership, legal or health claims, personal
 
 - W3C accessible media workflow: https://www.w3.org/WAI/media/av/ (checked 2026-11-20)
 - YouTube Audio Library licensing guidance: https://support.google.com/youtube/answer/3376882?hl=en (checked 2026-11-20)
+- ASCI influencer guidelines: https://www.ascionline.in/wp-content/uploads/2023/08/GUIDELINES-FOR-INFLUENCER-ADVERTISING-IN-DIGITAL-MEDIA.pdf (checked 2026-11-21)
+- CCPA misleading advertisement and endorsement guidelines, government summary: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1897389&lang=2&reg=48 (checked 2026-11-21)

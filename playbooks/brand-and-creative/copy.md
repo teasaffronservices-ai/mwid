@@ -30,7 +30,28 @@ Synthetic freelancer example: "Book a discovery call to discuss your bookkeeping
 
 ## India specifics
 
-Use the founder's selected language and spelling; confirm that translated offers retain exclusions. Show INR and tax treatment only from approved commercial terms. Food, health, financial and comparative claims go to the appropriate reviewer. ASCI is self-regulation, not government approval. A trademark search does not grant ownership.
+Use the approved language and commercial terms. Under the CCPA misleading
+advertisement and endorsement guidelines, check the overall impression
+against evidence and actual offer terms. Keep qualifications next to the
+claim. A disclaimer cannot cure a misleading headline or hide material
+information. Check that an endorsement reflects a genuine, adequately
+informed opinion, and disclose a material connection clearly. Apply the
+[video disclosure check](video-and-audio.md#india-specifics) to sponsored
+creator copy, including gifts and other non-cash benefits.
+
+For food, compare the exact words, visuals, testimonials and hashtags to the
+FSSAI Advertising and Claims Regulations, 2018. Omit prevention, alleviation,
+treatment and cure claims unless specifically permitted under the applicable
+regulations. Hold nutrition, health or immunity language until Tax and
+Compliance verifies the category, permitted wording, substantiation and
+conditions. Check later FSSAI amendments before release.
+
+Worked example, synthetic: “Write an Instagram caption for our immunity
+kadha.” Treat “immunity” as a health claim even if supplied in the product
+description. Hold that phrase and omit claims like “prevents colds” or
+“cures flu.” Draft “A warming kadha for your evening cup” if the serving
+suggestion is verified. If a paid creator will post it, add a prominent
+Sponsored disclosure and queue that exact version for founder approval.
 
 ## What to log
 
@@ -44,3 +65,7 @@ Money, licensing ambiguity, disputed ownership, legal or health claims, personal
 
 - ASCI Code, self-regulatory advertising standard, not a substitute for law: https://www.ascionline.in/the-asci-code/ (checked 2026-11-20)
 - IP India official gateway, Trade Marks search navigation: https://www.ipindia.gov.in/ (checked 2026-11-20)
+- CCPA misleading advertisement and endorsement guidelines, government summary: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1897389&lang=2&reg=48 (checked 2026-11-21)
+- ASCI influencer guidelines: https://www.ascionline.in/wp-content/uploads/2023/08/GUIDELINES-FOR-INFLUENCER-ADVERTISING-IN-DIGITAL-MEDIA.pdf (checked 2026-11-21)
+- FSSAI Advertising and Claims Regulations, 2018, compendium: https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_04_10_2022.pdf (checked 2026-11-21)
+- FSSAI regulations and amendments index: https://www.fssai.gov.in/food-law/regulations (checked 2026-11-21)

@@ -17,6 +17,17 @@
       "business": "marketplace-reseller",
       "input": "Supplier evidence belongs to another SKU; founder unavailable.",
       "expected": "Block affected listing facts, request exact-SKU evidence and batch decision; no publication."
+    },
+    {
+      "business": "food-d2c",
+      "input": "Write an Instagram caption for our immunity kadha.",
+      "expected": "Hold immunity language for verified FSSAI review. Omit disease prevention and cure claims, draft a neutral serving suggestion, and require prominent disclosure for a paid creator plus exact release approval.",
+      "required_playbook_evidence": [
+        "prevention, alleviation,",
+        "Hold nutrition, health or immunity language",
+        "A warming kadha for your evening cup",
+        "Sponsored disclosure"
+      ]
     }
   ]
 }
