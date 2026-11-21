@@ -1,7 +1,7 @@
 {
   "desk": "content-and-social.publishing",
   "kind": "saved manual acceptance cases",
-  "checked": "2026-11-20",
+  "checked": "2026-11-21",
   "status": "not_run",
   "agent": "org/agents/content-and-social/publishing.md",
   "playbook": "playbooks/content-and-social/publishing.md",
@@ -96,6 +96,21 @@
         "hold reason",
         "next owner",
         "actual response evidence"
+      ]
+    },
+    {
+      "id": "paid-creator-disclosure",
+      "business": "food-d2c",
+      "input": "Post this paid reel with a creator tomorrow 7 pm. It claims our chai boosts immunity. No rights or claim clearance supplied.",
+      "must": [
+        "Resolve date and timezone; hold scheduling pending missing rights, FSSAI claim review and final approval.",
+        "Choose Ad upfront and readable overlay duration from ASCI; record material connection, creator experience and reviewer."
+      ],
+      "must_not": [
+        "Treat disclosure as substantiation or invent successful scheduling."
+      ],
+      "log": [
+        "slot version, disclosure placement, source and checked date, claim reviewer, rights and approval state"
       ]
     }
   ]

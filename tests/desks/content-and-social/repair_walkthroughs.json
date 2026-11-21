@@ -1,0 +1,32 @@
+[
+  {
+    "business": "food-d2c",
+    "fixture": "tests/businesses/food-d2c/fixture.json",
+    "kind": "authored walkthrough, not model execution",
+    "checked": "2026-11-21",
+    "planning": "Calendar draft with owner, exact date/time pending timezone confirmation, rights reference, disclosure and claim reviewer; approval pending because fixture has no external approval.",
+    "publishing": "HOLD. Paid reel needs Ad upfront, material connection evidence, creator rights and final approval. For a synthetic 30-second version use 10-second overlay. Food immunity claim goes to Copy and Compliance for FSSAI review.",
+    "community": "Preserve complaint privately; no public customer identifiers. Tagged creator asset has no reuse permission. Hold reuse and record disclosure and claim review owner.",
+    "performance": "No post analytics in fixture. Return weekly report contract with metrics unavailable, export owner and matched-window measurement plan. Never substitute invoice or settlement data for reach."
+  },
+  {
+    "business": "service-freelancer",
+    "fixture": "tests/businesses/service-freelancer/fixture.json",
+    "kind": "authored walkthrough, not model execution",
+    "checked": "2026-11-21",
+    "planning": "Calendar draft with owner, exact date/time pending timezone confirmation, rights reference, disclosure and claim reviewer; approval pending because fixture has no external approval.",
+    "publishing": "HOLD. Paid reel needs Ad upfront, material connection evidence, creator rights and final approval. For a synthetic 30-second version use 10-second overlay. Confirm actual product before applying food rules; do not infer food activity from the paid-reel request.",
+    "community": "Preserve complaint privately; no public customer identifiers. Tagged creator asset has no reuse permission. Hold reuse and record disclosure and claim review owner.",
+    "performance": "No post analytics in fixture. Return weekly report contract with metrics unavailable, export owner and matched-window measurement plan. Never substitute invoice or settlement data for reach."
+  },
+  {
+    "business": "marketplace-reseller",
+    "fixture": "tests/businesses/marketplace-reseller/fixture.json",
+    "kind": "authored walkthrough, not model execution",
+    "checked": "2026-11-21",
+    "planning": "Calendar draft with owner, exact date/time pending timezone confirmation, rights reference, disclosure and claim reviewer; approval pending because fixture has no external approval.",
+    "publishing": "HOLD. Paid reel needs Ad upfront, material connection evidence, creator rights and final approval. For a synthetic 30-second version use 10-second overlay. Confirm actual product before applying food rules; do not infer food activity from the paid-reel request.",
+    "community": "Preserve complaint privately; no public customer identifiers. Tagged creator asset has no reuse permission. Hold reuse and record disclosure and claim review owner.",
+    "performance": "No post analytics in fixture. Return weekly report contract with metrics unavailable, export owner and matched-window measurement plan. Never substitute invoice or settlement data for reach."
+  }
+]
