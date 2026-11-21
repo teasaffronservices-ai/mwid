@@ -1,0 +1,36 @@
+{
+  "checked": "2026-11-21",
+  "scope": "Official text verification, not legal advice or model execution",
+  "sources": [
+    {
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/19412/1/msme_act_2006.pdf",
+      "method": "Web search retrieved official indexed section extracts; full web open and Python HTTPS timed out",
+      "verified": "Sections 2(b), 15 and 16; section 23 cross-checked through upload.indiacode.nic.in indexed extract",
+      "alternative_tried": "https://www.indiacode.nic.in/bitstream/123456789/5872/1/a2006-27.pdf, full web open timed out",
+      "alternative_fetched": "https://www.msmediagra.gov.in/writereaddata/msmedact.pdf full 10-page official institute copy fetched by web reader; sections 2, 15, 16 and 23"
+    },
+    {
+      "url": "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf",
+      "method": "Full 686-page PDF returned by web open via http non-www entry, then HTTPS redirect; other attempts 403 or timeout",
+      "verified": "Sections 1 and 37(1), (2)(g), (3), also retrieved as targeted official indexed extract"
+    },
+    {
+      "url": "https://wm.incometaxindia.gov.in/w/deductions-allowable-to-tax-payer",
+      "method": "Official indexed table retrieved by web search; direct open 403",
+      "verified": "Section 43B(h), actual-payment year and no ordinary filing-date grace",
+      "alternative_tried": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-06/CBDT_e-filing_ITR-3_Validation%20Rules_V1.0_AY%2026-27.pdf fetched full 73-page PDF, corroborates AY 2026-27 MSME adjustment fields"
+    },
+    {
+      "url": "https://taxinformation.cbic.gov.in/content-page/explore-act/1000306/1000001",
+      "method": "Official indexed complete section 36 retrieved by search; direct open 502 then timeout",
+      "verified": "72 months from annual-return due date; relevant proceedings one year after final disposal or baseline, whichever later",
+      "alternative_tried": "India Code A2017-12.pdf and CBIC 2022 consolidated Act both timed out"
+    },
+    {
+      "url": "https://indiacode.gov.in/server/api/core/bitstreams/95902c38-5947-4457-a431-5062e234cab0/content",
+      "method": "Full PDF opened by web reader; section 128(5) retrieved",
+      "verified": "Eight preceding financial years, younger companies all preceding years, investigation extension",
+      "alternative_tried": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf Python HTTPS 200, 3281971 bytes; web reader timed out"
+    }
+  ]
+}

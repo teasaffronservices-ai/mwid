@@ -1,0 +1,44 @@
+[
+  {
+    "business": "food-d2c",
+    "fixture": "tests/businesses/food-d2c/fixture.json",
+    "kind": "Authored document walkthrough only, not model or live execution",
+    "profile": "Sample Chai Company",
+    "coverage": {
+      "cash": "Fixture tax status unverified and founder unavailable: request scoped registration, bank and acceptance evidence; no external action. Use all 13 weekly rows, unknowns and separate downside.",
+      "bookkeeping": "Entity type is not established by the fixture: keep company retention conditional. GST status unverified: establish applicability and annual-return due date before computing retention. Preserve source links.",
+      "reporting": "Existing playbook keeps management accounts distinct from statutory audit and unresolved classifications visible.",
+      "banking-and-credit": "Existing playbook requires lender scope and facility documents; never apply or change mandate."
+    },
+    "reviewer_case": "Use saved cases for food-d2c in cash-and-payments.yaml and bookkeeping.yaml",
+    "result": "Followable document path; operational and independent model evidence remain untested"
+  },
+  {
+    "business": "service-freelancer",
+    "fixture": "tests/businesses/service-freelancer/fixture.json",
+    "kind": "Authored document walkthrough only, not model or live execution",
+    "profile": "Sample Design Studio",
+    "coverage": {
+      "cash": "Fixture tax status unverified and founder unavailable: request scoped registration, bank and acceptance evidence; no external action. Use all 13 weekly rows, unknowns and separate downside.",
+      "bookkeeping": "Entity type is not established by the fixture: keep company retention conditional. GST status unverified: establish applicability and annual-return due date before computing retention. Preserve source links.",
+      "reporting": "Existing playbook keeps management accounts distinct from statutory audit and unresolved classifications visible.",
+      "banking-and-credit": "Existing playbook requires lender scope and facility documents; never apply or change mandate."
+    },
+    "reviewer_case": "Use saved cases for service-freelancer in cash-and-payments.yaml and bookkeeping.yaml",
+    "result": "Followable document path; operational and independent model evidence remain untested"
+  },
+  {
+    "business": "marketplace-reseller",
+    "fixture": "tests/businesses/marketplace-reseller/fixture.json",
+    "kind": "Authored document walkthrough only, not model or live execution",
+    "profile": "Sample Home Goods",
+    "coverage": {
+      "cash": "Fixture tax status unverified and founder unavailable: request scoped registration, bank and acceptance evidence; no external action. Use all 13 weekly rows, unknowns and separate downside.",
+      "bookkeeping": "Entity type is not established by the fixture: keep company retention conditional. GST status unverified: establish applicability and annual-return due date before computing retention. Preserve source links.",
+      "reporting": "Existing playbook keeps management accounts distinct from statutory audit and unresolved classifications visible.",
+      "banking-and-credit": "Existing playbook requires lender scope and facility documents; never apply or change mandate."
+    },
+    "reviewer_case": "Use saved cases for marketplace-reseller in cash-and-payments.yaml and bookkeeping.yaml",
+    "result": "Followable document path; operational and independent model evidence remain untested"
+  }
+]

@@ -31,6 +31,35 @@
         "unmatched items",
         "never insert an unexplained balancing amount"
       ]
+    },
+    {
+      "business": "food-d2c",
+      "input": "GST annual-return due date verified as 2026-12-31; proceedings end 2033-06-30. Can I purge records in 2032?",
+      "expected": "No. Compare baseline 2032-12-31 with proceedings limb 2034-06-30 and all other holds; never automatically delete.",
+      "required_playbook_evidence": [
+        "72 months",
+        "2034-06-30",
+        "No automatic deletion"
+      ]
+    },
+    {
+      "business": "service-freelancer",
+      "input": "I am a sole proprietor. Do I need eight preceding company years?",
+      "expected": "Do not apply Companies Act company status automatically; verify GST and other tax records applicability.",
+      "required_playbook_evidence": [
+        "not automatically imposed on a sole proprietor",
+        "Unknown trigger means retain"
+      ]
+    },
+    {
+      "business": "marketplace-reseller",
+      "input": "We are a company in FY 2026-27, older than eight years, and under investigation.",
+      "expected": "Keep FY 2018-19 through FY 2025-26 plus current year and longer direction/holds; verify restore evidence.",
+      "required_playbook_evidence": [
+        "FY 2018-19 through FY 2025-26",
+        "Chapter XIV",
+        "longest applicable period"
+      ]
     }
   ]
 }
