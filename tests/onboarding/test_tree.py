@@ -15,7 +15,7 @@ def run(selectors, rich=False):
     while (q := m.next_question(state)) is not None:
         assert q['id'] not in asked
         asked.append(q['id'])
-        state['answers'][q['id']] = selectors.get(q['id'], 'fixture answer')
+        state['answers'][q['id']] = selectors.get(q['id'], {'country': 'india', 'people': 'yes'}.get(q['id'], 'fixture answer'))
     return asked
 
 
@@ -32,7 +32,10 @@ class Tree(unittest.TestCase):
         self.assertIn('scope', service)
         self.assertIn('settlements', reseller)
         self.assertNotIn('licence', reseller)
-        self.assertEqual(set(idea), {q['id'] for q in m.QUESTIONS})
+        existing = run(dict(shared, physical='yes', food='yes', services='yes', marketplace='yes'))
+        self.assertEqual(set(idea) | set(existing), {q['id'] for q in m.QUESTIONS})
+        self.assertTrue({'cash', 'receivables', 'payables', 'catalogue', 'customers'}.isdisjoint(idea))
+        self.assertTrue({'idea_budget', 'idea_runway'}.issubset(idea))
         self.assertGreaterEqual(len(idea), 60)
         self.assertEqual(food[:7], [q['id'] for q in m.QUESTIONS[:7]])
         thin = run(dict(shared, stage='rich', physical='yes', food='yes', services='yes', marketplace='yes'), True)
@@ -56,6 +59,29 @@ class Tree(unittest.TestCase):
                 asked = run(selectors, selectors["stage"] == "rich")
                 self.assertIn("runtime", asked)
                 self.assertEqual("licence" in asked, selectors.get("food") == "yes" and selectors["stage"] != "rich")
+
+    def test_jurisdiction_employees_and_thresholds(self):
+        options = dict(runtime='chat', stage='sparse', physical='yes', food='yes',
+                       services='no', marketplace='no')
+        foreign = run(dict(options, country='other', people='yes'))
+        domestic = run(dict(options, country='India', people='no'))
+        self.assertIn('payroll_setup', foreign)
+        self.assertTrue({'state', 'udyam', 'professional_tax', 'shops_establishments',
+                         'licence'}.isdisjoint(foreign))
+        self.assertIn('shops_establishments', domestic)
+        self.assertNotIn('professional_tax', domestic)
+        self.assertTrue({'approval_money_limit', 'deal_review', 'spending_alert',
+                         'availability'}.issubset(domestic))
+
+    def test_deferred_selector_reports_transitive_dependents(self):
+        answers = {q['id']: q['choices'][0] if q['choices'] else 'fixture'
+                   for q in m.QUESTIONS}
+        state = {'answers': answers, 'deferred': ['country']}
+        result = m.next_question(state)
+        self.assertTrue(result['complete'])
+        blocked = {entry['id']: entry['blocked_by'] for entry in result['unresolved']}
+        for key in ('state', 'udyam', 'professional_tax', 'shops_establishments'):
+            self.assertEqual(blocked[key], ['country'])
 
     def test_unique_ids_and_condition_targets(self):
         ids = [q['id'] for q in m.QUESTIONS]

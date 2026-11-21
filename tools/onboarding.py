@@ -14,24 +14,65 @@ def next_question(state):
     answers = dict(state.get('answers', {}))
     evidence = state.get('evidence', {})
     deferred = set(state.get('deferred', []))
+    selectors = {dependency for question in QUESTIONS for dependency in question["when"]}
+    status = {}
+    unresolved = {}
+    question = None
     for q in QUESTIONS:
-        key = q['id']
+        key = q["id"]
+        blockers = set()
+        applicable = True
+        for dependency, allowed in q["when"].items():
+            dependency_status = status[dependency]
+            if dependency_status == "inactive":
+                applicable = False
+            elif dependency_status == "blocked":
+                blockers.update(unresolved[dependency])
+            elif dependency_status == "pending":
+                applicable = False
+            elif "*" not in allowed and answers[dependency] not in allowed:
+                applicable = False
+        if not applicable:
+            status[key] = "inactive"
+            continue
         if key in deferred:
+            blockers.add(key)
+        if blockers:
+            status[key] = "blocked"
+            unresolved[key] = sorted(blockers)
             continue
-        if any(answers.get(k) not in allowed for k, allowed in q['when'].items()):
+
+        value = answers.get(key)
+        # The previously free-text country field commonly used title case.
+        if key == "country" and isinstance(value, str):
+            value = value.strip().lower()
+            answers[key] = value
+        choices = q["choices"]
+        invalid = bool(choices and key in answers and value not in choices)
+        if value not in (None, "") and not invalid:
+            status[key] = "answered"
             continue
-        if key in answers:
-            value = answers[key]
-            if q['choices'] and value not in q['choices']:
-                return dict(q, issue='Unexpected answer. Clarify the offered choices without guessing; defer if unavailable.')
-            if value not in (None, ''):
-                continue
-        # Access and branch selectors always require founder confirmation.
         known = evidence.get(key, {})
-        if q['section'] != 'access' and not q['choices'] and known.get('confirmed') is True and known.get('source') and known.get('value') not in (None, ''):
+        if (not invalid and q["section"] != "access" and key not in selectors
+                and not choices and known.get("confirmed") is True and known.get("source")
+                and known.get("value") not in (None, "")):
+            status[key] = "answered"
             continue
-        return q
-    return None
+        status[key] = "pending"
+        if question is None:
+            question = dict(q)
+            if invalid:
+                question["issue"] = "Unexpected answer. Clarify the offered choices without guessing; defer if unavailable."
+
+    if unresolved:
+        entries = [
+            {"id": key, "blocked_by": blockers}
+            for key, blockers in unresolved.items()
+        ]
+        if question is None:
+            return {"complete": True, "unresolved": entries}
+        question["unresolved"] = entries
+    return question
 
 
 if __name__ == '__main__':

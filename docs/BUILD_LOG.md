@@ -81,3 +81,5 @@
 
 - 2026-11-21 19:10 IST | Reviewer (Claude) | Reviewed 6 oldest [b] items: 1 accepted (taste_test), 5 reopened (questions.yaml, founder templates, Founder Office, Strategy, Brand and Creative). Small fix: CI now runs 7 unit test folders. | Files: BUILD_BOARD.md, docs/BUILDER.md, .github/workflows/ci.yml, docs/BUILD_LOG.md
 - 2026-11-21 STRUCTURE REVIEW: 6 items added
+
+2026-11-21 | Onboarding branching tree | onboarding/questions.yaml, onboarding/README.md, tools/onboarding.py, tests/onboarding/test_tree.py, BUILD_BOARD.md | Added threshold prompts, stage and jurisdiction gates, employee branching and deferred-dependency reporting. Independent review pending.

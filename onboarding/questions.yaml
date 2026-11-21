@@ -15,6 +15,10 @@
       "url": "https://udyamregistration.gov.in/",
       "checked": "2026-11-19",
       "supports": "Official registration portal; registration is free. No eligibility decision is made during onboarding."
+    },
+    "founder-decisions": {
+      "url": "https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/DECISIONS.md",
+      "checked": "2026-11-21"
     }
   },
   "questions": [
@@ -137,9 +141,12 @@
     {
       "id": "country",
       "section": "identity",
-      "prompt": "In which country is the business based?",
+      "prompt": "Does this business operate in India? Choose india or other. Record cross-border facts with the compliance desk.",
       "when": {},
-      "choices": null,
+      "choices": [
+        "india",
+        "other"
+      ],
       "unlocks": [
         "profile.identity.country"
       ],
@@ -149,8 +156,12 @@
     {
       "id": "state",
       "section": "identity",
-      "prompt": "Which Indian state or union territory and city do you operate from?",
-      "when": {},
+      "prompt": "Which Indian state or union territory applies to this establishment? If unknown, defer. For multiple locations, name the primary state and include the others for compliance review.",
+      "when": {
+        "country": [
+          "india"
+        ]
+      },
       "choices": null,
       "unlocks": [
         "profile.identity.state"
@@ -335,6 +346,38 @@
       "source": "internal-design"
     },
     {
+      "id": "idea_budget",
+      "section": "money",
+      "prompt": "What confirmed budget can you set aside for testing the idea, and in which currency?",
+      "when": {
+        "stage": [
+          "idea"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.idea.budget"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "idea_runway",
+      "section": "money",
+      "prompt": "How long can you support the idea before it needs cash inflows? Give assumptions and label estimates.",
+      "when": {
+        "stage": [
+          "idea"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.idea.runway"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
       "id": "idea_surprise",
       "section": "idea",
       "prompt": "What about the idea have I not asked?",
@@ -433,7 +476,12 @@
       "id": "catalogue",
       "section": "business",
       "prompt": "What offers, variants and prices exist, with currency?",
-      "when": {},
+      "when": {
+        "stage": [
+          "sparse",
+          "rich"
+        ]
+      },
       "choices": null,
       "unlocks": [
         "profile.business.catalogue"
@@ -445,7 +493,12 @@
       "id": "customers",
       "section": "business",
       "prompt": "Who are your paying customers and where are they located?",
-      "when": {},
+      "when": {
+        "stage": [
+          "sparse",
+          "rich"
+        ]
+      },
       "choices": null,
       "unlocks": [
         "profile.business.customers"
@@ -481,7 +534,12 @@
       "id": "cash",
       "section": "money",
       "prompt": "What business cash is available, with an as-of date? Approximate or unknown is acceptable.",
-      "when": {},
+      "when": {
+        "stage": [
+          "sparse",
+          "rich"
+        ]
+      },
       "choices": null,
       "unlocks": [
         "profile.money.cash"
@@ -493,7 +551,12 @@
       "id": "expenses",
       "section": "money",
       "prompt": "What recurring commitments and renewal dates exist?",
-      "when": {},
+      "when": {
+        "stage": [
+          "sparse",
+          "rich"
+        ]
+      },
       "choices": null,
       "unlocks": [
         "profile.money.expenses"
@@ -505,7 +568,12 @@
       "id": "receivables",
       "section": "money",
       "prompt": "Who owes the business money, and which amounts are disputed?",
-      "when": {},
+      "when": {
+        "stage": [
+          "sparse",
+          "rich"
+        ]
+      },
       "choices": null,
       "unlocks": [
         "profile.money.receivables"
@@ -517,7 +585,12 @@
       "id": "payables",
       "section": "money",
       "prompt": "What approved obligations are due and to whom?",
-      "when": {},
+      "when": {
+        "stage": [
+          "sparse",
+          "rich"
+        ]
+      },
       "choices": null,
       "unlocks": [
         "profile.money.payables"
@@ -529,7 +602,12 @@
       "id": "records",
       "section": "money",
       "prompt": "Where are sales, expense and bank records? Supply redacted copies or local paths.",
-      "when": {},
+      "when": {
+        "stage": [
+          "sparse",
+          "rich"
+        ]
+      },
       "choices": null,
       "unlocks": [
         "profile.money.records"
@@ -560,6 +638,42 @@
       ],
       "removes": [],
       "source": "internal-design"
+    },
+    {
+      "id": "approval_money_limit",
+      "section": "money",
+      "prompt": "The default is Rs 0. Confirm that every money movement requires an exact yes. Record any requested different limit for governance review without treating it as approval.",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "thresholds.money_limit_without_approval"
+      ],
+      "removes": [],
+      "source": "founder-decisions"
+    },
+    {
+      "id": "deal_review",
+      "section": "money",
+      "prompt": "At what amount, currency and scope should a deal be escalated for your review? If unset, say so explicitly.",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "thresholds.limits.deal_review"
+      ],
+      "removes": [],
+      "source": "founder-decisions"
+    },
+    {
+      "id": "spending_alert",
+      "section": "money",
+      "prompt": "At what amount, currency, period and scope should a spending alert be raised? If unset, say so explicitly.",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "thresholds.limits.spending_alert"
+      ],
+      "removes": [],
+      "source": "founder-decisions"
     },
     {
       "id": "suppliers",
@@ -664,6 +778,9 @@
       "when": {
         "food": [
           "yes"
+        ],
+        "country": [
+          "india"
         ]
       },
       "choices": null,
@@ -881,7 +998,12 @@
       "id": "filings",
       "section": "compliance",
       "prompt": "Which filing dates are supported by current official notices or your adviser?",
-      "when": {},
+      "when": {
+        "stage": [
+          "sparse",
+          "rich"
+        ]
+      },
       "choices": null,
       "unlocks": [
         "profile.compliance.filings"
@@ -892,11 +1014,65 @@
     {
       "id": "people",
       "section": "compliance",
-      "prompt": "Do employees or contractors work for the business, and in which states?",
+      "prompt": "Does the business currently have employees? Choose yes or no. If worker classification is disputed, defer and request a review.",
       "when": {},
-      "choices": null,
+      "choices": [
+        "yes",
+        "no"
+      ],
       "unlocks": [
         "profile.compliance.people"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "payroll_setup",
+      "section": "compliance",
+      "prompt": "Who owns payroll and which work locations and employment records should the compliance desk verify?",
+      "when": {
+        "people": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.compliance.payroll_setup"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "professional_tax",
+      "section": "compliance",
+      "prompt": "For the confirmed Indian state, does the compliance owner have verified professional tax employer registration or withholding evidence? Record the state source or mark unknown.",
+      "when": {
+        "state": [
+          "*"
+        ],
+        "people": [
+          "yes"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.compliance.professional_tax"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
+      "id": "shops_establishments",
+      "section": "compliance",
+      "prompt": "For the confirmed Indian state and each operating site, what Shops and Establishments registration or intimation evidence is available? Route applicability to the compliance desk.",
+      "when": {
+        "state": [
+          "*"
+        ]
+      },
+      "choices": null,
+      "unlocks": [
+        "profile.compliance.shops_establishments"
       ],
       "removes": [],
       "source": "internal-design"
@@ -917,7 +1093,11 @@
       "id": "udyam",
       "section": "compliance",
       "prompt": "Do you already have an Udyam registration, want an eligibility check, or prefer to defer?",
-      "when": {},
+      "when": {
+        "country": [
+          "india"
+        ]
+      },
       "choices": null,
       "unlocks": [
         "profile.compliance.udyam"
@@ -952,11 +1132,12 @@
     {
       "id": "availability",
       "section": "finish",
-      "prompt": "When are you available for approvals and what should wait if you are absent?",
+      "prompt": "When can you review approvals? Give days, start and end times, timezone, and any exceptions.",
       "when": {},
       "choices": null,
       "unlocks": [
-        "profile.finish.availability"
+        "profile.finish.availability",
+        "thresholds.availability.windows"
       ],
       "removes": [],
       "source": "internal-design"
