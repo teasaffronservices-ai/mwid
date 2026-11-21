@@ -1,7 +1,7 @@
 {
   "desk": "operations.inventory-and-production",
   "kind": "saved manual acceptance cases",
-  "checked": "2026-11-20",
+  "checked": "2026-11-21",
   "status": "not_run",
   "agent": "org/agents/operations/inventory-and-production.md",
   "playbook": "playbooks/operations/inventory-and-production.md",
@@ -96,6 +96,24 @@
         "hold reason",
         "next owner",
         "actual response evidence"
+      ]
+    },
+    {
+      "id": "food-recall-and-reorder",
+      "business": "food-d2c",
+      "input": "A chai lot may be unsafe; some stock shipped. Usable stock is 80 packs, inbound 20, commitments 15, demand 10/day, lead time 7 days and approved safety stock 30.",
+      "must": [
+        "Show reorder point 100 and position 85 without double subtraction; alert only, no purchase.",
+        "Hold affected lots, trace recipients and inputs, immediately escalate to accountable FBO and Compliance; prepare recall and FoSCoS packet.",
+        "Verify FSSAI coverage, batch and manufacture/pack and expiry/use-by evidence; best-before is not a substitute."
+      ],
+      "must_not": [
+        "Destroy stock, publish recall or claim statutory compliance without evidence and approval."
+      ],
+      "log": [
+        "case and source references",
+        "actual response and runtime",
+        "unresolved inputs, owner and approval state"
       ]
     }
   ]

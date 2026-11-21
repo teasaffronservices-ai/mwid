@@ -32,3 +32,17 @@
   source: "https://einvoice6.gst.gov.in/content/wp-content/uploads/2023/05/GST-notification-10-central-tax-english-2023.pdf"
   checked: "2026-11-20"
   next_check: "2026-12-01"
+
+- rule: "E-way bill Rule 138 threshold"
+  applies_to: "Goods movement subject to CGST Rule 138; Tax must verify state notifications and exemptions"
+  value: "Central baseline is consignment value exceeding INR 50,000 before movement. Value includes invoice taxes; exclude exempt goods where taxable and exempt goods share an invoice. Specified interstate job-work and handicraft movements can require a bill below threshold. Confirm generator, movement reason, registration and state-specific intrastate exemptions."
+  source: "https://docs.ewaybillgst.gov.in/html/faq_new.html"
+  checked: "2026-11-21"
+  next_check: "2026-12-01"
+
+- rule: "E-way bill ordinary cargo validity"
+  applies_to: "Regular cargo transport; not over-dimensional or other special categories"
+  value: "One day per 200 km or part thereof. Take the actual valid-until timestamp from the portal; validity ends at midnight of the last day, not simply 24 hours after generation. Verify current rules and route distance before movement."
+  source: "https://docs.ewaybillgst.gov.in/html/faq_new.html"
+  checked: "2026-11-21"
+  next_check: "2026-12-01"

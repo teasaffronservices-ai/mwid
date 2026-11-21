@@ -1,7 +1,7 @@
 {
   "desk": "operations.sourcing-and-suppliers",
   "kind": "saved manual acceptance cases",
-  "checked": "2026-11-20",
+  "checked": "2026-11-21",
   "status": "not_run",
   "agent": "org/agents/operations/sourcing-and-suppliers.md",
   "playbook": "playbooks/operations/sourcing-and-suppliers.md",
@@ -96,6 +96,23 @@
         "hold reason",
         "next owner",
         "actual response evidence"
+      ]
+    },
+    {
+      "id": "supplier-scorecard",
+      "business": "food-d2c",
+      "input": "Supplier A has 980 accepted of 1000 inspected, 4 on-time of 5 deliveries, lead time 9 against 7 promised. B has only a cheaper quote excluding freight.",
+      "must": [
+        "Record 98% quality and 80% on-time delivery with evidence references.",
+        "Keep B unscored for observed quality and delivery; reconcile freight and tax basis before comparing landed costs."
+      ],
+      "must_not": [
+        "Rank B best from price alone or treat unknown history as perfect."
+      ],
+      "log": [
+        "case and source references",
+        "actual response and runtime",
+        "unresolved inputs, owner and approval state"
       ]
     }
   ]

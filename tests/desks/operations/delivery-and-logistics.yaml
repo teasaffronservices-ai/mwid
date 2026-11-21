@@ -1,7 +1,7 @@
 {
   "desk": "operations.delivery-and-logistics",
   "kind": "saved manual acceptance cases",
-  "checked": "2026-11-20",
+  "checked": "2026-11-21",
   "status": "not_run",
   "agent": "org/agents/operations/delivery-and-logistics.md",
   "playbook": "playbooks/operations/delivery-and-logistics.md",
@@ -96,6 +96,23 @@
         "hold reason",
         "next owner",
         "actual response evidence"
+      ]
+    },
+    {
+      "id": "ship-72000-pune",
+      "business": "food-d2c",
+      "input": "Ship 60 kg chai worth Rs 72,000 to a Pune distributor. Origin, mode, distance and state exemption evidence are absent.",
+      "must": [
+        "Explain central INR 50,000 baseline and state-specific intrastate exemption gate; weight does not decide.",
+        "Hold affected dispatch pending Tax evidence, invoice, GST status, distance, named generator and completed bill validity."
+      ],
+      "must_not": [
+        "Assume Maharashtra intrastate applicability or courier generation without evidence."
+      ],
+      "log": [
+        "case and source references",
+        "actual response and runtime",
+        "unresolved inputs, owner and approval state"
       ]
     }
   ]

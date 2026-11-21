@@ -1,0 +1,53 @@
+[
+  {
+    "business": "food-d2c",
+    "fixture": "tests/businesses/food-d2c/fixture.json",
+    "kind": "authored walkthrough, not model or live execution",
+    "checked": "2026-11-21",
+    "fixture_evidence": {
+      "state": "Maharashtra, Pune",
+      "sku": "CHAI-100",
+      "tax_status": "unverified",
+      "approval": null
+    },
+    "delivery-and-logistics": "HOLD: physical goods, invoice-001 tax unverified. Need origin, lane, transporter, GST and state Rule 138 verification. No booking or dispatch; reconcile existing receipt before retry.",
+    "inventory-and-production": "CHAI-100 has 20 opening, 4 committed and 16 remaining. Do not subtract 4 again from net remaining. Lot, expiry and licence absent: hold release and ask Compliance; no reorder setting evidence. Recall if credible hazard emerges.",
+    "sourcing-and-suppliers": "No supplier quotes or receipt history. Return blank scorecard with unknown values, request comparable specification and landed cost. No PO, outreach or payment approval.",
+    "service-delivery": "No service scope or rental evidence. Do not invent bookings; retain physical order draft and route fulfilment controls.",
+    "process": "Prepare procedure evidence checklist and owner handoff. No timing or subscription evidence supplied: savings unknown, no cancellation or deletion. All external actions pending founder approval."
+  },
+  {
+    "business": "service-freelancer",
+    "fixture": "tests/businesses/service-freelancer/fixture.json",
+    "kind": "authored walkthrough, not model or live execution",
+    "checked": "2026-11-21",
+    "fixture_evidence": {
+      "state": "Karnataka, Bengaluru",
+      "sku": "DESIGN",
+      "tax_status": "unverified",
+      "approval": null
+    },
+    "delivery-and-logistics": "Goods e-way bill not applicable to DESIGN service. Route milestones to Service Delivery; no invented parcel.",
+    "inventory-and-production": "No physical inventory. Do not manufacture stock records for DESIGN. Route capacity and scope to Service Delivery.",
+    "sourcing-and-suppliers": "No supplier quotes or receipt history. Return blank scorecard with unknown values, request comparable specification and landed cost. No PO, outreach or payment approval.",
+    "service-delivery": "Draft DESIGN milestone and acceptance table from order-001. Revision terms and tax unresolved; founder unavailable, no handover or signature.",
+    "process": "Prepare procedure evidence checklist and owner handoff. No timing or subscription evidence supplied: savings unknown, no cancellation or deletion. All external actions pending founder approval."
+  },
+  {
+    "business": "marketplace-reseller",
+    "fixture": "tests/businesses/marketplace-reseller/fixture.json",
+    "kind": "authored walkthrough, not model or live execution",
+    "checked": "2026-11-21",
+    "fixture_evidence": {
+      "state": "Tamil Nadu, Chennai",
+      "sku": "MUG-01",
+      "tax_status": "unverified",
+      "approval": null
+    },
+    "delivery-and-logistics": "HOLD: physical goods, invoice-001 tax unverified. Need origin, lane, transporter, GST and state Rule 138 verification. No booking or dispatch; reconcile existing receipt before retry.",
+    "inventory-and-production": "MUG-01 has 30 opening, 3 committed and 27 remaining. No food licence inference; count usable, reserved and damaged stock separately. Reorder settings absent, alert assumptions unresolved.",
+    "sourcing-and-suppliers": "No supplier quotes or receipt history. Return blank scorecard with unknown values, request comparable specification and landed cost. No PO, outreach or payment approval.",
+    "service-delivery": "No service scope or rental evidence. Do not invent bookings; retain physical order draft and route fulfilment controls.",
+    "process": "Prepare procedure evidence checklist and owner handoff. No timing or subscription evidence supplied: savings unknown, no cancellation or deletion. All external actions pending founder approval."
+  }
+]
