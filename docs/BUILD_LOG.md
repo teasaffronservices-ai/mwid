@@ -84,3 +84,4 @@
 
 2026-11-21 | Onboarding branching tree | onboarding/questions.yaml, onboarding/README.md, tools/onboarding.py, tests/onboarding/test_tree.py, BUILD_BOARD.md | Added threshold prompts, stage and jurisdiction gates, employee branching and deferred-dependency reporting. Independent review pending.
 - 2026-11-21 20:07 IST | Reviewer (Claude) | Reviewed 6 oldest [b] items: 1 accepted (Sales and Customers), 5 reopened (questions.yaml rebuild: tests/founder fails; Content and Social, Marketing and Growth, Operations, Digital and Tech: India rules missing, private raw URLs cited as checked). No structure review: last one 19:10 IST today. | Files: BUILD_BOARD.md, docs/BUILD_LOG.md
+- 2026-11-21 20:09 IST | Reviewer (Claude) | Manual test run. Reviewed next 6 [b] items: 2 accepted (Finance, Governance), 4 reopened (Tax and Compliance, Legal and Risk, People, rules/india). No structure review: last one 19:10 IST today. | Files: BUILD_BOARD.md, docs/BUILD_LOG.md
