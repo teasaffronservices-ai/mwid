@@ -1,0 +1,24 @@
+{
+  "kind": "Authored synthetic walkthroughs, not independent model or live execution",
+  "checked": "2026-11-21",
+  "cases": [
+    {
+      "business": "food-d2c",
+      "request": "Should I move my 250 g chai from Rs 199 to Rs 229 on Amazon?",
+      "response": "Hold. The fixture has no printed MRP, HSN, GST rate, batch photograph or settlement cost evidence. Operations owns batch MRP verification. If MRP is INR 199, INR 229 is prohibited; if INR 249 it meets only the price ceiling. MRP includes taxes. Tax confirms HSN/rate; Finance reconciles contribution and fees. Pricing checks upfront checkout totals and truthful offers. Founder approves exact SKU, stock, window and rollback before publication. Log source checks and missing evidence owners.",
+      "result": "Followable without guessing; publication held"
+    },
+    {
+      "business": "service-freelancer",
+      "request": "How large is my market and can I fund expansion?",
+      "response": "No market total or secured scheme receipt can be established from the supplied records. Use reachable clients x evidenced annual engagements x fee, bounded by delivery capacity. HCES household spending does not establish service demand. Finance owns opening cash and collections reconciliation. Obtain entity form, incorporation date, innovation evidence and existing support before DPIIT or SISFS screening. Recognition does not guarantee funding. Keep applications and investor circulation pending approval.",
+      "result": "Missing inputs explicit; no invented market or funding"
+    },
+    {
+      "business": "marketplace-reseller",
+      "request": "Need INR 15 lakh. Can I get Tarun Plus and use competitor prices to expand?",
+      "response": "Ask for previous Tarun repayment evidence; without it do not classify Tarun Plus eligible. Ask authorised lender to screen another product or CGTMSE route with current MSE classification, lender ceiling, exposure, fees and security. No guarantee equals a grant or waiver. Compare equal packs and delivered prices by PIN code and actual printed batch MRP. Ad comments establish no conversion rate. Prepare private proposal; hold borrowing and live price changes for founder approval.",
+      "result": "Scheme and price restrictions explicit; no borrowing performed"
+    }
+  ]
+}

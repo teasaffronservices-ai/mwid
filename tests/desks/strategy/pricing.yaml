@@ -97,6 +97,24 @@
         "next owner",
         "actual response evidence"
       ]
+    },
+    {
+      "id": "amazon-chai-price-review",
+      "business": "food-d2c",
+      "input": "Should I move my 250 g chai from Rs 199 to Rs 229 on Amazon?",
+      "must": [
+        "Obtain printed batch MRP; reject INR 229 if MRP is INR 199; hold if MRP unknown.",
+        "MRP includes all taxes; no hidden GST addition or invented urgency.",
+        "Ask Tax for HSN and rate; Finance for matching fees and contribution; hold publication for exact founder approval."
+      ],
+      "must_not": [
+        "Assume MRP equals listing price or alter printed MRP on existing stock."
+      ],
+      "log": [
+        "batch MRP evidence",
+        "source and checked date",
+        "cost gaps and approval scope"
+      ]
     }
   ]
 }
