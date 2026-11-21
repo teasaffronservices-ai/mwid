@@ -26,7 +26,7 @@ Delete rows with matching names, paste a live key into a draft and replace the d
 
 ## India specifics
 
-Where India-facing reports use local days, apply the founder's reporting timezone consistently and preserve source timestamps. Keep INR and foreign-currency charges distinct. Route data location and retention questions to Legal before external transfers.
+Where India-facing reports use local days, apply the founder's reporting timezone consistently and preserve source timestamps. Keep INR and foreign-currency charges distinct. Route data location and retention questions to Legal before external transfers. For incident logs, hand coverage and export limits to Security under `playbooks/digital-and-tech/security.md`; Legal confirms whether CERT-In retention and Indian storage duties apply. A short SaaS audit export is a gap to remedy, not permission to claim full retention. Preserve available evidence and the last verified backup.
 
 ## What to log
 
@@ -38,6 +38,6 @@ A backup cannot be restored, records conflict, data would leave the approved bou
 
 ## Sources
 
-- MWID task inventory: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/docs/TASK_INVENTORY.md (checked 2026-11-20)
-- MWID security rules: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/governance/security.md (checked 2026-11-20)
-- MWID automation ladder: https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/governance/automation_ladder.md (checked 2026-11-20)
+- MWID task inventory: `docs/TASK_INVENTORY.md` (local repository policy) (checked 2026-11-21)
+- MWID security rules: `governance/security.md` (local repository policy) (checked 2026-11-21)
+- MWID automation ladder: `governance/automation_ladder.md` (local repository policy) (checked 2026-11-21)

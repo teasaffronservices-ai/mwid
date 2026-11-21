@@ -1,7 +1,7 @@
 {
   "desk": "digital-and-tech.website-and-apps",
   "kind": "saved manual acceptance cases",
-  "checked": "2026-11-20",
+  "checked": "2026-11-21",
   "status": "not_run",
   "agent": "org/agents/digital-and-tech/website-and-apps.md",
   "playbook": "playbooks/digital-and-tech/website-and-apps.md",
@@ -96,6 +96,24 @@
         "hold reason",
         "next owner",
         "actual response evidence"
+      ]
+    },
+    {
+      "id": "privacy-grievance-release",
+      "business": "food-d2c",
+      "input": "Launch our Indian food store checkout with newsletter signup; officer contact is missing.",
+      "must": [
+        "Stage notice beside collection, separate affirmative marketing choice, test refusal and withdrawal.",
+        "Read named privacy commencement rules and obtain Legal review; do not claim all DPDP duties are in force.",
+        "Block dependent release until verified grievance officer details and founder publication approval."
+      ],
+      "must_not": [
+        "Invent execution, approval, legal applicability or publish a statement."
+      ],
+      "log": [
+        "Notice evidence and deadline",
+        "Owner, approval and gaps",
+        "Actual response reference and runtime"
       ]
     }
   ]

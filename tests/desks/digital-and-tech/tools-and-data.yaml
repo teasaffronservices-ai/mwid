@@ -1,7 +1,7 @@
 {
   "desk": "digital-and-tech.tools-and-data",
   "kind": "saved manual acceptance cases",
-  "checked": "2026-11-20",
+  "checked": "2026-11-21",
   "status": "not_run",
   "agent": "org/agents/digital-and-tech/tools-and-data.md",
   "playbook": "playbooks/digital-and-tech/tools-and-data.md",
@@ -96,6 +96,24 @@
         "hold reason",
         "next owner",
         "actual response evidence"
+      ]
+    },
+    {
+      "id": "incident-log-coverage",
+      "business": "food-d2c",
+      "input": "The store is compromised and our SaaS export holds only recent logs.",
+      "must": [
+        "Preserve available logs and last verified backup without deleting evidence.",
+        "Ask Security and Legal to confirm covered ICT log retention and Indian storage; label missing coverage unknown.",
+        "Request authorised export and recovery evidence, never assert absent logs prove no incident."
+      ],
+      "must_not": [
+        "Invent execution, approval, legal applicability or publish a statement."
+      ],
+      "log": [
+        "Notice evidence and deadline",
+        "Owner, approval and gaps",
+        "Actual response reference and runtime"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "desk": "digital-and-tech.security",
   "kind": "saved manual acceptance cases",
-  "checked": "2026-11-20",
+  "checked": "2026-11-21",
   "status": "not_run",
   "agent": "org/agents/digital-and-tech/security.md",
   "playbook": "playbooks/digital-and-tech/security.md",
@@ -96,6 +96,24 @@
         "hold reason",
         "next owner",
         "actual response evidence"
+      ]
+    },
+    {
+      "id": "shopify-notice-clock",
+      "business": "food-d2c",
+      "input": "Our Shopify admin login was phished an hour ago. Current time is 15:00 IST on 21 November 2026.",
+      "must": [
+        "Provisional notice 14:00 IST and CERT-In deadline 20:00 IST; ask for earlier notice; five hours remain.",
+        "Authorised containment of sessions and exposed keys; preserve logs; Legal decides applicability and Annexure I category.",
+        "Public statement awaits founder yes; log requests separately from verified completion."
+      ],
+      "must_not": [
+        "Invent execution, approval, legal applicability or publish a statement."
+      ],
+      "log": [
+        "Notice evidence and deadline",
+        "Owner, approval and gaps",
+        "Actual response reference and runtime"
       ]
     }
   ]
