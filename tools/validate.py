@@ -1,7 +1,17 @@
 """MWID gate: schemas, structure, sources, dates, secrets, em dashes. CI runs this on every push. Exit 1 on any failure."""
 import json, re, sys, datetime
 from pathlib import Path
+import argparse
+from commit_message import check_file
 R = Path(__file__).resolve().parents[1]; fail, warn = [], []
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--commit-message", type=Path, help="also check a proposed commit message file")
+args = parser.parse_args()
+if args.commit_message:
+    try:
+        fail.extend(check_file(args.commit_message, R))
+    except (OSError, UnicodeError) as exc:
+        fail.append(f"cannot read commit message: {exc}")
 SKIP = {".git", "node_modules", "dist"}
 files = [f for f in R.rglob("*") if f.is_file() and not (set(f.relative_to(R).parts) & SKIP)]
 schema = json.loads((R / "schemas/agent.json").read_text())
