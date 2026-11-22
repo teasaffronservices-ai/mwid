@@ -264,7 +264,18 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
       "onboarding/README.md",
       "rules/india/state.yaml"
     ],
-    "gap": "Current profession tax coverage remains unresolved for Arunachal Pradesh, Goa, Himachal Pradesh, Uttarakhand, Andaman and Nicobar Islands, Chandigarh, Dadra and Nagar Haveli and Daman and Diu, Ladakh, and Lakshadweep.",
+    "gap": "Current profession tax coverage remains unresolved for the listed jurisdictions.",
+    "profession_tax_jurisdictions": [
+      "Arunachal Pradesh",
+      "Goa",
+      "Himachal Pradesh",
+      "Uttarakhand",
+      "Andaman and Nicobar Islands",
+      "Chandigarh",
+      "Dadra and Nagar Haveli and Daman and Diu",
+      "Ladakh",
+      "Lakshadweep"
+    ],
     "owner": "tax-and-compliance.registrations-and-licences",
     "checked": "2026-11-22",
     "source": "https://www.indiacode.nic.in/",

@@ -155,7 +155,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] [sample-businesses] tests/businesses/: food D2C brand (Saffron-like), service freelancer, marketplace reseller, each with sample data.
 - [b] [desk-cases] tests/desks/: at least one saved test per desk.
 - [ ] [adoption-judges] tests/judge_prompt.md and recorded results from Claude, ChatGPT and Gemini fresh chats. Accept: all three recommend adoption on depth.
-- [ ] [pt-holes-parity] Structure review 2026-11-23: the 9 jurisdictions where professional_tax_gate returns None match the HOLES.md entry only by hand. Accept: a test in tests/onboarding fails if any state or UT returns None without a HOLES.md entry naming it, or HOLES.md names one the gate resolves.
+- [b] [pt-holes-parity] Structure review 2026-11-23: the 9 jurisdictions where professional_tax_gate returns None match the HOLES.md entry only by hand. Accept: a test in tests/onboarding fails if any state or UT returns None without a HOLES.md entry naming it, or HOLES.md names one the gate resolves.
   CLAIMED codex 2026-11-23 02:51 IST
 - [ ] [single-source-rules] Structure review 2026-11-23: some decisive rule blocks rest on one official URL that the review cloud cannot fetch (Chhattisgarh non-levy, comtax.cg.nic.in TLS failure; Mizoram Act, indiacode timeout). Accept: every block that flips a gate to True or False has a second official source or a saved dated evidence file with a SHA-256 of the fetched document, and validate.py checks it.
 
