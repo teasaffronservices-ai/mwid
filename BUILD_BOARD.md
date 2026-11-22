@@ -10,6 +10,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [x] CONTRIBUTING, SECURITY, CODE_OF_CONDUCT, CHANGELOG, VERSION, issue and PR templates, agent security rules (2026-11-19)
 - [x] Founder data gitignored; only templates are published (2026-11-19)
 - [ ] [no-force-push] Structure review 2026-11-23: origin/build was force-updated between review runs (57ad73e replaced by 3d1596c, 50 commits rewritten), so board history and accepted verdicts can vanish silently. Accept: branch protection or a CI guard rejects non-fast-forward pushes to build, documented in docs/BUILDER.md, and commit_build.sh never uses --force.
+  CLAIMED codex 2026-11-23 03:47 IST
 
 ## Phase 1: skeleton (Jarvis, 2026-11-19)
 - [x] Folder structure, README, START_HERE, LICENSE, DECISIONS (2026-11-19)
