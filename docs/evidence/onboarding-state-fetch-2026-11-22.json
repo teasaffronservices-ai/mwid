@@ -1,0 +1,142 @@
+[
+  {
+    "source": "https://ptax.karnataka.gov.in/faq",
+    "checked": "2026-11-22",
+    "status": 200,
+    "bytes": 56028,
+    "sha256": "6cc7bcdfaa6130f2d5e5fa652f42abab4440c8685b173e18dd8d90130c53bc8a",
+    "excerpt": "Professional Tax? Professional tax is a direct tax that is deducted from the gross salary of the employee by the employer. This tax is levied by the state government. Profession Tax shall also be paid by every person exercising any Profession or calling or is engaged in any trade or holds any appointment, public or private as specified in the Schedule to the Act Who is Eligible for professional tax? A person who is engaged in any Profession, trade, callings or employment in the State of Karnataka can pay the tax directly to the government. For employees, their employer is responsible for deduction and payment of professional tax to their respective State Government as per the rate slab, and also for registering and obtaining professional tax registration certificates. Who is Responsible to"
+  },
+  {
+    "source": "https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf",
+    "checked": "2026-11-22",
+    "transport_issue": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "https://chennaicorporation.gov.in/gcc/department/revenue/",
+    "checked": "2026-11-22",
+    "status": 200,
+    "bytes": 95419,
+    "sha256": "e635a3807fdc00ffbe4eee2df0d00df36c261ba6fc45f54771416237de4d80ba",
+    "excerpt": "Profession Tax Assessment of Companies Trade Licence Payment of Tax Entertainments Tax Shopping Complex Shopping Complex - Shops Rules/Procedure Service level Aggrement Grievance function openNavf() { document.getElementById(\"mobileSidebar\").style.width = \"270px\"; document.getElementById(\"mobile\").style.marginRight = \"250px\"; } function closeNavf() { document.getElementById(\"mobileSidebar\").style.width = \"0\"; document.getElementById(\"mobile\").style.marginRight = \"0\"; } Home > Departments Revenue Revenue"
+  },
+  {
+    "source": "https://labour.tn.gov.in/pdf/Shop_Act_Registration_procedure.pdf",
+    "checked": "2026-11-22",
+    "status": 200,
+    "bytes": 721957,
+    "sha256": "2775c07dbc215863da5da84abf647d655a158025aaa76a456c035fd1086c1cae",
+    "excerpt": "Step by Step Procedure for filling the application New User Registration Step1: Go to https://labour.tn.gov.in/ Step2: Click on New User Step3: In the Registration form enter your Personal Details, Address for Communication, Contact Details Step4: Enter your mobile number and E-Mail and verify both Step5: In Documents to be uploaded, upload 1) PAN/Ration Card/Voter ID/Driving License 2) Aadhar Card Step6: Set your password. Step7: Go to User login pagehttps://labour.tn.gov.in/services/users/login Step8:Login with your login Id and password. Step9:Select the relevant Act from the Dash Board in the User login screen. Step10: Select Service-Registration Step11: Fill in the following details in the appropriate boxes displayed on the screen for No. of Workers 10 and above. 1. Details of the Est"
+  },
+  {
+    "source": "https://indiacode.gov.in/server/api/core/bitstreams/dffe7b32-c693-4a90-9bdd-3a6a412a28b5/content",
+    "checked": "2026-11-22",
+    "status": 200,
+    "bytes": 599456,
+    "sha256": "6bc52e61a7a96ab450ae8bd7ee1e44c24cf5382a7fae1809b11b68844060c2a1",
+    "excerpt": "Repeal and savings. 43. Repeal of Central Act XVIII of 1942. 44. Power to removal of difficulties. SCHEDULE * * * * IndiaCode 3 STATEMENT OF OBJECTS AND REASONS I Act 8 of 1962.- At present the Madras Shops and Establishments Act, 1947, is in force in Madras area. The Mysore Shops and Establishments Act, 1948, is in force in the Mysore area. The Hyderabad Shops and Establishments Act, 1957, is in force in Hyderabad area and the Bombay Shops and Establishments Act, 1948, is in force in the Bombay area. It is considered expedient to have a uniform law in the State of Mysore for the regulation of the terms and conditions of work and employment in shops and commercial establishments. The Government of India had circulated a Draft Bill for consideration of State Governments to initiate legislat"
+  },
+  {
+    "source": "https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf",
+    "checked": "2026-11-22",
+    "transport_issue": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)>"
+  },
+  {
+    "source": "https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf",
+    "checked": "2026-11-22",
+    "status": 200,
+    "bytes": 91607,
+    "sha256": "a3462f2aa346d32560f277d67bc1fdb279edf99e96711eaa27437cba8c7253ed",
+    "excerpt": "PROFESSIONS, TRADES, CALLINGS AND EMPLOYMENTS (REPEAL) ACT, 2026. TABLE OF CONTENTS PREAMBLE : SECTIONS : 1. Short title and Commencement. 2. Repeal and Savings. EXTRAORDINARY PUBLISHED BY AUTHORITY No.4793, KATAKA, FRIDAY, OCTOBER 23, 2026/ KARTIKA 1, 1948 LAW DEPARTMENT NOTIFICATION The 23rd October, 2026 No.14298 -Legis-39/2026/L The following Act of the Odisha Legislative Assembly having been assented to by the Governor on the dated 15th October, 2026 is hereby published for general information. THE ODISHA STATE TAX ON PROFESSIONS, TRADES, CALLINGS AND EMPLOYMENTS (REPEAL) ACT, 2026 AN ACT TO REPEAL THE ODISHA STATE TAX ON PROFESSIONS, TRADES, CALLINGS AND EMPLOYMENTS ACT, 2000. BE it enacted by the Legislature of the State of Odisha in the Seventy- seventh year of the Republic of Indi"
+  },
+  {
+    "source": "https://www.indiacode.nic.in/bitstream/123456789/16343/1/act_no_22_of_1987.pdf",
+    "checked": "2026-11-22",
+    "transport_issue": "TimeoutError: The read operation timed out"
+  },
+  {
+    "source": "https://www.tax.assam.gov.in/content/assam_professional_tax.html",
+    "checked": "2026-11-22",
+    "transport_issue": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tax.assam.gov.in'. (_ssl.c:1016)>"
+  },
+  {
+    "source": "https://www.indiacode.nic.in/bitstream/123456789/7872/1/10-11.pdf",
+    "checked": "2026-11-22",
+    "transport_issue": "TimeoutError: The read operation timed out"
+  },
+  {
+    "source": "https://commercialtax.gujarat.gov.in/vatwebsite/download/schedule/Rate_of_Profession_Tax.pdf",
+    "checked": "2026-11-22",
+    "transport_issue": "URLError: <urlopen error timed out>"
+  },
+  {
+    "source": "https://lsgd.kerala.gov.in/wp-content/uploads/2024/08/kerala__municipality__act_1994.pdf",
+    "checked": "2026-11-22",
+    "status": 200,
+    "bytes": 1236178,
+    "sha256": "9a0818a56889e1dc72c49b001e49c549281aeee2e5893bc1e5c5138876cd8854",
+    "excerpt": "repeal the Kerala Municipalities Act, 1960 (14 of 1961), the Kerala Municipal Corporations Act, 1961 (30 of 1961), the Guruvayur Township Act, 1960 (43 of 1961) and the provisions of the Kerala Local Authorities (Constitution and Preparation of Electoral Rolls) Act, 1994 (4 of 1994), in so far as they relate to Municipalities. *See Bill No.96, Published in Kerala Gazette No. 13, dated 29th March, 1994. *THE CONSTITUTION (SEVENTY-FOURTH AMENDMENT) ACT, 1992 An Act further to amend the Constitution of India Be it enacted by Parliament in the Forty-third year of the Republic of India as follows:- 1. SHORT TITLE AND COMMENCEMENT.- (1) This Act may be called the Constitution (Seventy- Fourth Amendment) Act, 1992. (2) It shall come into force on such date as the Central Government may, by notifi"
+  },
+  {
+    "source": "https://mptax.mp.gov.in/mpvatweb/download/act/pdf/PTACTRules.pdf",
+    "checked": "2026-11-22",
+    "transport_issue": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)>"
+  },
+  {
+    "source": "https://megtaxation.nic.in/acts_1.html",
+    "checked": "2026-11-22",
+    "transport_issue": "HTTPError: HTTP Error 404: "
+  },
+  {
+    "source": "https://www.sikkimtax.gov.in/category/acts-rules/acts/the-sikkim-tax-on-professions-trades-callings-and-employments-act-2006/",
+    "checked": "2026-11-22",
+    "transport_issue": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1016)>"
+  },
+  {
+    "source": "https://ptax.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx",
+    "checked": "2026-11-22",
+    "status": 200,
+    "bytes": 73006,
+    "sha256": "c9773bfc030f974f210738a37a7dfa0d70b5924a8b2d914154d02cd926623e5d",
+    "excerpt": "Profession Tax Officers Dealer Assistance Centers (DAC) --> Tax Collections All Acts TGST TGST Act 2017 TGST Rules 2017 VAT VAT Act 2005 VAT Rules Schedule VAT Forms Ordinance/Amendments GO's & Notificat"
+  },
+  {
+    "source": "https://taxes.tripura.gov.in/sites/default/files/2024-04/PTAX_NOTF_1.pdf",
+    "checked": "2026-11-22",
+    "status": 200,
+    "bytes": 3304858,
+    "sha256": "d219b39061a1554dc202d8ba3925cd7a21d2ada166e5b446b722e591b8720a58",
+    "excerpt": "Professions, Trades, Callings and Employments Taxation Act, 1997 (Tripura Act No. 3 of 1997) and in supersession of earlier Notification vide No. F'.II-1 (7)-TAX/99(PART) dated 9th October, 2013 the Governor is pleased to inc r e ase the rate of Professions Tax in the Schedule appended to the Tripura Profe ssions, Trades, Callings and Employments Taxation (Amendment) Act, 1999 a s under with effect from the date of publication of this Notification in the O fficial Gaze tte. - ~ I Sl. Class of assessee Rate ofTax No. per annum r 1 2 3 i Salary & Wage earners :- When the range of monthly gross income ! is-I .. Rs. 840/- (i) Rs. 5001/- and above and upto Rs. 7000/- (Rs. 70/- per month) Rs. 1440/- (ii) Rs. 7001/- and above and upto Rs. 9000/- (Rs. 120/- per month) i Rs. 1680/-i I 1 (iii) Rs. 9"
+  },
+  {
+    "source": "https://comtax.wb.gov.in/?cat=Y",
+    "checked": "2026-11-22",
+    "transport_issue": "URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1016)>"
+  },
+  {
+    "source": "https://psdt.punjab.gov.in/",
+    "checked": "2026-11-22",
+    "transport_issue": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)>"
+  },
+  {
+    "source": "https://niveshmitra.up.nic.in/eodbp.aspx",
+    "checked": "2026-11-22",
+    "transport_issue": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1016)>"
+  },
+  {
+    "source": "https://udd.delhi.gov.in/sites/default/files/UD/circulars-orders/odr201982138.pdf",
+    "checked": "2026-11-22",
+    "status": 200,
+    "bytes": 3484295,
+    "sha256": "79689727de617f3f7e125254e0129085943d967b832a80e4240ff584ab4556e2",
+    "excerpt": "professions tax, at the rate of 50 per cent of Fifth Delhi Finance Commission Report 6 the collection in 2018-19, which should reduce progressively to 40 per cent in 2019-20 and 30 per cent in 2020-21. MCDs should use this incentive amount to pay off the outstanding loan amounts. (Para 8.28) 60. The UDD should, in collaboration with the Pay & Accounts Office, review the budgetary classifications of all five municipalities and identify vague classification such as \u2018Contingencies\u2019, \u2018Other Miscellaneous\u2019, etc. and replace the same with specific purposes of expenditure, after analysing the actual situation of the past years. Similar exercise should be undertaken in respect of the GNCTD as well. (Para 10.25) 61. The GNCTD should get a special audit conducted under Section 207 of the DMC Act 195"
+  },
+  {
+    "source": "https://finance.rajasthan.gov.in/docs/fincommission/FC3.pdf",
+    "checked": "2026-11-22",
+    "status": 200,
+    "bytes": 1229660,
+    "sha256": "621198e798a4d1841f0e5e040cd76ed12beb47e5348df36305d43ceaa9999f80",
+    "excerpt": "professional. It is under this realization that the Prime Minister Shri Rajiv Gandhi launched the Constitution (Seventy- Third Amendment) Act'92 and in his own words, \"It is a revolution that will bring democracy to the door steps of crores of Indians, and open the door of opportunity to millions of Scheduled Castes and Scheduled Tribes and at least half of the population of our country- the women in India. 2.15 Implementation of the programme of community development and national extension service paved the way for institutional development of popular representative institutions in rural areas. The study team on community development and the national extension service of the committee on plan projects under the Chairmanship of Balwant Rai Mehata recommended that \u201cthere should be a devolut"
+  }
+]

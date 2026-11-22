@@ -1,5 +1,5 @@
 {
-  "measured_at": "2026-11-22T00:14:17.896931+00:00",
+  "measured_at": "2026-11-22T06:23:02.490031+00:00",
   "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
   "scope": "public file payload only; excludes chat template, requests, history and response",
   "contexts": [
@@ -224,10 +224,10 @@
         "org/agents/founder-office/calendar-and-inbox.md",
         "playbooks/founder-office/calendar-and-inbox.md"
       ],
-      "tokens": 1923,
+      "tokens": 1893,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "8b801aa86b6c6bab494afa6b97dd8cfbe0905a72af7855b18c71697c8204d8cf"
+      "sha256": "26816e8a3366e02b5ab95f56f33795b4024ba9a5c5bf768d3f8e0875f6f0e34d"
     },
     {
       "context": "founder-office/chief-of-staff",

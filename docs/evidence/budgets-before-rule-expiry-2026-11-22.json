@@ -1,0 +1,688 @@
+{
+  "measured_at": "2026-11-22T00:14:17.896931+00:00",
+  "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "scope": "public file payload only; excludes chat template, requests, history and response",
+  "contexts": [
+    {
+      "context": "core",
+      "files": [
+        "AGENTS.md",
+        "START_HERE.md",
+        "org/chart.yaml",
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "governance/automation_ladder.md",
+        "models.yaml",
+        "heartbeats.yaml",
+        "org/agents/founder-office/chief-of-staff.md"
+      ],
+      "tokens": 6224,
+      "limit_exclusive": 25000,
+      "passed": true,
+      "sha256": "b340223b3cbd625c71b27fa33e148f9f563347c5bf463e95d3a8d407841eacfd"
+    },
+    {
+      "context": "brand-and-creative/brand-identity",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/brand-and-creative/brand-identity.md",
+        "playbooks/brand-and-creative/brand-identity.md"
+      ],
+      "tokens": 1740,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "0f218a8970cfbe1692965a1e752a430267adfd8ff14d364061500fd444c225ed"
+    },
+    {
+      "context": "brand-and-creative/copy",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/brand-and-creative/copy.md",
+        "playbooks/brand-and-creative/copy.md"
+      ],
+      "tokens": 2212,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "3d0c439a1a40451a5ea350606a2aba810cbd8195d643c4c686417905acc67245"
+    },
+    {
+      "context": "brand-and-creative/design",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/brand-and-creative/design.md",
+        "playbooks/brand-and-creative/design.md"
+      ],
+      "tokens": 2197,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "f0406b31d9feb033ab7bbc3f5c685789d72a84c58480ce1d84d16c4326af2db9"
+    },
+    {
+      "context": "brand-and-creative/video-and-audio",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/brand-and-creative/video-and-audio.md",
+        "playbooks/brand-and-creative/video-and-audio.md"
+      ],
+      "tokens": 2047,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "ff42f1369f5cf5fdecfca64a0fc96cb61764d121dcbd3d577140001f32a1cf65"
+    },
+    {
+      "context": "content-and-social/community",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/content-and-social/community.md",
+        "playbooks/content-and-social/community.md"
+      ],
+      "tokens": 1761,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "90c6bbd727cd8efb5c03de2fff407e3753e148c2ad4f2e5ab1bc677daea3392a"
+    },
+    {
+      "context": "content-and-social/performance",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/content-and-social/performance.md",
+        "playbooks/content-and-social/performance.md"
+      ],
+      "tokens": 1539,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "a40a2791d73bda322061081c38f05ef82f1ab14d99ac3df922b06c80edaa89b6"
+    },
+    {
+      "context": "content-and-social/planning",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/content-and-social/planning.md",
+        "playbooks/content-and-social/planning.md"
+      ],
+      "tokens": 2018,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "16d4327b062ac6d1a13693d484eb7cac8cbfc4ec9e3800522ba2fce1e1ebf50c"
+    },
+    {
+      "context": "content-and-social/publishing",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/content-and-social/publishing.md",
+        "playbooks/content-and-social/publishing.md"
+      ],
+      "tokens": 1955,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "412e2df3e444f4567ffe6872232ab7de2e35671a9d02b9b8bd49c0c877b2ca00"
+    },
+    {
+      "context": "digital-and-tech/security",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/digital-and-tech/security.md",
+        "playbooks/digital-and-tech/security.md"
+      ],
+      "tokens": 2153,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "754c089076be97dfc3c302c0fdb56995ffc7d4a4ebdba42ec66c5abe533e2f64"
+    },
+    {
+      "context": "digital-and-tech/tools-and-data",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/digital-and-tech/tools-and-data.md",
+        "playbooks/digital-and-tech/tools-and-data.md"
+      ],
+      "tokens": 1273,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "0f62fc815bc7f9a4a0adfc7d8fdfb229884dbc052453fe0350f89e2b8da8c89c"
+    },
+    {
+      "context": "digital-and-tech/website-and-apps",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/digital-and-tech/website-and-apps.md",
+        "playbooks/digital-and-tech/website-and-apps.md"
+      ],
+      "tokens": 2086,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "e799bc1b3d84d2e4c215555bdd7fd104223c7503ebd8f5bbc7d6977a75575954"
+    },
+    {
+      "context": "finance/banking-and-credit",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/finance/banking-and-credit.md",
+        "playbooks/finance/banking-and-credit.md"
+      ],
+      "tokens": 1967,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "9470efdc8c103f2c4979b8d6798b9ffcae16c67e913ca2a8490055def8260240"
+    },
+    {
+      "context": "finance/bookkeeping",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/finance/bookkeeping.md",
+        "playbooks/finance/bookkeeping.md"
+      ],
+      "tokens": 2203,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "cea7e089a1b60abb33479bca5384aa668121018c19ab68b367cc17d17b77514c"
+    },
+    {
+      "context": "finance/cash-and-payments",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/finance/cash-and-payments.md",
+        "playbooks/finance/cash-and-payments.md"
+      ],
+      "tokens": 2907,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "8401c840c3e1af23b557ae17ba09a809966f6ae7dd8193524bf0eed20d2ecea7"
+    },
+    {
+      "context": "finance/reporting",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/finance/reporting.md",
+        "playbooks/finance/reporting.md"
+      ],
+      "tokens": 1879,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "9b1f1562648d376b3a1340c62b22661dd9d20c6401476b630ac17e5606f6f0e1"
+    },
+    {
+      "context": "founder-office/calendar-and-inbox",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/founder-office/calendar-and-inbox.md",
+        "playbooks/founder-office/calendar-and-inbox.md"
+      ],
+      "tokens": 1923,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "8b801aa86b6c6bab494afa6b97dd8cfbe0905a72af7855b18c71697c8204d8cf"
+    },
+    {
+      "context": "founder-office/chief-of-staff",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/founder-office/chief-of-staff.md",
+        "playbooks/founder-office/chief-of-staff.md"
+      ],
+      "tokens": 3423,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "842bfe7c0f9f543b46d6691147a78f3fd5a385b8f2d723f385e7cd3c52f17846"
+    },
+    {
+      "context": "founder-office/founder-growth",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/founder-office/founder-growth.md",
+        "playbooks/founder-office/founder-growth.md"
+      ],
+      "tokens": 1658,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "aca7c0ab79be509ea78d17f9121361eaee405e41f8eb24bdea91102efe4a4563"
+    },
+    {
+      "context": "governance/cost-control",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/governance/cost-control.md",
+        "playbooks/governance/cost-control.md"
+      ],
+      "tokens": 1951,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "bbe83949c2a3267334b3ddbc6aa0b44116ad648b19c8996594e48ab0a4bc1b4c"
+    },
+    {
+      "context": "governance/learning-and-automation",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/governance/learning-and-automation.md",
+        "playbooks/governance/learning-and-automation.md"
+      ],
+      "tokens": 1500,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "53786ee7125721b2a1adc57035e2e5fd180c8f88d3784c0e8abdcd6580ebba20"
+    },
+    {
+      "context": "governance/ledger-and-rollback",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/governance/ledger-and-rollback.md",
+        "playbooks/governance/ledger-and-rollback.md"
+      ],
+      "tokens": 1601,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "35acbe1c074284dd06e6c187c65def5748600d1e8c78adbb30ad3ee6e5b7ae0e"
+    },
+    {
+      "context": "governance/permissions-and-safety",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/governance/permissions-and-safety.md",
+        "playbooks/governance/permissions-and-safety.md"
+      ],
+      "tokens": 1477,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "69af80f363a30923a1cb691b4c83367442a9f0776acf4dd65efcb42f3cd9e446"
+    },
+    {
+      "context": "governance/quality",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/governance/quality.md",
+        "playbooks/governance/quality.md"
+      ],
+      "tokens": 1563,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "38c15167eb912a700b3eaa24dce8e0a5b886ab31a672493f25b0fad903b0b81a"
+    },
+    {
+      "context": "legal-and-risk/contracts",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/legal-and-risk/contracts.md",
+        "playbooks/legal-and-risk/contracts.md"
+      ],
+      "tokens": 2421,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "41b1fc0bb2a84c55ca369cb0ddb3f2b33d2e8003d9ae1d37b7c952ad8c0532f2"
+    },
+    {
+      "context": "legal-and-risk/intellectual-property",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/legal-and-risk/intellectual-property.md",
+        "playbooks/legal-and-risk/intellectual-property.md"
+      ],
+      "tokens": 1511,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "59892954eef79e5f9ad47852efd6e27094d23ff53866599ae592759d40513a3a"
+    },
+    {
+      "context": "legal-and-risk/policies",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/legal-and-risk/policies.md",
+        "playbooks/legal-and-risk/policies.md"
+      ],
+      "tokens": 1934,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "9b427ad08008b15f95be3489db154660f4f29f97c3ae2b5ff8e406e9f59ac98e"
+    },
+    {
+      "context": "legal-and-risk/risk",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/legal-and-risk/risk.md",
+        "playbooks/legal-and-risk/risk.md"
+      ],
+      "tokens": 1706,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "955e139af26efa66e327b2aa9f0f22c795fb8edbc0520cafcc4c51f8c9d4e18d"
+    },
+    {
+      "context": "marketing-and-growth/analytics",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/marketing-and-growth/analytics.md",
+        "playbooks/marketing-and-growth/analytics.md"
+      ],
+      "tokens": 2122,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "73b540d53c3be0943f938f38db2438cb1ea3afa273b5dba614042acf503939ec"
+    },
+    {
+      "context": "marketing-and-growth/email-and-whatsapp",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/marketing-and-growth/email-and-whatsapp.md",
+        "playbooks/marketing-and-growth/email-and-whatsapp.md"
+      ],
+      "tokens": 2462,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "c9e9f375b93a165ab83fd2f20fa99433a35c7f389f41377d26d4ca335df7fd01"
+    },
+    {
+      "context": "marketing-and-growth/paid-ads",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/marketing-and-growth/paid-ads.md",
+        "playbooks/marketing-and-growth/paid-ads.md"
+      ],
+      "tokens": 2018,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "d1816ede841ae116b771f2a29d66212d62376b8583c4f07103744a6e1bfbfa93"
+    },
+    {
+      "context": "marketing-and-growth/partnerships-and-pr",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/marketing-and-growth/partnerships-and-pr.md",
+        "playbooks/marketing-and-growth/partnerships-and-pr.md"
+      ],
+      "tokens": 1940,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "aec54edaa6f39420a1ceaa30a13362c498ab795682ad6cfe627f756d20f76da9"
+    },
+    {
+      "context": "marketing-and-growth/search-and-listings",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/marketing-and-growth/search-and-listings.md",
+        "playbooks/marketing-and-growth/search-and-listings.md"
+      ],
+      "tokens": 1833,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "d06184a8fb9e2c38665a93e9a2e14f40b200f560e4d04ab2cf89347c114c389f"
+    },
+    {
+      "context": "operations/delivery-and-logistics",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/operations/delivery-and-logistics.md",
+        "playbooks/operations/delivery-and-logistics.md"
+      ],
+      "tokens": 1822,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "3e11b9b876ff5c0c60d1a043564b997026ddfd27eb798bebad639bdf572e1e14"
+    },
+    {
+      "context": "operations/inventory-and-production",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/operations/inventory-and-production.md",
+        "playbooks/operations/inventory-and-production.md"
+      ],
+      "tokens": 2282,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "796f0a781e91f6e1d60d5b69f417b3a8f204f6e9b3782520c0fc5cb3185a7128"
+    },
+    {
+      "context": "operations/process",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/operations/process.md",
+        "playbooks/operations/process.md"
+      ],
+      "tokens": 1079,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "b7aa6ffd4f6b27aa941213b8dd45ad5a564a04a5fd068831f6b37af652a61706"
+    },
+    {
+      "context": "operations/service-delivery",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/operations/service-delivery.md",
+        "playbooks/operations/service-delivery.md"
+      ],
+      "tokens": 1123,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "3dbcbbb308d55512d933c9c6691a20fb525a4ca310577764ce38b6ccda04c53d"
+    },
+    {
+      "context": "operations/sourcing-and-suppliers",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/operations/sourcing-and-suppliers.md",
+        "playbooks/operations/sourcing-and-suppliers.md"
+      ],
+      "tokens": 1475,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "aa1647c806846cdb4c2aeab206ab35117afcdf97337a5442fb984a90dd227cf3"
+    },
+    {
+      "context": "people/hiring-and-freelancers",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/people/hiring-and-freelancers.md",
+        "playbooks/people/hiring-and-freelancers.md"
+      ],
+      "tokens": 2366,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "42198e6a5ed4b5b1dda07ba77ba13c591a87a09982fce189897b65c8000f7da2"
+    },
+    {
+      "context": "people/team-running",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/people/team-running.md",
+        "playbooks/people/team-running.md"
+      ],
+      "tokens": 3904,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "dc0a94bc2da197e8572751c04fe115512c85f9446b700336ff4841969e144714"
+    },
+    {
+      "context": "sales-and-customers/orders",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/sales-and-customers/orders.md",
+        "playbooks/sales-and-customers/orders.md"
+      ],
+      "tokens": 1932,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "905dab9b2e6358fbf561a4ea89bcd80dbced1e4f40c0a2e6af17c3c97c51aca1"
+    },
+    {
+      "context": "sales-and-customers/pipeline",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/sales-and-customers/pipeline.md",
+        "playbooks/sales-and-customers/pipeline.md"
+      ],
+      "tokens": 2004,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "7d7ca67029d31f3f8c72d6cef84e41065c847bc54a230d248ccfd31f3461da43"
+    },
+    {
+      "context": "sales-and-customers/retention",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/sales-and-customers/retention.md",
+        "playbooks/sales-and-customers/retention.md"
+      ],
+      "tokens": 2039,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "ed531f03ff1b937aa27d0f39c3841c599dd52a28b224d7cecfa563c44e126f5a"
+    },
+    {
+      "context": "sales-and-customers/support",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/sales-and-customers/support.md",
+        "playbooks/sales-and-customers/support.md"
+      ],
+      "tokens": 2039,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "4ad3b3aa2b3213625718bd1360327e98b27c9fbf908dafe01d7c99eea2074b45"
+    },
+    {
+      "context": "strategy/direction",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/strategy/direction.md",
+        "playbooks/strategy/direction.md"
+      ],
+      "tokens": 1246,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "1b021f3c987666f0c8c4ac5e0784a460c81369a8fbd60f040dac925678e05199"
+    },
+    {
+      "context": "strategy/funding",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/strategy/funding.md",
+        "playbooks/strategy/funding.md"
+      ],
+      "tokens": 2361,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "2d9e35d5aec02897a7d65174a9ae60fe7f128b0c5158b2a59ae08a3011620dab"
+    },
+    {
+      "context": "strategy/market-and-competitors",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/strategy/market-and-competitors.md",
+        "playbooks/strategy/market-and-competitors.md"
+      ],
+      "tokens": 1796,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "68e300a92d28ccd512f6e54fb8f7a25b70afe75308392109fd9cc40be30a08b4"
+    },
+    {
+      "context": "strategy/pricing",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/strategy/pricing.md",
+        "playbooks/strategy/pricing.md"
+      ],
+      "tokens": 2048,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "5332492c17947edf716c16373f1d2ac8212166ccea6d6f2d2af22da3c7f4fe5c"
+    },
+    {
+      "context": "tax-and-compliance/calendar",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/tax-and-compliance/calendar.md",
+        "playbooks/tax-and-compliance/calendar.md"
+      ],
+      "tokens": 2887,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "13e9714016e02a448aea7fa3413bc0affeeb81002b364f770ba0497700a4d9b3"
+    },
+    {
+      "context": "tax-and-compliance/gst",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/tax-and-compliance/gst.md",
+        "playbooks/tax-and-compliance/gst.md"
+      ],
+      "tokens": 2433,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "63d7268c39758fc085aa02ceb850e78ca5fb607c35a2b5fd87dd65a0a35f9c5e"
+    },
+    {
+      "context": "tax-and-compliance/income-tax-and-tds",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/tax-and-compliance/income-tax-and-tds.md",
+        "playbooks/tax-and-compliance/income-tax-and-tds.md"
+      ],
+      "tokens": 2365,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "06954f442330c8fef9b883bbaf02ef2c89bc8cf69bac344d3a98f85e4fc3c43b"
+    },
+    {
+      "context": "tax-and-compliance/registrations-and-licences",
+      "files": [
+        "governance/permissions.yaml",
+        "governance/security.md",
+        "org/agents/tax-and-compliance/registrations-and-licences.md",
+        "playbooks/tax-and-compliance/registrations-and-licences.md"
+      ],
+      "tokens": 2161,
+      "limit_exclusive": 8000,
+      "passed": true,
+      "sha256": "d1b5537f892206eb428f6a4f0ddd2c0e2511af50ba6ec30f588e304a39e97fcd"
+    }
+  ]
+}

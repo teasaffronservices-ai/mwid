@@ -1,0 +1,84 @@
+{
+  "checked": "2026-11-22",
+  "scope": "Local macOS checks, not hosted CI; Python 3.11 and temporary tokenizer dependencies",
+  "results": [
+    {
+      "command": "python3 tools/validate.py",
+      "exit_code": 0,
+      "tests": null
+    },
+    {
+      "command": "python3 tests/check_structure.py",
+      "exit_code": 0,
+      "tests": null
+    },
+    {
+      "command": "python3 tools/bundle.py --check",
+      "exit_code": 0,
+      "tests": null
+    },
+    {
+      "command": "python3 -m unittest discover -s tests/context -v",
+      "exit_code": 0,
+      "tests": 14
+    },
+    {
+      "command": "python3 -m unittest discover -s tests/onboarding -p 'test_*.py'",
+      "exit_code": 0,
+      "tests": 9
+    },
+    {
+      "command": "python3 -m unittest discover -s tests/founder -p 'test_*.py'",
+      "exit_code": 0,
+      "tests": 6
+    },
+    {
+      "command": "python3 -m unittest discover -s tests/desks -p 'test_*.py'",
+      "exit_code": 0,
+      "tests": 13
+    },
+    {
+      "command": "python3 -m unittest discover -s tests/businesses -p 'test_*.py'",
+      "exit_code": 0,
+      "tests": 1
+    },
+    {
+      "command": "python3 -m unittest discover -s tests/scouts -p 'test_*.py'",
+      "exit_code": 0,
+      "tests": 3
+    },
+    {
+      "command": "python3 -m unittest discover -s tests/surfaces -p 'test_*.py'",
+      "exit_code": 0,
+      "tests": 6
+    },
+    {
+      "command": "python3 -m unittest discover -s tests/languages -p 'test_*.py'",
+      "exit_code": 0,
+      "tests": 3
+    },
+    {
+      "command": "python3 -m unittest discover -s tests/structure -p 'test_*.py'",
+      "exit_code": 0,
+      "tests": 49
+    },
+    {
+      "command": "python3 tools/context_budget.py --tokenizer /tmp/mwid-tokenizer.json",
+      "exit_code": 0,
+      "tests": null
+    },
+    {
+      "command": "python3 -m unittest discover -s tests/sim -p 'test_*.py'",
+      "exit_code": 0,
+      "tests": 7
+    },
+    {
+      "command": "python3 tools/simulate.py --output /tmp/mwid-sim-ci",
+      "exit_code": 0,
+      "tests": null
+    }
+  ],
+  "tokenizer_download": "Pinned CI URL fetched successfully",
+  "tokenizer_checksum": "Expected aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4 verified with shasum -a 256 --check --strict. Native macOS sha256sum rejects GNU --strict; equivalent checksum passed.",
+  "not_run": "Push-event range gate lacks event before/after SHAs; no hosted workflow or dependency-lock Linux install claimed. No commit or push."
+}

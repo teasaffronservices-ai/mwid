@@ -1,6 +1,6 @@
 # India rules
 
-Select the rule by legal entity, activity, registration, state, period and transaction facts. The checked date records when the cited official material was read. The next check is an internal review date. Recheck the operative authority and portal before a filing, payment or dispatch. Record extensions for the affected registration and period. Leave applicability and amounts unresolved when facts, amendments or applicable sources are missing.
+Select the rule by legal entity, activity, registration, state, period and transaction facts. The checked date records when the cited official material or its indexed official excerpt was read; retrieval evidence distinguishes those cases. The next check is an internal review date. Recheck the operative authority and portal before a filing, payment or dispatch. Record extensions for the affected registration and period. Leave applicability and amounts unresolved when facts, amendments or applicable sources are missing.
 
 ## Verification gaps
 
@@ -31,7 +31,7 @@ Tax and Compliance owns the rule application. Use its registrations desk for sta
 ### Profession tax non-levy list
 
 - Haryana: official non-levy memo, linked in `Haryana no profession tax`. This is the verified non-levy entry, not a claim that all other jurisdictions levy tax.
-- Odisha: repeal effective from 2026-04-01 is recorded in `Odisha profession tax repeal`. Later periods require ordinance-continuity or replacement-Act evidence. Historical arrears remain separate. Do not use the older screening list to deduct current tax.
+- Odisha: repeal effective from 2026-04-01 is recorded in `Odisha profession tax repeal`. Replacement-Act evidence was fetched and read on 2026-11-22: Finance Department notification 14298 dated 2026-10-23. The named block records effective-period routing and preserved historical liabilities.
 
 This list records fetched official evidence, not an exhaustive national exemption list. Other workplaces require their own official evidence; absence from a screening list never proves non-levy. Punjab development tax and local-body levies must not be treated as absent merely because their name differs.
 
@@ -51,6 +51,6 @@ See `docs/evidence/india-rules-repair-2026-11-22.md`. Some official sources were
 
 Verification hole: karnataka-amendments. See `HOLES.md` for owner, official alternative, evidence and closure condition.
 
-Verification hole: odisha-continuity. See `HOLES.md` for owner, official alternative, evidence and closure condition.
+Resolved verification hole: odisha-continuity. The replacement Act and resolution evidence are retained in `HOLES.md` and `docs/evidence/onboarding-state-gate-2026-11-22.md`. Current source review uses `docs/RULE_RECHECK.md`; unresolved state scope remains explicitly held in state.yaml.
 
 Verification hole: gst-coverage. See `HOLES.md` for owner, official alternative, evidence and closure condition.

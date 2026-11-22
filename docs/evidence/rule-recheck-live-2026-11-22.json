@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-22",
+  "observations": {
+    "4e93beee721d79e943beaa4b7a9bf9616b3424c38baf8fa6c4d494b1a3322714": {
+      "sha256": "a3462f2aa346d32560f277d67bc1fdb279edf99e96711eaa27437cba8c7253ed",
+      "bytes": 91607,
+      "content_type": "application/pdf",
+      "http_status": 200,
+      "source": "https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf",
+      "fetched": "2026-11-22",
+      "status": "fetched",
+      "changed": null
+    }
+  },
+  "review_queue": [
+    {
+      "rule": "Odisha profession tax repeal",
+      "file": "rules/india/state.yaml",
+      "next_check": "2026-11-29",
+      "source": "https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf",
+      "owner": "tax-and-compliance.registrations-and-licences",
+      "observation": {
+        "sha256": "a3462f2aa346d32560f277d67bc1fdb279edf99e96711eaa27437cba8c7253ed",
+        "bytes": 91607,
+        "content_type": "application/pdf",
+        "http_status": 200,
+        "source": "https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf",
+        "fetched": "2026-11-22",
+        "status": "fetched",
+        "changed": null
+      },
+      "action": "Human review of operative text required; registry dates unchanged"
+    }
+  ],
+  "failed_rules": [],
+  "legal_verification": false,
+  "scope": "Controlled single-rule fixture; next_check set to 2026-11-29 only in temp fixture to exercise live pre-expiry download. Canonical registry unchanged."
+}

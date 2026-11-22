@@ -60,7 +60,7 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
   },
   {
     "id": "odisha-continuity",
-    "status": "open",
+    "status": "resolved",
     "files": [
       "rules/india/README.md",
       "rules/india/state.yaml"
@@ -73,10 +73,12 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
     "result": "Web alternative read; notification heading has no readable rows. No continuity evidence obtained.",
     "evidence": [
       "docs/evidence/verification-holes-fetch-2026-11-22.json",
-      "docs/evidence/india-rules-repair-2026-11-22.md"
+      "docs/evidence/india-rules-repair-2026-11-22.md",
+      "docs/evidence/onboarding-state-gate-2026-11-22.md"
     ],
     "close_when": "Read enacted replacement or authoritative continuity evidence for the relevant period.",
-    "hold": "No current-period non-levy conclusion from the ordinance alone."
+    "hold": "No current-period non-levy conclusion from the ordinance alone.",
+    "resolution": "Finance Department replacement Act downloaded and read on 2026-11-22: gazette 2026-10-23 notification 14298, sections 1(2) and 2. Registry now uses the Act and retains historical savings."
   },
   {
     "id": "gst-coverage",

@@ -94,14 +94,15 @@ class Tree(unittest.TestCase):
         for state in ('Maharashtra, Pune', ' kArNaTaKa , Bengaluru', 'Tamil Nadu, Chennai'):
             self.assertIn('professional_tax', run(dict(options, state=state)))
         self.assertNotIn('professional_tax', run(dict(options, state='Haryana')))
-        for state in ('Delhi', 'Odisha', 'unrecognised', 'Maharashtra and Karnataka', 'Maharashtra, Karnataka'):
+        for state in ('Delhi', 'Rajasthan', 'unrecognised', 'Maharashtra and Karnataka', 'Maharashtra, Karnataka'):
             answers = {q['id']: q['choices'][0] if q['choices'] else 'fixture'
                        for q in m.QUESTIONS}
             answers.update(options, country='india', state=state)
             result = m.next_question({'answers': answers})
             self.assertTrue(result['complete'])
-            self.assertIn({'id': 'professional_tax', 'blocked_by': ['state_rule_verification']},
-                          result['unresolved'])
+            entry = next(e for e in result['unresolved'] if e['id'] == 'professional_tax')
+            self.assertEqual(entry['blocked_by'], ['state_rule_verification'])
+            self.assertEqual(entry['owner'], 'tax-and-compliance.registrations-and-licences')
 
     def test_expired_rule_name_is_reported_in_onboarding(self):
         from datetime import date
