@@ -1,5 +1,6 @@
 """Validate each sourced rule independently, including typed YAML dates."""
 import datetime
+import re
 from zoneinfo import ZoneInfo
 from urllib.parse import urlparse
 import yaml
@@ -39,6 +40,38 @@ def india_today():
     return datetime.datetime.now(ZoneInfo('Asia/Kolkata')).date()
 
 
+def source_error(block):
+    kind = block.get('source_kind', 'primary')
+    if kind not in ('primary', 'secondary'):
+        return 'source_kind must be primary or secondary'
+    raw = block.get('source')
+    if not isinstance(raw, str) or any(char.isspace() for char in raw):
+        return 'source must be a valid HTTPS URL'
+    try:
+        source = urlparse(raw)
+        host = source.hostname or ''
+        port = source.port
+    except ValueError:
+        return 'source must be a valid HTTPS URL'
+    if (source.scheme != 'https' or source.username is not None
+            or port not in (None, 443)
+            or not re.fullmatch(r'[a-z0-9-]+(?:\.[a-z0-9-]+)+', host)):
+        return 'source must be a valid HTTPS URL'
+    if kind == 'secondary':
+        reason = block.get('secondary_reason')
+        if not isinstance(reason, str) or not reason.strip():
+            return 'secondary source requires a nonempty secondary_reason'
+        return None
+    if host == 'sebi.gov.in' or host.endswith('.sebi.gov.in'):
+        if block.get('source_authority') != 'sebi' or source.path.lower().startswith('/sebi_data/attachdocs/'):
+            return 'SEBI primary sources require SEBI rule authority and an official issuance URL'
+        return None
+    if (host in ('gov.in', 'nic.in', 'rbi.org.in')
+            or host.endswith(('.gov.in', '.nic.in', '.rbi.org.in'))):
+        return None
+    return 'primary source must use an official government or RBI domain'
+
+
 def validate_rules(text, label, today=None):
     today = today or india_today()
     errors, warnings = [], []
@@ -62,9 +95,9 @@ def validate_rules(text, label, today=None):
         if key in seen:
             errors.append(f'{at}: duplicate rule {name}')
         seen.add(key)
-        source = urlparse(str(block.get('source', '')))
-        if source.scheme != 'https' or not source.hostname or not source.hostname.endswith(('.gov.in', '.nic.in')):
-            errors.append(f'{at}: source must be an official HTTPS government URL')
+        source_problem = source_error(block)
+        if source_problem:
+            errors.append(f'{at}: {source_problem}')
         dates = {}
         for field in ('checked', 'next_check'):
             try:

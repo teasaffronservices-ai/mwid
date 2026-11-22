@@ -17,6 +17,8 @@
   value: "Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption."
   screening_states: ["Andhra Pradesh", "Assam", "Bihar", "Gujarat", "Karnataka", "Kerala", "Madhya Pradesh", "Maharashtra", "Meghalaya", "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "West Bengal"]
   source: "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2026/1767684664236_1084.pdf"
+  source_kind: "secondary"
+  secondary_reason: "Company prospectus hosted by SEBI. Use for screening leads only. Verify operative state law before any levy, exemption, or payroll conclusion."
   checked: "2026-11-21"
   next_check: "2026-12-01"
 

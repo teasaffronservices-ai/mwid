@@ -1,4 +1,5 @@
 """Canonical rule routing and duplicate-name gate regression tests."""
+from datetime import date
 import shutil
 import subprocess
 import sys
@@ -9,7 +10,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'tools'))
-from rule_validation import duplicate_rule_errors
+from rule_validation import duplicate_rule_errors, validate_rules
 
 CANONICAL = 'rules/india/consumer-labelling.yaml'
 DESKS = ('strategy/pricing', 'brand-and-creative/copy', 'brand-and-creative/design',
@@ -18,6 +19,31 @@ DESKS = ('strategy/pricing', 'brand-and-creative/copy', 'brand-and-creative/desi
 
 
 class RuleRegistryTests(unittest.TestCase):
+    def test_source_authority_and_explicit_secondary_exception(self):
+        base = {
+            'rule': 'Test rule', 'applies_to': 'Test scope', 'value': 'Test value',
+            'checked': '2026-11-22', 'next_check': '2026-11-22',
+        }
+        cases = [
+            ('https://indiacode.nic.in/act', {}, True),
+            ('https://www.rbi.org.in/notice', {}, True),
+            ('https://rbi.org.in.example.com/notice', {}, False),
+            ('https://example.com/notice', {}, False),
+            ('https://[broken', {}, False),
+            ('https://www.sebi.gov.in/legal/notice', {}, False),
+            ('https://www.sebi.gov.in/legal/notice', {'source_authority': 'sebi'}, True),
+            ('https://www.sebi.gov.in/sebi_data/attachdocs/filing.pdf',
+             {'source_authority': 'sebi'}, False),
+            ('https://example.com/filing', {'source_kind': 'secondary'}, False),
+            ('https://example.com/filing',
+             {'source_kind': 'secondary', 'secondary_reason': 'Screening lead only'}, True),
+        ]
+        for source, classification, allowed in cases:
+            with self.subTest(source=source, classification=classification):
+                rule = dict(base, source=source, **classification)
+                errors, _ = validate_rules(yaml.safe_dump([rule]), 'test', today=date(2026, 11, 22))
+                self.assertEqual(not errors, allowed, errors)
+
     def test_cross_file_duplicate_reports_both_locations(self):
         errors = duplicate_rule_errors([
             ('india/a.yaml', '- rule: Same rule\n'),
