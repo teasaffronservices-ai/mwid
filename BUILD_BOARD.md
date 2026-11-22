@@ -104,6 +104,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] [rule-source-authority] Structure review 2026-11-22: rules/india/ accepts any URL as a source: state.yaml cites a private company's IPO prospectus for which states levy profession tax. Accept: validate.py fails a rule whose source is not on an official-domain allowlist (gov.in, nic.in, rbi.org.in, sebi.gov.in for SEBI rules, indiacode.nic.in, egazette.gov.in) unless marked secondary with a reason, with a test.
   CLAIMED codex 2026-11-22 10:48 IST
 - [ ] [rule-expiry-cliff] Structure review 2026-11-22: every rule in rules/india/state.yaml has next_check 2026-12-01; after that date professional_tax_gate returns None for every state and onboarding stops routing, with nothing that re-checks rules. Accept: a scout or heartbeat re-fetches rule sources before next_check, validate.py warns 7 days before expiry, and a test shows onboarding reports the stale rule by name instead of silently degrading.
+  CLAIMED codex 2026-11-22 11:50 IST
 
 ## Phase 4: scouts [codex]
 - [b] [scout-change-detection] scouts/check.py: zero-token change detector for feeds, pages and APIs, state in scouts/state/, prints only what changed.
