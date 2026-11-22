@@ -103,6 +103,22 @@ class Tree(unittest.TestCase):
             self.assertIn({'id': 'professional_tax', 'blocked_by': ['state_rule_verification']},
                           result['unresolved'])
 
+    def test_expired_rule_name_is_reported_in_onboarding(self):
+        from datetime import date
+        from unittest.mock import patch
+
+        answers = {q['id']: q['choices'][0] if q['choices'] else 'fixture'
+                   for q in m.QUESTIONS}
+        answers.update(country='india', state='Haryana', people='yes')
+        with patch.object(m, 'datetime') as clock:
+            clock.now.return_value.date.return_value = date(2026, 12, 2)
+            result = m.next_question({'answers': answers})
+        self.assertIn(
+            {'id': 'professional_tax', 'blocked_by': ['state_rule_verification'],
+             'stale_rules': ['Haryana no profession tax']},
+            result['unresolved'],
+        )
+
     def test_expired_missing_or_conflicting_state_rules_hold(self):
         import datetime
         from unittest.mock import patch

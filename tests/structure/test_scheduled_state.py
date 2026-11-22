@@ -14,6 +14,7 @@ from unittest.mock import patch
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
 
 
 def load(name, path):
@@ -28,6 +29,30 @@ scouts = load('scheduled_scouts', 'scouts/check.py')
 
 
 class ScheduledStateTests(unittest.TestCase):
+    def test_rule_retrieval_and_validator_share_the_warning_boundary(self):
+        from datetime import date
+        from rule_validation import validate_rules
+
+        rule = {
+            'rule': 'State example', 'applies_to': 'Fixture', 'value': 'Fixture',
+            'source': 'https://state.gov.in/rule', 'checked': '2026-11-22',
+            'next_check': '2026-12-01',
+        }
+        for day, expected in ((23, False), (24, True)):
+            today = date(2026, 11, day)
+            jobs = list(heartbeat.due_rule_sources([rule], today))
+            errors, warnings = validate_rules(yaml.safe_dump([rule]), 'fixture', today)
+            self.assertFalse(errors)
+            self.assertEqual(bool(warnings), expected)
+            self.assertEqual(bool(jobs), expected)
+        with patch.object(heartbeat, 'build_opener') as opener:
+            response = opener.return_value.open.return_value.__enter__.return_value
+            response.read.return_value = b'public rule fixture'
+            result = heartbeat.run_job(jobs[0][0], jobs[0][3], {}, None)
+            self.assertEqual(result['rules'], ['State example'])
+            self.assertEqual(result['status'], 'retrieved for review')
+            self.assertIn('sample_sha256', result)
+
     def test_replaced_runner_retains_drafts_due_work_and_scout_baseline(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

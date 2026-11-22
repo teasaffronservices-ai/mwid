@@ -1,7 +1,8 @@
 """Run due MWID public scouts and prepare review-only desk drafts."""
 
 import argparse
-from datetime import datetime
+from datetime import date, datetime
+from hashlib import sha256
 import json
 import os
 from pathlib import Path
@@ -9,10 +10,13 @@ import sqlite3
 import subprocess
 import sys
 from urllib.parse import quote, urlsplit
+from urllib.error import URLError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from zoneinfo import ZoneInfo
 
 import yaml
+
+from rule_validation import RULE_RECHECK_LEAD_DAYS, india_today, source_error
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -123,7 +127,36 @@ def due_jobs(config, tasks, scouts, sources):
     return jobs
 
 
+def due_rule_sources(rules, today):
+    """Group the India state rules due for source retrieval by public URL."""
+    sources = {}
+    for rule in rules:
+        if rule.get("source_kind", "primary") != "primary" or source_error(rule):
+            continue
+        due = date.fromisoformat(str(rule["next_check"]))
+        if (due - today).days <= RULE_RECHECK_LEAD_DAYS:
+            sources.setdefault(rule["source"], []).append(rule["rule"])
+    for url, names in sources.items():
+        job_id = sha256(url.encode()).hexdigest()
+        yield "rule-source", job_id, "daily", (url, names)
+
+
+def recheck_rule_source(url, names):
+    # No redirects or credentials. Store observations, never fetched content.
+    try:
+        with build_opener(NoRedirect()).open(url, timeout=5) as response:
+            sample = response.read(64 * 1024)
+        result = {"status": "retrieved for review" if sample else "empty response"}
+        if sample:
+            result["sample_sha256"] = sha256(sample).hexdigest()
+    except (OSError, URLError) as error:
+        result = {"status": "fetch failed", "http_status": getattr(error, "code", None)}
+    return dict(result, rules=names, source=url)
+
+
 def run_job(kind, item, models, state):
+    if kind == "rule-source":
+        return recheck_rule_source(*item)
     if kind == "scout":
         changes = scout_result(item, state)
         return {"changes": changes} if changes else None
@@ -145,6 +178,7 @@ def main():
         buckets = periods(datetime.now(ZoneInfo(config.get("timezone", "Asia/Kolkata"))))
         jobs = due_jobs(config, read_yaml(ROOT / "heartbeats.yaml"),
                         read_yaml(ROOT / "scouts/scouts.yaml"), read_yaml(ROOT / "scouts/sources.yaml"))
+        jobs = jobs + list(due_rule_sources(read_yaml(ROOT / "rules/india/state.yaml"), india_today()))
         args.state_dir.mkdir(parents=True, exist_ok=True)
         connection = sqlite3.connect(args.state_dir / "heartbeat.sqlite3", timeout=35)
         failed = False

@@ -7,6 +7,9 @@ import yaml
 import unicodedata
 
 
+RULE_RECHECK_LEAD_DAYS = 7
+
+
 def rule_name_key(name):
     """Ignore cosmetic Unicode, case and spacing differences, not legal scope."""
     return ' '.join(unicodedata.normalize('NFKC', str(name)).casefold().split())
@@ -111,6 +114,9 @@ def validate_rules(text, label, today=None):
             errors.append(f'{at}: checked is in the future')
         if len(dates) == 2 and dates['next_check'] < dates['checked']:
             errors.append(f'{at}: next_check precedes checked')
-        if 'next_check' in dates and dates['next_check'] < today:
-            warnings.append(f"{at}: re-check due {dates['next_check']}")
+        if 'next_check' in dates:
+            remaining = (dates['next_check'] - today).days
+            if remaining <= RULE_RECHECK_LEAD_DAYS:
+                status = 'overdue' if remaining < 0 else 'approaching'
+                warnings.append(f"{at}: {name}: re-check {status} ({dates['next_check']})")
     return errors, warnings
