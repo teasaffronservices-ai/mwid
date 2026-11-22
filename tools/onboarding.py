@@ -19,7 +19,7 @@ QUESTIONS = json.loads((ROOT / 'onboarding/questions.yaml').read_text())['questi
 
 
 def professional_tax_status(state, today=None, period=None):
-    """Return a tri-state screening decision with named Tax verification evidence."""
+    """Return a screening decision with named Tax verification evidence."""
     result = {"decision": None, "rules": [], "issues": []}
     if not isinstance(state, str):
         result["issues"].append({"issue": "missing location"})
@@ -34,7 +34,7 @@ def professional_tax_status(state, today=None, period=None):
         known, decisions = set(), set()
         for rule in rules:
             groups = {key: rule.get(key, []) for key in
-                      ("screening_states", "non_levying_states", "unresolved_states")}
+                      ("screening_states", "non_levying_states", "local_body_states", "unresolved_states")}
             for values in groups.values():
                 if not isinstance(values, list) or any(not isinstance(v, str) for v in values):
                     raise ValueError("invalid jurisdiction list")
@@ -61,7 +61,8 @@ def professional_tax_status(state, today=None, period=None):
             elif "unresolved_states" in matched or len(matched) != 1:
                 issue["issue"] = "scope unresolved or conflicting"
             else:
-                decisions.add(matched[0] == "screening_states")
+                decisions.add({"screening_states": True, "non_levying_states": False,
+                               "local_body_states": "local_body_evidence"}[matched[0]])
                 continue
             result["issues"].append(issue)
         if any(location in known for location in locations):
@@ -80,7 +81,7 @@ def professional_tax_status(state, today=None, period=None):
 
 
 def professional_tax_gate(state, today=None, period=None, *, stale_rules=None, issues=None):
-    """Return True for verified levy, False for verified non-levy, or None."""
+    """Return an evidence routing decision, a skip, or an unresolved hold."""
     result = professional_tax_status(state, today, period)
     if stale_rules is not None:
         stale_rules.extend(issue["rule"] for issue in result["issues"]
@@ -154,6 +155,10 @@ def next_question(state):
         status[key] = "pending"
         if question is None:
             question = dict(q)
+            if key == "professional_tax" and gate == "local_body_evidence":
+                question["jurisdiction_scope"] = "local_body_evidence"
+                question["prompt"] = ("Which municipality, cantonment or other local body covers the workplace? "
+                                      "Share any profession tax notice or registration for that location.")
             if invalid:
                 question["issue"] = "Unexpected answer. Clarify the offered choices without guessing; defer if unavailable."
 

@@ -194,7 +194,7 @@
 - rule: Delhi profession tax local-body screening
   applies_to: Delhi employer onboarding evidence collection, including Cantonment workplaces
   value: 'Directorate General Defence Estates Annual Administration Report 2023-24, Delhi revenue section 3(b), reports profession tax on trades in Delhi Cantonment and non-levy in adjoining municipalities. Ask for existing employer evidence and identify the actual workplace local body within that answer. Do not infer an entire-NCT exemption or employee withholding from a tax on trades. This screening asks for evidence only; it sets no payroll rate, threshold or filing date and authorises no deduction. Historical notices and any other-state workplaces remain separately reviewable.'
-  screening_states:
+  local_body_states:
   - Delhi
   source: https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2025/03/20250313722768798.pdf
   checked: '2026-11-22'
@@ -207,5 +207,36 @@
   effective_from: '2004-04-01'
   source: https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf
   corroborating_source: https://environment.rajasthan.gov.in/content/dam/agriculture/Agriculture%20Department/gram/publications/investor_guide.pdf
+  checked: '2026-11-22'
+  next_check: '2026-12-01'
+- rule: Mizoram profession tax evidence routing
+  applies_to: Mizoram employer onboarding
+  value: The 1995 Act authorises profession tax and excludes Lai, Mara and Chakma autonomous district council areas from its extent. Gather workplace and employer evidence. For council workplaces verify their separate regulations. Confirm current local scope before withholding.
+  screening_states: [Mizoram]
+  source: https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf
+  corroborating_source: https://dpar.mizoram.gov.in/uploads/qms/83f352e77e1f58e930379d267ce5d5d3/notification-of-public-services-under-mrtps-act-2015.pdf
+  checked: '2026-11-22'
+  next_check: '2026-12-01'
+- rule: Puducherry profession tax local-body screening
+  applies_to: Puducherry employer onboarding
+  value: The Municipalities Amendment Act 2017 and the Local Administration Department taxation register support municipal evidence collection. Identify the workplace municipality or commune and confirm its law and assessment before advising on withholding.
+  local_body_states: [Puducherry]
+  source: https://lad.py.gov.in/sites/default/files/profession-tax-municipalities-act-no.5.pdf
+  corroborating_source: https://lad.py.gov.in/taxation
+  checked: '2026-11-22'
+  next_check: '2026-12-01'
+- rule: Chhattisgarh state profession tax exemption
+  applies_to: Chhattisgarh current state employer onboarding
+  value: Notification F-10/22/2011/CT/V(22) exempts operation of the Vritti Kar Adhiniyam from 2011-04-01. Skip the state certificate question after that date. Check historical periods and any separate local levy independently.
+  non_levying_states: [Chhattisgarh]
+  effective_from: '2011-04-01'
+  source: https://comtax.cg.nic.in/pages/74.pdf
+  checked: '2026-11-22'
+  next_check: '2026-12-01'
+- rule: Jammu and Kashmir profession tax applicability
+  applies_to: Jammu and Kashmir current employer onboarding
+  value: The State Taxes Department inventory explicitly lists profession tax as inapplicable in Jammu and Kashmir. Skip the state employer evidence question and verify any separate workplace jurisdiction.
+  non_levying_states: [Jammu and Kashmir]
+  source: https://singlewindow.jk.gov.in/assets/pdfs/State_Taxes.pdf
   checked: '2026-11-22'
   next_check: '2026-12-01'

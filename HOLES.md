@@ -256,6 +256,25 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
     ],
     "close_when": "Read full Act commencement instrument and any corrigenda; reconcile specific section before reliance.",
     "hold": "No claim that a specific Act duty is operative solely because a Rules mirror loaded."
+  },
+  {
+    "id": "profession-tax-jurisdiction-coverage",
+    "status": "open",
+    "files": [
+      "onboarding/README.md",
+      "rules/india/state.yaml"
+    ],
+    "gap": "Current profession tax coverage remains unresolved for Arunachal Pradesh, Goa, Himachal Pradesh, Uttarakhand, Andaman and Nicobar Islands, Chandigarh, Dadra and Nagar Haveli and Daman and Diu, Ladakh, and Lakshadweep.",
+    "owner": "tax-and-compliance.registrations-and-licences",
+    "checked": "2026-11-22",
+    "source": "https://www.indiacode.nic.in/",
+    "alternative": "https://www.mea.gov.in/india-at-glance.htm",
+    "result": "India Code returned a migration page. The MEA jurisdiction directory is useful for routing but does not establish tax treatment. Search surfaced an older Uttarakhand finance commission submission, not a current applicability notice. Goa printing press gazette retrieval returned HTTP 403. No present levy or exemption inferred for any listed jurisdiction.",
+    "evidence": [
+      "onboarding/README.md"
+    ],
+    "close_when": "Read a current official applicability statement or operative legislation and any commencement, exemption and local notifications for each jurisdiction.",
+    "hold": "Route to Tax as unverified. Do not infer a levy or exemption from a missing registry entry."
   }
 ]
 ```

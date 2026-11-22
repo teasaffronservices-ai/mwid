@@ -30,3 +30,12 @@ Use a full state name, optionally followed by a comma and city, as in the saved 
 Good: Maharashtra, Pune and people=yes opens the employer evidence question. Haryana and people=yes skips it using the government memo. Odisha skips only for periods from the registry effective date and retains the arrears caveat. Delhi opens evidence collection because the official Cantonment report establishes local levy scope; name the workplace local body in the existing professional_tax answer, never assume all Delhi payroll is taxable. Rajasthan skips the current employer question under its rescission rule, with historical periods held separately. Punjab asks for evidence under its State Development Tax regime. Bad: using absence from the levying list as evidence that no tax is payable.
 
 Log the question ID, rule name, checked date, verification owner and unresolved status with `python3 governance/ledger.py add founder-office.chief-of-staff onboarding '<event; question ID; rule reference; state>'`. Keep answers and employee details in private founder memory. If the founder is unavailable, hold unresolved payroll decisions and retain the verification queue. No registration, filing or payment is performed by onboarding.
+
+Delhi and Puducherry return `local_body_evidence`. The question collects the
+workplace authority and any notice without classifying the entire territory as
+levying. Mizoram routes employer evidence, including separate checks for
+autonomous districts. Chhattisgarh and Jammu and Kashmir skip the current state
+certificate question under the cited official evidence. See `rules/india/state.yaml`
+for source URLs and checked dates.
+
+Verification hole: profession-tax-jurisdiction-coverage
