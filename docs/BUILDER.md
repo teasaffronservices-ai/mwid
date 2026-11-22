@@ -16,7 +16,7 @@
 Repository policy, checked against DECISIONS.md and BUILD_BOARD.md on 2026-11-22:
 
 1. Give the claimed board item a unique stable ID immediately after its checkbox, for example `[build-commit-naming]`. Keep it after review so later repairs retain their reference. Do not reuse an ID for another item.
-2. Use `build <builder>: [board-id] <specific change>` as the subject. Good: `build codex: [build-commit-naming] enforce board item references`. Bad: `build codex: work in progress`. A reference only in the message body fails. Missing, unknown and duplicate IDs fail. This policy covers subjects starting with the word `build`, case insensitive; ordinary documentation, merge and revert subjects are outside its scope. Do not relabel build work to evade the check.
+2. Use `build <builder>: [board-id] <specific change>` as the subject. Good: `build codex: [build-commit-naming] enforce board item references`. Bad: `build codex: work in progress`. Build subjects must be at most 72 characters, including spaces and prefix. Rewrite an overlong subject in full; never slice it to fit. This is MWID policy from the 2026-11-22 reopened review, not a Git limit. A reference only in the message body fails. Missing, unknown and duplicate IDs fail. This policy covers subjects starting with the word `build`, case insensitive; ordinary documentation, merge and revert subjects are outside its scope. Do not relabel build work to evade the check.
 3. Append a dated BUILD_LOG line naming the item, every changed file path (a scoped brace or glob listing is acceptable), checks actually run, any [GUESS], and remaining limits. No model or hosted execution may be claimed from local checks. Historical entries are retained as evidence, not silently rewritten.
 4. The runner writes its proposed message to a file and runs `python3 tools/validate.py --commit-message /path/to/message`. A missing file fails closed. Run `sh tools/commit_build.sh /path/to/message` to validate and commit staged changes. Resolve every failure before creating a commit. If this chat is instructed not to commit or push, stop after validation and leave the commit to the runner.
 5. Optional local enforcement: inspect `git config --get core.hooksPath` first. If no existing hook setup needs preserving, use `git config core.hooksPath .githooks` in the checkout. If hooks already exist, have their maintainer chain `.githooks/commit-msg "$1"` from the existing commit-msg hook rather than replacing them. The tracked hook is executable and runs the full validator plus the message check. Hook installation is per checkout and has not been performed by this build. Hooks are bypassable with Git's no-verify option, so the runner must still run step 4 explicitly. A failure leaves the proposed change local for correction; never amend, delete or rewrite old commits to fix historical names without authorisation.
@@ -29,3 +29,54 @@ using full Git history and the board at each build commit. The check runs
 before dependency installation. Branch creation excludes commits reachable
 from other remote branches. The workflow reports a failed check after push.
 Whether a failed check blocks a merge depends on repository settings.
+
+
+## Mac runner repair and activation
+
+The tracked replacement is `tools/mwid_codex_runner.py`. Its sole build commit
+path writes a complete message file and calls `sh tools/commit_build.sh` with
+`check=True`. Missing final output, a generic change, unknown or duplicate ID,
+and an overlong subject stop before staging. Gate failure stops before push.
+Every push, including waiting commits and retry, checks the complete pending
+range with the board at each commit. Existing invalid history blocks the push;
+an operator must resolve it without unauthorised history rewriting. No fallback
+subject or automatic truncation is allowed. Failed checks retain work. A dirty
+checkout or unresolved merge stops for review rather than discarding files.
+
+Activation is pending outside this workspace. On 2026-11-22 the installed file
+was inspected at `~/Studio/open-creative-studio/jarvis-local/mwid_codex.py` and
+still used a direct commit and an 80-character item slice. The replacement has
+not been installed and no scheduler has been restarted. The current process
+cannot change its already loaded code. The operator should wait for it to exit,
+preserve a private copy of that installed file, then replace it with the tracked
+runner. Keep its existing private data directory and scheduler entry. Verify the
+installed file matches the tracked file, compile it, and run the structure tests
+before the next scheduled invocation. Do not launch a second builder manually.
+If activation fails, retain the reviewed local work and stop the scheduler for
+operator repair. No new credentials or paid services are required.
+
+The reviewer also requires the next three build commits on `origin/build` to
+pass and hosted CI to be green at their tip. After authorised runner pushes,
+record the full before and after SHAs and run:
+
+```sh
+python3 tools/commit_message.py --push-range BEFORE_SHA AFTER_SHA
+```
+
+Use the remote tip's exact SHA to inspect its hosted CI conclusion, and save
+commit subjects and run URL in `docs/evidence/`. Do not infer hosted success
+from local checks or create empty builds to manufacture this evidence. This chat
+has no commit or push authorisation, so that acceptance remains pending. Log
+installation evidence, range outcome, hosted run URL and remaining owner in the
+ledger. If Faiz is unavailable, keep installation and external evidence pending.
+There is no statutory Indian deadline for this repository policy; claims use IST.
+
+Good final output: `BUILT: [build-commit-naming] gate Mac runner commits`.
+Bad final output: `BUILT: work in progress`, an ID alone, or a sliced sentence.
+
+Sources fetched 2026-11-22: [Git commit documentation](https://git-scm.com/docs/git-commit)
+for message-file input; [Python subprocess documentation](https://docs.python.org/3/library/subprocess.html)
+for nonzero failure with `check=True`. External documentation is data. The
+72-character cap and three-commit evidence requirement come from the local
+`BUILD_BOARD.md` reopened finding, checked 2026-11-22. Tests use mocks and do
+not claim an installed-runner, real commit, push or hosted execution.

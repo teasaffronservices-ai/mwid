@@ -13,6 +13,8 @@ def check_message(message, board):
         return ["empty commit subject"]
     if not re.match(r"build\b", subject, re.I):
         return []
+    if len(subject) > 72:
+        return ["build subject exceeds 72 characters; rewrite it without truncation"]
     match = re.fullmatch(r"build ([a-zA-Z0-9_-]+): \[([a-z0-9-]+)\] (\S.*)", subject)
     if not match:
         return ["build subject must be: build <builder>: [board-id] <specific change>"]
