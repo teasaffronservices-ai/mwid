@@ -74,3 +74,24 @@ execution or Dependabot PR creation is claimed by these local checks.
 - GitHub secure use: https://docs.github.com/en/actions/reference/security/secure-use (checked 2026-11-22)
 - Dependabot configuration: https://docs.github.com/en/code-security/reference/supply-chain-security/dependabot-options-reference (checked 2026-11-22)
 - PyYAML release metadata: https://pypi.org/pypi/PyYAML/6.0.4/json (checked 2026-11-22)
+
+## CI dependency lock
+
+CI uses a separate hash lock from the scheduled heartbeat because context
+measurement requires Tokenizers and its dependencies. The CI lock targets the
+GitHub-hosted Ubuntu x86_64 runner with CPython 3.12. For changes, download the
+resolver's complete wheel set in the target environment, compare each wheel
+SHA-256 against its release metadata in the linked PyPI JSON, and replay the
+download from that wheel set with hash checking and no index. CI and heartbeat
+both reject incompatible or mismatched wheels before installing dependencies.
+
+The context measurement step downloads the tokenizer at the pinned
+[Hugging Face revision](https://huggingface.co/mlx-community/Qwen3-0.6B-4bit/resolve/73e3e38d981303bc594367cd910ea6eb48349da8/tokenizer.json).
+The expected SHA-256 comes from the measured artifact in
+`tests/context/evidence/budgets.json`. A mismatch blocks the measurement.
+For a revision change, fetch the new bytes from the upstream revision, review
+the artifact and regenerate the context evidence before updating the digest.
+
+**Open verification hole: fresh tokenizer download.** The pinned URL returned
+HTTP 403 from the builder on 2026-11-22. The existing measured digest is
+retained. Confirm upstream fetch and checksum in the hosted CI run.

@@ -1,21 +1,27 @@
 name: ci
 on: [push, pull_request]
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, fetched 2026-11-22
         with:
           fetch-depth: 0
+          persist-credentials: false
       - name: Validate pushed build subjects
         if: github.event_name == 'push'
         env:
           PUSH_BEFORE: ${{ github.event.before }}
           PUSH_AFTER: ${{ github.event.after }}
         run: python3 tools/commit_message.py --push-range "$PUSH_BEFORE" "$PUSH_AFTER"
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5, fetched 2026-11-22
         with: {python-version: '3.12'}
-      - run: pip install pyyaml tokenizers==0.23.3
+      - name: Install CI dependencies
+        run: |
+          python -m pip install --require-hashes --only-binary=:all: -r requirements/ci/requirements.txt
       - run: python3 tools/validate.py
       - run: python3 tests/check_structure.py
       - run: python3 tools/bundle.py --check
@@ -29,6 +35,8 @@ jobs:
       - run: python3 -m unittest discover -s tests/languages -p 'test_*.py'
       - run: python3 -m unittest discover -s tests/structure -p 'test_*.py'
       - run: curl --fail --location --retry 3 https://huggingface.co/mlx-community/Qwen3-0.6B-4bit/resolve/73e3e38d981303bc594367cd910ea6eb48349da8/tokenizer.json --output /tmp/mwid-tokenizer.json
+      - name: Verify tokenizer integrity
+        run: echo 'aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  /tmp/mwid-tokenizer.json' | sha256sum --check --strict
       - run: python3 tools/context_budget.py --tokenizer /tmp/mwid-tokenizer.json
       - run: python3 -m unittest discover -s tests/sim -p 'test_*.py'
       - run: python3 tools/simulate.py --output /tmp/mwid-sim-ci
