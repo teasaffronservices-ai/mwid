@@ -3,8 +3,8 @@
 ## Scope
 
 Internal acceptance source: BUILD_BOARD.md `[ci-full-suite]`, reviewer findings of
-2026-11-22, checked locally on 2026-11-22. The acceptance still requires a hosted
-green CI run. Local execution alone cannot close that gate. This build does not
+2026-11-22, checked locally on 2026-11-22. Hosted evidence for the repaired commit is recorded below. Local execution
+alone cannot close the hosted gate. Independent reviewer acceptance is pending. This build does not
 commit, push, dispatch Actions or change repository settings.
 
 ## Reproduce and hand off
@@ -63,3 +63,18 @@ no specific change description after its board ID. Read the job via GitHub API
 on 2026-11-22. Preserve historical commits. The next runner subject must include
 the description, for example `build codex: [ci-full-suite] refresh current context evidence`.
 This item remains reopened until a new exact-commit hosted run passes.
+
+## Hosted result verified, 2026-11-22
+
+GitHub API read through `gh run view 44965813325` confirms push CI succeeded
+for exact commit `9137f25c892e76b0f9e5817c44a8ca4f40ae7535`, the checkout
+HEAD at verification. Run: https://github.com/teasaffronservices-ai/mwid/actions/runs/44965813325.
+Job completed at 2026-11-22 00:16:59 UTC (05:46:59 IST).
+Raw response: `docs/evidence/ci-full-suite-2026-11-22.json`.
+All ten test-folder discovery steps succeeded, along with the pushed-subject
+gate, validator, structure check, bundle check, tokenizer fetch, context
+measurement and simulation replay. This supersedes the pending hosted status
+in the earlier dated recheck; its failed run remains historical evidence.
+Only evidence and handoff documentation changed in this closure. No new code,
+commit, push, workflow dispatch or repository setting change was performed.
+The board is built, with independent reviewer acceptance still pending.
