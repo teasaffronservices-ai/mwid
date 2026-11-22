@@ -7,9 +7,9 @@
 
 - rule: "DPDP Rules phased commencement"
   applies_to: "Workflows assessing the DPDP Rules"
-  value: "Rules 1, 2 and 17 through 21 commence at publication. Rule 4 follows one year after publication. Rules 3, 5 through 16, 22 and 23 follow eighteen months after publication. Check any corrigenda and the applicable Act provision."
-  source: "https://egazette.gov.in/WriteReadData/2025/267650.pdf?v=20261014102521"
-  checked: "2026-11-20"
+  value: "Published G.S.R. 846(E), Gazette of India Extraordinary No. 760, 13 November 2025. Rules 1, 2 and 17 through 21 commence on 13 November 2025. Rule 4 follows one year after publication (13 November 2026). Rules 3, 5 through 16, 22 and 23 follow eighteen months after publication (13 May 2027). Check any corrigenda and the applicable Act provision. Gazette copy egazette.gov.in/WriteReadData/2025/267650.pdf timed out on 2026-11-22; dates read from the MeitY copy of the same Gazette."
+  source: "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+  checked: "2026-11-22"
   next_check: "2026-12-01"
 
 - rule: "DPDP consent and withdrawal"
