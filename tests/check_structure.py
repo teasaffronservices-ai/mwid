@@ -42,9 +42,35 @@ def ci_coverage_errors(root):
             for directory in sorted(required - covered)]
 
 
+def board_item_errors(board):
+    """Check board policy against active rows, using IDs recognized by the commit gate."""
+    ids, descriptions = {}, {}
+    errors = []
+    for number, line in enumerate(board.splitlines(), 1):
+        row = re.fullmatch(r"- \[([ xb])\] (.*)", line)
+        if not row:
+            continue
+        status, description = row.groups()
+        item = re.fullmatch(r"\[([a-z0-9-]+)\] (\S.*)", description)
+        if item:
+            item_id, description = item.groups()
+            if item_id in ids:
+                errors.append(f"BUILD_BOARD.md:{number}: duplicate item ID {item_id} (line {ids[item_id]})")
+            ids.setdefault(item_id, number)
+        elif status != "x" or description.startswith("["):
+            errors.append(f"BUILD_BOARD.md:{number}: missing or invalid item ID")
+
+        key = " ".join(description.casefold().split())
+        if key in descriptions:
+            errors.append(f"BUILD_BOARD.md:{number}: duplicate item text (line {descriptions[key]})")
+        descriptions.setdefault(key, number)
+    return errors
+
+
 def main():
     R = Path(__file__).resolve().parents[1]; bad = []
     bad.extend(ci_coverage_errors(R))
+    bad.extend(board_item_errors((R / "BUILD_BOARD.md").read_text()))
     T = json.loads((R / "docs/task_inventory.json").read_text())
     slug = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
     for dep, desks in T.items():
