@@ -164,3 +164,14 @@ exclusive limit. Prior reports are preserved in
 must not be mistaken for current evidence. The simulation was rerun separately
 and all three outputs exactly reproduced the saved reports. CI handoff and its
 hosted acceptance hold are documented in docs/CI_REPAIR.md.
+
+## Current payload rerun, 2026-11-22
+
+After the consumer rule consolidation and Founder Office repair, refreshed all
+52 payload measurements and re-executed all five CPU calls with the documented
+pinned artifacts. Prior evidence is retained in
+`tests/context/evidence/history/2026-11-22-before-ci-refresh/`.
+Actual answers receive two passes, one partial and two failures. The security
+answer hit the 256-token cap and is failed for truncation and unsafe instructions.
+The evidence gate allows a recorded length stop only with a failed review.
+Model adoption remains rejected. This is local inference, not hosted CI.

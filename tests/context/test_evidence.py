@@ -24,7 +24,10 @@ class EvidenceTests(unittest.TestCase):
             self.assertEqual(row['request'], case['request'])
             payload = payloads[case['context']][1]
             self.assertEqual(row['payload_sha256'], hashlib.sha256(payload.encode()).hexdigest())
-            self.assertEqual(row['finish_reason'], 'stop')
+            self.assertIn(row['finish_reason'], {'stop', 'length'})
+            if row['finish_reason'] == 'length':
+                verdict = next(item for item in review['cases'] if item['id'] == row['id'])
+                self.assertEqual(verdict['verdict'], 'fail', 'Truncated output cannot pass review')
         self.assertEqual(review['acceptance']['model_adoption'], 'rejected')
         self.assertTrue(any(row['verdict'] == 'fail' for row in review['cases']))
 

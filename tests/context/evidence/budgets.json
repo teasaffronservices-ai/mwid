@@ -1,5 +1,5 @@
 {
-  "measured_at": "2026-11-21T22:34:36.837175+00:00",
+  "measured_at": "2026-11-22T00:14:17.896931+00:00",
   "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
   "scope": "public file payload only; excludes chat template, requests, history and response",
   "contexts": [
@@ -42,10 +42,10 @@
         "org/agents/brand-and-creative/copy.md",
         "playbooks/brand-and-creative/copy.md"
       ],
-      "tokens": 2211,
+      "tokens": 2212,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "a19d031e04d450669e310492268df910fb7cdacd42505c528227f0b821a3602e"
+      "sha256": "3d0c439a1a40451a5ea350606a2aba810cbd8195d643c4c686417905acc67245"
     },
     {
       "context": "brand-and-creative/design",
@@ -55,10 +55,10 @@
         "org/agents/brand-and-creative/design.md",
         "playbooks/brand-and-creative/design.md"
       ],
-      "tokens": 2196,
+      "tokens": 2197,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "748e6d655a89ae9162ca96a8e8b219d1eaef30ed6bb01ec79f99f01dd096da3d"
+      "sha256": "f0406b31d9feb033ab7bbc3f5c685789d72a84c58480ce1d84d16c4326af2db9"
     },
     {
       "context": "brand-and-creative/video-and-audio",
@@ -107,10 +107,10 @@
         "org/agents/content-and-social/planning.md",
         "playbooks/content-and-social/planning.md"
       ],
-      "tokens": 2017,
+      "tokens": 2018,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "bf9627d4534ee9775b4c7eeb2b88844832a1fffd3f1b48d271855cedc906ab49"
+      "sha256": "16d4327b062ac6d1a13693d484eb7cac8cbfc4ec9e3800522ba2fce1e1ebf50c"
     },
     {
       "context": "content-and-social/publishing",
@@ -120,10 +120,10 @@
         "org/agents/content-and-social/publishing.md",
         "playbooks/content-and-social/publishing.md"
       ],
-      "tokens": 1954,
+      "tokens": 1955,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "3fe3a46ab08d03957d4d725fb6a23ede6dd1848ee8b1fc5225ccd7922d11e798"
+      "sha256": "412e2df3e444f4567ffe6872232ab7de2e35671a9d02b9b8bd49c0c877b2ca00"
     },
     {
       "context": "digital-and-tech/security",
@@ -224,10 +224,10 @@
         "org/agents/founder-office/calendar-and-inbox.md",
         "playbooks/founder-office/calendar-and-inbox.md"
       ],
-      "tokens": 1345,
+      "tokens": 1923,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "85e0b9f1ffe315fd5e3496b162f89ca0a0993a7a38eca1f75c5f86b7d6f1225d"
+      "sha256": "8b801aa86b6c6bab494afa6b97dd8cfbe0905a72af7855b18c71697c8204d8cf"
     },
     {
       "context": "founder-office/chief-of-staff",
@@ -237,10 +237,10 @@
         "org/agents/founder-office/chief-of-staff.md",
         "playbooks/founder-office/chief-of-staff.md"
       ],
-      "tokens": 3341,
+      "tokens": 3423,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "395273b28fc0c0131ea7ca1221ffc3e9520585687e941916263f308d89758122"
+      "sha256": "842bfe7c0f9f543b46d6691147a78f3fd5a385b8f2d723f385e7cd3c52f17846"
     },
     {
       "context": "founder-office/founder-growth",
@@ -250,10 +250,10 @@
         "org/agents/founder-office/founder-growth.md",
         "playbooks/founder-office/founder-growth.md"
       ],
-      "tokens": 1289,
+      "tokens": 1658,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "8a77165f2f8477a7d3aa81a1fe503356a9b302a8adcbaef2c52b8e1362b912ee"
+      "sha256": "aca7c0ab79be509ea78d17f9121361eaee405e41f8eb24bdea91102efe4a4563"
     },
     {
       "context": "governance/cost-control",
@@ -432,10 +432,10 @@
         "org/agents/marketing-and-growth/search-and-listings.md",
         "playbooks/marketing-and-growth/search-and-listings.md"
       ],
-      "tokens": 1832,
+      "tokens": 1833,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "c246079c90a465afacbb679e7303c1689042d20175a7998b121ecc83a83b6b82"
+      "sha256": "d06184a8fb9e2c38665a93e9a2e14f40b200f560e4d04ab2cf89347c114c389f"
     },
     {
       "context": "operations/delivery-and-logistics",
@@ -627,10 +627,10 @@
         "org/agents/strategy/pricing.md",
         "playbooks/strategy/pricing.md"
       ],
-      "tokens": 2047,
+      "tokens": 2048,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "054e24d3a4872c1dd9e3ad9c7643a68b42a4f0b4c8032db656a2a3a9cbd25a9c"
+      "sha256": "5332492c17947edf716c16373f1d2ac8212166ccea6d6f2d2af22da3c7f4fe5c"
     },
     {
       "context": "tax-and-compliance/calendar",

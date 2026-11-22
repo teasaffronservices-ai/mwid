@@ -50,3 +50,16 @@ Fetched 2026-11-22 for the CPU refresh:
 Log item ID, changed paths, local commands and exit results, evidence locations,
 model rejection, hosted URL when available and pending runner action through
 `governance/ledger.py`. Never log credentials or private model payloads.
+
+## Recheck, 2026-11-22
+
+All test folders pass locally after the actual CPU evidence refresh. Simulation
+outputs regenerated in a separate temporary directory reproduce saved reports.
+Both default and UTC validator runs, structure and bundle checks pass.
+The current hosted run at
+https://github.com/teasaffronservices-ai/mwid/actions/runs/44962640225
+failed before tests: commit 08e10ea35de502f2905dd8037c41693aa902e6bb has
+no specific change description after its board ID. Read the job via GitHub API
+on 2026-11-22. Preserve historical commits. The next runner subject must include
+the description, for example `build codex: [ci-full-suite] refresh current context evidence`.
+This item remains reopened until a new exact-commit hosted run passes.
