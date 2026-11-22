@@ -80,3 +80,24 @@ for nonzero failure with `check=True`. External documentation is data. The
 72-character cap and three-commit evidence requirement come from the local
 `BUILD_BOARD.md` reopened finding, checked 2026-11-22. Tests use mocks and do
 not claim an installed-runner, real commit, push or hosted execution.
+
+## Keep build history fast-forward
+
+Push only fast-forward updates to `build`. The commit helper validates the
+message and creates a normal local commit. It does not push. If the remote tip
+moves forward, integrate it and rerun the checks before pushing. If the remote
+tip itself was rewritten, stop and report the old and new commit IDs for
+maintainer review. Do not repair history by rewriting it again.
+
+The CI push guard checks GitHub's `forced` event field for `refs/heads/build`
+before checkout. A forced update fails the workflow. GitHub delivers this
+event after the ref moves, so the maintainer must disable force pushes in the
+server-side protection or ruleset to reject the update at Git receive time.
+An older revision that lacks the workflow can also escape CI detection.
+
+**Open verification hole: server-side branch protection.** The branch
+protection API returned HTTP 403 from the cloud builder on 2026-11-23 IST.
+The repository's configured restrictions could not be verified.
+
+- [GitHub push webhook payload](https://docs.github.com/en/webhooks/webhook-events-and-payloads#push), checked 2026-11-23 IST.
+- [GitHub protected branch force-push settings](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches#allow-force-pushes), checked 2026-11-23 IST.

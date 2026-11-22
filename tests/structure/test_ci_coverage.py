@@ -1,6 +1,7 @@
 """CI coverage contract with isolated synthetic workflows."""
 import importlib.util
 from pathlib import Path
+import subprocess
 import tempfile
 import unittest
 import yaml
@@ -11,6 +12,23 @@ spec.loader.exec_module(module)
 
 
 class CoverageTests(unittest.TestCase):
+    def test_build_force_update_guard_fails_closed_before_checkout(self):
+        workflow_path = Path(__file__).resolve().parents[2] / ".github/workflows/ci.yml"
+        steps = yaml.safe_load(workflow_path.read_text())["jobs"]["validate"]["steps"]
+        guard = steps[0]
+        self.assertEqual(
+            guard["if"],
+            "github.event_name == 'push' && github.event.ref == 'refs/heads/build'",
+        )
+        self.assertEqual(guard["env"]["PUSH_FORCED"], "${{ github.event.forced }}")
+        for flag, expected in (("true", 1), ("", 1), ("false", 0)):
+            with self.subTest(flag=flag):
+                result = subprocess.run(
+                    ["sh", "-c", guard["run"]], env={"PUSH_FORCED": flag},
+                    capture_output=True, check=False,
+                )
+                self.assertEqual(result.returncode, expected)
+
     def check(self, steps, files=("tests/new/test_case.py",), conditional=False):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

@@ -7,6 +7,15 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
+      - name: Reject force updates to build in CI
+        if: github.event_name == 'push' && github.event.ref == 'refs/heads/build'
+        env:
+          PUSH_FORCED: ${{ github.event.forced }}
+        run: |
+          if [ "$PUSH_FORCED" != false ]; then
+            echo "::error::CI rejected a forced build update or a missing force-push flag."
+            exit 1
+          fi
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, fetched 2026-11-22
         with:
           fetch-depth: 0
