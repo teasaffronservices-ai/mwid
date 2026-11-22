@@ -191,19 +191,21 @@
   source: https://niveshmitra.up.nic.in/eodbp.aspx
   checked: '2026-11-22'
   next_check: '2026-12-01'
-- rule: Delhi profession tax scope verification
-  applies_to: Delhi employer onboarding pending primary current scope evidence
-  value: Historical Delhi Finance Commission discusses possible profession-tax collections, including Cantonment Board. It does not prove a current entire-NCT non-levy. A purported municipal non-levy letter on a third-party mirror is not sufficient primary evidence for every local body. Tax owns verification. Keep the certificate question blocked and make no deduction or exemption conclusion.
-  unresolved_states:
+- rule: Delhi profession tax local-body screening
+  applies_to: Delhi employer onboarding evidence collection, including Cantonment workplaces
+  value: 'Directorate General Defence Estates Annual Administration Report 2023-24, Delhi revenue section 3(b), reports profession tax on trades in Delhi Cantonment and non-levy in adjoining municipalities. Ask for existing employer evidence and identify the actual workplace local body within that answer. Do not infer an entire-NCT exemption or employee withholding from a tax on trades. This screening asks for evidence only; it sets no payroll rate, threshold or filing date and authorises no deduction. Historical notices and any other-state workplaces remain separately reviewable.'
+  screening_states:
   - Delhi
-  source: https://udd.delhi.gov.in/sites/default/files/UD/circulars-orders/odr201982138.pdf
+  source: https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2025/03/20250313722768798.pdf
   checked: '2026-11-22'
   next_check: '2026-12-01'
-- rule: Rajasthan profession tax scope verification
-  applies_to: Rajasthan employer onboarding pending primary current scope evidence
-  value: Third Finance Commission paragraph 6.15 reports ULB non-levy due to a state administrative directive. This historical municipal observation does not establish the current status of every state or panchayat levy. Do not infer statewide current exemption from it. Tax owns verification. Keep the certificate question blocked and make no deduction or exemption conclusion.
-  unresolved_states:
+- rule: Rajasthan profession tax notification rescission
+  applies_to: Rajasthan current employer onboarding; historical periods require separate review
+  value: 'S.O.319, notification F.4(5)FD/Tax-Div./91-Part-113 dated 2004-01-14, gazetted 2004-01-15 under sections 3, 4 and 7 of Act 12 of 2000, rescinds notifications 143 and 144 dated 2003-01-15 and 316 dated 2000-03-30 with effect from 2004-04-01. The state investor guide confirms profession-tax repeal. Skip the current employer profession-tax evidence question; preserve pre-effective-period assessments and arrears for Tax review. Rescission of levy notifications does not mean the entire parent Act was repealed or every municipal charge abolished. This gate makes no payment or filing proposal.'
+  non_levying_states:
   - Rajasthan
-  source: https://finance.rajasthan.gov.in/docs/fincommission/FC3.pdf
+  effective_from: '2004-04-01'
+  source: https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf
+  corroborating_source: https://environment.rajasthan.gov.in/content/dam/agriculture/Agriculture%20Department/gram/publications/investor_guide.pdf
   checked: '2026-11-22'
   next_check: '2026-12-01'

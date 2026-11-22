@@ -72,7 +72,7 @@ class Tree(unittest.TestCase):
                          'licence'}.isdisjoint(foreign))
         self.assertIn('shops_establishments', domestic)
         self.assertIn('professional_tax', run(dict(options, state='Karnataka, Bengaluru', people='yes')))
-        self.assertNotIn('professional_tax', run(dict(options, state='Delhi', people='yes')))
+        self.assertIn('professional_tax', run(dict(options, state='Delhi', people='yes')))
         self.assertNotIn('professional_tax', domestic)
         self.assertTrue({'approval_money_limit', 'deal_review', 'spending_alert',
                          'availability'}.issubset(domestic))
@@ -91,10 +91,11 @@ class Tree(unittest.TestCase):
     def test_professional_tax_state_gate_and_unknowns(self):
         options = dict(runtime='chat', stage='sparse', physical='no',
                        services='yes', marketplace='no', people='yes')
-        for state in ('Maharashtra, Pune', ' kArNaTaKa , Bengaluru', 'Tamil Nadu, Chennai'):
+        for state in ('Maharashtra, Pune', ' kArNaTaKa , Bengaluru', 'Tamil Nadu, Chennai', 'Delhi'):
             self.assertIn('professional_tax', run(dict(options, state=state)))
         self.assertNotIn('professional_tax', run(dict(options, state='Haryana')))
-        for state in ('Delhi', 'Rajasthan', 'unrecognised', 'Maharashtra and Karnataka', 'Maharashtra, Karnataka'):
+        self.assertNotIn('professional_tax', run(dict(options, state='Rajasthan')))
+        for state in ('unrecognised', 'Maharashtra and Karnataka', 'Maharashtra, Karnataka'):
             answers = {q['id']: q['choices'][0] if q['choices'] else 'fixture'
                        for q in m.QUESTIONS}
             answers.update(options, country='india', state=state)
@@ -114,11 +115,25 @@ class Tree(unittest.TestCase):
         with patch.object(m, 'datetime') as clock:
             clock.now.return_value.date.return_value = date(2026, 12, 2)
             result = m.next_question({'answers': answers})
-        self.assertIn(
-            {'id': 'professional_tax', 'blocked_by': ['state_rule_verification'],
-             'stale_rules': ['Haryana no profession tax']},
-            result['unresolved'],
-        )
+        entry = next(e for e in result['unresolved'] if e['id'] == 'professional_tax')
+        self.assertEqual(entry['blocked_by'], ['state_rule_verification'])
+        self.assertEqual(entry['stale_rules'], ['Haryana no profession tax'])
+        self.assertEqual(entry['owner'], 'tax-and-compliance.registrations-and-licences')
+        self.assertEqual(entry['verification']['issues'][0]['next_check'], '2026-12-01')
+
+    def test_secondary_or_unofficial_evidence_cannot_skip_question(self):
+        from datetime import date
+        from unittest.mock import patch
+        import yaml
+        rule = {"rule": "Synthetic scope evidence", "non_levying_states": ["Demo"],
+                "source": "https://example.gov.in/rule", "checked": "2026-11-22",
+                "next_check": "2026-12-01"}
+        for change in ({"source_kind": "secondary", "secondary_reason": "Lead only"},
+                       {"source": "https://example.com/guide"},
+                       {"effective_from": "invalid"}):
+            with self.subTest(change=change), patch.object(
+                    Path, "read_text", return_value=yaml.safe_dump([dict(rule, **change)])):
+                self.assertIsNone(m.professional_tax_gate("Demo", date(2026, 11, 22)))
 
     def test_expired_missing_or_conflicting_state_rules_hold(self):
         import datetime

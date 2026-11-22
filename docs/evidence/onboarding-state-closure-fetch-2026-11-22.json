@@ -1,0 +1,35 @@
+{
+  "checked": "2026-11-22",
+  "method": "Full official PDFs downloaded with certificate validation; relevant pages rendered and visually read. India Code notification read from official search-index text; direct requests timed out. No text executed.",
+  "documents": [
+    {
+      "source": "https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2025/03/20250313722768798.pdf",
+      "bytes": 7847946,
+      "sha256": "54d130e73691a465c2535c3a13e4b48e90068443b6e8a899617219d55d08a73d",
+      "pdf_page_read": 87
+    },
+    {
+      "source": "https://environment.rajasthan.gov.in/content/dam/agriculture/Agriculture%20Department/gram/publications/investor_guide.pdf",
+      "bytes": 3128348,
+      "sha256": "8e0bcd707fd61b1965cfc6880a8d22565f33be507e58f53f670a16a7f7477233",
+      "pdf_page_read": 14
+    },
+    {
+      "source": "https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf",
+      "bytes": 91607,
+      "sha256": "a3462f2aa346d32560f277d67bc1fdb279edf99e96711eaa27437cba8c7253ed",
+      "read": "All three pages extracted; commencement and savings spot checked on 2026-11-22."
+    }
+  ],
+  "notification": {
+    "source": "https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf",
+    "retrieval": "Official search-index text read; full PDF not downloaded",
+    "alternatives_tried": [
+      "https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce,_2000.pdf",
+      "https://indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf",
+      "https://www.indiacode.nic.in/handle/123456789/18855",
+      "https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2c_2000.pdf?download=1"
+    ],
+    "result": "Transport timeout or web retrieval failure. Operative rescission corroborated by full state investor guide; no statutory rate calculated."
+  }
+}

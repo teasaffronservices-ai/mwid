@@ -112,6 +112,14 @@ def validate_rules(text, label, today=None):
                 errors.append(f'{at}: invalid {field}')
         if dates.get('checked', today) > today:
             errors.append(f'{at}: checked is in the future')
+        if 'effective_from' in block:
+            try:
+                effective = str(block['effective_from'])
+                if len(effective) != 10:
+                    raise ValueError('expected YYYY-MM-DD')
+                datetime.date.fromisoformat(effective)
+            except ValueError:
+                errors.append(f'{at}: invalid effective_from')
         if len(dates) == 2 and dates['next_check'] < dates['checked']:
             errors.append(f'{at}: next_check precedes checked')
         if 'next_check' in dates:

@@ -104,8 +104,9 @@ class RuleExpiryTests(unittest.TestCase):
         self.assertIsNone(onboarding.professional_tax_gate('Odisha', now, date(2026, 3, 31)))
         self.assertIs(onboarding.professional_tax_gate('Punjab', now), True)
         self.assertIs(onboarding.professional_tax_gate('Uttar Pradesh', now), False)
-        self.assertIsNone(onboarding.professional_tax_gate('Delhi', now))
-        self.assertIsNone(onboarding.professional_tax_gate('Rajasthan', now))
+        self.assertIs(onboarding.professional_tax_gate('Delhi', now), True)
+        self.assertIs(onboarding.professional_tax_gate('Rajasthan', now), False)
+        self.assertIsNone(onboarding.professional_tax_gate('Rajasthan', now, date(2004, 3, 31)))
 
     def test_corrupt_state_and_secondary_source_fail_closed(self):
         bad = dict(rule(), effective_from='bad-date')

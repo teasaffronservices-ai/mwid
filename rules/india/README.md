@@ -28,12 +28,14 @@ Tax and Compliance owns the rule application. Use its registrations desk for sta
 | State coverage | Maharashtra, Karnataka and Chennai/Tamil Nadu blocks in state.yaml, matching all sample-business workplaces |
 | Privacy | `DPDP consent and withdrawal`, `DPDP notice content`, `DPDP breach notification`, read with both commencement blocks in privacy.yaml |
 
-### Profession tax non-levy list
+### Profession tax routing authority
 
-- Haryana: official non-levy memo, linked in `Haryana no profession tax`. This is the verified non-levy entry, not a claim that all other jurisdictions levy tax.
-- Odisha: repeal effective from 2026-04-01 is recorded in `Odisha profession tax repeal`. Replacement-Act evidence was fetched and read on 2026-11-22: Finance Department notification 14298 dated 2026-10-23. The named block records effective-period routing and preserved historical liabilities.
-
-This list records fetched official evidence, not an exhaustive national exemption list. Other workplaces require their own official evidence; absence from a screening list never proves non-levy. Punjab development tax and local-body levies must not be treated as absent merely because their name differs.
+Read screening, non-levying and unresolved jurisdiction fields directly from
+state.yaml. Do not copy a second list here. Every decision retains its named
+rule, checked date, effective period and source scope. Absence is never an
+exemption. The routing gathers evidence and does not calculate payroll.
+See docs/evidence/onboarding-state-closure-2026-11-22.md for the follow-up
+primary evidence and historical-period limits.
 
 ### Authored fixture walkthroughs
 

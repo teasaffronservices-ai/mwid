@@ -109,7 +109,7 @@ def desk_agents():
 
 def due_jobs(config, tasks, scouts, sources):
     allowed = config.get("enabled_desks", [])
-    jobs = []
+    jobs = [("rule", "india-rule-review", "daily", None)]
     agents = desk_agents() if allowed else {}
     for cadence in PERIODIC:
         for task in tasks.get(cadence, []):
@@ -155,6 +155,12 @@ def recheck_rule_source(url, names):
 
 
 def run_job(kind, item, models, state):
+    if kind == "rule":
+        result = subprocess.run([
+            sys.executable, str(ROOT / "tools/recheck_rules.py"),
+            "--state-dir", str(state),
+        ], check=True, capture_output=True, text=True)
+        return json.loads(result.stdout)
     if kind == "rule-source":
         return recheck_rule_source(*item)
     if kind == "scout":
@@ -178,7 +184,6 @@ def main():
         buckets = periods(datetime.now(ZoneInfo(config.get("timezone", "Asia/Kolkata"))))
         jobs = due_jobs(config, read_yaml(ROOT / "heartbeats.yaml"),
                         read_yaml(ROOT / "scouts/scouts.yaml"), read_yaml(ROOT / "scouts/sources.yaml"))
-        jobs = jobs + list(due_rule_sources(read_yaml(ROOT / "rules/india/state.yaml"), india_today()))
         args.state_dir.mkdir(parents=True, exist_ok=True)
         connection = sqlite3.connect(args.state_dir / "heartbeat.sqlite3", timeout=35)
         failed = False

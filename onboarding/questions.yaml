@@ -1050,7 +1050,7 @@
     {
       "id": "professional_tax",
       "section": "compliance",
-      "prompt": "For the confirmed Indian state, does the compliance owner have verified professional tax employer registration or withholding evidence? Record the state source or mark unknown.",
+      "prompt": "For the confirmed Indian state, record the workplace local body and existing professional tax evidence, distinguishing a levy on trades from employee withholding. Does the compliance owner have verified employer registration or withholding evidence? Record the state source or mark unknown.",
       "when": {
         "state": [
           "*"
