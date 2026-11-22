@@ -77,4 +77,4 @@ A message involves money, a signature, a legal issue, an angry customer, suspect
 
 - RBI regional bank holiday matrix: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx (checked 2026-11-22)
 - DoPT Central Government office holiday memorandum for 2026: https://rajbhasha.gov.in/documents/45368/579a7548-2474-4146-3d58-7d369a6adca4 (checked 2026-11-22)
-- Government of India State Gazette directory: https://egazette.gov.in/%28S%28j5wjzkt4ccnzjoc10n4vksdc%29%29/StateGazette.aspx (checked 2026-11-22)
+- Government of India State Gazette directory: https://egazette.gov.in/StateGazette.aspx (checked 2026-11-22)
