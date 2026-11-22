@@ -31,6 +31,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [b] [ci-supply-chain] Structure review 2026-11-22: ci.yml installs unpinned pyyaml and downloads a tokenizer from huggingface.co with curl and no checksum, then runs tools on it; a changed or hijacked file runs in CI with the repo token. Accept: requirements file with hashes used by ci.yml and heartbeat.yml, sha256 check of the tokenizer before use, actions pinned to commit SHA, workflow permissions: contents: read.
   CLAIMED codex 2026-11-22 08:49 IST
 - [ ] [board-ids] Structure review 2026-11-22: BUILD_BOARD.md has duplicates the commit gate cannot tell apart: [founder-office-playbooks] and [founder-office-holidays] are one item, the consumer-labelling item appears twice (one copy with no ID), and most Phase 3 to 6 items have no stable ID, so their build commits cannot pass tools/commit_message.py. Accept: every non-[x] item has a unique ID, duplicates merged, check_structure.py fails on duplicate item text or a missing ID.
+  CLAIMED codex 2026-11-22 09:43 IST
 
 ## Phase 2: onboarding
 - [ ] [onboarding-state-gate] onboarding/questions.yaml: branching tree, idea-only path (deep) and data-rich path (thin), access and API questions first, each answer unlocks follow-ups, handles unexpected answers. Accept: 60+ questions, every branch reachable, tested on the 3 sample businesses.
