@@ -112,3 +112,33 @@ dates. No India-specific statutory rule is introduced by this storage change.
 - Separate restore/save actions and action inputs: https://github.com/actions/cache (checked 2026-11-22).
 - Cache v4 source revision: `git ls-remote https://github.com/actions/cache.git refs/tags/v4` returned `0057852bfaa89a56745cba8c7296529d2fc39830` (fetched 2026-11-22).
 - MWID approval policy: `AGENTS.md`, `DECISIONS.md` and `governance/permissions.yaml` (local repository policy, checked 2026-11-22).
+
+## Desk model setup
+
+Copy `models.example.yaml` to a private configuration and pass it with
+`python3 tools/heartbeat.py --models /path/to/private-models.yaml`. Select a
+model that has passed the desk's saved cases and enable only that desk ID.
+Use the sample runtime entries for OpenAI-compatible, Anthropic, Ollama or
+Google. Hosted credentials come from the environment name in `key_env`.
+Anthropic uses a default limit of 512 output tokens when `max_tokens` is
+omitted. This is a local draft budget. Ollama accepts a custom loopback
+`base_url` and bypasses HTTP proxies; the adapter appends the chat path.
+
+For a local Ollama run, map the desk ID in `heartbeat.facts_files` to the
+operator-approved text file. Resolve relative paths from the invocation
+directory. Use only facts that desk may read. An absent or empty file
+produces a draft labelled generic. A configured facts file is refused in
+GitHub Actions and for hosted model providers. Read local results from the
+private state directory and keep that directory outside any hosted cache.
+Model outputs are drafts for review.
+
+Use the named runtime field, missing environment variable name or HTTP status
+in the error line to correct configuration before rerunning. Keep credential
+values, upstream response bodies and draft contents out of logs. The provider
+tests use mocked responses. Live provider access and model suitability have
+not been verified by this change.
+
+- [Runtime acceptance criteria](https://github.com/teasaffronservices-ai/mwid/blob/build/BUILD_BOARD.md), checked 2026-11-23.
+- [Anthropic Messages contract](https://platform.claude.com/docs/en/api/messages/create), checked 2026-11-23.
+- [Gemini generateContent contract](https://ai.google.dev/api/generate-content), checked 2026-11-23.
+- [Ollama OpenAI-compatible chat contract](https://docs.ollama.com/api/openai-compatibility), checked 2026-11-23.

@@ -1,0 +1,32 @@
+# Copy to a private config and pass it with tools/heartbeat.py --models.
+# Start with no enabled desks. Enable one only after checking its saved cases.
+heartbeat:
+  timezone: Asia/Kolkata
+  enabled_desks: []
+  # Map approved private text files by desk ID for local Ollama runs only.
+  facts_files: {}
+
+cheap:
+  runtime:
+    provider: ollama
+    model: your-tested-ollama-model
+    # Optional loopback origin. The adapter adds /v1/chat/completions.
+    base_url: http://127.0.0.1:11434
+mid:
+  runtime:
+    provider: openai-compatible
+    model: your-tested-openai-compatible-model
+    url: https://api.openai.com/v1/chat/completions
+    key_env: OPENAI_API_KEY
+strong:
+  runtime:
+    provider: anthropic
+    model: your-tested-anthropic-model
+    key_env: ANTHROPIC_API_KEY
+    # Optional positive integer. Omit to use the runtime default.
+    max_tokens: 512
+
+# To use Google for a tier, replace that tier's runtime with:
+# provider: google
+# model: your-tested-gemini-model
+# key_env: GEMINI_API_KEY

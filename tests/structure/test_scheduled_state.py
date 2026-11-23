@@ -3,6 +3,8 @@ from contextlib import redirect_stderr, redirect_stdout
 import importlib.util
 import io
 import json
+import os
+from urllib.error import HTTPError
 from pathlib import Path
 import shutil
 import sqlite3
@@ -91,6 +93,75 @@ class ScheduledStateTests(unittest.TestCase):
             changed = json.loads(run_scout(second, b'changed public page'))
             self.assertNotEqual(changed['previous_sha256'], changed['sha256'])
             self.assertEqual(run_scout(second, b'changed public page'), '')
+
+    def test_model_requests_use_provider_contracts(self):
+        chat = {"choices": [{"message": {"content": "draft"}}]}
+        cases = [
+            ("openai-compatible", {"url": "https://example.org/completions"}, chat,
+             "https://example.org/completions", "Authorization", "Bearer fixture-key"),
+            ("ollama", {"base_url": "http://localhost:11435"}, chat,
+             "http://localhost:11435/v1/chat/completions", "Authorization", None),
+            ("anthropic", {}, {"content": [{"type": "text", "text": "draft"}]},
+             "https://api.anthropic.com/v1/messages", "X-api-key", "fixture-key"),
+            ("google", {}, {"candidates": [{"content": {"parts": [{"text": "draft"}]}}]},
+             "https://generativelanguage.googleapis.com/v1beta/models/example:generateContent",
+             "X-goog-api-key", "fixture-key"),
+        ]
+        for provider, extra, response, url, header, value in cases:
+            with self.subTest(provider=provider), patch.dict(os.environ, {"TEST_KEY": "fixture-key"}), \
+                    patch.object(heartbeat, "build_opener") as opener:
+                opener.return_value.open.return_value.__enter__.return_value = io.StringIO(
+                    json.dumps(response)
+                )
+                config = dict(extra, provider=provider, model="example", key_env="TEST_KEY")
+                self.assertEqual(heartbeat.model_request(config, "fixture prompt"), "draft")
+                request = opener.return_value.open.call_args.args[0]
+                self.assertEqual(request.full_url, url)
+                self.assertEqual(request.get_header(header), value)
+                body = json.loads(request.data)
+                self.assertIn("fixture prompt", json.dumps(body))
+                if provider == "anthropic":
+                    self.assertEqual(body["max_tokens"], 512)
+                    self.assertEqual(request.get_header("Anthropic-version"), "2023-06-01")
+                if provider == "google":
+                    self.assertIn("systemInstruction", body)
+        with patch.dict(os.environ, {}, clear=True):
+            with self.assertRaisesRegex(ValueError, "missing credential in TEST_KEY"):
+                heartbeat.model_request(
+                    {"provider": "anthropic", "model": "example", "key_env": "TEST_KEY"}, "prompt"
+                )
+
+    def test_runtime_logs_http_status_without_provider_details(self):
+        with tempfile.TemporaryDirectory() as directory:
+            args = ["heartbeat", "--state-dir", directory]
+            jobs = [("desk", "draft", "daily", None)]
+            errors = io.StringIO()
+            with patch.object(sys, "argv", args), patch.object(heartbeat, "read_yaml", return_value={}), \
+                    patch.object(heartbeat, "due_jobs", return_value=jobs), \
+                    patch.object(heartbeat, "run_job", side_effect=HTTPError(
+                        "https://example.org", 401, "provider secret body", {}, None
+                    )), redirect_stderr(errors):
+                self.assertEqual(heartbeat.main(), 1)
+            self.assertIn("HTTP 401", errors.getvalue())
+            self.assertNotIn("provider secret", errors.getvalue())
+
+    def test_scoped_facts_stay_local_and_generic_drafts_are_labelled(self):
+        metadata = {"id": "finance.banking-and-credit", "model_tier": "cheap",
+                    "playbook": "playbooks/finance/banking-and-credit.md"}
+        models = {"cheap": {"runtime": {"provider": "ollama"}}}
+        with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {}, clear=True), \
+                patch.object(heartbeat, "model_request", return_value="draft") as request:
+            state = Path(directory)
+            item = (metadata, "review")
+            self.assertEqual(heartbeat.run_job("desk", item, models, state)["scope"], "generic")
+            facts = state / "scoped.txt"
+            facts.write_text("Synthetic founder context")
+            models["heartbeat"] = {"facts_files": {metadata["id"]: str(facts)}}
+            self.assertEqual(heartbeat.run_job("desk", item, models, state)["scope"], "scoped founder facts")
+            self.assertIn("Synthetic founder context", request.call_args.args[1])
+            with patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}):
+                with self.assertRaisesRegex(ValueError, "outside GitHub Actions"):
+                    heartbeat.run_job("desk", item, models, state)
 
     def test_review_report_has_results_without_logging_payloads(self):
         with tempfile.TemporaryDirectory() as directory:
