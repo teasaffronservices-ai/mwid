@@ -87,6 +87,7 @@ class ScheduledStateTests(unittest.TestCase):
                 rows = database.execute('SELECT result FROM runs').fetchall()
             self.assertEqual(len(rows), 1)
             self.assertEqual(json.loads(rows[0][0])['draft'], 'Synthetic INR review draft')
+            self.assertEqual(run_scout(second, b'changed public page'), '')
             changed = json.loads(run_scout(second, b'changed public page'))
             self.assertNotEqual(changed['previous_sha256'], changed['sha256'])
             self.assertEqual(run_scout(second, b'changed public page'), '')

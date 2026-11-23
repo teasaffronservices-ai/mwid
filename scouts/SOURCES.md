@@ -19,7 +19,8 @@ does not schedule jobs. These are MWID operating choices, not external legal rul
    default. For one source: `python3 scouts/check.py --source scout-28`.
    To run the configured public set: `python3 scouts/check.py`.
    The first observation and the first run after upgrading a hash-only database
-   seed the baseline silently. Later changes print JSON with the old and new
+   seed the baseline silently. A source filter change also reseeds its baseline.
+   Confirmed changes print JSON with the old and new
    digests, added and removed excerpts, and the full record counts.
    An error goes to stderr and leaves previous state intact. No change does not
    prove a business is healthy. Do not mistake an empty first run for a health report.
@@ -139,3 +140,14 @@ reduction across the public catalog remains unverified.
 
 - [Python HTMLParser callbacks](https://docs.python.org/3/library/html.parser.html), checked 2026-11-23.
 - [MWID scout acceptance criteria](https://github.com/teasaffronservices-ai/mwid/blob/build/BUILD_BOARD.md), checked 2026-11-23.
+
+A candidate change needs two consecutive matching observations. A return to
+the baseline, a fetch error, or a different candidate breaks confirmation.
+This can delay a real alert by one scheduled interval. Keep meaningful query
+parameters such as RBI circular IDs. The per-source `normalisation` policy
+drops Google policy `visit_id` tracking and standalone numeric records, maps
+the known RBI link-label variants, and makes GitHub search compare returned
+repository identities without ranking or metadata. Changes in the returned
+GitHub repository set still require confirmation. These filters and the
+confirmation rule come from the [reviewer cases](https://github.com/teasaffronservices-ai/mwid/blob/build/BUILD_BOARD.md),
+checked 2026-11-23. The tests use offline reconstructions of those cases.

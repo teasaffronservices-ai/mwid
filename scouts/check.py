@@ -17,7 +17,7 @@ from pathlib import Path
 import re
 import sqlite3
 import sys
-from urllib.parse import urlsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
@@ -55,6 +55,16 @@ def load_sources(path, selected):
                 raise ValueError(f"{source_id}: expected an HTTP(S) URL without credentials")
             if entry.get("kind") not in ("feed", "page", "api"):
                 raise ValueError(f"{source_id}: expected kind feed, page or api")
+            policy = entry.get("normalisation", {})
+            if not isinstance(policy, dict):
+                raise ValueError(f"{source_id}: normalisation must be a mapping")
+            query_keys = policy.get("ignore_link_query", [])
+            aliases = policy.get("text_aliases", {})
+            if (not isinstance(query_keys, list) or not all(isinstance(key, str) for key in query_keys)
+                    or not isinstance(aliases, dict)
+                    or not all(isinstance(key, str) and isinstance(value, str)
+                               for key, value in aliases.items())):
+                raise ValueError(f"{source_id}: invalid normalisation filters")
         sources[source_id] = entry
     unknown = set(selected) - sources.keys()
     if unknown:
@@ -70,14 +80,22 @@ class VisiblePage(HTMLParser):
     blocks = {"a", "article", "br", "div", "h1", "h2", "h3", "h4", "h5", "h6",
               "li", "main", "p", "section", "td", "th", "tr"}
 
-    def __init__(self):
+    def __init__(self, policy):
         super().__init__()
+        self.policy = policy
         self.hidden = []
         self.parts = []
         self.records = []
 
     def flush(self):
         record = " ".join("".join(self.parts).split())
+        if self.policy.get("ignore_numeric_records") and record.isdecimal():
+            record = ""
+        if self.policy.get("normalise_kilobyte_labels"):
+            record = re.sub(r"(?<=\d)\s*kb\b", " KB", record, flags=re.IGNORECASE)
+        for variant, canonical in self.policy.get("text_aliases", {}).items():
+            if record == variant:
+                record = canonical
         if record:
             self.records.append(record)
         self.parts.clear()
@@ -91,8 +109,14 @@ class VisiblePage(HTMLParser):
             self.flush()
         if tag == "a":
             href = dict(attrs).get("href") or ""
-            scheme = urlsplit(href).scheme.lower()
-            if href and not href.startswith("#") and scheme in ("", "http", "https"):
+            target = urlsplit(href)
+            if href and not href.startswith("#") and target.scheme in ("", "http", "https"):
+                ignored = self.policy.get("ignore_link_query", [])
+                query = parse_qsl(target.query, keep_blank_values=True) if ignored else []
+                if any(key in ignored for key, _ in query):
+                    href = target._replace(query=urlencode(
+                        [(key, value) for key, value in query if key not in ignored]
+                    )).geturl()
                 self.records.append("Link: " + href)
 
     def handle_endtag(self, tag):
@@ -125,14 +149,24 @@ def read_observation(source):
 
 def normalise_observation(source, body):
     kind = source["kind"]
+    policy = source.get("normalisation", {})
     if kind == "page":
-        page = VisiblePage()
+        page = VisiblePage(policy)
         page.feed(body.decode("utf-8", errors="replace"))
         page.close()
         page.flush()
         return "\n".join(sorted(page.records))
     if kind == "api":
-        return json.dumps(json.loads(body), sort_keys=True, indent=2, ensure_ascii=False)
+        document = json.loads(body)
+        if policy.get("repository_identities"):
+            items = document.get("items") if isinstance(document, dict) else None
+            if not isinstance(items, list) or any(
+                not isinstance(item, dict) or not isinstance(item.get("full_name"), str)
+                or not item["full_name"] for item in items
+            ):
+                raise ValueError("GitHub search response lacks repository identities")
+            return "\n".join(sorted({item["full_name"] for item in items}))
+        return json.dumps(document, sort_keys=True, indent=2, ensure_ascii=False)
     try:
         root = ElementTree.fromstring(body)
     except ElementTree.ParseError as error:
@@ -166,24 +200,36 @@ def check_source(database, source):
         database.execute("BEGIN IMMEDIATE")
         observation = normalise_observation(source, read_observation(source))
         digest = hashlib.sha256(observation.encode()).hexdigest()
+        policy = json.dumps(source.get("normalisation", {}), sort_keys=True)
         previous = database.execute(
-            "SELECT digest, observation FROM baselines WHERE id = ? AND url = ? AND kind = ?", key
+            "SELECT digest, observation, policy, pending_digest FROM baselines "
+            "WHERE id = ? AND url = ? AND kind = ?", key
         ).fetchone()
+        if previous and previous[1] is not None and previous[2] == policy:
+            old_digest, old_observation, _, pending_digest = previous
+            if digest != old_digest and digest != pending_digest:
+                database.execute(
+                    "UPDATE baselines SET pending_digest = ? WHERE id = ? AND url = ? AND kind = ?",
+                    (digest, *key),
+                )
+                return
+        else:
+            old_digest, old_observation = digest, None
         database.execute(
-            "INSERT INTO baselines (id, url, kind, digest, observation) VALUES (?, ?, ?, ?, ?) "
+            "INSERT INTO baselines (id, url, kind, digest, observation, policy) VALUES (?, ?, ?, ?, ?, ?) "
             "ON CONFLICT (id, url, kind) DO UPDATE SET digest = excluded.digest, "
-            "observation = excluded.observation",
-            (*key, digest, observation),
+            "observation = excluded.observation, policy = excluded.policy, pending_digest = NULL",
+            (*key, digest, observation, policy),
         )
-        if not previous or previous[1] is None or previous[0] == digest:
+        if old_digest == digest:
             return
         event = {
             "id": source["id"],
             "url": source["url"],
             "kind": source["kind"],
-            "previous_sha256": previous[0],
+            "previous_sha256": old_digest,
             "sha256": digest,
-            **bounded_diff(previous[1], observation),
+            **bounded_diff(old_observation, observation),
         }
         database.execute(
             "INSERT INTO latest_changes VALUES (?, ?, ?, ?) "
@@ -215,6 +261,9 @@ def main():
                 columns = {row[1] for row in database.execute("PRAGMA table_info(baselines)")}
                 if "observation" not in columns:
                     database.execute("ALTER TABLE baselines ADD COLUMN observation TEXT")
+                for column in ("policy", "pending_digest"):
+                    if column not in columns:
+                        database.execute(f"ALTER TABLE baselines ADD COLUMN {column} TEXT")
                 database.execute(
                     "CREATE TABLE IF NOT EXISTS latest_changes (id TEXT, url TEXT, kind TEXT, "
                     "event TEXT NOT NULL, PRIMARY KEY (id, url, kind))"
@@ -224,6 +273,12 @@ def main():
                 try:
                     check_source(database, source)
                 except (OSError, ValueError, sqlite3.Error) as error:
+                    if not isinstance(error, sqlite3.Error):
+                        with database:
+                            database.execute(
+                                "UPDATE baselines SET pending_digest = NULL WHERE id = ? AND url = ? AND kind = ?",
+                                (source["id"], source["url"], source["kind"]),
+                            )
                     print(f"{source['id']}: {error}", file=sys.stderr)
                     failed = True
         finally:

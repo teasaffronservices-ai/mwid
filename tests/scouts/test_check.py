@@ -45,12 +45,47 @@ class ScoutCheckTests(unittest.TestCase):
                 b"<p> Notifications </p><!-- updated --><script>serverTime=2</script>"
                 b"<style>p{color:red}</style>"
             ), "")
-            event = json.loads(run_page(
-                b'<p>Notifications</p><a href="/new.pdf">New circular</a>'
-            ))
+            updated = b'<p>Notifications</p><a href="/new.pdf">New circular</a>'
+            self.assertEqual(run_page(updated), "")
+            self.assertEqual(run_page(b"<p>Notifications</p>"), "")
+            self.assertEqual(run_page(updated), "")
+            event = json.loads(run_page(updated))
             self.assertEqual(event["added"], ["Link: /new.pdf", "New circular"])
             self.assertEqual(event["removed"], [])
             self.assertNotEqual(event["previous_sha256"], event["sha256"])
+
+    def test_reviewer_noise_replays_are_silent(self):
+        import yaml
+
+        sources = {row["id"]: row for row in yaml.safe_load(
+            (ROOT / "scouts/sources.yaml").read_text()
+        )}
+        replays = {
+            "scout-16": [
+                b'<a href="/sign-in?visit_id=old&amp;lang=en">Sign in</a><p>729</p>',
+                b'<a href="/sign-in?visit_id=new&amp;lang=en">Sign in</a><p>980</p>',
+            ],
+            "scout-20": [
+                b'<p>More Links</p><p>123 KB</p><a href="/notice?Id=1">Circular</a>',
+                b'<p>More Links :</p><p>123 kb</p><a href="/notice?Id=1">Circular</a>',
+            ],
+            "scout-22": [
+                b'{"total_count":4,"items":[{"full_name":"a/x","updated_at":"old"},{"full_name":"b/y"}]}',
+                b'{"total_count":5,"items":[{"full_name":"b/y"},{"full_name":"a/x","updated_at":"new"}]}',
+            ],
+        }
+        for identifier, (first, second) in replays.items():
+            with self.subTest(source=identifier), TemporaryDirectory() as directory:
+                root = Path(directory)
+                registry = root / "sources.yaml"
+                registry.write_text(json.dumps([sources[identifier]]))
+                args = ["check.py", "--sources", str(registry), "--state-dir", directory]
+                output = StringIO()
+                with patch.object(sys, "argv", args), redirect_stdout(output), \
+                        patch.object(check, "read_observation", side_effect=[first, second, second]):
+                    for sample in range(3):
+                        self.assertEqual(check.main(), 0, sample)
+                self.assertEqual(output.getvalue(), "")
 
     def test_feed_and_json_ignore_formatting(self):
         feed = {"kind": "feed"}
