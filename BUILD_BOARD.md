@@ -15,6 +15,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-23 03:47 IST
 
 - [ ] [md-single-doc] Structure review 2026-11-23: onboarding/languages.md holds two complete documents pasted together (two H1 headings, two Sources sections, conflicting glossaries) and no check caught it. Accept: check_structure.py fails on any tracked .md with more than one H1 or more than one '## Sources' heading, with a test, and current violations fixed.
+  CLAIMED codex 2026-11-23 23:49 IST
 - [ ] [self-citation-links] Structure review 2026-11-23: tests/businesses/README.md cites raw.githubusercontent.com/teasaffronservices-ai/mwid/build/... as a source; the repo is private (404) and the build branch moves. Accept: validate.py rejects own-repo URLs as sources and requires relative paths, with a test.
 
 ## Phase 1: skeleton (Jarvis, 2026-11-19)
