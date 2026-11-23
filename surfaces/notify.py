@@ -10,6 +10,7 @@ import re
 import smtplib
 import ssl
 import sys
+from urllib.error import HTTPError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
@@ -17,6 +18,10 @@ import yaml
 
 
 TIMEOUT = 15
+
+
+class RouteError(ValueError):
+    """A configuration error whose message contains field names only."""
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -27,22 +32,25 @@ class NoRedirect(HTTPRedirectHandler):
 def required(settings, name):
     value = settings.get(name)
     if not isinstance(value, str) or not value.strip():
-        raise ValueError(f"missing {name}")
+        raise RouteError(f"missing {name}")
     return value
 
 
 def secret(settings, name):
     value = os.environ.get(required(settings, name))
     if not value:
-        raise ValueError(f"environment variable for {name} is unset")
+        raise RouteError(f"environment variable for {name} is unset")
     return value
 
 
-def https_url(value):
-    parsed = urlsplit(value)
-    if parsed.scheme != "https" or not parsed.hostname or parsed.username is not None:
-        raise ValueError("expected an HTTPS URL without embedded user info")
-    return value
+def https_url(value, field="url"):
+    try:
+        parsed = urlsplit(value)
+        if parsed.scheme == "https" and parsed.hostname and parsed.username is None:
+            return value
+    except ValueError:
+        pass
+    raise RouteError(f"{field} must be an HTTPS URL without embedded user info")
 
 
 def post(url, payload, headers=None, *, form=False):
@@ -65,11 +73,14 @@ def send_smtp(settings, title, body):
     context = ssl.create_default_context()
     implicit_tls = settings.get("tls", "implicit") == "implicit"
     if settings.get("tls", "implicit") not in ("implicit", "starttls"):
-        raise ValueError("tls must be implicit or starttls")
+        raise RouteError("tls must be implicit or starttls")
+    port = settings.get("port", 465 if implicit_tls else 587)
+    if type(port) is not int or not 1 <= port <= 65535:
+        raise RouteError("port must be a valid integer TCP port")
     if implicit_tls:
-        connection = smtplib.SMTP_SSL(host, settings.get("port", 465), timeout=TIMEOUT, context=context)
+        connection = smtplib.SMTP_SSL(host, port, timeout=TIMEOUT, context=context)
     else:
-        connection = smtplib.SMTP(host, settings.get("port", 587), timeout=TIMEOUT)
+        connection = smtplib.SMTP(host, port, timeout=TIMEOUT)
     with connection as server:
         if not implicit_tls:
             server.starttls(context=context)
@@ -80,11 +91,37 @@ def send_smtp(settings, title, body):
             raise OSError("SMTP refused a recipient")
 
 
+def whatsapp_template(route, title, message, approval_url):
+    name = required(route, "template_name")
+    language = required(route, "template_language")
+    if not re.fullmatch(r"[a-z0-9_]+", name):
+        raise RouteError("invalid WhatsApp template_name")
+    if not re.fullmatch(r"[a-z]{2,3}(?:_[A-Z]{2})?", language):
+        raise RouteError("invalid WhatsApp template_language")
+    fields = route.get("template_body_fields", [])
+    values = {"title": title, "message": message, "approval_url": approval_url}
+    if not isinstance(fields, list) or any(
+        not isinstance(field, str) or field not in values for field in fields
+    ):
+        raise RouteError("template_body_fields must list title, message or approval_url bindings")
+    if approval_url and "approval_url" not in fields:
+        raise RouteError("approval_url requires a template_body_fields binding")
+    template = {"name": name, "language": {"code": language}}
+    if fields:
+        if any(not values[field] for field in fields):
+            raise RouteError("template_body_fields references a missing input")
+        template["components"] = [{
+            "type": "body",
+            "parameters": [{"type": "text", "text": values[field]} for field in fields],
+        }]
+    return template
+
+
 def send_notification(route, title, message, approval_url=None):
     """Deliver a caller-authorised message once. The approval URL is navigation."""
     channel = required(route, "channel")
     if approval_url:
-        https_url(approval_url)
+        https_url(approval_url, "approval_url")
     body = message if not approval_url else f"{message}\n\nReview approval: {approval_url}"
     text = f"{title}\n{body}"
     if channel == "smtp":
@@ -98,28 +135,33 @@ def send_notification(route, title, message, approval_url=None):
             headers["Authorization"] = f"Bearer {secret(route, 'token_env')}"
         post(required(route, "url"), payload, headers)
     elif channel == "webhook":
-        post(secret(route, "url_env"), {
+        post(https_url(secret(route, "url_env"), "url_env"), {
             "title": title, "message": message, "approval_url": approval_url,
         })
     elif channel == "slack":
-        post(secret(route, "url_env"), {
+        post(https_url(secret(route, "url_env"), "url_env"), {
             "text": text, "mrkdwn": False, "unfurl_links": False, "unfurl_media": False,
         })
     elif channel == "discord":
-        post(secret(route, "url_env"), {"content": text, "allowed_mentions": {"parse": []}})
+        post(https_url(secret(route, "url_env"), "url_env"), {"content": text, "allowed_mentions": {"parse": []}})
     elif channel == "whatsapp":
         version = required(route, "api_version")
         phone_id = required(route, "phone_number_id")
-        if not re.fullmatch(r"v[0-9]+\.[0-9]+", version) or not phone_id.isascii() or not phone_id.isdigit():
-            raise ValueError("invalid WhatsApp API version or phone number ID")
-        post(f"https://graph.facebook.com/{version}/{phone_id}/messages", {
-            "messaging_product": "whatsapp", "to": required(route, "to"),
-            "type": "text", "text": {"body": text, "preview_url": False},
-        }, {"Authorization": f"Bearer {secret(route, 'token_env')}"})
+        if not re.fullmatch(r"v[0-9]+\.[0-9]+", version):
+            raise RouteError("invalid WhatsApp api_version")
+        if not re.fullmatch(r"[0-9]+", phone_id):
+            raise RouteError("invalid WhatsApp phone_number_id")
+        payload = {"messaging_product": "whatsapp", "to": required(route, "to")}
+        if any(key in route for key in ("template_name", "template_language", "template_body_fields")):
+            payload.update(type="template", template=whatsapp_template(route, title, message, approval_url))
+        else:
+            payload.update(type="text", text={"body": text, "preview_url": False})
+        post(f"https://graph.facebook.com/{version}/{phone_id}/messages", payload,
+             {"Authorization": f"Bearer {secret(route, 'token_env')}"})
     elif channel == "telegram":
         token = secret(route, "token_env")
         if not re.fullmatch(r"[0-9]+:[A-Za-z0-9_-]+", token):
-            raise ValueError("invalid Telegram token format")
+            raise RouteError("invalid Telegram token_env format")
         response = post(f"https://api.telegram.org/bot{token}/sendMessage", {
             "chat_id": required(route, "chat_id"), "text": text,
             "link_preview_options": {"is_disabled": True},
@@ -129,14 +171,14 @@ def send_notification(route, title, message, approval_url=None):
     elif channel == "sms":
         sid = required(route, "account_sid")
         if not re.fullmatch(r"AC[0-9A-Fa-f]+", sid):
-            raise ValueError("invalid Twilio account SID")
+            raise RouteError("invalid Twilio account_sid")
         token = secret(route, "token_env")
         auth = b64encode(f"{sid}:{token}".encode()).decode()
         post(f"https://api.twilio.com/2010-04-01/Accounts/{sid}/Messages.json", {
             "From": required(route, "from"), "To": required(route, "to"), "Body": text,
         }, {"Authorization": f"Basic {auth}"}, form=True)
     else:
-        raise ValueError("unknown notification channel")
+        raise RouteError("unknown notification channel")
 
 
 def main():
@@ -151,13 +193,19 @@ def main():
         parser.error("--send is required to deliver")
     try:
         config = yaml.safe_load(args.config.read_text(encoding="utf-8"))
+        if not isinstance(config, dict) or not isinstance(config.get(args.route), dict):
+            raise RouteError("config must contain the requested route mapping")
         route = config[args.route]
-        if not isinstance(route, dict):
-            raise ValueError("route must be a mapping")
         message = sys.stdin.read()
         if not args.title.strip() or not message.strip():
-            raise ValueError("title and message are required")
+            raise RouteError("title and message are required")
         send_notification(route, args.title, message.strip(), args.approval_url)
+    except RouteError as error:
+        print(f"Notification configuration: {error}.", file=sys.stderr)
+        return 1
+    except HTTPError as error:
+        print(f"Notification provider returned HTTP {error.code}.", file=sys.stderr)
+        return 1
     except (OSError, ValueError, TypeError, KeyError, yaml.YAMLError, smtplib.SMTPException):
         print("Notification failed. Check route configuration and provider status before retrying.", file=sys.stderr)
         return 1

@@ -205,3 +205,30 @@ private state mechanism is available.
 - Anthropic Messages API: https://docs.anthropic.com/en/api/messages (checked 2026-11-20)
 - Google GenerateContent API: https://ai.google.dev/api/generate-content (checked 2026-11-20)
 - Ollama OpenAI compatibility: https://docs.ollama.com/api/openai-compatibility (checked 2026-11-20)
+
+### WhatsApp business-initiated approvals
+
+Use a Meta-approved template for business-initiated approval alerts. Set
+`template_name` and `template_language` to the approved values. For positional
+body variables, set `template_body_fields: [title, message, approval_url]` in the
+order of the approved placeholders. Use an empty list for a fixed body.
+A supplied approval link must have an approved body binding. This adapter
+supports positional text parameters. Verify the preview with the account owner
+before sending. Free-form text remains available for replies within the
+provider's 24-hour customer service window.
+
+- [Meta WhatsApp template request example](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview/), checked 2026-11-23.
+- [WhatsApp Business Messaging Policy](https://business.whatsapp.com/policy), checked 2026-11-23.
+
+### Domestic SMS in India through Twilio
+
+Register the business entity on an Indian operator's DLT portal. Register the
+sender header and message content template there. Submit the DLT registration,
+sender ID and selected templates to Twilio for domestic whitelisting. Wait
+for confirmation, use the approved sender as `from`, and match the exact
+approved message structure, including any approval-link variable. The adapter
+makes no promise of domestic delivery without that setup. Check the intended
+route and fees with the account owner before a live send.
+
+- [Twilio India SMS guidelines](https://www.twilio.com/en-us/guidelines/in/sms), checked 2026-11-23.
+- [Twilio sender and template registration](https://help.twilio.com/articles/21162166457755-Documents-Required-and-Instructions-to-Register-Your-Alphanumeric-Sender-ID-in-India), checked 2026-11-23.
