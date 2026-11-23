@@ -106,7 +106,7 @@ end to the configured monthly budget. With no report end, they compare the
 current month through generation time. An absent budget or cost total is
 shown as unconfigured or unknown.
 
-Dashboard behavior is governed by the [build-board acceptance criteria](https://github.com/teasaffronservices-ai/mwid/blob/build/BUILD_BOARD.md), checked 2026-11-23.
+Dashboard behavior is governed by the [build-board acceptance criteria](../BUILD_BOARD.md), checked 2026-11-23.
 
 ### Refresh and failure handling
 

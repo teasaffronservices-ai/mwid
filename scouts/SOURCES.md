@@ -139,7 +139,7 @@ Offline fixtures cover script-only changes and a new circular link. Live noise
 reduction across the public catalog remains unverified.
 
 - [Python HTMLParser callbacks](https://docs.python.org/3/library/html.parser.html), checked 2026-11-23.
-- [MWID scout acceptance criteria](https://github.com/teasaffronservices-ai/mwid/blob/build/BUILD_BOARD.md), checked 2026-11-23.
+- [MWID scout acceptance criteria](../BUILD_BOARD.md), checked 2026-11-23.
 
 A candidate change needs two consecutive matching observations. A return to
 the baseline, a fetch error, or a different candidate breaks confirmation.
@@ -149,5 +149,5 @@ drops Google policy `visit_id` tracking and standalone numeric records, maps
 the known RBI link-label variants, and makes GitHub search compare returned
 repository identities without ranking or metadata. Changes in the returned
 GitHub repository set still require confirmation. These filters and the
-confirmation rule come from the [reviewer cases](https://github.com/teasaffronservices-ai/mwid/blob/build/BUILD_BOARD.md),
+confirmation rule come from the [reviewer cases](../BUILD_BOARD.md),
 checked 2026-11-23. The tests use offline reconstructions of those cases.

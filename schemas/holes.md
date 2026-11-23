@@ -20,5 +20,5 @@ not fail CI; the affected conclusion stays held under its desk workflow.
 For repository controls, set `scope: repository-control`. These records use
 official GitHub HTTPS evidence from api.github.com and docs.github.com.
 Statutory records retain the government domain requirement. Source for this
-scope is the [no-force-push review](https://github.com/teasaffronservices-ai/mwid/blob/build/BUILD_BOARD.md),
+scope is the [no-force-push review](../BUILD_BOARD.md),
 checked 2026-11-23.

@@ -17,7 +17,7 @@
       "supports": "Official registration portal; registration is free. No eligibility decision is made during onboarding."
     },
     "founder-decisions": {
-      "url": "https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/DECISIONS.md",
+      "path": "DECISIONS.md",
       "checked": "2026-11-21"
     },
     "profession-tax-jurisdictions": {

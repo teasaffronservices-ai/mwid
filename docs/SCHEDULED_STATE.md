@@ -138,7 +138,7 @@ values, upstream response bodies and draft contents out of logs. The provider
 tests use mocked responses. Live provider access and model suitability have
 not been verified by this change.
 
-- [Runtime acceptance criteria](https://github.com/teasaffronservices-ai/mwid/blob/build/BUILD_BOARD.md), checked 2026-11-23.
+- [Runtime acceptance criteria](../BUILD_BOARD.md), checked 2026-11-23.
 - [Anthropic Messages contract](https://platform.claude.com/docs/en/api/messages/create), checked 2026-11-23.
 - [Gemini generateContent contract](https://ai.google.dev/api/generate-content), checked 2026-11-23.
 - [Ollama OpenAI-compatible chat contract](https://docs.ollama.com/api/openai-compatibility), checked 2026-11-23.
