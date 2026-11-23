@@ -59,13 +59,13 @@ class TaxComplianceContracts(unittest.TestCase):
             self.assertTrue(overlay['synthetic'])
             self.assertIn('provisional', overlay['extension_check'])
             self.assertEqual(len(case['desk_walkthrough']), 4)
-            records = fixture['records']
+            records = {row['id']: row for row in fixture['records']}
             if case['business'] == 'service-freelancer':
-                self.assertEqual(records['tax_records']['withholding_certificate'], 'missing')
+                self.assertEqual(records['tax_records-legacy']['values']['withholding_certificate'], 'missing')
                 self.assertIn('2027-01-22', overlay['quarterly_dates'])
                 self.assertNotIn('2026-11-20', overlay['monthly_dates'])
             else:
-                self.assertIn(records['registrations']['gst'], ('unknown', 'reported-unverified'))
+                self.assertIn(records['registrations-legacy']['values']['gst'], ('unknown', 'reported-unverified'))
                 self.assertIn('2026-11-20', overlay['monthly_dates'])
                 self.assertIn('2027-01-31', overlay['quarterly_dates'])
 

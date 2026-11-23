@@ -5,7 +5,7 @@
   "cases": [
     {
       "business": "food-d2c",
-      "fixture": "tests/businesses/food-d2c.json",
+      "fixture": "tests/businesses/food-d2c/fixture.json",
       "location_source": "tests/onboarding/businesses.json",
       "state": "Maharashtra",
       "actual_result": {
@@ -55,7 +55,7 @@
     },
     {
       "business": "service-freelancer",
-      "fixture": "tests/businesses/service-freelancer.json",
+      "fixture": "tests/businesses/service-freelancer/fixture.json",
       "location_source": "tests/onboarding/businesses.json",
       "state": "Karnataka",
       "actual_result": {
@@ -103,7 +103,7 @@
     },
     {
       "business": "marketplace-reseller",
-      "fixture": "tests/businesses/marketplace-reseller.json",
+      "fixture": "tests/businesses/marketplace-reseller/fixture.json",
       "location_source": "tests/onboarding/businesses.json",
       "state": "Tamil Nadu",
       "actual_result": {

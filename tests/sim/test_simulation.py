@@ -38,9 +38,10 @@ class SimulationTests(unittest.TestCase):
                 self.assertFalse(result['live_business_execution'])
 
     def test_saved_evidence_reproduces(self):
-        for path in sorted((ROOT / 'tests/sim/evidence/2026-11-20').glob('*.json')):
-            with self.subTest(business=path.stem):
-                self.assertEqual(sim.run(scenario(path.stem)), json.loads(path.read_text()))
+        for business in ('food-d2c', 'service-freelancer', 'marketplace-reseller'):
+            with self.subTest(business=business):
+                path = ROOT / 'tests/sim/evidence/2026-11-23' / f'{business}.json'
+                self.assertEqual(sim.run(scenario(business)), json.loads(path.read_text()))
 
     def test_malformed_scenarios_rejected(self):
         for change in ('missing-day', 'duplicate-id', 'external-fixture', 'real-data', 'no-events'):
