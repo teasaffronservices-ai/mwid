@@ -21,13 +21,20 @@ class CoverageTests(unittest.TestCase):
             "github.event_name == 'push' && github.event.ref == 'refs/heads/build'",
         )
         self.assertEqual(guard["env"]["PUSH_FORCED"], "${{ github.event.forced }}")
+        self.assertEqual(guard["env"]["PUSH_BEFORE"], "${{ github.event.before }}")
+        self.assertEqual(guard["env"]["PUSH_AFTER"], "${{ github.event.after }}")
+        before, after = "a" * 40, "b" * 40
         for flag, expected in (("true", 1), ("", 1), ("false", 0)):
             with self.subTest(flag=flag):
                 result = subprocess.run(
-                    ["sh", "-c", guard["run"]], env={"PUSH_FORCED": flag},
+                    ["sh", "-c", guard["run"]], env={"PUSH_FORCED": flag, "PUSH_BEFORE": before, "PUSH_AFTER": after},
                     capture_output=True, check=False,
                 )
                 self.assertEqual(result.returncode, expected)
+                if expected:
+                    self.assertIn(f"Previous tip: {before}. New tip: {after}.", result.stdout.decode())
+                else:
+                    self.assertEqual(result.stdout, b"")
 
     def check(self, steps, files=("tests/new/test_case.py",), conditional=False):
         with tempfile.TemporaryDirectory() as directory:

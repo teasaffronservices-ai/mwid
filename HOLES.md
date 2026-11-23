@@ -286,6 +286,27 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
     ],
     "close_when": "Read a current official applicability statement or operative legislation and any commencement, exemption and local notifications for each jurisdiction.",
     "hold": "Route to Tax as unverified. Do not infer a levy or exemption from a missing registry entry."
+  },
+  {
+    "id": "build-branch-protection",
+    "scope": "repository-control",
+    "status": "open",
+    "files": [
+      ".github/workflows/ci.yml",
+      "docs/BUILDER.md"
+    ],
+    "gap": "The repository setting that rejects force pushes to build could not be verified.",
+    "owner": "repository maintainer",
+    "checked": "2026-11-23",
+    "source": "https://api.github.com/repos/teasaffronservices-ai/mwid/branches/build/protection",
+    "alternative": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches#allow-force-pushes",
+    "result": "The branch protection API returned HTTP 403. GitHub documentation describes the setting but does not establish current enforcement for this branch.",
+    "evidence": [
+      "docs/BUILDER.md",
+      "tests/structure/test_ci_coverage.py"
+    ],
+    "close_when": "A maintainer shows the active build protection rule or ruleset blocks force pushes for every actor with write access, including any bypass actors.",
+    "hold": "Preserve the remote history and report both tips on a detected rewrite. CI failure alone does not prevent the ref update."
   }
 ]
 ```

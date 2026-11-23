@@ -51,6 +51,9 @@ def check_holes(root):
                 raise ValueError('future date')
         except (ValueError, TypeError):
             errors.append(f'HOLES.md {label}: invalid checked date')
+        scope = row.get('scope', 'statutory')
+        if scope not in ('statutory', 'repository-control'):
+            errors.append(f'HOLES.md {label}: invalid scope')
         for key in ('source', 'alternative'):
             value = row.get(key)
             try:
@@ -59,7 +62,10 @@ def check_holes(root):
                 errors.append(f'HOLES.md {label}: malformed {key} URL')
                 continue
             host = parsed.hostname or ''
-            if parsed.scheme != 'https' or not host.endswith(('.gov.in', '.nic.in')):
+            allowed = (host in ('api.github.com', 'docs.github.com')
+                       if scope == 'repository-control'
+                       else host.endswith(('.gov.in', '.nic.in')))
+            if parsed.scheme != 'https' or parsed.username is not None or not allowed:
                 errors.append(f'HOLES.md {label}: {key} must be an official HTTPS URL')
         if row.get('source') == row.get('alternative'):
             errors.append(f'HOLES.md {label}: distinct alternative required')

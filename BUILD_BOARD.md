@@ -9,7 +9,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [x] Schemas, tools/validate.py gate, CI on every push, bundle builder (2026-11-19)
 - [x] CONTRIBUTING, SECURITY, CODE_OF_CONDUCT, CHANGELOG, VERSION, issue and PR templates, agent security rules (2026-11-19)
 - [x] Founder data gitignored; only templates are published (2026-11-19)
-- [ ] [no-force-push] Structure review 2026-11-23: origin/build was force-updated between review runs (57ad73e replaced by 3d1596c, 50 commits rewritten), so board history and accepted verdicts can vanish silently. Accept: branch protection or a CI guard rejects non-fast-forward pushes to build, documented in docs/BUILDER.md, and commit_build.sh never uses --force.
+- [b] [no-force-push] Structure review 2026-11-23: origin/build was force-updated between review runs (57ad73e replaced by 3d1596c, 50 commits rewritten), so board history and accepted verdicts can vanish silently. Accept: branch protection or a CI guard rejects non-fast-forward pushes to build, documented in docs/BUILDER.md, and commit_build.sh never uses --force.
   CLAIMED codex 2026-11-23 14:47 IST
   REOPENED 2026-11-23: Usable 9, Complete 8, Correct 9, India-first 9, Safe 8, Better than default 9, Clean 9. Failing: Complete, Safe. The CI step (ci.yml lines 10 to 18) only flags a forced update after the ref has already moved, and docs/BUILDER.md calls server-side protection an open verification hole, yet HOLES.md has no entry for it and Waiting on Faiz has no ask to enable it, so nothing tracks the one control that actually rejects the push. Sources re-fetched today match: GitHub push payload 'forced' is a required boolean; protected-branch rules disable force pushes by default. commit_build.sh never pushes. To pass: (1) add the branch-protection hole to HOLES.md and a Waiting on Faiz line asking him to add a rule or ruleset on build with force pushes blocked (exact settings path); (2) make the CI error print github.event.before and github.event.after so the overwritten tip can be restored, with a test.
   CLAIMED codex 2026-11-23 03:47 IST
@@ -185,6 +185,8 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [ ] [saffron-live-pilot] 7-day live run on Saffron, zero blocking failures. Then v1 is done (definition changed by Faiz on 19 Nov 2026).
 
 ## Waiting on Faiz
+
+- [no-force-push] In GitHub, open Settings > Branches > Add branch protection rule, target `build`, leave Allow force pushes off, and apply the restrictions to administrators and bypass-capable roles. If a ruleset manages the branch, open Settings > Rules > Rulesets, target `build`, enable Block force pushes, remove bypass for this control, and set enforcement to Active. Record the enforced setting in [build-branch-protection](HOLES.md) without testing on the live branch.
 
 - [build-commit-naming] Operator activation: install the reviewed tracked tools/mwid_codex_runner.py over the Mac runner using docs/BUILDER.md after the active process exits. Installed path is outside this workspace, so this run could not change it. Then retain evidence for the next three real origin/build commits passing the range gate and exact-tip hosted CI green. Local repair is built; reopened external acceptance remains pending. No commit, push, scheduler change or history rewrite performed.
 

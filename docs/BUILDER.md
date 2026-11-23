@@ -101,3 +101,7 @@ The repository's configured restrictions could not be verified.
 
 - [GitHub push webhook payload](https://docs.github.com/en/webhooks/webhook-events-and-payloads#push), checked 2026-11-23 IST.
 - [GitHub protected branch force-push settings](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches#allow-force-pushes), checked 2026-11-23 IST.
+
+The CI failure includes the previous and new Git refs as commit IDs. Follow
+the maintainer setup recorded under Waiting on Faiz. Keep the branch-protection
+verification hole open until the active configuration is documented.

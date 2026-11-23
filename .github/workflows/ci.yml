@@ -11,9 +11,11 @@ jobs:
         if: github.event_name == 'push' && github.event.ref == 'refs/heads/build'
         env:
           PUSH_FORCED: ${{ github.event.forced }}
+          PUSH_BEFORE: ${{ github.event.before }}
+          PUSH_AFTER: ${{ github.event.after }}
         run: |
           if [ "$PUSH_FORCED" != false ]; then
-            echo "::error::CI rejected a forced build update or a missing force-push flag."
+            printf '::error::CI rejected a forced build update or a missing force-push flag. Previous tip: %s. New tip: %s.\n' "$PUSH_BEFORE" "$PUSH_AFTER"
             exit 1
           fi
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, fetched 2026-11-22
