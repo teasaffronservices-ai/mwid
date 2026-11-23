@@ -1,6 +1,6 @@
 {
   "status": "draft language aids, not certified translations",
-  "checked": "2026-11-20",
+  "checked": "2026-11-23",
   "policy_source": "BUILD_BOARD.md#phase-5b-universal-runtime",
   "preserve_exactly": [
     "record IDs",
@@ -19,63 +19,222 @@
       "native_name": "हिन्दी",
       "terms": {
         "approval_pending": "अनुमोदन लंबित",
-        "unconfirmed": "पुष्टि बाकी है"
+        "unconfirmed": "पुष्टि बाकी है",
+        "order": "ऑर्डर",
+        "order_confirmed": "ऑर्डर की पुष्टि हो गई है",
+        "payment_pending": "भुगतान बाकी है",
+        "payment_received": "भुगतान मिल गया है",
+        "payment_failed": "भुगतान सफल नहीं हुआ",
+        "refund": "रकम की वापसी",
+        "refund_under_review": "रकम की वापसी के अनुरोध की जाँच हो रही है",
+        "refund_issued": "रकम वापस भेज दी गई है",
+        "return": "सामान वापस करना",
+        "return_requested": "सामान वापस करने का अनुरोध",
+        "replacement": "बदले में दूसरा सामान",
+        "cancellation": "रद्द करना",
+        "cancelled": "रद्द कर दिया गया है",
+        "cod": "डिलीवरी पर भुगतान (COD)",
+        "delivery": "डिलीवरी",
+        "expected_delivery": "डिलीवरी की अनुमानित तारीख",
+        "dispatch": "सामान भेजना",
+        "tracking_number": "ट्रैकिंग नंबर",
+        "gst_invoice": "GST चालान",
+        "out_of_stock": "स्टॉक में उपलब्ध नहीं है"
       },
-      "customer_acknowledgement": "आपके संदेश के लिए धन्यवाद। हम जाँच करके आपको बताएँगे।"
+      "customer_acknowledgement": "आपके संदेश के लिए धन्यवाद। हम जाँच करके आपको बताएँगे।",
+      "fluent_review": "pending"
     },
     "mr": {
       "name": "Marathi",
       "native_name": "मराठी",
       "terms": {
         "approval_pending": "मंजुरी प्रलंबित",
-        "unconfirmed": "पुष्टी बाकी आहे"
+        "unconfirmed": "पुष्टी बाकी आहे",
+        "order": "ऑर्डर",
+        "order_confirmed": "ऑर्डरची पुष्टी झाली आहे",
+        "payment_pending": "देयक भरणे बाकी आहे",
+        "payment_received": "पैसे मिळाले आहेत",
+        "payment_failed": "पेमेंट यशस्वी झाले नाही",
+        "refund": "परतावा",
+        "refund_under_review": "परताव्याच्या विनंतीची तपासणी सुरू आहे",
+        "refund_issued": "परताव्याची रक्कम पाठवली आहे",
+        "return": "वस्तू परत करणे",
+        "return_requested": "वस्तू परत करण्याची विनंती",
+        "replacement": "बदलीची वस्तू",
+        "cancellation": "रद्द करणे",
+        "cancelled": "रद्द केले आहे",
+        "cod": "वितरणाच्या वेळी पैसे द्या (COD)",
+        "delivery": "वितरण",
+        "expected_delivery": "वितरणाची अपेक्षित तारीख",
+        "dispatch": "वस्तू पाठवणे",
+        "tracking_number": "ट्रॅकिंग क्रमांक",
+        "gst_invoice": "GST चलन",
+        "out_of_stock": "साठ्यात उपलब्ध नाही"
       },
-      "customer_acknowledgement": "तुमच्या संदेशाबद्दल धन्यवाद. आम्ही तपासून तुम्हाला कळवू."
+      "customer_acknowledgement": "तुमच्या संदेशाबद्दल धन्यवाद. आम्ही तपासून तुम्हाला कळवू.",
+      "fluent_review": "pending"
     },
     "ta": {
       "name": "Tamil",
       "native_name": "தமிழ்",
       "terms": {
         "approval_pending": "ஒப்புதல் நிலுவையில் உள்ளது",
-        "unconfirmed": "உறுதிப்படுத்தப்படவில்லை"
+        "unconfirmed": "உறுதிப்படுத்தப்படவில்லை",
+        "order": "ஆர்டர்",
+        "order_confirmed": "ஆர்டர் உறுதி செய்யப்பட்டது",
+        "payment_pending": "பணம் செலுத்தப்படவில்லை",
+        "payment_received": "பணம் பெறப்பட்டது",
+        "payment_failed": "பணம் செலுத்தும் முயற்சி தோல்வியடைந்தது",
+        "refund": "பணத்தைத் திருப்பி அளித்தல்",
+        "refund_under_review": "பணத்தைத் திருப்பித் தரும் கோரிக்கையைச் சரிபார்த்து வருகிறோம்",
+        "refund_issued": "திருப்பித் தர வேண்டிய பணம் அனுப்பப்பட்டது",
+        "return": "பொருளைத் திருப்பி அனுப்புதல்",
+        "return_requested": "பொருளைத் திருப்பி அனுப்பும் கோரிக்கை",
+        "replacement": "மாற்றுப் பொருள்",
+        "cancellation": "ரத்து செய்தல்",
+        "cancelled": "ரத்து செய்யப்பட்டது",
+        "cod": "பொருள் கிடைக்கும்போது பணம் செலுத்துதல் (COD)",
+        "delivery": "விநியோகம்",
+        "expected_delivery": "எதிர்பார்க்கப்படும் விநியோகத் தேதி",
+        "dispatch": "பொருளை அனுப்புதல்",
+        "tracking_number": "கண்காணிப்பு எண்",
+        "gst_invoice": "GST விலைப்பட்டியல்",
+        "out_of_stock": "கையிருப்பில் இல்லை"
       },
-      "customer_acknowledgement": "உங்கள் செய்திக்கு நன்றி. சரிபார்த்து உங்களுக்குத் தெரிவிப்போம்."
+      "customer_acknowledgement": "உங்கள் செய்திக்கு நன்றி. சரிபார்த்து உங்களுக்குத் தெரிவிப்போம்.",
+      "fluent_review": "pending"
     },
     "te": {
       "name": "Telugu",
       "native_name": "తెలుగు",
       "terms": {
         "approval_pending": "ఆమోదం పెండింగ్‌లో ఉంది",
-        "unconfirmed": "ఇంకా నిర్ధారించలేదు"
+        "unconfirmed": "ఇంకా నిర్ధారించలేదు",
+        "order": "ఆర్డర్",
+        "order_confirmed": "ఆర్డర్ నిర్ధారించబడింది",
+        "payment_pending": "చెల్లింపు ఇంకా జరగలేదు",
+        "payment_received": "చెల్లింపు అందింది",
+        "payment_failed": "చెల్లింపు విఫలమైంది",
+        "refund": "డబ్బు తిరిగి చెల్లింపు",
+        "refund_under_review": "డబ్బు తిరిగి చెల్లించాలన్న అభ్యర్థనను పరిశీలిస్తున్నాం",
+        "refund_issued": "తిరిగి చెల్లించాల్సిన మొత్తం పంపించాం",
+        "return": "వస్తువును తిరిగి పంపడం",
+        "return_requested": "వస్తువును తిరిగి పంపే అభ్యర్థన",
+        "replacement": "ప్రత్యామ్నాయ వస్తువు",
+        "cancellation": "రద్దు చేయడం",
+        "cancelled": "రద్దు చేయబడింది",
+        "cod": "డెలివరీ సమయంలో చెల్లింపు (COD)",
+        "delivery": "డెలివరీ",
+        "expected_delivery": "అంచనా డెలివరీ తేదీ",
+        "dispatch": "సరుకును పంపడం",
+        "tracking_number": "ట్రాకింగ్ సంఖ్య",
+        "gst_invoice": "GST ఇన్వాయిస్",
+        "out_of_stock": "స్టాక్‌లో లేదు"
       },
-      "customer_acknowledgement": "మీ సందేశానికి ధన్యవాదాలు. పరిశీలించి మీకు తెలియజేస్తాము."
+      "customer_acknowledgement": "మీ సందేశానికి ధన్యవాదాలు. పరిశీలించి మీకు తెలియజేస్తాము.",
+      "fluent_review": "pending"
     },
     "bn": {
       "name": "Bengali",
       "native_name": "বাংলা",
       "terms": {
         "approval_pending": "অনুমোদন বাকি",
-        "unconfirmed": "এখনও নিশ্চিত করা হয়নি"
+        "unconfirmed": "এখনও নিশ্চিত করা হয়নি",
+        "order": "অর্ডার",
+        "order_confirmed": "অর্ডার নিশ্চিত হয়েছে",
+        "payment_pending": "পেমেন্ট বাকি আছে",
+        "payment_received": "পেমেন্ট পাওয়া গেছে",
+        "payment_failed": "পেমেন্ট সফল হয়নি",
+        "refund": "টাকা ফেরত",
+        "refund_under_review": "টাকা ফেরতের অনুরোধটি যাচাই করা হচ্ছে",
+        "refund_issued": "ফেরতের টাকা পাঠানো হয়েছে",
+        "return": "পণ্য ফেরত",
+        "return_requested": "পণ্য ফেরতের অনুরোধ",
+        "replacement": "বদলি পণ্য",
+        "cancellation": "বাতিল করা",
+        "cancelled": "বাতিল করা হয়েছে",
+        "cod": "ডেলিভারির সময় পেমেন্ট (COD)",
+        "delivery": "ডেলিভারি",
+        "expected_delivery": "ডেলিভারির সম্ভাব্য তারিখ",
+        "dispatch": "পণ্য পাঠানো",
+        "tracking_number": "ট্র্যাকিং নম্বর",
+        "gst_invoice": "GST চালান",
+        "out_of_stock": "স্টকে নেই"
       },
-      "customer_acknowledgement": "আপনার বার্তার জন্য ধন্যবাদ। যাচাই করে আপনাকে জানাব।"
+      "customer_acknowledgement": "আপনার বার্তার জন্য ধন্যবাদ। যাচাই করে আপনাকে জানাব।",
+      "fluent_review": "pending"
     },
     "gu": {
       "name": "Gujarati",
       "native_name": "ગુજરાતી",
       "terms": {
         "approval_pending": "મંજૂરી બાકી છે",
-        "unconfirmed": "હજુ પુષ્ટિ થઈ નથી"
+        "unconfirmed": "હજુ પુષ્ટિ થઈ નથી",
+        "order": "ઓર્ડર",
+        "order_confirmed": "ઓર્ડરની પુષ્ટિ થઈ છે",
+        "payment_pending": "ચુકવણી બાકી છે",
+        "payment_received": "ચુકવણી મળી ગઈ છે",
+        "payment_failed": "ચુકવણી સફળ થઈ નથી",
+        "refund": "રકમ પરત",
+        "refund_under_review": "રકમ પરત કરવાની વિનંતીની તપાસ ચાલી રહી છે",
+        "refund_issued": "પરત કરવાની રકમ મોકલી છે",
+        "return": "વસ્તુ પરત કરવી",
+        "return_requested": "વસ્તુ પરત કરવાની વિનંતી",
+        "replacement": "બદલીની વસ્તુ",
+        "cancellation": "રદ કરવું",
+        "cancelled": "રદ કરવામાં આવ્યું છે",
+        "cod": "ડિલિવરી વખતે ચુકવણી (COD)",
+        "delivery": "ડિલિવરી",
+        "expected_delivery": "ડિલિવરીની અંદાજિત તારીખ",
+        "dispatch": "માલ મોકલવો",
+        "tracking_number": "ટ્રેકિંગ નંબર",
+        "gst_invoice": "GST બિલ",
+        "out_of_stock": "સ્ટોકમાં ઉપલબ્ધ નથી"
       },
-      "customer_acknowledgement": "તમારા સંદેશ માટે આભાર. તપાસ કરીને તમને જણાવીશું."
+      "customer_acknowledgement": "તમારા સંદેશ માટે આભાર. તપાસ કરીને તમને જણાવીશું.",
+      "fluent_review": "pending"
     },
     "kn": {
       "name": "Kannada",
       "native_name": "ಕನ್ನಡ",
       "terms": {
         "approval_pending": "ಅನುಮೋದನೆ ಬಾಕಿ ಇದೆ",
-        "unconfirmed": "ಇನ್ನೂ ದೃಢಪಟ್ಟಿಲ್ಲ"
+        "unconfirmed": "ಇನ್ನೂ ದೃಢಪಟ್ಟಿಲ್ಲ",
+        "order": "ಆರ್ಡರ್",
+        "order_confirmed": "ಆರ್ಡರ್ ದೃಢಪಟ್ಟಿದೆ",
+        "payment_pending": "ಪಾವತಿ ಬಾಕಿಯಿದೆ",
+        "payment_received": "ಪಾವತಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+        "payment_failed": "ಪಾವತಿ ವಿಫಲವಾಗಿದೆ",
+        "refund": "ಹಣ ಮರುಪಾವತಿ",
+        "refund_under_review": "ಹಣ ಮರುಪಾವತಿ ವಿನಂತಿಯನ್ನು ಪರಿಶೀಲಿಸುತ್ತಿದ್ದೇವೆ",
+        "refund_issued": "ಮರುಪಾವತಿ ಮೊತ್ತವನ್ನು ಕಳುಹಿಸಲಾಗಿದೆ",
+        "return": "ವಸ್ತುವನ್ನು ಹಿಂದಿರುಗಿಸುವುದು",
+        "return_requested": "ವಸ್ತುವನ್ನು ಹಿಂದಿರುಗಿಸುವ ವಿನಂತಿ",
+        "replacement": "ಬದಲಿ ವಸ್ತು",
+        "cancellation": "ರದ್ದುಪಡಿಸುವುದು",
+        "cancelled": "ರದ್ದುಪಡಿಸಲಾಗಿದೆ",
+        "cod": "ವಿತರಣೆಯ ಸಮಯದಲ್ಲಿ ಪಾವತಿ (COD)",
+        "delivery": "ವಿತರಣೆ",
+        "expected_delivery": "ಅಂದಾಜು ವಿತರಣಾ ದಿನಾಂಕ",
+        "dispatch": "ಸರಕನ್ನು ರವಾನಿಸುವುದು",
+        "tracking_number": "ಟ್ರ್ಯಾಕಿಂಗ್ ಸಂಖ್ಯೆ",
+        "gst_invoice": "GST ಸರಕುಪಟ್ಟಿ",
+        "out_of_stock": "ದಾಸ್ತಾನಿನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ"
       },
-      "customer_acknowledgement": "ನಿಮ್ಮ ಸಂದೇಶಕ್ಕೆ ಧನ್ಯವಾದಗಳು. ಪರಿಶೀಲಿಸಿ ನಿಮಗೆ ತಿಳಿಸುತ್ತೇವೆ."
+      "customer_acknowledgement": "ನಿಮ್ಮ ಸಂದೇಶಕ್ಕೆ ಧನ್ಯವಾದಗಳು. ಪರಿಶೀಲಿಸಿ ನಿಮಗೆ ತಿಳಿಸುತ್ತೇವೆ.",
+      "fluent_review": "pending"
     }
-  }
+  },
+  "reference_sources": [
+    {
+      "url": "https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry",
+      "checked": "2026-11-23",
+      "scope": "Language subtags only"
+    },
+    {
+      "url": "https://www.w3.org/TR/ltli/",
+      "checked": "2026-11-23",
+      "scope": "Language and locale identification, not translation validation"
+    }
+  ]
 }

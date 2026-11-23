@@ -17,6 +17,12 @@ class Languages(unittest.TestCase):
         self.assertEqual(set(glossary['languages']), {'hi', 'mr', 'ta', 'te', 'bn', 'gu', 'kn'})
         self.assertEqual(set(cases['languages']), set(glossary['languages']))
         self.assertEqual(len(cases['businesses']), 3)
+        canonical_keys = set(glossary['languages']['hi']['terms'])
+        self.assertGreaterEqual(len(canonical_keys), 20)
+        self.assertTrue({
+            'payment_received', 'refund', 'refund_under_review', 'return',
+            'cancellation', 'cod', 'delivery', 'gst_invoice',
+        } <= canonical_keys)
         for code, entry in glossary['languages'].items():
             with self.subTest(language=code):
                 text = entry['customer_acknowledgement']
@@ -24,6 +30,10 @@ class Languages(unittest.TestCase):
                 self.assertTrue(any(ord(char) > 127 for char in text))
                 self.assertTrue(entry['terms']['approval_pending'])
                 self.assertTrue(entry['terms']['unconfirmed'])
+                self.assertEqual(set(entry['terms']), canonical_keys)
+                self.assertTrue(all(isinstance(term, str) and term.strip()
+                                    for term in entry['terms'].values()))
+                self.assertIn(entry['fluent_review'], {'pending', 'reviewed'})
         self.assertIn('amounts and currency', glossary['preserve_exactly'])
 
     def test_language_answer_remains_freeform_and_deferable(self):
