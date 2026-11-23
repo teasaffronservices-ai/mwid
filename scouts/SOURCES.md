@@ -100,10 +100,13 @@ approved public excerpts and confirm the selected project's free-tier terms.
 Run the commands separately when the scheduler cannot preserve the checker
 exit status through a pipe. Keep changed records that need follow-up.
 
-The summariser re-fetches each changed observation and checks the digest.
-A moving or inaccessible page leaves a verification gap and triggers no model
-call. The result summarises a bounded excerpt of the current observation.
-Review it against the original source before relying on it.
+The summariser checks each event against the latest stored diff for that enabled
+public source. It sends the bounded added and removed text and counts to the
+selected model without another source request. For a custom state directory,
+pass the same `--state-dir` to both commands. Keep stdin and the SQLite state
+under the operator's control. Older events superseded by another change,
+hash-only events and events with no changed text are held for manual review.
+Review every draft against the original source before relying on it.
 
 - Groq OpenAI compatibility: https://console.groq.com/docs/openai (checked 2026-11-20)
 - Gemini OpenAI compatibility: https://ai.google.dev/gemini-api/docs/openai (checked 2026-11-20)

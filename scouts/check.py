@@ -175,15 +175,22 @@ def check_source(database, source):
             "observation = excluded.observation",
             (*key, digest, observation),
         )
-    if previous and previous[1] is not None and previous[0] != digest:
-        print(json.dumps({
+        if not previous or previous[1] is None or previous[0] == digest:
+            return
+        event = {
             "id": source["id"],
             "url": source["url"],
             "kind": source["kind"],
             "previous_sha256": previous[0],
             "sha256": digest,
             **bounded_diff(previous[1], observation),
-        }), flush=True)
+        }
+        database.execute(
+            "INSERT INTO latest_changes VALUES (?, ?, ?, ?) "
+            "ON CONFLICT (id, url, kind) DO UPDATE SET event = excluded.event",
+            (*key, json.dumps(event)),
+        )
+    print(json.dumps(event), flush=True)
 
 
 def main():
@@ -208,6 +215,10 @@ def main():
                 columns = {row[1] for row in database.execute("PRAGMA table_info(baselines)")}
                 if "observation" not in columns:
                     database.execute("ALTER TABLE baselines ADD COLUMN observation TEXT")
+                database.execute(
+                    "CREATE TABLE IF NOT EXISTS latest_changes (id TEXT, url TEXT, kind TEXT, "
+                    "event TEXT NOT NULL, PRIMARY KEY (id, url, kind))"
+                )
             failed = False
             for source in sources:
                 try:
