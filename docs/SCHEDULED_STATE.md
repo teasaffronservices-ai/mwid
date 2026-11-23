@@ -27,8 +27,13 @@ write token is needed.
 4. On subsequent runs inspect the restore key, heartbeat outcome and save
    outcome. The first run seeds public scout baselines; a later changed page
    should produce a change record. A completed desk period must not run again.
-   Read drafts from the restored database in an authorised environment, not by
-   printing their contents into CI logs.
+   To receive a report, obtain approval for artifact storage and its audience
+   before setting `MWID_HEARTBEAT_REPORT_APPROVED=true`. On the workflow run's
+   page, download the `mwid-heartbeat-review-<run>-<attempt>` artifact under
+   Artifacts. Its JSON contains new desk drafts, public scout diffs and failed
+   job IDs. An empty results list means this run produced no new results.
+   Leave approval unset if the repository audience may not see the drafts.
+   Review every result before action. Draft text stays out of CI logs.
 
 ## Failure and recovery
 
@@ -53,6 +58,37 @@ Good synthetic example: a restored INR review draft remains present and its
 completed daily task is skipped; a changed public scout page compares against
 the previous runner's digest. Bad example: use one fixed cache key forever,
 cache only `heartbeat.sqlite3`, or automatically cold start every cache miss.
+
+## Hosted scheduling limits
+
+GitHub disables scheduled workflows in public repositories after 60 days
+without repository activity. The workflow warns when the default-branch tip
+is at least 50 days old as an early indicator. Other activity can affect
+GitHub's count. Monitor missed runs independently because a disabled schedule
+cannot warn. Re-enable a disabled workflow through GitHub Actions once the
+maintainer has reviewed state recovery. GitHub can evict caches unused for
+more than seven days. Check the restore result after any interruption.
+Actions schedules run on the default branch, and GitHub may delay or drop
+scheduled work under load.
+
+The workflow allows 45 minutes as a local operational budget. The enabled
+scout catalog can take 21 requests at the 15-second socket timeout. The
+rule-source sweep and optional model requests add time. Review the enabled
+scopes and observed run durations before increasing them. A socket timeout
+is not an overall runtime guarantee. A hard timeout can prevent upload and
+cache save. When artifact upload fails but state save succeeds, recover the
+stored results from that approved cache instead of repeating delivered work.
+Artifact access follows repository permissions and repository retention
+policy. Store only drafts and public excerpts approved for that audience.
+
+- [GitHub schedule behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule), checked 2026-11-23.
+- [GitHub cache eviction policy](https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching), checked 2026-11-23.
+- [GitHub artifact download and access](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts), checked 2026-11-23.
+- [Pinned upload action](https://github.com/actions/upload-artifact/tree/ea165f8d65b6e75b540449e92b4886f43607fa02), tag checked with Git on 2026-11-23.
+
+**Open verification hole: hosted artifact delivery.** Repository activation
+and the approved hosted bootstrap are pending. The offline workflow test
+verifies local report generation with mixed results and failure.
 
 ## Evidence and logging
 

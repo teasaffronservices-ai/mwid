@@ -1,5 +1,5 @@
 """Offline runner replacement tests, not a hosted Actions execution."""
-from contextlib import redirect_stdout
+from contextlib import redirect_stderr, redirect_stdout
 import importlib.util
 import io
 import json
@@ -91,6 +91,31 @@ class ScheduledStateTests(unittest.TestCase):
             self.assertNotEqual(changed['previous_sha256'], changed['sha256'])
             self.assertEqual(run_scout(second, b'changed public page'), '')
 
+    def test_review_report_has_results_without_logging_payloads(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            report = root / "review.json"
+            jobs = [("desk", "draft", "daily", None), ("scout", "source", "daily", None),
+                    ("scout", "unavailable", "daily", None)]
+            results = [
+                {"draft": "Synthetic private draft", "status": "review required"},
+                {"changes": [{"added": ["Synthetic new circular"]}]},
+                OSError("synthetic failure"),
+            ]
+            output = io.StringIO()
+            args = ["heartbeat", "--state-dir", directory, "--report", str(report)]
+            with patch.object(sys, "argv", args), patch.object(heartbeat, "read_yaml", return_value={}), \
+                    patch.object(heartbeat, "due_jobs", return_value=jobs), \
+                    patch.object(heartbeat, "run_job", side_effect=results), \
+                    redirect_stdout(output), redirect_stderr(io.StringIO()):
+                self.assertEqual(heartbeat.main(), 1)
+            data = json.loads(report.read_text())
+            self.assertEqual([entry["result"] for entry in data["results"]], results[:2])
+            self.assertEqual([entry["id"] for entry in data["failed_jobs"]], ["unavailable"])
+            self.assertNotIn("Synthetic private draft", output.getvalue())
+            self.assertNotIn("Synthetic new circular", output.getvalue())
+            self.assertEqual(report.stat().st_mode & 0o777, 0o600)
+
     def test_workflow_restores_before_work_and_saves_partial_progress(self):
         workflow = yaml.safe_load((ROOT / '.github/workflows/heartbeat.yml').read_text())
         self.assertEqual(workflow['permissions'], {'contents': 'read'})
@@ -103,6 +128,11 @@ class ScheduledStateTests(unittest.TestCase):
         save = next(i for i, s in enumerate(steps) if 'actions/cache/save@' in s.get('uses', ''))
         self.assertLess(restore, work)
         self.assertLess(work, save)
+        upload = steps[save + 1]
+        self.assertIn("MWID_HEARTBEAT_REPORT_APPROVED", upload["if"])
+        self.assertIn("steps.heartbeat.outcome == 'failure'", upload["if"])
+        self.assertIn("actions/upload-artifact@", upload["uses"])
+        self.assertIn("mwid-heartbeat-report.json", steps[work]["run"])
         self.assertEqual(steps[restore]['with']['path'], 'scouts/state')
         self.assertEqual(steps[save]['with']['path'], 'scouts/state')
         key = steps[restore]['with']['key']

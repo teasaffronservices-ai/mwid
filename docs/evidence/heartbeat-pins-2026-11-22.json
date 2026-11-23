@@ -21,6 +21,14 @@
       "tag": "v4",
       "sha": "0057852bfaa89a56745cba8c7296529d2fc39830",
       "commit_verified": true
+    },
+    {
+      "source": "https://github.com/actions/upload-artifact.git",
+      "checked": "2026-11-23",
+      "tag": "v4.6.2",
+      "sha": "ea165f8d65b6e75b540449e92b4886f43607fa02",
+      "commit_verified": true,
+      "method": "git ls-remote returned matching refs/tags/v4 and refs/tags/v4.6.2"
     }
   ],
   "package": {

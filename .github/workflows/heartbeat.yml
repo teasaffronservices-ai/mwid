@@ -17,11 +17,19 @@ jobs:
   heartbeat:
     if: vars.MWID_HEARTBEAT_ENABLED == 'true' && vars.MWID_HEARTBEAT_CACHE_APPROVED == 'true' && github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, fetched 2026-11-22
         with:
           persist-credentials: false
+      - name: Warn when the public default branch has been quiet
+        if: github.event.repository.private == false
+        run: |
+          checked_at=$(date +%s)
+          tip_at=$(git log -1 --format=%ct)
+          if [ "$((checked_at - tip_at))" -ge "$((50 * 86400))" ]; then
+            echo "::warning::The public default branch has been quiet. Check repository activity and the hosted schedule before GitHub's inactivity cutoff."
+          fi
       - name: Verify heartbeat runtime is available
         run: |
           if [ ! -f tools/heartbeat.py ]; then
@@ -54,10 +62,24 @@ jobs:
           echo "::warning::Explicit cold start: earlier history and drafts are unavailable."
       - name: Run due work
         id: heartbeat
-        run: python tools/heartbeat.py
+        env:
+          REPORT_APPROVED: ${{ vars.MWID_HEARTBEAT_REPORT_APPROVED }}
+        run: |
+          if [ "$REPORT_APPROVED" = true ]; then
+            python tools/heartbeat.py --report "$RUNNER_TEMP/mwid-heartbeat-report.json"
+          else
+            python tools/heartbeat.py
+          fi
       - name: Save scheduled state including partial progress
         if: ${{ !cancelled() && (steps.heartbeat.outcome == 'success' || steps.heartbeat.outcome == 'failure') }}
         uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4, fetched 2026-11-22
         with:
           path: scouts/state
           key: ${{ steps.state.outputs.cache-primary-key }}
+      - name: Upload founder review report
+        if: ${{ !cancelled() && vars.MWID_HEARTBEAT_REPORT_APPROVED == 'true' && (steps.heartbeat.outcome == 'success' || steps.heartbeat.outcome == 'failure') }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4, fetched 2026-11-23
+        with:
+          name: mwid-heartbeat-review-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/mwid-heartbeat-report.json
+          if-no-files-found: error

@@ -9,6 +9,7 @@ from pathlib import Path
 import sqlite3
 import subprocess
 import sys
+import tempfile
 from urllib.parse import quote, urlsplit
 from urllib.error import URLError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -173,20 +174,37 @@ def run_job(kind, item, models, state):
     return {"draft": draft, "status": "review required"}
 
 
+def write_report(path, period, results, failures):
+    """Write a private review artifact without putting result bodies in logs."""
+    report = {"generated_at": period, "results": results, "failed_jobs": failures}
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent,
+                                     prefix=".heartbeat-", delete=False) as stream:
+        temporary = Path(stream.name)
+        try:
+            json.dump(report, stream, ensure_ascii=False, indent=2)
+            stream.write("\n")
+            stream.close()
+            os.replace(temporary, path)
+        finally:
+            temporary.unlink(missing_ok=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--models", type=Path, default=ROOT / "models.yaml")
     parser.add_argument("--state-dir", type=Path, default=ROOT / "scouts/state")
+    parser.add_argument("--report", type=Path, help="write review output to an approved local JSON file")
     args = parser.parse_args()
     try:
         models = read_yaml(args.models)
         config = models.get("heartbeat", {})
-        buckets = periods(datetime.now(ZoneInfo(config.get("timezone", "Asia/Kolkata"))))
+        now = datetime.now(ZoneInfo(config.get("timezone", "Asia/Kolkata")))
+        buckets = periods(now)
         jobs = due_jobs(config, read_yaml(ROOT / "heartbeats.yaml"),
                         read_yaml(ROOT / "scouts/scouts.yaml"), read_yaml(ROOT / "scouts/sources.yaml"))
         args.state_dir.mkdir(parents=True, exist_ok=True)
         connection = sqlite3.connect(args.state_dir / "heartbeat.sqlite3", timeout=35)
-        failed = False
+        results, failures = [], []
         try:
             connection.execute(
                 "CREATE TABLE IF NOT EXISTS runs (kind TEXT, id TEXT, cadence TEXT, "
@@ -209,18 +227,22 @@ def main():
                                 "AND cadence = ? AND period = ?", (json.dumps(result), *key)
                             )
                     if result:
-                        # Drafts stay in local state and out of CI logs.
-                        print(json.dumps({"kind": kind, "id": job_id, "period": key[-1]}), flush=True)
+                        reference = {"kind": kind, "id": job_id, "period": key[-1]}
+                        print(json.dumps(reference), flush=True)
+                        if args.report and kind in ("desk", "scout"):
+                            results.append(dict(reference, result=result))
                 except (OSError, ValueError, KeyError, IndexError, TypeError,
                         sqlite3.Error, subprocess.SubprocessError):
                     print(f"heartbeat: {kind} job failed: {job_id}", file=sys.stderr)
-                    failed = True
+                    failures.append({"kind": kind, "id": job_id, "period": key[-1]})
         finally:
             connection.close()
+        if args.report:
+            write_report(args.report, now.isoformat(), results, failures)
     except (OSError, ValueError, KeyError, TypeError, sqlite3.Error, yaml.YAMLError):
         print("heartbeat: cannot load configuration or open state", file=sys.stderr)
         return 1
-    return int(failed)
+    return int(bool(failures))
 
 
 if __name__ == "__main__":
