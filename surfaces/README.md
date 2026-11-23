@@ -168,7 +168,7 @@ variable unset, the job is skipped.
 
 The schedule runs at minute 17 of each UTC hour. That is a project choice
 to avoid the start-of-hour queue. GitHub may delay scheduled runs. The job
-uses a standard hosted Linux runner and a five-minute project timeout.
+uses a standard hosted Linux runner and a 45-minute project timeout.
 Check remaining included minutes and billing settings before enabling the
 workflow in a private repository. On an ephemeral runner, any cross-run
 state must be provided by the runtime through an approved persistence
@@ -208,9 +208,9 @@ workflows.
 Results are stored in the SQLite `runs` table. Stdout contains job IDs and
 periods when a result was stored. Keep the database private. A runner
 without persistent state cannot retain a scout baseline or cadence history.
-Live provider calls and persistence on GitHub-hosted runners remain
-unverified. Leave the GitHub workflow disabled until the founder-approved
-private state mechanism is available.
+Live provider calls on GitHub-hosted runners remain unverified. Before
+enabling the GitHub workflow, follow docs/SCHEDULED_STATE.md for the
+approved state cache, cold start and recovery.
 
 - OpenAI chat API: https://platform.openai.com/docs/api-reference/chat/create (checked 2026-11-20)
 - Anthropic Messages API: https://docs.anthropic.com/en/api/messages (checked 2026-11-20)
