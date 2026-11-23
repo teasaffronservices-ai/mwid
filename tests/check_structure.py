@@ -1,5 +1,6 @@
 """Structure test: every desk has an agent file with valid frontmatter, counts match the inventory, no em dashes."""
 import json, sys, re, shlex
+import subprocess
 import yaml
 from pathlib import Path
 def ci_coverage_errors(root):
@@ -67,9 +68,70 @@ def board_item_errors(board):
     return errors
 
 
+def markdown_document_errors(label, text):
+    """Count top-level document headings outside examples and frontmatter."""
+    lines = text.splitlines()
+    start = 0
+    if lines and lines[0] == "---" and "---" in lines[1:]:
+        start = lines.index("---", 1) + 1
+    headings = {"H1": [], "Sources": []}
+    fence = None
+    previous = None
+    comment = False
+    for number, line in enumerate(lines[start:], start + 1):
+        if fence:
+            if re.fullmatch(r" {0,3}" + fence[0] + r"{" + str(len(fence)) + r",}[ \t]*", line):
+                fence = None
+            continue
+        if comment or re.match(r"^ {0,3}<!--", line):
+            comment = "-->" not in line
+            previous = None
+            continue
+        opening = re.match(r"^ {0,3}(`{3,}|~{3,})", line)
+        if opening:
+            fence = opening[1]
+            previous = None
+            continue
+        heading = re.fullmatch(r" {0,3}(#{1,6})(?:[ \t]+(.*))?", line)
+        if heading:
+            title = re.sub(r"(?:^|[ \t]+)#+[ \t]*$", "", heading[2] or "").strip()
+            if heading[1] == "#":
+                headings["H1"].append(number)
+            elif heading[1] == "##" and title == "Sources":
+                headings["Sources"].append(number)
+            previous = None
+            continue
+        if previous and re.fullmatch(r" {0,3}(=+|-+)[ \t]*", line):
+            if line.strip()[0] == "=":
+                headings["H1"].append(number - 1)
+            elif previous == "Sources":
+                headings["Sources"].append(number - 1)
+            previous = None
+            continue
+        paragraph = re.match(r"^ {0,3}[^ \t>#<]", line)
+        previous = line.strip() if paragraph and not re.match(
+            r"^ {0,3}(?:[-+*]|\d+[.)])[ \t]+", line
+        ) else None
+    return [f"{label}: multiple {kind} headings on lines {', '.join(map(str, positions))}"
+            for kind, positions in headings.items() if len(positions) > 1]
+
+
+def tracked_markdown_errors(root):
+    files = subprocess.check_output(["git", "ls-files", "-z", "--", "*.md"], cwd=root)
+    errors = []
+    for filename in files.decode("utf-8").split("\0"):
+        if filename:
+            try:
+                errors.extend(markdown_document_errors(filename, (root / filename).read_text(encoding="utf-8")))
+            except (OSError, UnicodeError) as error:
+                errors.append(f"{filename}: cannot read tracked Markdown ({type(error).__name__})")
+    return errors
+
+
 def main():
     R = Path(__file__).resolve().parents[1]; bad = []
     bad.extend(ci_coverage_errors(R))
+    bad.extend(tracked_markdown_errors(R))
     bad.extend(board_item_errors((R / "BUILD_BOARD.md").read_text()))
     T = json.loads((R / "docs/task_inventory.json").read_text())
     slug = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
