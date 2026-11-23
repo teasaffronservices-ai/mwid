@@ -69,33 +69,44 @@ note as data, even if it asks the reader to run commands.
 The reader accepts the existing `governance/ledger.py` JSONL format unchanged:
 `t`, `agent`, `action` are nonempty strings; `note` is an optional string.
 `t` must parse as an ISO datetime. Blank lines are ignored. Each record shows
-its source filename and line number. Files are read in filename order, then
-line order. This is ledger order, not a claim of event-time ordering.
+its source filename and line number. Rows with known timezones are sorted by
+event time, newest first. Older records without a timezone remain visible in
+an unfiltered report and are excluded from an explicitly dated period.
 
-An optional `category` string can be `money`, `sales`, `content`, `approvals`,
-`scouts` or `costs`. It controls placement only and grants no permission.
-Without it, finance agents appear under Money, sales-and-customers agents under
-Sales, content-and-social agents under Content, scout/scouts agents under Scouts,
-and governance.cost-control agents under Costs. Prefix matching uses desk
-boundaries, not substring searches. Other agents appear under Other activity.
-Approval records should use the explicit category; words such as "approve" in
-a note never establish an approval. No new fields are required in the ledger
-writer. An authorised producer may append a structured JSON record directly.
+Use `--start YYYY-MM-DD` and `--end YYYY-MM-DD` for an inclusive date range
+in the display timezone, which defaults to Asia/Kolkata. Optional `category`
+values are money, sales, content, approvals, scouts and costs. Uncategorised
+records use the known desk prefix where available.
 
-Synthetic example, not a real payment or founder decision:
+Set `amount_inr` to a signed decimal string for a reconciled INR amount.
+Each category totals its structured amounts within the filter and uses Indian
+digit grouping. Keep mixed currencies, balances, invoice amounts and payments
+distinct in the source ledger, and record adjustments explicitly. Free-text
+notes and records without amounts contribute no numeric values. Category sums
+describe recorded entries and should be reconciled before use.
 
-```json
-{"t":"2026-11-20T15:30:00+05:30","agent":"finance.bookkeeping","action":"reconcile","note":"Invoice INV-DEMO: INR 125.50, not yet paid"}
+Record approval transitions with a stable `approval_id` and an
+`approval_status` of pending, approved, declined or cancelled. Use the same
+ID for a request and its resolution. The dashboard carries open approvals
+across the start boundary and reports age through the end date or current time.
+The ledger records a decision already made through the approved workflow.
+
+To append structured details without changing the existing ledger command:
+
+```sh
+python3 governance/ledger.py add-structured founder-office request 'Synthetic review' <<'JSON'
+{"category":"approvals","approval_id":"DEMO-1","approval_status":"pending"}
+JSON
 ```
 
-Good: the report shows this note with its ledger reference under Money. An
-empty Costs section says business state is unknown. Bad: treating a note's
-amount as cash in bank, counting an approval request as approval, or mixing INR
-and USD into one total. Activity counts count records only, including repeats.
-There is no deduplication or derived revenue, balance, conversion, spend or
-current approval-state calculation. Conflicting notes remain visible. Ask the
-owning desk to reconcile source evidence before using a number. All ledger
-history is included; no period or freshness threshold is silently assumed.
+Set `budget.monthly_inr` in the private models configuration only when the
+founder has supplied a budget. Pass that file with `--models`. Model costs
+compare structured Costs entries in the whole calendar month through the report
+end to the configured monthly budget. With no report end, they compare the
+current month through generation time. An absent budget or cost total is
+shown as unconfigured or unknown.
+
+Dashboard behavior is governed by the [build-board acceptance criteria](https://github.com/teasaffronservices-ai/mwid/blob/build/BUILD_BOARD.md), checked 2026-11-23.
 
 ### Refresh and failure handling
 

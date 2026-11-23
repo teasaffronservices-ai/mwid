@@ -1,9 +1,11 @@
 """Offline dashboard safety and real ledger compatibility tests."""
+from datetime import date
 import importlib.util
 import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 SPEC = importlib.util.spec_from_file_location('dashboard', Path(__file__).resolve().parents[2] / 'surfaces/dashboard.py')
 dashboard = importlib.util.module_from_spec(SPEC)
@@ -74,6 +76,46 @@ class DashboardTests(unittest.TestCase):
         records = dashboard.read_ledger(self.ledger)
         self.assertEqual(dashboard.category_for(records[0][0]), 'approvals')
         self.assertIsNone(dashboard.category_for(records[1][0]))
+
+    def test_period_sorting_indian_totals_budgets_and_open_approvals(self):
+        self.write([
+            dict(self.row(category="money", amount_inr="12345678.10", note="End event"),
+                 t="2026-11-21T01:30:00+05:30"),
+            dict(self.row(category="money", amount_inr="-0.10", note="Start event"),
+                 t="2026-11-20T00:00:00+05:30"),
+            dict(self.row(category="costs", amount_inr="250.25"), t="2026-11-01T00:00:00+05:30"),
+            dict(self.row(category="approvals", approval_id="still-open", approval_status="pending"),
+                 t="2026-11-18T05:00:00+05:30"),
+            dict(self.row(category="approvals", approval_id="closed", approval_status="pending"),
+                 t="2026-11-18T04:00:00+05:30"),
+            dict(self.row(category="approvals", approval_id="closed", approval_status="declined"),
+                 t="2026-11-19T04:00:00+05:30"),
+            dict(self.row(category="costs", amount_inr="11", note="Unknown zone"),
+                 t="2026-11-20T10:00:00"),
+        ])
+        models = self.root / "models.yaml"
+        models.write_text("budget: {monthly_inr: '500.00'}")
+        dashboard.build(self.ledger, self.output, start=date(2026, 11, 20),
+                        end=date(2026, 11, 21), models=models)
+        page = self.output.read_text()
+        self.assertIn("INR 1,23,45,678.00", page)
+        self.assertLess(page.index("End event"), page.index("Start event"))
+        self.assertIn("Budget remaining: INR 249.75", page)
+        self.assertIn("still-open: 3 days open", page)
+        self.assertIn("1 documented open approvals", page)
+        self.assertNotIn("Unknown zone", page)
+
+    def test_approval_written_by_ledger_is_visible(self):
+        path = Path(__file__).resolve().parents[2] / "governance/ledger.py"
+        spec = importlib.util.spec_from_file_location("mwid_ledger", path)
+        ledger = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(ledger)
+        with patch.object(ledger, "L", self.ledger):
+            ledger.add("founder-office", "request", details={
+                "category": "approvals", "approval_id": "review-1", "approval_status": "pending",
+            })
+        dashboard.build(self.ledger, self.output)
+        self.assertIn("review-1: 0 days open", self.output.read_text())
 
     def test_protect_source_and_timezone_failure(self):
         self.write([self.row()])

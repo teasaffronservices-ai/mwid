@@ -1,13 +1,64 @@
-"""Append-only ledger: one JSON line per action. python3 governance/ledger.py add <agent> <action> [note]"""
-import json, sys, time
+"""Append-only JSONL ledger. Run ledger.py add AGENT ACTION [NOTE]."""
+
+from datetime import datetime, timezone
+from decimal import Decimal, InvalidOperation
+import json
 from pathlib import Path
+import sys
+
 L = Path(__file__).resolve().parent / "ledger"
-def add(agent, action, note=""):
+STRUCTURED_FIELDS = {"category", "amount_inr", "approval_id", "approval_status"}
+
+
+def add(agent, action, note="", *, details=None):
+    details = {} if details is None else details
+    if not isinstance(details, dict) or details.keys() - STRUCTURED_FIELDS:
+        raise ValueError("unsupported structured ledger fields")
+    if any(not isinstance(value, str) or not value.strip()
+           for value in (agent, action)) or not isinstance(note, str):
+        raise ValueError("expected nonblank agent and action, and a text note")
+    if "category" in details and details["category"] not in (
+        "money", "sales", "content", "approvals", "scouts", "costs",
+    ):
+        raise ValueError("invalid ledger category")
+    if "approval_id" in details or "approval_status" in details:
+        approval_id = details.get("approval_id")
+        if (details.get("category") != "approvals" or not isinstance(approval_id, str)
+                or not approval_id.strip() or details.get("approval_status") not in
+                ("pending", "approved", "declined", "cancelled")):
+            raise ValueError("invalid structured approval")
+    if "amount_inr" in details:
+        try:
+            amount = Decimal(str(details["amount_inr"]))
+            if (not amount.is_finite() or abs(amount) >= Decimal("1e18")
+                    or amount != amount.quantize(Decimal("0.01"))):
+                raise ValueError("invalid INR amount")
+        except InvalidOperation:
+            raise ValueError("invalid INR amount") from None
+    timestamp = datetime.now(timezone.utc)
+    row = {"t": timestamp.isoformat(), "agent": agent, "action": action,
+           "note": note, **details}
+    line = json.dumps(row, allow_nan=False)
     L.mkdir(exist_ok=True)
-    with (L / (time.strftime("%Y-%m") + ".jsonl")).open("a") as f:
-        f.write(json.dumps({"t": time.strftime("%Y-%m-%dT%H:%M:%S"), "agent": agent, "action": action, "note": note}) + "\n")
+    with (L / (timestamp.strftime("%Y-%m") + ".jsonl")).open("a", encoding="utf-8") as stream:
+        stream.write(line + "\n")
+
+
+def main():
+    if len(sys.argv) >= 4 and sys.argv[1] in {"add", "add-structured"}:
+        try:
+            details = json.load(sys.stdin) if sys.argv[1] == "add-structured" else None
+            if sys.argv[1] == "add-structured" and not isinstance(details, dict):
+                raise ValueError("structured details must be an object")
+            add(sys.argv[2], sys.argv[3], " ".join(sys.argv[4:]), details=details)
+        except (OSError, ValueError):
+            print("Ledger write failed. Check structured fields and file access.", file=sys.stderr)
+            return 1
+        print("logged")
+        return 0
+    print(__doc__)
+    return 0
+
+
 if __name__ == "__main__":
-    if len(sys.argv) >= 4 and sys.argv[1] == "add":
-        add(sys.argv[2], sys.argv[3], " ".join(sys.argv[4:])); print("logged")
-    else:
-        print(__doc__)
+    sys.exit(main())
