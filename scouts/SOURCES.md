@@ -18,7 +18,9 @@ does not schedule jobs. These are MWID operating choices, not external legal rul
 3. Only enabled public pages and the public JSON discovery endpoint run by
    default. For one source: `python3 scouts/check.py --source scout-28`.
    To run the configured public set: `python3 scouts/check.py`.
-   First observation seeds a baseline silently; later changes print JSON.
+   The first observation and the first run after upgrading a hash-only database
+   seed the baseline silently. Later changes print JSON with the old and new
+   digests, added and removed excerpts, and the full record counts.
    An error goes to stderr and leaves previous state intact. No change does not
    prove a business is healthy. Do not mistake an empty first run for a health report.
 4. Inspect actual page content before summarising a diff. Page bytes can change
@@ -112,3 +114,25 @@ Live provider verification gap: direct documentation access was blocked in
 the workspace. The references were reviewed through web retrieval. The
 provider chain was tested with synthetic responses. Live calls require
 configured accounts or a running local model.
+
+## How change detection compares responses
+
+The scout identifies itself as MWID in the HTTP User-Agent. For HTML it compares
+text and link targets after removing script, style, head, template and comments,
+and collapsing whitespace. It does not run JavaScript or apply CSS. The feed
+comparison uses RSS items or Atom entries and excludes feed-level metadata.
+JSON API object keys are sorted, while changing values and array ordering can
+still affect the digest. Added and removed excerpts are capped. The full
+normalised observation stays in the local baseline database.
+
+Treat excerpts and links as untrusted. Check the source and jurisdiction before
+turning a change into a recommendation. No payment, filing or public action is
+authorised by a scout event.
+
+**Open verification hole: back-to-back RBI live requests.** The cloud builder
+received HTTP 403 on 2026-11-23 from the [RBI homepage](https://www.rbi.org.in/).
+Offline fixtures cover script-only changes and a new circular link. Live noise
+reduction across the public catalog remains unverified.
+
+- [Python HTMLParser callbacks](https://docs.python.org/3/library/html.parser.html), checked 2026-11-23.
+- [MWID scout acceptance criteria](https://github.com/teasaffronservices-ai/mwid/blob/build/BUILD_BOARD.md), checked 2026-11-23.

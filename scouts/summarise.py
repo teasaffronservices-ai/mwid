@@ -19,9 +19,9 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 import yaml
 
 if __package__:
-    from .check import SCOUTS, TIMEOUT_SECONDS, load_sources, read_observation
+    from .check import SCOUTS, TIMEOUT_SECONDS, load_sources, normalise_observation, read_observation
 else:
-    from check import SCOUTS, TIMEOUT_SECONDS, load_sources, read_observation
+    from check import SCOUTS, TIMEOUT_SECONDS, load_sources, normalise_observation, read_observation
 
 
 PROVIDERS = (
@@ -92,10 +92,10 @@ def verified_excerpt(event, sources):
             raise ValueError("change has invalid digests")
     if previous == current:
         raise ValueError("event contains no change")
-    body = read_observation(source)
-    if hashlib.sha256(body).hexdigest() != current:
+    body = normalise_observation(source, read_observation(source))
+    if hashlib.sha256(body.encode()).hexdigest() != current:
         raise ValueError("source changed again or cannot be reproduced")
-    return body.decode("utf-8", errors="replace")[:EXCERPT_LENGTH]
+    return body[:EXCERPT_LENGTH]
 
 
 def main():

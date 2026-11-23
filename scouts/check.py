@@ -2,21 +2,24 @@
 
 Run python scouts/check.py [--source ID]. Configuration is a YAML list of
 objects with id, url and kind (feed, page or api). Set enabled: false to
-skip a source. Feed and page comparisons use response bytes. API responses
-must be JSON and are compared with object keys sorted. The first successful
+skip a source. Page comparisons use visible text and links. Feed and JSON API comparisons
+ignore formatting changes. The first successful
 observation seeds the baseline silently. Later changes emit one JSON line
-with the source ID, URL and old and new hashes. Errors go to stderr.
+with the source ID, URL, old and new hashes, and bounded differences. Errors go to stderr.
 """
 
 import argparse
+from collections import Counter
 import hashlib
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
 import sqlite3
 import sys
 from urllib.parse import urlsplit
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
+from xml.etree import ElementTree
 
 import yaml
 
@@ -24,6 +27,9 @@ import yaml
 SCOUTS = Path(__file__).resolve().parent
 MAX_BYTES = 4 * 1024 * 1024
 TIMEOUT_SECONDS = 15
+DIFF_RECORD_LIMIT = 12
+DIFF_RECORD_LENGTH = 240
+USER_AGENT = "MWID-Scout/1.0 (+https://github.com/teasaffronservices-ai/mwid)"
 
 
 def load_sources(path, selected):
@@ -59,42 +65,124 @@ def load_sources(path, selected):
     ]
 
 
+class VisiblePage(HTMLParser):
+    ignored = {"script", "style", "template", "head"}
+    blocks = {"a", "article", "br", "div", "h1", "h2", "h3", "h4", "h5", "h6",
+              "li", "main", "p", "section", "td", "th", "tr"}
+
+    def __init__(self):
+        super().__init__()
+        self.hidden = []
+        self.parts = []
+        self.records = []
+
+    def flush(self):
+        record = " ".join("".join(self.parts).split())
+        if record:
+            self.records.append(record)
+        self.parts.clear()
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.ignored:
+            self.hidden.append(tag)
+        if self.hidden:
+            return
+        if tag in self.blocks:
+            self.flush()
+        if tag == "a":
+            href = dict(attrs).get("href") or ""
+            scheme = urlsplit(href).scheme.lower()
+            if href and not href.startswith("#") and scheme in ("", "http", "https"):
+                self.records.append("Link: " + href)
+
+    def handle_endtag(self, tag):
+        if self.hidden:
+            if tag == self.hidden[-1]:
+                self.hidden.pop()
+            return
+        if tag in self.blocks:
+            self.flush()
+
+    def handle_data(self, data):
+        if not self.hidden:
+            self.parts.append(data)
+
+
 def read_observation(source):
-    with urlopen(source["url"], timeout=TIMEOUT_SECONDS) as response:
+    request = Request(source["url"], headers={"User-Agent": USER_AGENT})
+    with urlopen(request, timeout=TIMEOUT_SECONDS) as response:
         body = response.read(MAX_BYTES + 1)
+        charset = response.headers.get_content_charset() or "utf-8"
     if len(body) > MAX_BYTES:
         raise ValueError("response exceeds the configured size limit")
-    if source["kind"] == "api":
-        body = json.dumps(json.loads(body), sort_keys=True, separators=(",", ":")).encode()
+    if source["kind"] == "page":
+        try:
+            return body.decode(charset, errors="replace").encode("utf-8")
+        except LookupError as error:
+            raise ValueError("unknown response charset") from error
     return body
 
 
-def fingerprint(source):
-    return hashlib.sha256(read_observation(source)).hexdigest()
+def normalise_observation(source, body):
+    kind = source["kind"]
+    if kind == "page":
+        page = VisiblePage()
+        page.feed(body.decode("utf-8", errors="replace"))
+        page.close()
+        page.flush()
+        return "\n".join(sorted(page.records))
+    if kind == "api":
+        return json.dumps(json.loads(body), sort_keys=True, indent=2, ensure_ascii=False)
+    try:
+        root = ElementTree.fromstring(body)
+    except ElementTree.ParseError as error:
+        raise ValueError("invalid XML feed") from error
+    entries = []
+    for entry in root.iter():
+        if entry.tag.rsplit("}", 1)[-1] in {"item", "entry"}:
+            entries.append(ElementTree.canonicalize(ElementTree.tostring(entry), strip_text=True))
+    return "\n".join(sorted(entries))
+
+
+def bounded_diff(before, after):
+    previous = Counter(before.splitlines())
+    current = Counter(after.splitlines())
+    diff = {}
+    for label, records in (("added", current - previous), ("removed", previous - current)):
+        entries = []
+        for record in records.elements():
+            if len(entries) >= DIFF_RECORD_LIMIT:
+                break
+            entries.append(record[:DIFF_RECORD_LENGTH])
+        diff[label] = entries
+        diff[label + "_count"] = sum(records.values())
+    return diff
 
 
 def check_source(database, source):
     key = (source["id"], source["url"], source["kind"])
-    # Serialize observations as well as writes so an overlapping run cannot
-    # replace a later baseline with an earlier observation.
+    # Compare and persist under the same lock to retain observation order.
     with database:
         database.execute("BEGIN IMMEDIATE")
-        digest = fingerprint(source)
+        observation = normalise_observation(source, read_observation(source))
+        digest = hashlib.sha256(observation.encode()).hexdigest()
         previous = database.execute(
-            "SELECT digest FROM baselines WHERE id = ? AND url = ? AND kind = ?", key
+            "SELECT digest, observation FROM baselines WHERE id = ? AND url = ? AND kind = ?", key
         ).fetchone()
         database.execute(
-            "INSERT INTO baselines VALUES (?, ?, ?, ?) "
-            "ON CONFLICT (id, url, kind) DO UPDATE SET digest = excluded.digest",
-            (*key, digest),
+            "INSERT INTO baselines (id, url, kind, digest, observation) VALUES (?, ?, ?, ?, ?) "
+            "ON CONFLICT (id, url, kind) DO UPDATE SET digest = excluded.digest, "
+            "observation = excluded.observation",
+            (*key, digest, observation),
         )
-    if previous and previous[0] != digest:
+    if previous and previous[1] is not None and previous[0] != digest:
         print(json.dumps({
             "id": source["id"],
             "url": source["url"],
             "kind": source["kind"],
             "previous_sha256": previous[0],
             "sha256": digest,
+            **bounded_diff(previous[1], observation),
         }), flush=True)
 
 
@@ -111,10 +199,15 @@ def main():
         args.state_dir.mkdir(parents=True, exist_ok=True)
         database = sqlite3.connect(args.state_dir / "baselines.sqlite3", timeout=TIMEOUT_SECONDS)
         try:
-            database.execute(
-                "CREATE TABLE IF NOT EXISTS baselines (id TEXT, url TEXT, kind TEXT, "
-                "digest TEXT NOT NULL, PRIMARY KEY (id, url, kind))"
-            )
+            with database:
+                database.execute("BEGIN IMMEDIATE")
+                database.execute(
+                    "CREATE TABLE IF NOT EXISTS baselines (id TEXT, url TEXT, kind TEXT, "
+                    "digest TEXT NOT NULL, observation TEXT, PRIMARY KEY (id, url, kind))"
+                )
+                columns = {row[1] for row in database.execute("PRAGMA table_info(baselines)")}
+                if "observation" not in columns:
+                    database.execute("ALTER TABLE baselines ADD COLUMN observation TEXT")
             failed = False
             for source in sources:
                 try:
