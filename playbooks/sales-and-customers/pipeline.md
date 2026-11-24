@@ -42,6 +42,13 @@ Use INR only when the approved offer uses INR. Ask Tax for GST registration, pla
 
 Lead and source event IDs, duplicate links, classification evidence, consent/suppression reference, quote version, price and cost provenance, approval state, owner and next action. Log lost reason as customer-stated, owner-observed or unknown; never convert a guess into a fact.
 
+Structured ledger rows (read by surfaces/dashboard.py; a plain `add` row is evidence only and leaves every total at unknown):
+
+- `echo '{"category":"sales","amount_inr":"60000.00"}' | python3 governance/ledger.py add-structured sales-and-customers.pipeline deal-won 'LEAD-014 order confirmed in writing'`
+- `echo '{"category":"approvals","approval_id":"QUOTE-LEAD-014","approval_status":"pending","amount_inr":"60000.00"}' | python3 governance/ledger.py add-structured sales-and-customers.pipeline quote-proposed 'Quote needs founder yes before sending'`
+
+Amounts are INR strings with two decimals. Log a sales row only for a won deal with written confirmation. An unsent quote is an approval row. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and append the same fields to governance/ledger/manual.md.
+
 ## Escalate to founder when
 
 A quote, discount, contract term or delivery commitment needs approval; an enquiry alleges harm or legal action; consent or identity is disputed; the requested action exceeds permissions; or a customer deadline will lapse while a decision is pending.

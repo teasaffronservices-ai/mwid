@@ -51,6 +51,13 @@ period alone does not authorise deletion.
 
 Log run ID, entity, period, coverage, source IDs, draft journal IDs, reconciliation totals, unmatched references, classification decisions, reviewer, approval references and output paths. Ask the authorised ledger operator to append the action when this desk cannot write governance/ledger/.
 
+Structured ledger rows (read by surfaces/dashboard.py; a plain `add` row is evidence only and leaves every total at unknown):
+
+- `echo '{"category":"money","amount_inr":"1180.00"}' | python3 governance/ledger.py add-structured finance.bookkeeping receipt-recorded 'INV-0042 matched to UPI settlement'`
+- `echo '{"category":"money","amount_inr":"-450.00"}' | python3 governance/ledger.py add-structured finance.bookkeeping expense-recorded 'BILL-0017 stationery, GST input checked'`
+
+Amounts are INR strings with two decimals. Receipts are positive and expenses negative, taken from the reconciled source record, never from a guess. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and append the same fields to governance/ledger/manual.md.
+
 ## Escalate to founder when
 
 Books do not balance; evidence is missing or contradictory; fraud, personal use or bank-detail changes are suspected; tax treatment is uncertain; a due document or external send is blocked. State the affected amount, evidence and owner.

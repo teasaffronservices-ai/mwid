@@ -1,6 +1,8 @@
 """Run due MWID public scouts and prepare review-only desk drafts."""
 
 import argparse
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
+import importlib.util
 from datetime import date, datetime
 from hashlib import sha256
 import json
@@ -61,7 +63,7 @@ def model_field(config, name):
     return value
 
 
-def model_request(config, prompt):
+def model_request(config, prompt, usage=None):
     if not isinstance(config, dict):
         raise ModelConfigurationError("runtime must be a mapping")
     provider = model_field(config, "provider")
@@ -113,6 +115,10 @@ def model_request(config, prompt):
     handlers = [ProxyHandler({}), NoRedirect()] if provider == "ollama" else [NoRedirect()]
     with build_opener(*handlers).open(request, timeout=30) as response:
         result = json.load(response)
+    if usage is not None:
+        meta = result.get("usageMetadata") or result.get("usage") or {}
+        usage["input"] = meta.get("promptTokenCount", meta.get("prompt_tokens", meta.get("input_tokens")))
+        usage["output"] = meta.get("candidatesTokenCount", meta.get("completion_tokens", meta.get("output_tokens")))
     if provider == "anthropic":
         draft = "\n".join(part["text"] for part in result["content"] if part.get("type") == "text")
     elif provider == "google":
@@ -187,6 +193,50 @@ def recheck_rule_source(url, names):
     return dict(result, rules=names, source=url)
 
 
+def ledger_module():
+    spec = importlib.util.spec_from_file_location("mwid_ledger", ROOT / "governance/ledger.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def cost_inr(selection, usage):
+    """INR cost of one model call, or None when it cannot be known honestly."""
+    tokens = (usage.get("input"), usage.get("output"))
+    prices = (selection.get("input_inr_per_million"), selection.get("output_inr_per_million"))
+    if selection.get("provider") == "ollama" and prices == (None, None):
+        prices = (0, 0)
+    try:
+        if any(type(token) is not int or token < 0 for token in tokens):
+            return None
+        rates = [Decimal(str(price)) for price in prices]
+        if any(not rate.is_finite() or rate < 0 for rate in rates):
+            return None
+    except (InvalidOperation, TypeError):
+        return None
+    total = (tokens[0] * rates[0] + tokens[1] * rates[1]) / Decimal(1000000)
+    return total.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+
+def log_model_cost(desk_id, selection, usage):
+    """Write one costs row per model call; an unpriced paid call is logged without an amount."""
+    amount = cost_inr(selection, usage)
+    note = (f"model {selection.get('model')} tokens in {usage.get('input')} out {usage.get('output')}"
+            + ("" if amount is not None else "; INR price or token count unknown"))
+    details = {"category": "costs"}
+    if amount is not None:
+        details["amount_inr"] = f"{amount:.2f}"
+    ledger_module().add(f"heartbeat.{desk_id}", "model-call", note, details=details)
+
+
+def log_pending_draft(desk_id, period):
+    ledger_module().add(f"heartbeat.{desk_id}", "draft-ready",
+                        "Review-only draft awaits founder yes before any use",
+                        details={"category": "approvals",
+                                 "approval_id": f"heartbeat-{desk_id}-{period}",
+                                 "approval_status": "pending"})
+
+
 def run_job(kind, item, models, state):
     if kind == "rule":
         result = subprocess.run([
@@ -227,7 +277,9 @@ def run_job(kind, item, models, state):
                 context = "No verified founder facts supplied."
     playbook = (ROOT / metadata["playbook"]).read_text(encoding="utf-8")
     prompt = f"Task: {title}\n\n{playbook}\n\nFounder context ({scope}):\n{context}"
-    draft = model_request(selection, prompt)
+    usage = {}
+    draft = model_request(selection, prompt, usage)
+    log_model_cost(metadata["id"], selection, usage)
     return {"draft": draft, "status": "review required", "scope": scope}
 
 
@@ -283,6 +335,8 @@ def main():
                                 "UPDATE runs SET result = ? WHERE kind = ? AND id = ? "
                                 "AND cadence = ? AND period = ?", (json.dumps(result), *key)
                             )
+                    if result and kind == "desk" and "draft" in result:
+                        log_pending_draft(job_id, key[-1])
                     if result:
                         reference = {"kind": kind, "id": job_id, "period": key[-1]}
                         print(json.dumps(reference), flush=True)

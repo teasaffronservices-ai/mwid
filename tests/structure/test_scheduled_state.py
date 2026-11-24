@@ -16,6 +16,7 @@ from unittest.mock import patch
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
+os.environ.setdefault("MWID_LEDGER_DIR", tempfile.mkdtemp(prefix="mwid-test-ledger-"))
 sys.path.insert(0, str(ROOT / "tools"))
 
 

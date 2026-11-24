@@ -42,6 +42,13 @@ Keep UPI, card, bank transfer and cash-on-delivery states distinct. INR does not
 
 Source order/event IDs, independent payment and fulfilment states, reconciliation reference, price/policy versions, difference amount, COD evidence, approval and send receipt, handoff owner and exceptions. Use private opaque references for address, phone and payment data.
 
+Structured ledger rows (read by surfaces/dashboard.py; a plain `add` row is evidence only and leaves every total at unknown):
+
+- `echo '{"category":"sales","amount_inr":"1000.00"}' | python3 governance/ledger.py add-structured sales-and-customers.orders order-reconciled 'ORD-0001 payment and fulfilment agree'`
+- `echo '{"category":"approvals","approval_id":"REF-ORD-0001","approval_status":"pending","amount_inr":"1000.00"}' | python3 governance/ledger.py add-structured sales-and-customers.orders refund-proposed 'Refund needs founder yes'`
+
+Amounts are INR strings with two decimals. Log one sales row per order whose payment state and fulfilment state both agree with the source. A refund or new commercial term is an approval row, never a sales row. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and append the same fields to governance/ledger/manual.md.
+
 ## Escalate to founder when
 
 Any payment request, refund or new commercial term needs a yes; provider and ledger disagree; stock/serviceability is uncertain; cancellation crosses dispatch; a suspected spoofed link appears; or a delivery promise cannot be supported.

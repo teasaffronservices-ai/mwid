@@ -3,10 +3,11 @@
 from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation
 import json
+import os
 from pathlib import Path
 import sys
 
-L = Path(__file__).resolve().parent / "ledger"
+L = Path(os.environ.get("MWID_LEDGER_DIR") or Path(__file__).resolve().parent / "ledger")
 STRUCTURED_FIELDS = {"category", "amount_inr", "approval_id", "approval_status"}
 
 

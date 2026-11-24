@@ -133,6 +133,13 @@ Use the founder's reporting timezone. When the founder uses India time, label de
 
 Record brief or review ID, period, source references, routed owner, decision state and evidence gaps. Keep private records and credentials out of shared logs.
 
+Structured ledger rows (read by surfaces/dashboard.py; a plain `add` row is evidence only and leaves every total at unknown):
+
+- `echo '{"category":"approvals","approval_id":"DEC-2026-11-24-01","approval_status":"pending"}' | python3 governance/ledger.py add-structured founder-office.chief-of-staff decision-queued 'Founder decision needed, owner and due date in brief'`
+- `echo '{"category":"approvals","approval_id":"DEC-2026-11-24-01","approval_status":"approved"}' | python3 governance/ledger.py add-structured founder-office.chief-of-staff decision-recorded 'Founder answered in their own words'`
+
+Amounts are INR strings with two decimals. Every item the founder must decide gets one pending row with a stable approval_id, and the same ID is closed by one approved, declined or cancelled row. Other desks reuse the ID, so the dashboard counts each decision once. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and append the same fields to governance/ledger/manual.md.
+
 ## Escalate to founder when
 
 A decision involves money, legal commitments, an angry customer, scope outside desk permissions, or a deadline that cannot be met without a founder decision.

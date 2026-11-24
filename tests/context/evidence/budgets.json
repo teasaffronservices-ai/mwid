@@ -1,5 +1,5 @@
 {
-  "measured_at": "2026-11-22T06:23:02.490031+00:00",
+  "measured_at": "2026-11-24T05:54:58.025853+00:00",
   "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
   "scope": "public file payload only; excludes chat template, requests, history and response",
   "contexts": [
@@ -185,10 +185,10 @@
         "org/agents/finance/bookkeeping.md",
         "playbooks/finance/bookkeeping.md"
       ],
-      "tokens": 2203,
+      "tokens": 2399,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "cea7e089a1b60abb33479bca5384aa668121018c19ab68b367cc17d17b77514c"
+      "sha256": "71fa8a00a9ba82b4e7715b28b20f0de660a043bb5e0720fc8740feccc6effb67"
     },
     {
       "context": "finance/cash-and-payments",
@@ -224,10 +224,10 @@
         "org/agents/founder-office/calendar-and-inbox.md",
         "playbooks/founder-office/calendar-and-inbox.md"
       ],
-      "tokens": 1893,
+      "tokens": 2102,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "26816e8a3366e02b5ab95f56f33795b4024ba9a5c5bf768d3f8e0875f6f0e34d"
+      "sha256": "01191767a83521dfe6b07e9ae16e1f3936f8c1c91b280480e52197cc30a585d6"
     },
     {
       "context": "founder-office/chief-of-staff",
@@ -237,10 +237,10 @@
         "org/agents/founder-office/chief-of-staff.md",
         "playbooks/founder-office/chief-of-staff.md"
       ],
-      "tokens": 3423,
+      "tokens": 3670,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "842bfe7c0f9f543b46d6691147a78f3fd5a385b8f2d723f385e7cd3c52f17846"
+      "sha256": "1b6e17ce8aa62ab56489a5b55a4795b08246864e741abdfca41791fda269dc6f"
     },
     {
       "context": "founder-office/founder-growth",
@@ -536,10 +536,10 @@
         "org/agents/sales-and-customers/orders.md",
         "playbooks/sales-and-customers/orders.md"
       ],
-      "tokens": 1932,
+      "tokens": 2158,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "905dab9b2e6358fbf561a4ea89bcd80dbced1e4f40c0a2e6af17c3c97c51aca1"
+      "sha256": "80ef35067427fce8585f2851654902ec803d799ad30420f09169442aa8efdf89"
     },
     {
       "context": "sales-and-customers/pipeline",
@@ -549,10 +549,10 @@
         "org/agents/sales-and-customers/pipeline.md",
         "playbooks/sales-and-customers/pipeline.md"
       ],
-      "tokens": 2004,
+      "tokens": 2218,
       "limit_exclusive": 8000,
       "passed": true,
-      "sha256": "7d7ca67029d31f3f8c72d6cef84e41065c847bc54a230d248ccfd31f3461da43"
+      "sha256": "c7340fc2889246c032bc5b6492e47d8188c2c2a722ef1bfbfb6ade80466efcc1"
     },
     {
       "context": "sales-and-customers/retention",

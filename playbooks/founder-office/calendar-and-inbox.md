@@ -65,6 +65,13 @@ is unavailable.
 
 Record thread or meeting ID, classification or event state, owner, due time, approval ID if applicable, and promise completion evidence. Exclude message bodies, access tokens and participant details from shared logs.
 
+Structured ledger rows (read by surfaces/dashboard.py; a plain `add` row is evidence only and leaves every total at unknown):
+
+- `echo '{"category":"approvals","approval_id":"MSG-2026-11-24-03","approval_status":"pending"}' | python3 governance/ledger.py add-structured founder-office.calendar-and-inbox send-proposed 'Reply draft awaits founder yes'`
+- `echo '{"category":"approvals","approval_id":"MSG-2026-11-24-03","approval_status":"declined"}' | python3 governance/ledger.py add-structured founder-office.calendar-and-inbox send-decided 'Founder declined, nothing sent'`
+
+Amounts are INR strings with two decimals. Nothing is sent or accepted for the founder on a pending row. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and append the same fields to governance/ledger/manual.md.
+
 ## Escalate to founder when
 
 A message involves money, a signature, a legal issue, an angry customer, suspected impersonation, a time-sensitive unresolved conflict or access outside granted permissions.
