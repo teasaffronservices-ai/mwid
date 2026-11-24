@@ -128,8 +128,37 @@ def tracked_markdown_errors(root):
     return errors
 
 
+
+PRIVATE_ROOTS = (
+    "founder/", "memory/", "drafts/", "governance/snapshots/",
+    "governance/ledger/", "scouts/state/",
+)
+PUBLIC_DATA_TEMPLATES = {
+    "founder/README.md", "founder/templates/README.md",
+    "founder/templates/decisions.md", "founder/templates/field_sources.json",
+    "founder/templates/profile.md", "founder/templates/taste.yaml",
+    "founder/templates/thresholds.yaml", "memory/README.md", "drafts/README.md",
+    "governance/snapshots/README.md", "governance/ledger/README.md",
+}
+
+
+def private_data_errors(root):
+    """Check the Git index before reading any tracked file contents."""
+    tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=root)
+    errors = []
+    for path in tracked.decode("utf-8", errors="surrogateescape").split("\0"):
+        if path in PUBLIC_DATA_TEMPLATES:
+            continue
+        parts = path.split("/")
+        if path.startswith(PRIVATE_ROOTS) or any(part.startswith(".restore-") for part in parts):
+            errors.append(f"Private data path tracked by Git: {path!r}")
+    return errors
+
 def main():
     R = Path(__file__).resolve().parents[1]; bad = []
+    private_data = private_data_errors(R)
+    if private_data:
+        sys.exit("\n".join(private_data))
     bad.extend(ci_coverage_errors(R))
     bad.extend(tracked_markdown_errors(R))
     bad.extend(board_item_errors((R / "BUILD_BOARD.md").read_text()))
