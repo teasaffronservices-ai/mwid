@@ -28,6 +28,7 @@ def load(name, path):
 
 
 heartbeat = load('scheduled_heartbeat', 'tools/heartbeat.py')
+review_report = load('heartbeat_review', 'tools/heartbeat_review.py')
 scouts = load('scheduled_scouts', 'scouts/check.py')
 
 
@@ -173,7 +174,7 @@ class ScheduledStateTests(unittest.TestCase):
             results = [
                 {"draft": "Synthetic private draft", "status": "review required"},
                 {"changes": [{"added": ["Synthetic new circular"]}]},
-                OSError("synthetic failure"),
+                heartbeat.PublicSourceUnavailable(),
             ]
             output = io.StringIO()
             args = ["heartbeat", "--state-dir", directory, "--report", str(report)]
@@ -181,13 +182,32 @@ class ScheduledStateTests(unittest.TestCase):
                     patch.object(heartbeat, "due_jobs", return_value=jobs), \
                     patch.object(heartbeat, "run_job", side_effect=results), \
                     redirect_stdout(output), redirect_stderr(io.StringIO()):
-                self.assertEqual(heartbeat.main(), 1)
+                self.assertEqual(heartbeat.main(), 0)
             data = json.loads(report.read_text())
             self.assertEqual([entry["result"] for entry in data["results"]], results[:2])
             self.assertEqual([entry["id"] for entry in data["failed_jobs"]], ["unavailable"])
             self.assertNotIn("Synthetic private draft", output.getvalue())
             self.assertNotIn("Synthetic new circular", output.getvalue())
             self.assertEqual(report.stat().st_mode & 0o777, 0o600)
+
+    def test_review_notice_uses_counts_and_run_url_only(self):
+        with tempfile.TemporaryDirectory() as directory:
+            report = Path(directory) / "mwid-heartbeat-report.json"
+            report.write_text(json.dumps({"results": [{"draft": "private"}], "failed_jobs": []}))
+            env = {
+                "RUNNER_TEMP": directory, "MWID_HEARTBEAT_NOTIFY_ROUTE": '{"channel":"fake"}',
+                "GITHUB_SERVER_URL": "https://github.com", "GITHUB_REPOSITORY": "example/mwid",
+                "GITHUB_RUN_ID": "123",
+            }
+            with patch.dict(review_report.os.environ, env, clear=True), \
+                    patch.object(sys, "argv", ["heartbeat_review", "--notify"]), \
+                    patch.object(review_report, "send_notification") as adapter:
+                self.assertEqual(review_report.main(), 0)
+                adapter.assert_called_once_with(
+                    {"channel": "fake"}, "MWID heartbeat",
+                    "MWID heartbeat: 1 review results, 0 new failures. "
+                    "https://github.com/example/mwid/actions/runs/123", None,
+                )
 
     def test_workflow_restores_before_work_and_saves_partial_progress(self):
         workflow = yaml.safe_load((ROOT / '.github/workflows/heartbeat.yml').read_text())
@@ -201,9 +221,10 @@ class ScheduledStateTests(unittest.TestCase):
         save = next(i for i, s in enumerate(steps) if 'actions/cache/save@' in s.get('uses', ''))
         self.assertLess(restore, work)
         self.assertLess(work, save)
-        upload = steps[save + 1]
-        self.assertIn("MWID_HEARTBEAT_REPORT_APPROVED", upload["if"])
-        self.assertIn("steps.heartbeat.outcome == 'failure'", upload["if"])
+        review, upload = steps[save + 1:save + 3]
+        self.assertIn("MWID_HEARTBEAT_REPORT_APPROVED", review["if"])
+        self.assertIn("steps.heartbeat.outcome == 'failure'", review["if"])
+        self.assertIn("steps.review.outputs.has_review", upload["if"])
         self.assertIn("actions/upload-artifact@", upload["uses"])
         self.assertIn("mwid-heartbeat-report.json", steps[work]["run"])
         self.assertEqual(steps[restore]['with']['path'], 'scouts/state')

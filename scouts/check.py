@@ -272,20 +272,19 @@ def main():
             for source in sources:
                 try:
                     check_source(database, source)
-                except (OSError, ValueError, sqlite3.Error) as error:
-                    if not isinstance(error, sqlite3.Error):
-                        with database:
-                            database.execute(
-                                "UPDATE baselines SET pending_digest = NULL WHERE id = ? AND url = ? AND kind = ?",
-                                (source["id"], source["url"], source["kind"]),
-                            )
+                except (OSError, ValueError) as error:
+                    with database:
+                        database.execute(
+                            "UPDATE baselines SET pending_digest = NULL WHERE id = ? AND url = ? AND kind = ?",
+                            (source["id"], source["url"], source["kind"]),
+                        )
                     print(f"{source['id']}: {error}", file=sys.stderr)
                     failed = True
         finally:
             database.close()
     except (OSError, ValueError, yaml.YAMLError, sqlite3.Error) as error:
         print(f"scout check: {error}", file=sys.stderr)
-        return 1
+        return 2
     return int(failed)
 
 

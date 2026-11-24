@@ -130,12 +130,20 @@ def model_request(config, prompt, usage=None):
     return draft.strip()
 
 
+class PublicSourceUnavailable(Exception):
+    """A public scout could not retrieve or interpret its source."""
+
+
 def scout_result(source_id, state):
     result = subprocess.run([
         sys.executable, str(ROOT / "scouts/check.py"), "--source", source_id,
         "--state-dir", str(state),
-    ], check=True, capture_output=True, text=True)
+    ], capture_output=True, text=True)
+    if result.returncode == 1:
+        raise PublicSourceUnavailable()
+    result.check_returncode()
     return [json.loads(line) for line in result.stdout.splitlines() if line.strip()]
+
 
 
 def desk_agents():
@@ -314,6 +322,7 @@ def main():
         args.state_dir.mkdir(parents=True, exist_ok=True)
         connection = sqlite3.connect(args.state_dir / "heartbeat.sqlite3", timeout=35)
         results, failures = [], []
+        runtime_failed = False
         try:
             connection.execute(
                 "CREATE TABLE IF NOT EXISTS runs (kind TEXT, id TEXT, cadence TEXT, "
@@ -329,7 +338,17 @@ def main():
                         ).rowcount
                         if not claimed:
                             continue
-                        result = run_job(kind, item, models, args.state_dir)
+                        try:
+                            result = run_job(kind, item, models, args.state_dir)
+                        except PublicSourceUnavailable:
+                            last = connection.execute(
+                                "SELECT result FROM runs WHERE kind = ? AND id = ? AND cadence = ? "
+                                "AND period != ? ORDER BY rowid DESC LIMIT 1", key
+                            ).fetchone()
+                            result = {"status": "public source unavailable"}
+                            if last != (json.dumps(result),):
+                                failures.append({"kind": kind, "id": job_id, "period": key[-1],
+                                                 "status": result["status"]})
                         if result:
                             connection.execute(
                                 "UPDATE runs SET result = ? WHERE kind = ? AND id = ? "
@@ -337,7 +356,7 @@ def main():
                             )
                     if result and kind == "desk" and "draft" in result:
                         log_pending_draft(job_id, key[-1])
-                    if result:
+                    if result and result.get("status") != "public source unavailable":
                         reference = {"kind": kind, "id": job_id, "period": key[-1]}
                         print(json.dumps(reference), flush=True)
                         if args.report and kind in ("desk", "scout"):
@@ -353,6 +372,7 @@ def main():
                     else:
                         cause = "invalid response, missing input or subprocess failure"
                     print(f"heartbeat: {kind} job failed: {job_id}: {cause}", file=sys.stderr)
+                    runtime_failed = True
                     failures.append({"kind": kind, "id": job_id, "period": key[-1]})
         finally:
             connection.close()
@@ -361,7 +381,7 @@ def main():
     except (OSError, ValueError, KeyError, TypeError, sqlite3.Error, yaml.YAMLError):
         print("heartbeat: cannot load configuration or open state", file=sys.stderr)
         return 1
-    return int(bool(failures))
+    return int(runtime_failed)
 
 
 if __name__ == "__main__":

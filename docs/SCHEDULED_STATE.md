@@ -142,3 +142,22 @@ not been verified by this change.
 - [Anthropic Messages contract](https://platform.claude.com/docs/en/api/messages/create), checked 2026-11-23.
 - [Gemini generateContent contract](https://ai.google.dev/api/generate-content), checked 2026-11-23.
 - [Ollama OpenAI-compatible chat contract](https://docs.ollama.com/api/openai-compatibility), checked 2026-11-23.
+
+When report upload is approved, the Actions summary shows the number of review
+results and new failures. An unchanged public scout outage stays in scheduled
+state and is reported once until the source recovers. A source outage alone
+does not fail the workflow. Configuration, state and runtime errors still
+fail it. Empty reports are not uploaded.
+
+For an optional counts-only notification, approve the intended recipient and
+set repository variable `MWID_HEARTBEAT_NOTIFY_APPROVED` to `true`. Store a
+single route object in the Actions secret `MWID_HEARTBEAT_NOTIFY_ROUTE`. Use
+the route fields in [the notification guide](../surfaces/README.md). For
+example, configure its `token_env` or `url_env` field to refer to the Actions
+secret `MWID_HEARTBEAT_NOTIFY_TOKEN` or `MWID_HEARTBEAT_NOTIFY_URL` respectively.
+The workflow sends the counts and Actions run link only. Leave the variable
+unset when no route has been approved.
+
+The [GitHub workflow commands reference](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-commands)
+documents step summaries and outputs, checked 2026-11-24. The [reopened board item](../BUILD_BOARD.md)
+defines the reporting and approval requirements, checked 2026-11-24.

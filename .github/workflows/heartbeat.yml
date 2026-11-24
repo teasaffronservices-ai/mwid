@@ -76,10 +76,22 @@ jobs:
         with:
           path: scouts/state
           key: ${{ steps.state.outputs.cache-primary-key }}
-      - name: Upload founder review report
+      - name: Summarize founder review
+        id: review
         if: ${{ !cancelled() && vars.MWID_HEARTBEAT_REPORT_APPROVED == 'true' && (steps.heartbeat.outcome == 'success' || steps.heartbeat.outcome == 'failure') }}
+        run: |
+          python tools/heartbeat_review.py
+      - name: Upload founder review report
+        if: ${{ !cancelled() && steps.review.outputs.has_review == 'true' }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4, fetched 2026-11-23
         with:
           name: mwid-heartbeat-review-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/mwid-heartbeat-report.json
           if-no-files-found: error
+      - name: Notify founder of review output
+        if: steps.review.outputs.has_review == 'true' && vars.MWID_HEARTBEAT_NOTIFY_APPROVED == 'true'
+        env:
+          MWID_HEARTBEAT_NOTIFY_ROUTE: ${{ secrets.MWID_HEARTBEAT_NOTIFY_ROUTE }}
+          MWID_HEARTBEAT_NOTIFY_TOKEN: ${{ secrets.MWID_HEARTBEAT_NOTIFY_TOKEN }}
+          MWID_HEARTBEAT_NOTIFY_URL: ${{ secrets.MWID_HEARTBEAT_NOTIFY_URL }}
+        run: python tools/heartbeat_review.py --notify
