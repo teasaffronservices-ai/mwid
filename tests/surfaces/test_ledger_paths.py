@@ -38,6 +38,30 @@ def documented_rows():
 
 
 class LedgerPathTests(unittest.TestCase):
+    def test_manual_rows_join_cached_ledger_and_close_draft(self):
+        with tempfile.TemporaryDirectory() as directory:
+            ledger_dir = Path(directory) / "scouts/state/ledger"
+            ledger_dir.mkdir(parents=True)
+            pending = {"t": "2026-11-24T10:00:00+05:30", "agent": "heartbeat.finance",
+                       "action": "draft-ready", "category": "approvals",
+                       "approval_id": "heartbeat-finance-fixture", "approval_status": "pending"}
+            closed = dict(pending, t="2026-11-24T11:00:00+05:30",
+                          agent="founder-office.chief-of-staff", action="draft-review-closed",
+                          approval_status="cancelled")
+            money = {"t": closed["t"], "agent": "finance.bookkeeping", "action": "receipt",
+                     "category": "money", "amount_inr": "1250.00"}
+            (ledger_dir / "2026-11.jsonl").write_text(json.dumps(pending) + "\n")
+            manual = ledger_dir / "manual.md"
+            manual.write_text("# Notes\nOrdinary notes stay outside the totals.\n"
+                              "```jsonl\n" + json.dumps(closed) + "\n" + json.dumps(money) + "\n```\n")
+            records = dashboard.read_ledger(ledger_dir)
+            self.assertEqual(len(records), 3)
+            self.assertEqual(dashboard.approval_summary(records, records[-1][1]), {})
+            self.assertIn("INR 1,250.00", dashboard.render(records))
+            manual.write_text("```jsonl\n{broken}\n```\n")
+            with self.assertRaisesRegex(ValueError, "manual.md:2"):
+                dashboard.read_ledger(ledger_dir)
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)

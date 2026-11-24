@@ -247,3 +247,8 @@ route and fees with the account owner before a live send.
 ## Which desks write dashboard rows
 
 Totals appear only for rows written with `governance/ledger.py add-structured` (category, amount_inr, approval_id, approval_status). Plain `add` rows stay evidence. The playbooks for finance bookkeeping, sales orders, sales pipeline and the founder office (chief of staff, calendar and inbox) each list the exact commands under What to log. `tools/heartbeat.py` writes one costs row per model call and one pending approval row per review-only draft. A paid model without `input_inr_per_million` and `output_inr_per_million` in its runtime block is logged without an amount, so the dashboard says unknown instead of inventing a cost; a local Ollama call logs INR 0.00. Cash and payments does not log structured rows yet: its playbook feeds a recorded local model test that needs a rerun first (see Waiting on Faiz).
+
+Chat-only founders can use the [manual ledger and draft approval playbook](../governance/ledger/README.md).
+The dashboard reads its structured JSONL blocks alongside standard ledger
+files. For a recovered hosted ledger, use the ledger directory described in
+[scheduled state](../docs/SCHEDULED_STATE.md).

@@ -1,5 +1,6 @@
 governance/snapshots/*/
 governance/ledger/*.jsonl
+governance/ledger/manual.md
 scouts/state/
 .env
 __pycache__/

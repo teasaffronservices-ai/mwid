@@ -21,42 +21,63 @@ PREFIXES = {
 }
 
 
+def ledger_lines(path):
+    with path.open(encoding='utf-8') as stream:
+        in_jsonl = False
+        for line_number, line in enumerate(stream, 1):
+            if path.suffix == '.md':
+                marker = line.strip()
+                if marker == '```jsonl':
+                    in_jsonl = True
+                    continue
+                if in_jsonl and marker == '```':
+                    in_jsonl = False
+                    continue
+                if not in_jsonl:
+                    continue
+            if line.strip():
+                yield line_number, line
+        if in_jsonl:
+            raise ValueError(f'Unclosed jsonl block in {path.name}')
+
+
 def read_ledger(directory):
     """Fail closed on invalid records; never replace a good report with partial data."""
     if not directory.is_dir():
         raise ValueError('Ledger directory does not exist')
     records = []
-    for path in sorted(directory.glob('*.jsonl')):
-        with path.open(encoding='utf-8') as stream:
-            for line_number, line in enumerate(stream, 1):
-                if not line.strip():
-                    continue
-                location = f'{path.name}:{line_number}'
-                try:
-                    row = json.loads(line, parse_float=Decimal)
-                    if not isinstance(row, dict):
+    paths = sorted(directory.glob('*.jsonl'))
+    manual = directory / 'manual.md'
+    if manual.exists():
+        paths.append(manual)
+    for path in paths:
+        for line_number, line in ledger_lines(path):
+            location = f'{path.name}:{line_number}'
+            try:
+                row = json.loads(line, parse_float=Decimal)
+                if not isinstance(row, dict):
+                    raise ValueError()
+                if any(not isinstance(row.get(k), str) or not row[k].strip()
+                       for k in ('t', 'agent', 'action')):
+                    raise ValueError()
+                stamp = datetime.fromisoformat(row['t'])
+                if not isinstance(row.get('note', ''), str):
+                    raise ValueError()
+                category = row.get('category')
+                if category is not None and category not in CATEGORIES:
+                    raise ValueError()
+                if "amount_inr" in row:
+                    inr(row["amount_inr"])
+                if "approval_id" in row or "approval_status" in row:
+                    if (category != "approvals" or stamp.tzinfo is None
+                            or not isinstance(row.get("approval_id"), str)
+                            or not row["approval_id"].strip()
+                            or row.get("approval_status") not in
+                            ("pending", "approved", "declined", "cancelled")):
                         raise ValueError()
-                    if any(not isinstance(row.get(k), str) or not row[k].strip()
-                           for k in ('t', 'agent', 'action')):
-                        raise ValueError()
-                    stamp = datetime.fromisoformat(row['t'])
-                    if not isinstance(row.get('note', ''), str):
-                        raise ValueError()
-                    category = row.get('category')
-                    if category is not None and category not in CATEGORIES:
-                        raise ValueError()
-                    if "amount_inr" in row:
-                        inr(row["amount_inr"])
-                    if "approval_id" in row or "approval_status" in row:
-                        if (category != "approvals" or stamp.tzinfo is None
-                                or not isinstance(row.get("approval_id"), str)
-                                or not row["approval_id"].strip()
-                                or row.get("approval_status") not in
-                                ("pending", "approved", "declined", "cancelled")):
-                            raise ValueError()
-                except (ValueError, TypeError):
-                    raise ValueError(f'Invalid ledger record at {location}') from None
-                records.append((row, stamp, location))
+            except (ValueError, TypeError):
+                raise ValueError(f'Invalid ledger record at {location}') from None
+            records.append((row, stamp, location))
     return records
 
 
