@@ -1,0 +1,45 @@
+"""Verify fallback scheduling using a temporary Git repository."""
+
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+import unittest
+
+from tools.builder_gate import BUILD_REF, decision
+
+
+class BuilderGateTests(unittest.TestCase):
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.root = Path(directory.name)
+        self.git("init", "-q")
+        self.now = 1795550400
+
+    def git(self, *args, env=None):
+        return subprocess.check_output(["git", *args], cwd=self.root, env=env, text=True).strip()
+
+    def commit(self, subject, age):
+        stamp = f"@{self.now - age} +0530"
+        env = {
+            **os.environ, "GIT_AUTHOR_NAME": "Fixture", "GIT_AUTHOR_EMAIL": "fixture@example.invalid",
+            "GIT_COMMITTER_NAME": "Fixture", "GIT_COMMITTER_EMAIL": "fixture@example.invalid",
+            "GIT_AUTHOR_DATE": stamp, "GIT_COMMITTER_DATE": stamp,
+        }
+        self.git("commit", "--quiet", "--allow-empty", "-m", subject, env=env)
+        self.git("update-ref", BUILD_REF, "HEAD")
+        return self.git("rev-parse", "HEAD")
+
+    def test_no_codex_build(self):
+        self.commit("claim: fixture", 20)
+        self.assertEqual(decision(self.root, self.now), "go no Codex build commit")
+
+    def test_recent_codex_build_still_wins_after_a_review_commit(self):
+        build = self.commit("build codex: [fixture] build", 3 * 3600 + 59 * 60)
+        self.commit("review: fixture", 20)
+        self.assertEqual(decision(self.root, self.now), f"skip last Codex build {build}, age 14340s")
+
+    def test_old_codex_build_allows_fallback(self):
+        build = self.commit("build codex: [fixture] build", 4 * 3600 + 60)
+        self.assertEqual(decision(self.root, self.now), f"go last Codex build {build}, age 14460s")

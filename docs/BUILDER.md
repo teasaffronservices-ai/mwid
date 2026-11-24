@@ -1,6 +1,6 @@
 # How MWID is built (for Codex, Claude builder A and the reviewer)
 
-- Codex is the main builder. Claude builder A is a fallback: at the start of each run it checks `git log origin/build` and skips itself (no claim, no commit) if a Codex build commit landed in the last 4 hours. The independent reviewer (Claude, a different model on purpose) runs every 6 hours and is the only one who marks `[x]`.
+- Codex is the main builder. Claude builder A is a fallback: at the start of each run, refresh `origin/build` and run `python3 tools/builder_gate.py`. On `skip`, stop without claiming or committing. On `go`, check the board. If Git cannot read the remote-tracking ref, stop and retry the sync before claiming. The independent reviewer (Claude, a different model on purpose) runs every 6 hours and is the only one who marks `[x]`.
 - Every build commit names the board item it changed.
 
 - Work only from BUILD_BOARD.md. Claim the first unclaimed, unbuilt item by writing `CLAIMED <name> <IST time>` under it and pushing that claim first, so the other builder skips it. Claims older than 3 hours are free.
@@ -10,6 +10,8 @@
 - Push conflicts: `git pull --rebase origin build`, re-run validate, push again.
 - Log every run at the bottom of docs/BUILD_LOG.md.
 - Anything that needs Faiz goes under "Waiting on Faiz" in BUILD_BOARD.md; move on to the next item.
+
+The gate uses the last Codex build on the first-parent history of `origin/build`. It compares the Git committer timestamp with the current Unix time and allows fallback once the four-hour window has elapsed. The policy comes from the [build board](../BUILD_BOARD.md). Git describes first-parent history and the committer timestamp in the [git log reference](https://git-scm.com/docs/git-log), checked 2026-11-24 UTC.
 
 ## Build commit names and runner handoff
 
