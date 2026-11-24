@@ -3,8 +3,10 @@
 heartbeat:
   timezone: Asia/Kolkata
   enabled_desks: []
-  # Map approved private text files by desk ID for local Ollama runs only.
+  # Map approved private text files by desk ID, outside GitHub Actions.
   facts_files: {}
+  # Optional per-desk approval: anthropic, google, or the exact OpenAI-compatible HTTPS URL.
+  facts_cloud_approved: {}
 
 cheap:
   runtime:
@@ -12,6 +14,7 @@ cheap:
     model: your-tested-ollama-model
     # Optional loopback origin. The adapter adds /v1/chat/completions.
     base_url: http://127.0.0.1:11434
+    timeout_seconds: 300
 mid:
   runtime:
     provider: openai-compatible
@@ -25,6 +28,7 @@ strong:
     key_env: ANTHROPIC_API_KEY
     # Optional positive integer. Omit to use the runtime default.
     max_tokens: 512
+    anthropic_version: "2023-06-01"
 
 # To use Google for a tier, replace that tier's runtime with:
 # provider: google

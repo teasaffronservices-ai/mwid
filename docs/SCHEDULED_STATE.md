@@ -124,13 +124,25 @@ Anthropic uses a default limit of 512 output tokens when `max_tokens` is
 omitted. This is a local draft budget. Ollama accepts a custom loopback
 `base_url` and bypasses HTTP proxies; the adapter appends the chat path.
 
-For a local Ollama run, map the desk ID in `heartbeat.facts_files` to the
-operator-approved text file. Resolve relative paths from the invocation
-directory. Use only facts that desk may read. An absent or empty file
-produces a draft labelled generic. A configured facts file is refused in
-GitHub Actions and for hosted model providers. Read local results from the
-private state directory and keep that directory outside any hosted cache.
-Model outputs are drafts for review.
+Map the desk ID in `heartbeat.facts_files` to the operator-approved text
+file. Resolve relative paths from the invocation directory. An absent or empty
+file produces a draft labelled generic. GitHub Actions refuses every configured
+facts file. Outside Actions, Ollama may read the approved file locally. For
+a cloud model, first obtain the founder's approval for the file contents and
+destination. In the private configuration, map the same desk ID in
+`heartbeat.facts_cloud_approved` to `anthropic`, `google` or the exact
+OpenAI-compatible HTTPS endpoint. Remove the entry to revoke permission.
+Reconfirm approval before replacing the file or changing the provider's data
+handling. Keep the private state directory outside hosted caches. Model
+outputs are drafts for review.
+
+Set `runtime.timeout_seconds` to a positive integer when the model needs a
+different socket timeout. Defaults are 300 seconds for Ollama and 30 seconds
+for cloud providers. These are local runtime settings from the
+[reopened acceptance criteria](../BUILD_BOARD.md), checked 2026-11-24.
+A timeout reports the effective value and calls for reviewing runtime speed
+or the connection. Anthropic's optional `runtime.anthropic_version` uses a
+date in YYYY-MM-DD format and defaults to the existing version.
 
 Use the named runtime field, missing environment variable name or HTTP status
 in the error line to correct configuration before rerunning. Keep credential

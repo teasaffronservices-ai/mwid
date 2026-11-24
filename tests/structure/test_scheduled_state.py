@@ -165,6 +165,42 @@ class ScheduledStateTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "outside GitHub Actions"):
                     heartbeat.run_job("desk", item, models, state)
 
+    def test_cloud_facts_need_desk_and_endpoint_approval(self):
+        desk = "finance.banking-and-credit"
+        item = ({"id": desk, "model_tier": "cheap",
+                 "playbook": "playbooks/finance/banking-and-credit.md"}, "review")
+        endpoint = "https://example.invalid/v1/chat/completions"
+        selection = {"provider": "openai-compatible", "url": endpoint}
+        with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {}, clear=True), \
+                patch.object(heartbeat, "model_request", return_value="draft") as call:
+            state = Path(directory)
+            facts = state / "facts.txt"
+            facts.write_text("Synthetic approved context")
+            config = {"facts_files": {desk: str(facts)}}
+            models = {"heartbeat": config, "cheap": {"runtime": selection}}
+            with self.assertRaisesRegex(ValueError, "founder approval"):
+                heartbeat.run_job("desk", item, models, state)
+            call.assert_not_called()
+            config["facts_cloud_approved"] = {desk: endpoint}
+            self.assertEqual(heartbeat.run_job("desk", item, models, state)["scope"], "scoped founder facts")
+            self.assertIn("Synthetic approved context", call.call_args.args[1])
+            with patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}):
+                with self.assertRaisesRegex(ValueError, "outside GitHub Actions"):
+                    heartbeat.run_job("desk", item, models, state)
+            selection["url"] = "https://other.invalid/v1/chat/completions"
+            with self.assertRaisesRegex(ValueError, "founder approval"):
+                heartbeat.run_job("desk", item, models, state)
+            call.assert_called_once()
+
+    def test_model_timeout_reports_the_effective_value(self):
+        config = {"provider": "ollama", "model": "fixture"}
+        with patch.object(heartbeat, "build_opener") as opener:
+            opener.return_value.open.side_effect = TimeoutError("hidden transport detail")
+            for overrides, expected in (({}, 300), ({"timeout_seconds": 42}, 42)):
+                with self.assertRaisesRegex(heartbeat.ModelTimeoutError, f"model timed out after {expected} s"):
+                    heartbeat.model_request(dict(config, **overrides), "synthetic prompt")
+                self.assertEqual(opener.return_value.open.call_args.kwargs["timeout"], expected)
+
     def test_review_report_has_results_without_logging_payloads(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

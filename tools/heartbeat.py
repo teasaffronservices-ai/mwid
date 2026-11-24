@@ -56,6 +56,10 @@ class ModelConfigurationError(ValueError):
     """A field-specific diagnostic that does not contain credentials."""
 
 
+class ModelTimeoutError(TimeoutError):
+    """The model request exceeded its configured socket timeout."""
+
+
 def model_field(config, name):
     value = config.get(name)
     if not isinstance(value, str) or not value.strip():
@@ -70,6 +74,9 @@ def model_request(config, prompt, usage=None):
     model = model_field(config, "model")
     if provider not in ("openai-compatible", "ollama", "anthropic", "google"):
         raise ModelConfigurationError("unsupported runtime provider")
+    timeout = config.get("timeout_seconds", 300 if provider == "ollama" else 30)
+    if type(timeout) is not int or timeout <= 0:
+        raise ModelConfigurationError("runtime timeout_seconds must be a positive integer")
     key = ""
     if provider != "ollama":
         key_name = model_field(config, "key_env")
@@ -99,7 +106,13 @@ def model_request(config, prompt, usage=None):
         url = base.rstrip("/") + "/v1/chat/completions"
     elif provider == "anthropic":
         url = "https://api.anthropic.com/v1/messages"
-        headers.update({"x-api-key": key, "anthropic-version": "2023-06-01"})
+        version = config.get("anthropic_version", "2023-06-01")
+        try:
+            if not isinstance(version, str) or date.fromisoformat(version).isoformat() != version:
+                raise ValueError()
+        except ValueError:
+            raise ModelConfigurationError("runtime anthropic_version must be YYYY-MM-DD") from None
+        headers.update({"x-api-key": key, "anthropic-version": version})
         max_tokens = config.get("max_tokens", 512)
         if type(max_tokens) is not int or max_tokens <= 0:
             raise ModelConfigurationError("runtime max_tokens must be a positive integer")
@@ -113,8 +126,13 @@ def model_request(config, prompt, usage=None):
 
     request = Request(url, json.dumps(payload).encode(), headers)
     handlers = [ProxyHandler({}), NoRedirect()] if provider == "ollama" else [NoRedirect()]
-    with build_opener(*handlers).open(request, timeout=30) as response:
-        result = json.load(response)
+    try:
+        with build_opener(*handlers).open(request, timeout=timeout) as response:
+            result = json.load(response)
+    except (TimeoutError, URLError) as error:
+        if isinstance(error, TimeoutError) or isinstance(getattr(error, "reason", None), TimeoutError):
+            raise ModelTimeoutError(f"model timed out after {timeout} s") from None
+        raise
     if usage is not None:
         meta = result.get("usageMetadata") or result.get("usage") or {}
         usage["input"] = meta.get("promptTokenCount", meta.get("prompt_tokens", meta.get("input_tokens")))
@@ -262,15 +280,24 @@ def run_job(kind, item, models, state):
     selection = tier.get("runtime") if isinstance(tier, dict) else None
     if not isinstance(selection, dict):
         raise ModelConfigurationError("missing runtime for desk model tier")
-    facts_files = models.get("heartbeat", {}).get("facts_files", {})
+    heartbeat_config = models.get("heartbeat", {})
+    facts_files = heartbeat_config.get("facts_files", {})
     if not isinstance(facts_files, dict):
         raise ModelConfigurationError("heartbeat facts_files must map desk IDs to file paths")
     facts_path = facts_files.get(metadata["id"])
     scope = "generic"
     context = "No verified founder facts supplied."
     if facts_path is not None:
-        if selection.get("provider") != "ollama" or os.environ.get("GITHUB_ACTIONS") == "true":
-            raise ModelConfigurationError("heartbeat facts_files requires a local Ollama run outside GitHub Actions")
+        provider = selection.get("provider")
+        if os.environ.get("GITHUB_ACTIONS", "").lower() == "true":
+            raise ModelConfigurationError("heartbeat facts_files requires a run outside GitHub Actions")
+        if provider != "ollama":
+            approvals = heartbeat_config.get("facts_cloud_approved", {})
+            if not isinstance(approvals, dict):
+                raise ModelConfigurationError("heartbeat facts_cloud_approved must map desk IDs to destinations")
+            destination = model_field(selection, "url") if provider == "openai-compatible" else provider
+            if provider not in ("openai-compatible", "anthropic", "google") or approvals.get(metadata["id"]) != destination:
+                raise ModelConfigurationError("heartbeat facts_files needs founder approval for this desk and destination")
         if not isinstance(facts_path, str) or not facts_path.strip():
             raise ModelConfigurationError("heartbeat facts_files requires a path for the desk")
         path = Path(facts_path)
@@ -364,7 +391,7 @@ def main():
                             results.append(dict(reference, result=result))
                 except (OSError, ValueError, KeyError, IndexError, TypeError,
                         sqlite3.Error, subprocess.SubprocessError) as error:
-                    if isinstance(error, ModelConfigurationError):
+                    if isinstance(error, (ModelConfigurationError, ModelTimeoutError)):
                         cause = str(error)
                     elif isinstance(error, HTTPError):
                         cause = f"HTTP {error.code}"
