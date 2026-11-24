@@ -1,4 +1,6 @@
 governance/snapshots/*/
+.restore-*/
+.restore-old-*/
 governance/ledger/*.jsonl
 governance/ledger/manual.md
 scouts/state/
