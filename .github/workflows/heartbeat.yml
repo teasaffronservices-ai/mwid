@@ -63,6 +63,7 @@ jobs:
       - name: Run due work
         id: heartbeat
         env:
+          MWID_LEDGER_DIR: ${{ github.workspace }}/scouts/state/ledger
           REPORT_APPROVED: ${{ vars.MWID_HEARTBEAT_REPORT_APPROVED }}
         run: |
           if [ "$REPORT_APPROVED" = true ]; then

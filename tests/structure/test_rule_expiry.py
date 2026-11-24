@@ -2,6 +2,7 @@
 from datetime import date, datetime
 import importlib.util
 import json
+import sqlite3
 from pathlib import Path
 import sys
 import tempfile
@@ -15,6 +16,18 @@ from tools import recheck_rules as recheck
 from tools import onboarding
 from tools import heartbeat
 from tools.rule_validation import validate_rules, source_error
+
+
+class RuleRecheckExitTests(unittest.TestCase):
+    def test_report_mode_treats_source_outage_as_review_data(self):
+        result = {"review_queue": [{}], "failed_rules": ["blocked"]}
+        with patch.object(recheck, "recheck", return_value=result), patch("builtins.print"):
+            with patch.object(sys, "argv", ["recheck_rules"]):
+                self.assertEqual(recheck.main(), 1)
+            with patch.object(sys, "argv", ["recheck_rules", "--report-source-outages"]):
+                self.assertEqual(recheck.main(), 0)
+                with patch.object(recheck, "recheck", side_effect=sqlite3.Error):
+                    self.assertEqual(recheck.main(), 1)
 
 
 def rule():

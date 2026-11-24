@@ -101,6 +101,8 @@ def _recheck(root, state_dir, today=None, fetch=fetch_source):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--state-dir', type=Path, default=ROOT / 'scouts/state')
+    parser.add_argument("--report-source-outages", action="store_true",
+                        help="report fetch failures in JSON without failing the process")
     args = parser.parse_args()
     try:
         result = recheck(ROOT, args.state_dir)
@@ -109,7 +111,7 @@ def main():
         return 1
     print(json.dumps({'queued_rules': len(result['review_queue']),
                       'failed_rules': result['failed_rules'], 'legal_verification': False}))
-    return int(bool(result['failed_rules']))
+    return int(bool(result['failed_rules']) and not args.report_source_outages)
 
 
 if __name__ == '__main__':

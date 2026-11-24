@@ -161,3 +161,17 @@ unset when no route has been approved.
 The [GitHub workflow commands reference](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-commands)
 documents step summaries and outputs, checked 2026-11-24. The [reopened board item](../BUILD_BOARD.md)
 defines the reporting and approval requirements, checked 2026-11-24.
+
+The daily rule-source sweep reports queued rules and source fetch failures in
+the approved artifact. The summary and notification show their counts only.
+Use the named failed rules to locate the URLs in the review queue. A failed
+fetch leaves legal verification pending. Invalid registry or state data still
+fails the run, with the subprocess name and exit status in the job log.
+
+Hosted bookkeeping for model calls and review approvals uses
+`scouts/state/ledger/`, included in the same approved cache scope as scheduled
+drafts. Keep this directory restricted to generic heartbeat ledger rows.
+A recovered copy can be rendered locally using
+`python3 surfaces/dashboard.py --ledger scouts/state/ledger --output dashboard.html`.
+The local ledger path is unchanged. The [reopened board item](../BUILD_BOARD.md)
+defines the rule-source and ledger requirements, checked 2026-11-24.

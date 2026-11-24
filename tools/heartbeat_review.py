@@ -13,7 +13,13 @@ from surfaces.notify import send_notification  # noqa: E402
 def review_message(report):
     results = len(report["results"])
     failures = len(report["failed_jobs"])
-    return f"MWID heartbeat: {results} review results, {failures} new failures.", bool(results or failures)
+    message = f"MWID heartbeat: {results} review results, {failures} new failures."
+    rule_reviews = [entry["result"] for entry in report["results"] if entry.get("kind") == "rule"]
+    if rule_reviews:
+        queued = sum(entry["queued_rules"] for entry in rule_reviews)
+        unavailable = sum(len(entry["failed_rules"]) for entry in rule_reviews)
+        message += f" Rules: {queued} queued, {unavailable} source checks failed."
+    return message, bool(results or failures)
 
 
 def main():

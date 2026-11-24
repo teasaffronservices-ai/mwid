@@ -190,6 +190,28 @@ class ScheduledStateTests(unittest.TestCase):
             self.assertNotIn("Synthetic new circular", output.getvalue())
             self.assertEqual(report.stat().st_mode & 0o777, 0o600)
 
+    def test_blocked_rule_source_is_in_report_and_summary(self):
+        with tempfile.TemporaryDirectory() as directory:
+            report = Path(directory) / "review.json"
+            args = ["heartbeat", "--state-dir", directory, "--report", str(report)]
+            jobs = [("rule", "india-rule-review", "daily", None)]
+            with patch.object(sys, "argv", args), patch.object(heartbeat, "read_yaml", return_value={}), \
+                    patch.object(heartbeat, "due_jobs", return_value=jobs), \
+                    patch.object(heartbeat.subprocess, "run") as process, redirect_stdout(io.StringIO()):
+                process.return_value.stdout = json.dumps({
+                    "queued_rules": 1, "failed_rules": ["Synthetic blocked rule"],
+                    "legal_verification": False,
+                })
+                self.assertEqual(heartbeat.main(), 0)
+                self.assertIn("--report-source-outages", process.call_args.args[0])
+            data = json.loads(report.read_text())
+            self.assertEqual(data["failed_jobs"], [])
+            self.assertEqual(data["results"][0]["result"]["failed_rules"], ["Synthetic blocked rule"])
+            message, has_review = review_report.review_message(data)
+            self.assertTrue(has_review)
+            self.assertIn("Rules: 1 queued, 1 source checks failed.", message)
+            self.assertNotIn("Synthetic blocked rule", message)
+
     def test_review_notice_uses_counts_and_run_url_only(self):
         with tempfile.TemporaryDirectory() as directory:
             report = Path(directory) / "mwid-heartbeat-report.json"
@@ -221,6 +243,7 @@ class ScheduledStateTests(unittest.TestCase):
         save = next(i for i, s in enumerate(steps) if 'actions/cache/save@' in s.get('uses', ''))
         self.assertLess(restore, work)
         self.assertLess(work, save)
+        self.assertTrue(steps[work]['env']['MWID_LEDGER_DIR'].endswith('/scouts/state/ledger'))
         review, upload = steps[save + 1:save + 3]
         self.assertIn("MWID_HEARTBEAT_REPORT_APPROVED", review["if"])
         self.assertIn("steps.heartbeat.outcome == 'failure'", review["if"])

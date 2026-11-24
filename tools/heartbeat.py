@@ -249,7 +249,7 @@ def run_job(kind, item, models, state):
     if kind == "rule":
         result = subprocess.run([
             sys.executable, str(ROOT / "tools/recheck_rules.py"),
-            "--state-dir", str(state),
+            "--state-dir", str(state), "--report-source-outages",
         ], check=True, capture_output=True, text=True)
         return json.loads(result.stdout)
     if kind == "rule-source":
@@ -359,7 +359,8 @@ def main():
                     if result and result.get("status") != "public source unavailable":
                         reference = {"kind": kind, "id": job_id, "period": key[-1]}
                         print(json.dumps(reference), flush=True)
-                        if args.report and kind in ("desk", "scout"):
+                        if args.report and (kind in ("desk", "scout") or
+                                            kind == "rule" and result.get("queued_rules")):
                             results.append(dict(reference, result=result))
                 except (OSError, ValueError, KeyError, IndexError, TypeError,
                         sqlite3.Error, subprocess.SubprocessError) as error:
@@ -367,13 +368,15 @@ def main():
                         cause = str(error)
                     elif isinstance(error, HTTPError):
                         cause = f"HTTP {error.code}"
+                    elif isinstance(error, subprocess.CalledProcessError):
+                        cause = f"{Path(error.cmd[1]).name} exited {error.returncode}"
                     elif isinstance(error, OSError):
                         cause = "transport or file access failed"
                     else:
                         cause = "invalid response, missing input or subprocess failure"
                     print(f"heartbeat: {kind} job failed: {job_id}: {cause}", file=sys.stderr)
                     runtime_failed = True
-                    failures.append({"kind": kind, "id": job_id, "period": key[-1]})
+                    failures.append({"kind": kind, "id": job_id, "period": key[-1], "cause": cause})
         finally:
             connection.close()
         if args.report:
