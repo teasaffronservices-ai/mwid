@@ -49,3 +49,28 @@ class PrivateDataGuardTests(unittest.TestCase):
             self.assertIn("git rm --cached", result.stderr)
             head = subprocess.run(["git", "rev-parse", "--verify", "HEAD"], cwd=root, capture_output=True)
             self.assertNotEqual(head.returncode, 0)
+
+    def test_case_variants_are_blocked_by_check_and_commit_wrapper(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            (root / "tests").mkdir()
+            (root / "tools").mkdir()
+            shutil.copyfile(ROOT / "tests/check_structure.py", root / "tests/check_structure.py")
+            shutil.copyfile(ROOT / "tools/commit_build.sh", root / "tools/commit_build.sh")
+            (root / "tools/validate.py").write_text("raise SystemExit(0)\n")
+            (root / "message").write_text("build codex: synthetic fixture\n")
+            paths = ["Founder/x.md", "MEMORY/x.md", "Founder/README.md", ".RESTORE-old/x.md"]
+            for filename in paths:
+                path = root / filename
+                path.parent.mkdir(exist_ok=True)
+                path.write_text("Synthetic test fixture")
+            subprocess.run(["git", "add", "-f", "--", *paths], cwd=root, check=True)
+            for command in ([sys.executable, "tests/check_structure.py"],
+                            ["sh", "tools/commit_build.sh", "message"]):
+                result = subprocess.run(command, cwd=root, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 1)
+                for filename in paths:
+                    self.assertIn(f"Private data path tracked by Git: {filename!r}", result.stderr)
+            head = subprocess.run(["git", "rev-parse", "--verify", "HEAD"], cwd=root, capture_output=True)
+            self.assertNotEqual(head.returncode, 0)

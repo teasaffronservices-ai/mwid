@@ -149,8 +149,9 @@ def private_data_errors(root):
     for path in tracked.decode("utf-8", errors="surrogateescape").split("\0"):
         if path in PUBLIC_DATA_TEMPLATES:
             continue
-        parts = path.split("/")
-        if path.startswith(PRIVATE_ROOTS) or any(part.startswith(".restore-") for part in parts):
+        folded = path.casefold()
+        parts = folded.split("/")
+        if folded.startswith(PRIVATE_ROOTS) or any(part.startswith(".restore-") for part in parts):
             errors.append(f"Private data path tracked by Git: {path!r}")
     return errors
 
