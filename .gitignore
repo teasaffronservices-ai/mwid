@@ -1,8 +1,9 @@
-governance/snapshots/*/
+governance/snapshots/*
+!governance/snapshots/README.md
 .restore-*/
 .restore-old-*/
-governance/ledger/*.jsonl
-governance/ledger/manual.md
+governance/ledger/*
+!governance/ledger/README.md
 scouts/state/
 .env
 __pycache__/
