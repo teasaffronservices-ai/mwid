@@ -3,6 +3,8 @@
 import os
 from pathlib import Path
 import subprocess
+import sys
+import shutil
 import tempfile
 import unittest
 
@@ -43,3 +45,18 @@ class BuilderGateTests(unittest.TestCase):
     def test_old_codex_build_allows_fallback(self):
         build = self.commit("build codex: [fixture] build", 4 * 3600 + 60)
         self.assertEqual(decision(self.root, self.now), f"go last Codex build {build}, age 14460s")
+
+    def test_shallow_clone_refuses_fallback_when_build_is_hidden(self):
+        self.commit("build codex: [fixture] build", 3600)
+        self.commit("review: fixture", 20)
+        self.git("branch", "-M", "build")
+        clone = self.root / "shallow"
+        self.git("clone", "--quiet", "--depth", "1", "--branch", "build", self.root.as_uri(), str(clone))
+        (clone / "tools").mkdir()
+        shutil.copyfile(Path(__file__).resolve().parents[2] / "tools/builder_gate.py",
+                        clone / "tools/builder_gate.py")
+        result = subprocess.run([sys.executable, "tools/builder_gate.py"],
+                                cwd=clone, text=True, capture_output=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertEqual(result.stdout, "")
+        self.assertIn("shallow checkout", result.stderr)

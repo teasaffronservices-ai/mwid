@@ -11,6 +11,8 @@
 - Log every run at the bottom of docs/BUILD_LOG.md.
 - Anything that needs Faiz goes under "Waiting on Faiz" in BUILD_BOARD.md; move on to the next item.
 
+The gate exits nonzero in a shallow checkout because a Codex commit may be missing from the visible history. Run `git fetch --unshallow origin build`, refresh `origin/build`, and rerun the gate before claiming. See [git rev-parse](https://git-scm.com/docs/git-rev-parse#Documentation/git-rev-parse.txt---is-shallow-repository) and [git fetch](https://git-scm.com/docs/git-fetch#Documentation/git-fetch.txt---unshallow), checked 2026-11-25.
+
 The gate uses the last Codex build on the first-parent history of `origin/build`. It compares the Git committer timestamp with the current Unix time and allows fallback once the four-hour window has elapsed. The policy comes from the [build board](../BUILD_BOARD.md). Git describes first-parent history and the committer timestamp in the [git log reference](https://git-scm.com/docs/git-log), checked 2026-11-24 UTC.
 
 ## Build commit names and runner handoff
