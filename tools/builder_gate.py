@@ -20,7 +20,7 @@ def decision(root, now):
     ).strip()
     if shallow != "false":
         raise IncompleteHistoryError(
-            "Cannot check origin/build in a shallow checkout. Fetch the full build history before retrying."
+            "Cannot check origin/build in a shallow checkout. Run git fetch --unshallow origin build, then rerun this gate."
         )
     latest = subprocess.check_output(
         ["git", "log", "-1", "--first-parent", "--grep=^build codex: ", "--format=%H %ct", BUILD_REF],
