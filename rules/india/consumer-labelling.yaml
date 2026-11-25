@@ -9,8 +9,8 @@
     placement and exemptions before print. A regional translation does not replace the required statutory
     language. For covered retail sales, Rule 18(2) prohibits sale above declared MRP.
   source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602472
-  checked: '2026-11-22'
-  next_check: '2026-12-01'
+  checked: '2026-11-26'
+  next_check: '2027-02-28'
   supporting_source: https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/FAQs_on_Packaged_Commodities%2C_Rules_2011_whatsnews.pdf
 - rule: FSSAI food labelling and display
   applies_to: Pre-packaged food; Food Safety and Standards (Labelling and Display) Regulations 2020, with
@@ -22,7 +22,7 @@
     do not infer a shelf life or nutrition panel from a similar product.'
   source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227420
   checked: '2026-11-22'
-  next_check: '2026-12-01'
+  next_check: '2026-12-06'
   authoritative_text: https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf
 - rule: FSSAI food advertising and claims
   applies_to: Food labels, product names, captions, creator scripts and listings; Food Safety and Standards
@@ -34,8 +34,8 @@
     enforcement example rejects a 100% fruit juice claim; do not generalise this into a ban on every percentage
     declaration.
   source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2022681
-  checked: '2026-11-22'
-  next_check: '2026-12-01'
+  checked: '2026-11-26'
+  next_check: '2027-03-02'
   authoritative_text: https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_14_12_2022.pdf
 - rule: CCPA misleading advertisements and endorsements
   applies_to: Goods and services advertisements; Guidelines for Prevention of Misleading Advertisements
@@ -46,7 +46,7 @@
     surrogate or disputed claims to Legal before release.
   source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1897389
   checked: '2026-11-22'
-  next_check: '2026-12-01'
+  next_check: '2026-12-02'
   supporting_source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832906
 - rule: CCPA dark patterns
   applies_to: Digital offers and interfaces; Guidelines for Prevention and Regulation of Dark Patterns
@@ -57,13 +57,13 @@
     and renewal states. Do not preselect paid extras or fabricate scarcity. The June 2025 self-audit advisory
     is historical, not a new rolling deadline from today.
   source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146813
-  checked: '2026-11-22'
-  next_check: '2026-12-01'
+  checked: '2026-11-26'
+  next_check: '2027-02-25'
 - rule: Imported product origin filter
   applies_to: E-commerce entities selling imported products; Legal Metrology Rule 6(10A)
   value: Effective 1 July 2026, provide imported-product listings in a searchable and sortable filter
     specifying country of origin. A marketplace seller obtains platform evidence or records a platform-owner
     dependency; an origin field alone does not prove the filter exists.
   source: https://consumeraffairs.gov.in/public/upload/files/2026.02.13%20PCR%201st%20COO%20Filter%20on%20e-commerce%20websites_1771231030.pdf
-  checked: '2026-11-22'
-  next_check: '2026-12-01'
+  checked: '2026-11-26'
+  next_check: '2027-02-26'

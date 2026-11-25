@@ -307,6 +307,31 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
     ],
     "close_when": "A maintainer shows the active build protection rule or ruleset blocks force pushes for every actor with write access, including any bypass actors.",
     "hold": "Preserve the remote history and report both tips on a detected rewrite. CI failure alone does not prevent the ref update."
+  },
+  {
+    "id": "rule-renewal-unverified-2026-11",
+    "status": "open",
+    "gap": "55 of 77 rules in rules/india could not be re-verified on 2026-11-26: the cloud builder got no HTTP 200 (blocked host, 403 or 404) or the value holds no figure to compare.",
+    "owner": "Faiz or the Tax and Compliance desk",
+    "checked": "2026-11-26",
+    "source": "https://www.gstcouncil.gov.in/en/node/4096",
+    "alternative": "https://taxinformation.cbic.gov.in/content-page/explore-act/1000291/1000001",
+    "result": "22 rules had HTTP 200 and every figure in their value found in the fetched text (automated string match, not a legal reading), so checked became 2026-11-26. The other 55 kept their old checked date and next_check runs 2026-12-01 to 2026-12-06, spread so no date holds a third of the rules. Retry with python3 tools/recheck_rules.py --report-source-outages from a machine with open internet access.",
+    "evidence": [
+      "rules/india/gst.yaml",
+      "tools/recheck_rules.py",
+      "tests/structure/test_rule_renewal_spread.py"
+    ],
+    "close_when": "Each of the 55 rules has its official source opened by a human or an unrestricted runner, the value confirmed or corrected, and checked and next_check updated.",
+    "hold": "Onboarding keeps routing those rules as due for review; do not treat them as freshly verified.",
+    "files": [
+      "rules/india/gst.yaml",
+      "rules/india/state.yaml",
+      "rules/india/income-tax.yaml",
+      "rules/india/business.yaml",
+      "rules/india/privacy.yaml",
+      "rules/india/consumer-labelling.yaml"
+    ]
   }
 ]
 ```

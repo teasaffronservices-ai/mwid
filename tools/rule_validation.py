@@ -15,6 +15,30 @@ def rule_name_key(name):
     return ' '.join(unicodedata.normalize('NFKC', str(name)).casefold().split())
 
 
+MAX_SHARED_NEXT_CHECK = 1 / 3  # BUILD_BOARD.md [rule-renewal-2026-12], 2026-11-25.
+
+
+def next_check_concentration_errors(documents):
+    """Fail when more than a third of rules share one next_check date (expiry cliff)."""
+    counts, total = {}, 0
+    for _, text in documents:
+        try:
+            blocks = yaml.safe_load(text)
+        except yaml.YAMLError:
+            continue
+        for block in blocks if isinstance(blocks, list) else []:
+            if isinstance(block, dict) and block.get('next_check'):
+                counts[str(block['next_check'])] = counts.get(str(block['next_check']), 0) + 1
+                total += 1
+    if total < 3:
+        return []
+    day, size = max(counts.items(), key=lambda item: item[1])
+    if size > total * MAX_SHARED_NEXT_CHECK:
+        return [f'rules: {size} of {total} rules share next_check {day}; '
+                f'spread re-checks so no date holds more than a third']
+    return []
+
+
 def duplicate_rule_errors(documents):
     """Check names across labelled YAML texts; validate_rules reports bad YAML."""
     seen, errors = {}, []
