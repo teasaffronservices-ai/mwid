@@ -6,4 +6,5 @@ if [ "$#" -ne 1 ]; then
     exit 2
 fi
 python3 tools/validate.py --commit-message "$1"
+python3 tests/check_structure.py
 git commit -F "$1"

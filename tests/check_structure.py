@@ -158,7 +158,11 @@ def main():
     R = Path(__file__).resolve().parents[1]; bad = []
     private_data = private_data_errors(R)
     if private_data:
-        sys.exit("\n".join(private_data))
+        sys.exit("\n".join([
+            *private_data,
+            "Remove the path from the index with git rm --cached -- <path>.",
+            "If already pushed, treat it as published. Coordinate history cleanup and rotate exposed secrets.",
+        ]))
     bad.extend(ci_coverage_errors(R))
     bad.extend(tracked_markdown_errors(R))
     bad.extend(board_item_errors((R / "BUILD_BOARD.md").read_text()))

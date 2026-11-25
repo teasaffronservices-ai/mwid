@@ -26,3 +26,26 @@ class PrivateDataGuardTests(unittest.TestCase):
             )
             self.assertEqual(result.returncode, 1)
             self.assertIn("Private data path tracked by Git: 'founder/fixture.txt'", result.stderr)
+
+    def test_commit_wrapper_stops_before_creating_commit(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            (root / "tests").mkdir()
+            (root / "tools").mkdir()
+            shutil.copyfile(ROOT / "tests/check_structure.py", root / "tests/check_structure.py")
+            shutil.copyfile(ROOT / "tools/commit_build.sh", root / "tools/commit_build.sh")
+            # Isolate the index gate from the full repository validator.
+            (root / "tools/validate.py").write_text("raise SystemExit(0)\n")
+            (root / "message").write_text("build codex: synthetic fixture\n")
+            (root / "founder").mkdir()
+            (root / "founder/fixture.txt").write_text("Synthetic test fixture")
+            subprocess.run(["git", "add", "--", "founder/fixture.txt"], cwd=root, check=True)
+            result = subprocess.run(
+                ["sh", "tools/commit_build.sh", "message"], cwd=root, capture_output=True, text=True
+            )
+            self.assertEqual(result.returncode, 1)
+            self.assertIn("Private data path tracked by Git: 'founder/fixture.txt'", result.stderr)
+            self.assertIn("git rm --cached", result.stderr)
+            head = subprocess.run(["git", "rev-parse", "--verify", "HEAD"], cwd=root, capture_output=True)
+            self.assertNotEqual(head.returncode, 0)
