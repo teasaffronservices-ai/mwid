@@ -61,6 +61,18 @@ def checked_push():
     return git("push", "origin", "build", timeout=180)
 
 
+PRIVATE_DATA_STAGED = "private data staged; operator must unstage"
+
+
+def log_check_failure(label, result):
+    stderr = result.stderr or ""
+    stdout = result.stdout or ""
+    private_data = any(line.startswith("Private data path tracked by Git: ")
+                       for line in stderr.splitlines())
+    log(label, stdout[-1000:], stderr if private_data else stderr[-1000:])
+    return PRIVATE_DATA_STAGED if private_data else "failed checks"
+
+
 def commit_output(output):
     """Accept only a complete final BUILT line; never invent or shorten it."""
     from commit_message import check_message
@@ -81,8 +93,14 @@ def commit_output(output):
         staged = git("add", "-A")
         if staged.returncode:
             raise ValueError("could not stage build changes")
-        subprocess.run(["sh", "tools/commit_build.sh", str(message)], cwd=REPO,
-                       capture_output=True, text=True, check=True)
+        try:
+            subprocess.run(["sh", "tools/commit_build.sh", str(message)], cwd=REPO,
+                           capture_output=True, text=True, check=True)
+        except subprocess.CalledProcessError as error:
+            outcome = log_check_failure("commit gate failed:", error)
+            if outcome == PRIVATE_DATA_STAGED:
+                return outcome
+            raise
     return item
 
 
@@ -133,14 +151,18 @@ def main():
         v = subprocess.run([sys.executable, "tools/validate.py"], cwd=REPO, capture_output=True, text=True)
         s = subprocess.run([sys.executable, "tests/check_structure.py"], cwd=REPO, capture_output=True, text=True)
         if v.returncode or s.returncode:
-            log("checks FAILED, retained this run:", (v.stdout + s.stdout)[-300:])
+            if v.returncode:
+                log_check_failure("validate.py failed:", v)
+            outcome = log_check_failure("check_structure.py failed:", s) if s.returncode else "failed checks"
             log("retained failed build files for repair")
-            return "failed checks"
+            return outcome
         if not git("status", "--porcelain").stdout.strip():
             return "no change"
         if p.returncode:
             return "failed Codex execution; changes retained"
         item = commit_output(p.stdout or "")
+        if item == PRIVATE_DATA_STAGED:
+            return item
         r = checked_push()
         if r.returncode:
             pr = git("pull", "--rebase", "origin", "build", timeout=180)

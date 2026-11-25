@@ -2,6 +2,7 @@
 import importlib.util
 from pathlib import Path
 import subprocess
+import shutil
 import sys
 import tempfile
 import unittest
@@ -49,10 +50,29 @@ class RunnerTests(unittest.TestCase):
 
     def test_rejected_gate_stops_before_push(self):
         with patch.object(runner, "git", return_value=subprocess.CompletedProcess([], 0)) as git:
-            with patch.object(runner.subprocess, "run", side_effect=subprocess.CalledProcessError(1, "gate")):
+            with patch.object(runner, "log"), patch.object(
+                    runner.subprocess, "run", side_effect=subprocess.CalledProcessError(1, "gate")):
                 with self.assertRaises(subprocess.CalledProcessError):
                     runner.commit_output("BUILT: [sample] enforce naming")
         git.assert_called_once_with("add", "-A")
+
+    def test_staged_private_fixture_is_reported_to_operator(self):
+        subprocess.run(["git", "init", "-q"], cwd=self.repo, check=True)
+        for directory in ("tools", "tests", "founder"):
+            (self.repo / directory).mkdir()
+        shutil.copyfile(ROOT / "tools/commit_build.sh", self.repo / "tools/commit_build.sh")
+        shutil.copyfile(ROOT / "tests/check_structure.py", self.repo / "tests/check_structure.py")
+        (self.repo / "tools/validate.py").write_text("raise SystemExit(0)\n")
+        path = self.repo / "founder/fixture.txt"
+        path.write_text("Synthetic private fixture")
+        subprocess.run(["git", "add", "--", str(path)], cwd=self.repo, check=True)
+        log = self.repo.parent / (self.repo.name + "-runner.log")
+        self.addCleanup(log.unlink, missing_ok=True)
+        with patch.object(runner, "LOG", log):
+            outcome = runner.commit_output("BUILT: [sample] enforce naming")
+        self.assertEqual(outcome, runner.PRIVATE_DATA_STAGED)
+        self.assertIn("founder/fixture.txt", log.read_text())
+        self.assertIn("git rm --cached", log.read_text())
 
     def test_push_checks_entire_pending_range(self):
         before, after = "a" * 40, "b" * 40
