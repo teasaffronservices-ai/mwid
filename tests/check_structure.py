@@ -117,9 +117,14 @@ def markdown_document_errors(label, text):
 
 
 def tracked_markdown_errors(root):
-    files = subprocess.check_output(["git", "ls-files", "-z", "--", "*.md"], cwd=root)
+    try:
+        files = subprocess.check_output(["git", "ls-files", "-z", "--", "*.md"], cwd=root,
+                                        stderr=subprocess.DEVNULL).decode("utf-8").split("\0")
+    except (OSError, subprocess.CalledProcessError):
+        files = [p.relative_to(root).as_posix() for p in sorted(root.rglob("*.md"))
+                 if ".git" not in p.parts]
     errors = []
-    for filename in files.decode("utf-8").split("\0"):
+    for filename in files:
         if filename:
             try:
                 errors.extend(markdown_document_errors(filename, (root / filename).read_text(encoding="utf-8")))
@@ -144,7 +149,15 @@ PUBLIC_DATA_TEMPLATES = {
 
 def private_data_errors(root):
     """Check the Git index before reading any tracked file contents."""
-    tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=root)
+    try:
+        tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=root,
+                                          stderr=subprocess.DEVNULL)
+    except (OSError, subprocess.CalledProcessError):
+        print("NOTE: not a Git checkout (or git missing); private data index check "
+              "skipped. Before sharing a copy, confirm it holds no files under "
+              + ", ".join(PRIVATE_ROOTS) + " other than READMEs and blank templates.",
+              file=sys.stderr)
+        return []
     errors = []
     for path in tracked.decode("utf-8", errors="surrogateescape").split("\0"):
         if path in PUBLIC_DATA_TEMPLATES:

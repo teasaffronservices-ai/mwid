@@ -74,3 +74,14 @@ class PrivateDataGuardTests(unittest.TestCase):
                     self.assertIn(f"Private data path tracked by Git: {filename!r}", result.stderr)
             head = subprocess.run(["git", "rev-parse", "--verify", "HEAD"], cwd=root, capture_output=True)
             self.assertNotEqual(head.returncode, 0)
+
+
+class NoGitCheckoutTests(unittest.TestCase):
+    def test_export_without_git_does_not_crash(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "doc.md").write_text("# One\n")
+            sys.path.insert(0, str(ROOT / "tests"))
+            import check_structure
+            self.assertEqual(check_structure.private_data_errors(root), [])
+            self.assertEqual(check_structure.tracked_markdown_errors(root), [])
