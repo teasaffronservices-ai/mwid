@@ -13,3 +13,5 @@ You are about to run a company for one founder. This folder is the company. Foll
 4. Route every request through the Chief of Staff (`org/agents/founder-office/chief-of-staff.md`). It picks the desk, the desk follows its playbook.
 5. Log every action as one line in `governance/ledger/` (`python3 governance/ledger.py add ...`). Snapshot before any change (`python3 governance/rollback.py snapshot`).
 6. Never: move money, sign, delete, or post publicly without the founder's yes. Anything new the founder asks for goes through the capability procedure in `docs/PLAN.md` section 7.
+
+Overdue India rule (a `next_check` in rules/india has passed, or validate.py warns): follow docs/RULE_RENEWAL.md. Say the rule was last verified on its checked date, do not treat it as current, and do not file, pay or publish on it.

@@ -1,0 +1,44 @@
+"""tools/figure_match.py: word numbers, lakh and crore forms, no match inside longer numbers."""
+from pathlib import Path
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
+from figure_match import match_report, word_numbers
+import rule_figures
+
+
+class FigureMatchTests(unittest.TestCase):
+    def test_digits(self):
+        self.assertEqual(match_report("INR 40 lakh", "up to Rs. 40 lakhs"), ([4000000.0], []))
+        self.assertEqual(match_report("18%", "interest at 18 per cent")[1], [])
+
+    def test_word_numbers_and_joined_tens(self):
+        self.assertIn(75.0, word_numbers("seventyfive lakh rupees".split()[0]))
+        self.assertEqual(match_report("INR 75 lakh", "seventyfive lakh rupees")[1], [])
+        self.assertEqual(match_report("INR 25 per day", "twenty-five rupees per day")[1], [])
+        self.assertEqual(match_report("INR 250", "in excess of two hundred and fifty rupees")[1], [])
+
+    def test_crore_and_lakh_forms_agree(self):
+        for text in ("one crore and fifty lakh rupees", "Rs. 1,50,00,000", "1.5 crore", "15000000"):
+            with self.subTest(text=text):
+                self.assertEqual(match_report("INR 1.5 crore", text)[1], [])
+
+    def test_no_match_inside_longer_number(self):
+        self.assertEqual(match_report("75", "the Act of 1975 and 2075")[0], [])
+        self.assertEqual(match_report("75", "the Act of 1975")[1], [75.0])
+        self.assertEqual(match_report("1.5", "version 11.52")[1], [1.5])
+
+    def test_missing_figure_reported(self):
+        matched, missing = match_report("INR 40 lakh and INR 20 lakh", "turnover of 40 lakh")
+        self.assertEqual((matched, missing), ([4000000.0], [2000000.0]))
+
+    def test_report_runs_offline_with_injected_fetch(self):
+        root = Path(__file__).resolve().parents[2]
+        report = rule_figures.main(root, fetch=lambda url: (403, ""))
+        self.assertTrue(report and all(r["http"] == 403 and not r["matched"] for r in report))
+
+
+if __name__ == "__main__":
+    unittest.main()

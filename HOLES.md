@@ -311,12 +311,12 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
   {
     "id": "rule-renewal-unverified-2026-11",
     "status": "open",
-    "gap": "49 of 77 rules in rules/india could not be re-verified on 2026-11-26: the cloud builder got no HTTP 200 (blocked host, 403 or 404) or the value holds no figure to compare.",
+    "gap": "54 of 77 rules in rules/india have no confirmed_by on 2026-11-26: 38 sources answered HTTP 200 but only 23 rules had every figure of their value found (or were read by hand); the rest got 403, 404, 502 or no response from the cloud, or their value holds no comparable figure, or a figure the matcher could not find (section numbers, derived sums, date forms).",
     "owner": "Faiz or the Tax and Compliance desk",
     "checked": "2026-11-26",
     "source": "https://www.gstcouncil.gov.in/en/node/4096",
     "alternative": "https://taxinformation.cbic.gov.in/content-page/explore-act/1000291/1000001",
-    "result": "28 rules had HTTP 200 and every figure in their value found in the fetched text (automated string match, not a legal reading, amendments not read), so checked became 2026-11-26 with a staggered next_check and a confirmed line. The other 49 keep their old checked date and next_check 2026-12-01 (not moved later without a check): the cloud runner got 403, no response or no comparable figure. They are exempt from the 7-day window cap by design and listed one by one in docs/RULE_RENEWAL.md with a runbook. Retry with python3 tools/recheck_rules.py --report-source-outages from a machine with open internet access.",
+    "result": "tools/rule_figures.py (new, with tests) fetched every source: 23 rules renewed with confirmed_by figure-match or builder-read and a staggered next_check; 4 rules that an earlier run called confirmed (Legal Metrology, GSTR-3B daily late fee, GST interest, AY 2026-27 audit extension) did not reproduce, so their checked and next_check were restored and the confirmed line removed. The remaining 54 keep their old checked date and next_check 2026-12-01 and follow docs/RULE_RENEWAL.md.",
     "evidence": [
       "rules/india/gst.yaml",
       "tools/recheck_rules.py",

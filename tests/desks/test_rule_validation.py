@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'tools'))
 from rule_validation import validate_rules
 
-TODAY = datetime.date(2026, 11, 22)
+TODAY = datetime.date(2026, 12, 31)  # no earlier than the newest checked date in rules/india, so live rules never read as future-dated
 VALID = dict(rule='sample', applies_to='test', value='example',
              source='https://www.meity.gov.in/example',
              checked='2026-11-22', next_check='2026-12-01')
@@ -32,7 +32,7 @@ class RuleValidationTests(unittest.TestCase):
             for value in ('', None, 'bad'):
                 with self.subTest(field=field, value=value):
                     self.assertTrue(self.check([dict(VALID, **{field: value})])[0])
-        self.assertTrue(self.check([dict(VALID, checked='2026-11-23')])[0])
+        self.assertTrue(self.check([dict(VALID, checked='2027-01-01')])[0])
         self.assertTrue(self.check([dict(VALID, next_check='2026-11-21')])[0])
 
     def test_official_host_boundary_and_https(self):

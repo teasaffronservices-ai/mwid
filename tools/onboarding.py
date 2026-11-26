@@ -173,6 +173,7 @@ def next_question(state):
                 entry["verification"] = verification
                 if stale_rules:
                     entry["stale_rules"] = sorted(set(stale_rules))
+                    entry["runbook"] = "docs/RULE_RENEWAL.md"  # who renews an overdue rule and what to tell the founder meanwhile
         if question is None:
             return {"complete": True, "unresolved": entries}
         question["unresolved"] = entries

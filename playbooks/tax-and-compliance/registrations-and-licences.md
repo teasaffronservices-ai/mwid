@@ -46,7 +46,7 @@ Assume all marketplace sellers require registration, ignore the conditional enro
 
 ## India specifics
 
-Use the named rules in `rules/india/` with jurisdiction, operative period, checked date and next_check. Confirm current amendments and extensions before final advice. Where a primary fetch fails, preserve the failure and try the official alternative recorded in `docs/evidence/tax-repair-2026-11-21.json`; an indexed excerpt is not a full statutory verification. State and municipal obligations require their own dated authority. Keep workpapers and taxpayer identifiers private.
+Use the named rules in `rules/india/` with jurisdiction, operative period, checked date and next_check. Confirm current amendments and extensions before final advice. When a rule is overdue or due within 7 days, follow [docs/RULE_RENEWAL.md](../../docs/RULE_RENEWAL.md): tell the founder it was last verified on its checked date, do not treat it as current, and do not file, pay or publish on it. Where a primary fetch fails, preserve the failure and try the official alternative recorded in `docs/evidence/tax-repair-2026-11-21.json`; an indexed excerpt is not a full statutory verification. State and municipal obligations require their own dated authority. Keep workpapers and taxpayer identifiers private.
 
 ## What to log
 

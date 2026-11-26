@@ -2,9 +2,8 @@
   applies_to: "Food businesses classified by turnover under FSSAI order dated 2026-03-13"
   value: "Effective 2026-04-01: registration up to INR 1.5 crore, State licence above INR 1.5 crore through INR 50 crore, Central licence above INR 50 crore. Confirm business-specific categorisation and any later orders."
   source: "https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf"
-  checked: "2026-11-26"
-  next_check: "2027-01-25"
-  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+  checked: "2026-11-20"
+  next_check: "2026-12-01"
 
 - rule: "Udyam MSME classification"
   applies_to: "Enterprises tested on investment and turnover"

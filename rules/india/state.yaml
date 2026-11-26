@@ -10,9 +10,8 @@
   applies_to: Covered Maharashtra establishments in the official consolidated text as on 2025-12-31
   value: Section 6 sets registration for establishments with at least 10 workers and section 7 sets intimation below 10. Verify later amendments and exemptions before applying to a current site.
   source: https://old-lj.maharashtra.gov.in/Site/Upload/Acts/Mah_Act_No_61_of_2017_02-03-26.pdf
-  checked: "2026-11-26"
-  next_check: "2027-01-13"
-  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+  checked: "2026-11-20"
+  next_check: "2026-12-01"
 
 - rule: Jharkhand profession tax screening
   applies_to: Onboarding screening for employers
@@ -60,7 +59,8 @@
   next_check: "2027-01-18"
   screening_states:
   - Tamil Nadu
-  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+  confirmed: "2026-11-26 figure match (tools/rule_figures.py): source HTTP 200, figures 25, 180, 425, 930, 1025, 1250, 2024, 21000, 21001, 30000, 30001, 45000, 45001, 60000, 60001, 75000 found in its text. Amending notifications not read; a person must read them at next_check."
+  confirmed_by: "figure-match"
 
 - rule: Tamil Nadu shops registration workflow
   applies_to: Covered Tamil Nadu establishments; Chennai reseller fixture
@@ -68,7 +68,8 @@
   source: https://labour.tn.gov.in/pdf/Shop_Act_Registration_procedure.pdf
   checked: "2026-11-26"
   next_check: "2027-01-23"
-  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+  confirmed: "2026-11-26 figure match (tools/rule_figures.py): source HTTP 200, figures 10 found in its text. Amending notifications not read; a person must read them at next_check."
+  confirmed_by: "figure-match"
 
 - rule: Karnataka shops registration baseline
   applies_to: Covered Karnataka establishments, subject to exemptions and later amendments
@@ -76,7 +77,8 @@
   source: https://indiacode.gov.in/server/api/core/bitstreams/dffe7b32-c693-4a90-9bdd-3a6a412a28b5/content
   checked: "2026-11-26"
   next_check: "2027-01-28"
-  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+  confirmed: "2026-11-26 figure match (tools/rule_figures.py): source HTTP 200, figures 3, 4, 30 found in its text. Amending notifications not read; a person must read them at next_check."
+  confirmed_by: "figure-match"
 
 - rule: Haryana no profession tax
   applies_to: Haryana employers and employees; non-levy list entry
@@ -133,8 +135,10 @@
   screening_states:
   - Kerala
   source: https://lsgd.kerala.gov.in/wp-content/uploads/2024/08/kerala__municipality__act_1994.pdf
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  checked: "2026-11-26"
+  next_check: "2027-02-04"
+  confirmed: "2026-11-26 figure match (tools/rule_figures.py): source HTTP 200, figures 245, 252, 1994 found in its text. Amending notifications not read; a person must read them at next_check."
+  confirmed_by: "figure-match"
 - rule: Madhya Pradesh profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department publishes Profession Tax Rules 1995 under the Madhya Pradesh Vritti Kar Adhiniyam 1995. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -167,7 +171,8 @@
   source: https://ptax.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx
   checked: "2026-11-26"
   next_check: "2027-02-02"
-  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+  confirmed: "2026-11-26 figure match (tools/rule_figures.py): source HTTP 200, figures 1987 found in its text. Amending notifications not read; a person must read them at next_check."
+  confirmed_by: "figure-match"
 
 - rule: Tripura profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation

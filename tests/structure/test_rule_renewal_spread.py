@@ -10,7 +10,7 @@ from tools.rule_validation import next_check_concentration_errors
 
 def doc(dates):
     return ("rules/x.yaml", "\n".join(
-        f"- rule: r{i}\n  checked: '2026-11-26'\n  next_check: '{d}'" for i, d in enumerate(dates)))
+        f"- rule: r{i}\n  checked: '2026-11-26'\n  next_check: '{d}'\n  confirmed: 'read'\n  confirmed_by: person" for i, d in enumerate(dates)))
 
 
 class RenewalSpreadTests(unittest.TestCase):
@@ -37,9 +37,13 @@ class RenewalSpreadTests(unittest.TestCase):
         dates = ["2026-12-01", "2026-12-09", "2026-12-17", "2026-12-25", "2027-01-02", "2027-01-10"]
         self.assertEqual(next_check_concentration_errors([doc(dates)]), [])
 
-    def test_unverified_old_rules_are_not_capped(self):
-        old = ("rules/x.yaml", "\n".join(f"- rule: r{i}\n  checked: '2026-11-20'\n  next_check: '2026-12-01'" for i in range(6)))
+    def test_rules_without_confirmed_by_are_not_capped(self):
+        old = ("rules/x.yaml", "\n".join(f"- rule: r{i}\n  checked: '2026-11-26'\n  next_check: '2026-12-01'" for i in range(6)))
         self.assertEqual(next_check_concentration_errors([old]), [])
+
+    def test_confirmed_line_without_confirmed_by_is_not_counted(self):
+        text = "\n".join(f"- rule: r{i}\n  next_check: '2026-12-01'\n  confirmed: 'x'" for i in range(6))
+        self.assertEqual(next_check_concentration_errors([("rules/x.yaml", text)]), [])
 
     def test_registry_is_spread(self):
         docs = [(str(f), f.read_text()) for f in sorted((ROOT / "rules").rglob("*.yaml"))]

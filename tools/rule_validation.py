@@ -17,11 +17,12 @@ def rule_name_key(name):
 
 MAX_SHARED_NEXT_CHECK = 1 / 3  # BUILD_BOARD.md [rule-renewal-2026-12], 2026-11-25.
 WINDOW_DAYS = 7  # reviewer ask 2026-11-26: a window, not one date, so adjacent days cannot hide a cliff.
-CAP_FROM = datetime.date(2026, 11, 26)  # rules re-verified from this date are capped; older ones stay overdue, see HOLES.md.
+CONFIRMED_BY = ('figure-match', 'builder-read', 'person')  # schemas/rule.md: only a rule with one of these counts as re-verified.
+RUNBOOK = 'docs/RULE_RENEWAL.md'
 
 
 def next_check_concentration_errors(documents):
-    """Fail when more than a third of re-verified rules fall due inside any 7-day span."""
+    """Fail when more than a third of rules with a confirmed line (confirmed_by set) fall due inside any 7-day span."""
     dues, total = [], 0
     for _, text in documents:
         try:
@@ -31,14 +32,14 @@ def next_check_concentration_errors(documents):
         for block in blocks if isinstance(blocks, list) else []:
             if not isinstance(block, dict) or not block.get('next_check'):
                 continue
+            if block.get('confirmed_by') not in CONFIRMED_BY or not str(block.get('confirmed', '')).strip():
+                continue
             try:
-                checked = datetime.date.fromisoformat(str(block.get('checked')))
                 due = datetime.date.fromisoformat(str(block['next_check']))
             except ValueError:
                 continue
-            if checked >= CAP_FROM:
-                dues.append(due)
-                total += 1
+            dues.append(due)
+            total += 1
     if total < 3:
         return []
     dues.sort()
@@ -161,5 +162,5 @@ def validate_rules(text, label, today=None):
             remaining = (dates['next_check'] - today).days
             if remaining <= RULE_RECHECK_LEAD_DAYS:
                 status = 'overdue' if remaining < 0 else 'approaching'
-                warnings.append(f"{at}: {name}: re-check {status} ({dates['next_check']})")
+                warnings.append(f"{at}: {name}: re-check {status} ({dates['next_check']}); follow {RUNBOOK}")
     return errors, warnings

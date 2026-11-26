@@ -9,8 +9,10 @@
   applies_to: "Workflows assessing the DPDP Rules"
   value: "Published G.S.R. 846(E), Gazette of India Extraordinary No. 760, 13 November 2025. Rules 1, 2 and 17 through 21 commence on 13 November 2025. Rule 4 follows one year after publication (13 November 2026). Rules 3, 5 through 16, 22 and 23 follow eighteen months after publication (13 May 2027). Check any corrigenda and the applicable Act provision. Gazette copy egazette.gov.in/WriteReadData/2025/267650.pdf timed out on 2026-11-22; dates read from the MeitY copy of the same Gazette."
   source: "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
-  checked: "2026-11-22"
-  next_check: "2026-12-01"
+  checked: "2026-11-26"
+  next_check: "2027-02-01"
+  confirmed: "2026-11-26 read by builder A in the fetched Gazette PDF (HTTP 200): rules 1, 2 and 17 to 21 commence on publication, rule 4 one year after, rules 3, 5 to 16, 22 and 23 eighteen months after publication of 13 November 2025, matching value. Later amendments not searched; a person must read them at next_check."
+  confirmed_by: "builder-read"
 
 - rule: "DPDP consent and withdrawal"
   applies_to: "Processing relying on consent under sections 6 and 8, after applicable commencement"
@@ -32,5 +34,6 @@
   source: "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
   checked: "2026-11-26"
   next_check: "2027-02-20"
-  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+  confirmed: "2026-11-26 figure match (tools/rule_figures.py): source HTTP 200, figures 72 found in its text. Amending notifications not read; a person must read them at next_check."
+  confirmed_by: "figure-match"
 
