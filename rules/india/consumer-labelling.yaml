@@ -9,9 +9,11 @@
     placement and exemptions before print. A regional translation does not replace the required statutory
     language. For covered retail sales, Rule 18(2) prohibits sale above declared MRP.
   source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602472
-  checked: "2026-11-22"
-  next_check: "2026-12-01"
+  checked: "2026-11-26"
+  next_check: "2027-01-14"
   supporting_source: https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/FAQs_on_Packaged_Commodities%2C_Rules_2011_whatsnews.pdf
+  confirmed: "2026-11-26 builder-read: Read the PIB release: Packaged Commodities Rules 2011 declarations are name and address of manufacturer, packer or importer, country of origin, commodity name, net quantity, month and year of manufacture, MRP inclusive of all taxes and consumer care details. Not on this page: Rule 18(2), unit sale price, lettering and translation; Compliance must read the Rules before print."
+  confirmed_by: "builder-read"
 
 - rule: FSSAI food labelling and display
   applies_to: Pre-packaged food; Food Safety and Standards (Labelling and Display) Regulations 2020, with
@@ -49,9 +51,11 @@
     or experience for a genuine endorsement and clearly disclose material connections. Route child-targeted,
     surrogate or disputed claims to Legal before release.
   source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1897389
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  checked: "2026-11-26"
+  next_check: "2026-12-30"
   supporting_source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1832906
+  confirmed: "2026-11-26 builder-read: Read the PIB release: Guidelines issued under section 18 of the Consumer Protection Act 2019; endorsements need due diligence and must reflect a genuine, reasonably current opinion; fines up to Rs 10 lakh, Rs 50 lakh on repeat. Not on this page: disclaimer, bait and free-claim, child-targeted and material connection clauses; read the Guidelines text itself at next_check, so the short date."
+  confirmed_by: "builder-read"
 - rule: CCPA dark patterns
   applies_to: Digital offers and interfaces; Guidelines for Prevention and Regulation of Dark Patterns
     2023

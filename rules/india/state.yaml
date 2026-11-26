@@ -35,16 +35,20 @@
   screening_states:
   - Nagaland
   source: https://nagaland.gov.in/storage/actRules/A9AmtfE27n6JFe0dptN1Uof7p9NCNJLnJY5NArC5.pdf
-  checked: '2026-11-21'
-  next_check: "2026-12-01"
+  checked: "2026-11-26"
+  next_check: "2027-02-23"
+  confirmed: "2026-11-26 builder-read: Read the Nagaland Professions, Trades, Callings and Employments Taxation Act 1968: it levies tax on professions, trades, callings and employment, schedule from nil up to Rs 3,500 salary to Rs 250 above Rs 35,000. Confirms the state belongs on the evidence-routing list. Current rates and operative notifications not read; the rule sets no rate."
+  confirmed_by: "builder-read"
 - rule: Karnataka profession tax routing
   applies_to: Bengaluru freelancer and employers operating in Karnataka
   value: 'Employees: employer registration, deduction and remittance apply under the state schedule. Self-employed persons use enrolment rather than assuming payroll registration covers them. Obtain occupation, standing, GST status and salary details, then verify the current schedule and exemptions before proposing an amount.'
   source: https://ptax.karnataka.gov.in/faq
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  checked: "2026-11-26"
+  next_check: "2027-01-12"
   screening_states:
   - Karnataka
+  confirmed: "2026-11-26 builder-read: Read ptax.karnataka.gov.in FAQ: employers deduct, register and remit for employees; self-employed professionals enrol with PAN or GSTIN and pay online; the physically challenged are exempt. Matches value. Current schedule not read."
+  confirmed_by: "builder-read"
 - rule: Karnataka profession tax online applications
   applies_to: Karnataka registration and enrolment applications
   value: Government order FD 7 CSL 2025 dated 2025-02-04 requires online processing without physical applications. Keep registration and enrolment evidence separately; use current department amendments for amounts and dates.

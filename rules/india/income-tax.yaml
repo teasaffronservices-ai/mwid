@@ -89,6 +89,8 @@
   applies_to: "Only persons in row 2 of the table below Explanation 2 to section 139(1), AY 2026-27, Circular 07/2026 dated 2026-09-28"
   value: "ITR baseline 2026-10-31 extended to 2026-11-21; corresponding audit report date extended to 2026-10-21. Do not apply to other categories or TY 2026-27. Check any subsequent order before execution."
   source: "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-09/Circular-7-2026.pdf"
-  checked: "2026-11-21"
-  next_check: "2026-12-01"
+  checked: "2026-11-26"
+  next_check: "2027-03-01"
+  confirmed: "2026-11-26 builder-read: Read CBDT Circular 07/2026 dated 28 Sep 2026: return date for the table sl.no.2 persons extended from 31.10.2026 to 21.11.2026, audit report date to 21.10.2026. Matches value. Both dates have passed; keep only as history for late-filing questions. Later orders not searched."
+  confirmed_by: "builder-read"
 

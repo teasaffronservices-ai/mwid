@@ -311,7 +311,7 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
   {
     "id": "rule-renewal-unverified-2026-11",
     "status": "open",
-    "gap": "54 of 77 rules in rules/india have no confirmed_by on 2026-11-26: 38 sources answered HTTP 200 but only 23 rules had every figure of their value found (or were read by hand); the rest got 403, 404, 502 or no response from the cloud, or their value holds no comparable figure, or a figure the matcher could not find (section numbers, derived sums, date forms).",
+    "gap": "41 of 77 rules in rules/india have no confirmed_by on 2026-11-26 (after the fourth pass): 38 sources answered HTTP 200 but only 23 rules had every figure of their value found (or were read by hand); the rest got 403, 404, 502 or no response from the cloud, or their value holds no comparable figure, or a figure the matcher could not find (section numbers, derived sums, date forms).",
     "owner": "Faiz or the Tax and Compliance desk",
     "checked": "2026-11-26",
     "source": "https://www.gstcouncil.gov.in/en/node/4096",
@@ -322,7 +322,7 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
       "tools/recheck_rules.py",
       "tests/structure/test_rule_renewal_spread.py"
     ],
-    "close_when": "Each of the 55 rules has its official source opened by a human or an unrestricted runner, the value confirmed or corrected, and checked and next_check updated.",
+    "close_when": "Each of the 41 rules has its official source opened by a human or an unrestricted runner, the value confirmed or corrected, and checked and next_check updated.",
     "hold": "Onboarding keeps routing those rules as due for review; do not treat them as freshly verified.",
     "files": [
       "rules/india/gst.yaml",

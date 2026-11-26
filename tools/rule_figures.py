@@ -31,8 +31,9 @@ def main(root=ROOT, fetch=fetch_text):
     from concurrent.futures import ThreadPoolExecutor
     rules = [(path.name, rule) for path in sorted((root / 'rules/india').glob('*.yaml'))
              for rule in yaml.safe_load(path.read_text())]
+    sources = sorted({r['source'] for _, r in rules})  # one list, zipped with its own map, so a source never gets another's text
     with ThreadPoolExecutor(8) as pool:
-        fetched = dict(zip({r['source'] for _, r in rules}, pool.map(fetch, {r['source'] for _, r in rules})))
+        fetched = dict(zip(sources, pool.map(fetch, sources)))
     report = []
     for name, rule in rules:
         status, text = fetched[rule['source']]

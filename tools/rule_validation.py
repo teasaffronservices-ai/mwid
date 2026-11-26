@@ -21,32 +21,42 @@ CONFIRMED_BY = ('figure-match', 'builder-read', 'person')  # schemas/rule.md: on
 RUNBOOK = 'docs/RULE_RENEWAL.md'
 
 
-def next_check_concentration_errors(documents):
-    """Fail when more than a third of rules with a confirmed line (confirmed_by set) fall due inside any 7-day span."""
-    dues, total = [], 0
+def unreachable_rules_from_runbook(text):
+    """Rule names whose runbook row records an HTTP result other than 200 (docs/RULE_RENEWAL.md column 3).
+    Only these are exempt from the spread cap; a reachable unconfirmed rule still counts."""
+    names = set()
+    for line in text.splitlines():
+        cells = [c.strip() for c in line.strip().strip('|').split('|')]
+        if line.startswith('|') and len(cells) >= 4 and cells[2].isdigit() and int(cells[2]) != 200:
+            names.add(rule_name_key(cells[1]))
+    return names
+
+
+def next_check_concentration_errors(documents, unreachable=()):
+    """Fail when more than a third of all rules, except those recorded unreachable, fall due inside any 7-day span.
+    Confirmed or not makes no difference: an unconfirmed rule on a reachable source counts."""
+    skip = {rule_name_key(n) for n in unreachable}
+    dues = []
     for _, text in documents:
         try:
             blocks = yaml.safe_load(text)
         except yaml.YAMLError:
             continue
         for block in blocks if isinstance(blocks, list) else []:
-            if not isinstance(block, dict) or not block.get('next_check'):
-                continue
-            if block.get('confirmed_by') not in CONFIRMED_BY or not str(block.get('confirmed', '')).strip():
+            if not isinstance(block, dict) or not block.get('next_check') or rule_name_key(block.get('rule', '')) in skip:
                 continue
             try:
-                due = datetime.date.fromisoformat(str(block['next_check']))
+                dues.append(datetime.date.fromisoformat(str(block['next_check'])))
             except ValueError:
                 continue
-            dues.append(due)
-            total += 1
+    total = len(dues)
     if total < 3:
         return []
     dues.sort()
     for start in dues:
         size = sum(1 for d in dues if 0 <= (d - start).days < WINDOW_DAYS)
         if size > total * MAX_SHARED_NEXT_CHECK:
-            return [f'rules: {size} of {total} re-verified rules fall due in the {WINDOW_DAYS} days from {start}; '
+            return [f'rules: {size} of {total} rules (unreachable sources excluded) fall due in the {WINDOW_DAYS} days from {start}; '
                     f'spread re-checks so no {WINDOW_DAYS}-day span holds more than a third']
     return []
 

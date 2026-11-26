@@ -5,7 +5,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-from tools.rule_validation import next_check_concentration_errors
+from tools.rule_validation import next_check_concentration_errors, unreachable_rules_from_runbook
 
 
 def doc(dates):
@@ -37,17 +37,23 @@ class RenewalSpreadTests(unittest.TestCase):
         dates = ["2026-12-01", "2026-12-09", "2026-12-17", "2026-12-25", "2027-01-02", "2027-01-10"]
         self.assertEqual(next_check_concentration_errors([doc(dates)]), [])
 
-    def test_rules_without_confirmed_by_are_not_capped(self):
+    def test_reachable_unconfirmed_rules_count_toward_the_cap(self):
         old = ("rules/x.yaml", "\n".join(f"- rule: r{i}\n  checked: '2026-11-26'\n  next_check: '2026-12-01'" for i in range(6)))
-        self.assertEqual(next_check_concentration_errors([old]), [])
+        self.assertEqual(len(next_check_concentration_errors([old])), 1)
 
-    def test_confirmed_line_without_confirmed_by_is_not_counted(self):
-        text = "\n".join(f"- rule: r{i}\n  next_check: '2026-12-01'\n  confirmed: 'x'" for i in range(6))
-        self.assertEqual(next_check_concentration_errors([("rules/x.yaml", text)]), [])
+    def test_only_recorded_unreachable_rules_are_exempt(self):
+        text = "\n".join(f"- rule: r{i}\n  next_check: '2026-12-01'" for i in range(6))
+        self.assertEqual(next_check_concentration_errors([("rules/x.yaml", text)], unreachable=["r0", "r1", "r2", "r3", "r4"]), [])
+        self.assertTrue(next_check_concentration_errors([("rules/x.yaml", text)], unreachable=["r0"]))
+
+    def test_runbook_http_column_decides_unreachable(self):
+        md = "| File | Rule | HTTP | Why | Confirm at |\n|---|---|---|---|---|\n| a.yaml | R One | 403 | x | u |\n| a.yaml | R Two | 200 | x | u |\n| a.yaml | R Three | 0 | x | u |\n"
+        self.assertEqual(unreachable_rules_from_runbook(md), {"r one", "r three"})
 
     def test_registry_is_spread(self):
         docs = [(str(f), f.read_text()) for f in sorted((ROOT / "rules").rglob("*.yaml"))]
-        self.assertEqual(next_check_concentration_errors(docs), [])
+        runbook = (ROOT / "docs" / "RULE_RENEWAL.md").read_text()
+        self.assertEqual(next_check_concentration_errors(docs, unreachable_rules_from_runbook(runbook)), [])
 
 
 if __name__ == "__main__":

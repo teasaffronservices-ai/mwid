@@ -39,6 +39,19 @@ class FigureMatchTests(unittest.TestCase):
         report = rule_figures.main(root, fetch=lambda url: (403, ""))
         self.assertTrue(report and all(r["http"] == 403 and not r["matched"] for r in report))
 
+    def test_each_source_gets_its_own_text(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "rules/india").mkdir(parents=True)
+            (Path(d) / "rules/india/x.yaml").write_text(
+                "- rule: A\n  value: INR 111\n  source: https://a.example/111\n"
+                "- rule: B\n  value: INR 222\n  source: https://b.example/222\n"
+                "- rule: C\n  value: INR 333\n  source: https://a.example/111\n")
+            report = {r["rule"]: r for r in rule_figures.main(Path(d), fetch=lambda url: (200, url))}
+        self.assertEqual(report["A"]["matched"], [111.0])
+        self.assertEqual(report["B"]["matched"], [222.0])
+        self.assertEqual((report["C"]["matched"], report["C"]["missing"]), ([], [333.0]))
+
 
 if __name__ == "__main__":
     unittest.main()
