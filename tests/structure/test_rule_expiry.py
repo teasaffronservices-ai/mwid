@@ -112,7 +112,7 @@ class RuleExpiryTests(unittest.TestCase):
         for entry in rules:
             self.assertIsNone(source_error(entry), entry['rule'])
             self.assertNotEqual(entry.get('source_kind'), 'secondary', entry['rule'])
-        now = date(2026, 11, 22)
+        now = date(2026, 11, 27)
         self.assertIs(onboarding.professional_tax_gate('Odisha', now, date(2026, 4, 1)), False)
         self.assertIsNone(onboarding.professional_tax_gate('Odisha', now, date(2026, 3, 31)))
         self.assertIs(onboarding.professional_tax_gate('Punjab', now), True)

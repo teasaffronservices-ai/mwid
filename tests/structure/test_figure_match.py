@@ -39,6 +39,20 @@ class FigureMatchTests(unittest.TestCase):
         report = rule_figures.main(root, fetch=lambda url: (403, ""))
         self.assertTrue(report and all(r["http"] == 403 and not r["matched"] for r in report))
 
+    def test_runbook_rows_use_the_run_http_status_and_skip_confirmed(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "rules/india").mkdir(parents=True)
+            (Path(d) / "rules/india/x.yaml").write_text(
+                "- {rule: A, value: v, source: 'https://a.gov.in/1', checked: '2026-01-01', next_check: '2026-12-01'}\n"
+                "- {rule: B, value: v, source: 'https://b.gov.in/1', checked: '2026-01-01', next_check: '2026-12-01', confirmed_by: person}\n"
+                "- {rule: C, value: v, source: 'https://c.gov.in/1', checked: '2026-01-01', next_check: '2026-12-01'}\n")
+            report = rule_figures.main(Path(d), fetch=lambda url: (404 if 'a.gov' in url else 200, 'x'))
+            rows = rule_figures.runbook_rows(report, Path(d))
+        self.assertEqual(len(rows), 2)
+        self.assertTrue(rows[0].startswith('| x.yaml | A | 404 |'))
+        self.assertTrue(rows[1].startswith('| x.yaml | C | 200 |'))
+
     def test_each_source_gets_its_own_text(self):
         import tempfile
         with tempfile.TemporaryDirectory() as d:

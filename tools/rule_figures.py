@@ -42,5 +42,30 @@ def main(root=ROOT, fetch=fetch_text):
     return report
 
 
+def runbook_rows(report, root=ROOT):
+    """Markdown rows for docs/RULE_RENEWAL.md: every rule without confirmed_by, with the HTTP status from this run.
+    Paste the output over the table; never type the HTTP column by hand."""
+    rules = {(path.name, r['rule']): r for path in sorted((root / 'rules/india').glob('*.yaml'))
+             for r in yaml.safe_load(path.read_text())}
+    rows = []
+    for item in report:
+        rule = rules[(item['file'], item['rule'])]
+        if rule.get('confirmed_by'):
+            continue
+        s = item['http']
+        if s == 200:
+            why = '200 but not confirmed; read the source and the amendments by hand'
+        elif s == 404:
+            why = '404, source moved; find a current official source'
+        else:
+            why = 'no HTTP 200 from the cloud runner (%s); open from a machine with open internet' % (s or 'no response')
+        rows.append('| %s | %s | %s | %s | %s |' % (item['file'], item['rule'], s, why, rule['source']))
+    return rows
+
+
 if __name__ == '__main__':
-    json.dump(main(), sys.stdout, indent=1)
+    report = main()
+    if '--runbook' in sys.argv:
+        print('\n'.join(runbook_rows(report)))
+    else:
+        json.dump(report, sys.stdout, indent=1)

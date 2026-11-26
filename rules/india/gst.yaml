@@ -26,9 +26,11 @@
 - rule: "Monthly GSTR-1 baseline"
   applies_to: "Monthly filers"
   value: "Generally the 11th of the next month. Confirm extensions and the exact registered period in the portal."
-  source: "https://tutorial.gst.gov.in/downloads/news/welcome_kit_for_new_taxpyers.pdf"
-  checked: "2026-11-20"
-  next_check: "2026-12-01"
+  source: https://tutorial.gst.gov.in/userguide/returns/GSTR_1.htm
+  checked: '2026-11-27'
+  next_check: '2027-01-09'
+  confirmed: '2026-11-27 builder-read: Replaced the welcome kit source (an older schedule). The GST portal GSTR-1 user guide (HTTP 200) says the due date is the 11th day of the succeeding month for monthly filers and the 13th after the quarter for quarterly filers, or other dates extended by notification. Matches value. Extension notifications not searched.'
+  confirmed_by: builder-read
 
 - rule: "E-invoice threshold amendment"
   applies_to: "Registered persons within the amended e-invoicing notification scope"

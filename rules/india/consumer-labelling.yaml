@@ -23,10 +23,10 @@
     number, lot/batch, date marking and applicable use/storage directions. Obtain formulation and approved
     label evidence. Check amendment commencement, packaging date and category before releasing artwork;
     do not infer a shelf life or nutrition panel from a similar product.'
-  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227420
+  source: https://www.fssai.gov.in/upload/uploadfiles/files/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf
   checked: '2026-11-22'
   next_check: "2026-12-01"
-  authoritative_text: https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf
+  authoritative_text: https://www.fssai.gov.in/upload/uploadfiles/files/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf
 - rule: FSSAI food advertising and claims
   applies_to: Food labels, product names, captions, creator scripts and listings; Food Safety and Standards
     (Advertising and Claims) Regulations 2018

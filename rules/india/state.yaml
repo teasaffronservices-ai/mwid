@@ -10,8 +10,10 @@
   applies_to: Covered Maharashtra establishments in the official consolidated text as on 2025-12-31
   value: Section 6 sets registration for establishments with at least 10 workers and section 7 sets intimation below 10. Verify later amendments and exemptions before applying to a current site.
   source: https://old-lj.maharashtra.gov.in/Site/Upload/Acts/Mah_Act_No_61_of_2017_02-03-26.pdf
-  checked: "2026-11-20"
-  next_check: "2026-12-01"
+  checked: '2026-11-27'
+  next_check: '2027-03-02'
+  confirmed: '2026-11-27 builder-read: Read the Maharashtra Shops and Establishments (Regulation of Employment and Conditions of Service) Act 2017 consolidated pdf (HTTP 200): section 6(1) requires registration for every establishment employing ten or more workers; section 7(1) requires intimation for one employing less than ten, and moving to ten or more brings section 6 registration. Matches value. Amendments after the 2026-03-02 text and exemptions not read.'
+  confirmed_by: builder-read
 
 - rule: Jharkhand profession tax screening
   applies_to: Onboarding screening for employers
@@ -153,12 +155,15 @@
   next_check: "2026-12-01"
 - rule: Meghalaya profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
-  value: Department lists the Meghalaya Professions, Trades, Calling and Employments Taxation Act 1947 and amendments, including 2022. Establish the responsible district council or authority. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
+  value: The Meghalaya Professions, Trades, Callings and Employments Taxation Act (Assam Act VI of 1947 as adapted and amended by Meghalaya) applies, and its Rules require employer registration (Form I A application, Form I AA certificate, rule 9). The Meghalaya Gazette of 2 March 2023 Part IIA publishes the Rules amendment of 18 January 2023. Establish the responsible authority and ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
   screening_states:
   - Meghalaya
-  source: https://megtaxation.nic.in/acts_1.html
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  source: https://megpns.gov.in/gazette/2023/03/02-03-23-IIA.pdf
+  checked: '2026-11-27'
+  next_check: '2027-03-04'
+  confirmed: '2026-11-27 builder-read: The old source megtaxation.nic.in/acts_1.html returned 404, so it was replaced. Read the Meghalaya Gazette 2 March 2023 Part IIA (HTTP 200): notification ERTS(T) 122/2021/Pt.I/33 of 18 January 2023 amends the Meghalaya Professions, Trades, Callings and Employments Taxation Rules under section 19 of the Act (new Rule 5 on Additional and Joint Commissioner), and the Form I A and I AA registration forms are printed. No rates or thresholds were read; the 2022 amending Act 15 of 2022 text was not read from a government host.'
+  confirmed_by: builder-read
+
 - rule: Sikkim profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department lists the Sikkim Tax on Professions, Trades, Callings and Employments Act 2006. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -216,8 +221,11 @@
   local_body_states:
   - Delhi
   source: https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2025/03/20250313722768798.pdf
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  checked: '2026-11-27'
+  next_check: '2027-03-05'
+  confirmed: '2026-11-27 builder-read: The pdf has scanned pages with no text layer, so it was OCRed (pdftoppm, tesseract) and read. The Delhi Cantonment entry says the Cantonment Board imposes Profession Tax on various Trades while the adjoining municipalities (MCD, NDMC) do not levy Profession Tax on Trades. Matches value. OCR page and paragraph numbering is not reliable, so the 3(b) label was not re-checked; a person should confirm it on the pdf.'
+  confirmed_by: builder-read
+
 - rule: Rajasthan profession tax notification rescission
   applies_to: Rajasthan current employer onboarding; historical periods require separate review
   value: 'S.O.319, notification F.4(5)FD/Tax-Div./91-Part-113 dated 2004-01-14, gazetted 2004-01-15 under sections 3, 4 and 7 of Act 12 of 2000, rescinds notifications 143 and 144 dated 2003-01-15 and 316 dated 2000-03-30 with effect from 2004-04-01. The state investor guide confirms profession-tax repeal. Skip the current employer profession-tax evidence question; preserve pre-effective-period assessments and arrears for Tax review. Rescission of levy notifications does not mean the entire parent Act was repealed or every municipal charge abolished. This gate makes no payment or filing proposal.'

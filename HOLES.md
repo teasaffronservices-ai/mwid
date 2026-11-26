@@ -311,12 +311,12 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
   {
     "id": "rule-renewal-unverified-2026-11",
     "status": "open",
-    "gap": "41 of 77 rules in rules/india have no confirmed_by on 2026-11-26 (after the fourth pass): 38 sources answered HTTP 200 but only 23 rules had every figure of their value found (or were read by hand); the rest got 403, 404, 502 or no response from the cloud, or their value holds no comparable figure, or a figure the matcher could not find (section numbers, derived sums, date forms).",
+    "gap": "37 of 77 rules in rules/india have no confirmed_by on 2026-11-27 (after the fifth pass); all 37 sources answered a non-200 result to the cloud runner (no response, 403, 502), so none could be read; the other 40 were read by hand or figure-matched and renewed. docs/RULE_RENEWAL.md lists the same 37 rows.",
     "owner": "Faiz or the Tax and Compliance desk",
-    "checked": "2026-11-26",
+    "checked": "2026-11-27",
     "source": "https://www.gstcouncil.gov.in/en/node/4096",
     "alternative": "https://taxinformation.cbic.gov.in/content-page/explore-act/1000291/1000001",
-    "result": "tools/rule_figures.py (new, with tests) fetched every source: 23 rules renewed with confirmed_by figure-match or builder-read and a staggered next_check; 4 rules that an earlier run called confirmed (Legal Metrology, GSTR-3B daily late fee, GST interest, AY 2026-27 audit extension) did not reproduce, so their checked and next_check were restored and the confirmed line removed. The remaining 54 keep their old checked date and next_check 2026-12-01 and follow docs/RULE_RENEWAL.md.",
+    "result": "tools/rule_figures.py (new, with tests) fetched every source: 23 rules renewed with confirmed_by figure-match or builder-read and a staggered next_check; 4 rules that an earlier run called confirmed (Legal Metrology, GSTR-3B daily late fee, GST interest, AY 2026-27 audit extension) did not reproduce, so their checked and next_check were restored and the confirmed line removed. The remaining 37 keep next_check 2026-12-01 and follow docs/RULE_RENEWAL.md; the fifth pass read Maharashtra shops, GSTR-1 (new GST portal source), Meghalaya PT (new gazette source) and Delhi PT (OCR), and moved the FSSAI food labelling source to the regulations pdf, which returned 502.",
     "evidence": [
       "rules/india/gst.yaml",
       "tools/recheck_rules.py",
