@@ -3,15 +3,17 @@
   value: 'Schedule I entry 1 from 2023-04-01: men monthly salary up to INR 7,500 nil; above INR 7,500 through INR 10,000 INR 175 monthly; above INR 10,000 INR 200 monthly except INR 300 in February. Women up to INR 25,000 nil; above INR 25,000 INR 200 monthly except INR 300 in February. Verify section 27A exemptions, amendments and employer registration separately from enrolment before deduction.'
   source: https://www.mahagst.gov.in/public/uploads/mvatservices/1761635638Schedule%20of%20Rates%20of%20Tax%20on%20Professions%2C%20Trades%2C%20Callings%20and%20Employments.pdf
   checked: '2026-11-21'
-  next_check: '2026-12-06'
+  next_check: "2026-12-01"
   screening_states:
   - Maharashtra
 - rule: Maharashtra shops registration or intimation
   applies_to: Covered Maharashtra establishments in the official consolidated text as on 2025-12-31
   value: Section 6 sets registration for establishments with at least 10 workers and section 7 sets intimation below 10. Verify later amendments and exemptions before applying to a current site.
   source: https://old-lj.maharashtra.gov.in/Site/Upload/Acts/Mah_Act_No_61_of_2017_02-03-26.pdf
-  checked: '2026-11-20'
-  next_check: '2026-12-01'
+  checked: "2026-11-26"
+  next_check: "2027-01-13"
+  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+
 - rule: Jharkhand profession tax screening
   applies_to: Onboarding screening for employers
   value: Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption.
@@ -19,7 +21,7 @@
   - Jharkhand
   source: https://ctax.jharkhand.gov.in/documents/10231/0/A%2BGiant%2BLeap%2B-%2BRevenue%2BAugmentation/7074ea1d-d15d-4840-8171-3eaefbc2b05f
   checked: '2026-11-21'
-  next_check: '2026-12-02'
+  next_check: "2026-12-01"
 - rule: Manipur profession tax screening
   applies_to: Onboarding screening for employers
   value: Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption.
@@ -27,7 +29,7 @@
   - Manipur
   source: https://www.professionaltax.mn.gov.in/Files/FAQ_PTax_08032019.pdf
   checked: '2026-11-21'
-  next_check: '2026-12-03'
+  next_check: "2026-12-01"
 - rule: Nagaland profession tax screening
   applies_to: Onboarding screening for employers
   value: Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption.
@@ -35,13 +37,13 @@
   - Nagaland
   source: https://nagaland.gov.in/storage/actRules/A9AmtfE27n6JFe0dptN1Uof7p9NCNJLnJY5NArC5.pdf
   checked: '2026-11-21'
-  next_check: '2026-12-04'
+  next_check: "2026-12-01"
 - rule: Karnataka profession tax routing
   applies_to: Bengaluru freelancer and employers operating in Karnataka
   value: 'Employees: employer registration, deduction and remittance apply under the state schedule. Self-employed persons use enrolment rather than assuming payroll registration covers them. Obtain occupation, standing, GST status and salary details, then verify the current schedule and exemptions before proposing an amount.'
   source: https://ptax.karnataka.gov.in/faq
   checked: '2026-11-22'
-  next_check: '2026-12-05'
+  next_check: "2026-12-01"
   screening_states:
   - Karnataka
 - rule: Karnataka profession tax online applications
@@ -49,27 +51,33 @@
   value: Government order FD 7 CSL 2025 dated 2025-02-04 requires online processing without physical applications. Keep registration and enrolment evidence separately; use current department amendments for amounts and dates.
   source: https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-06'
+  next_check: "2026-12-01"
 - rule: Chennai profession tax slabs
   applies_to: Chennai local body; do not apply throughout Tamil Nadu
   value: 'Published half-year income bands from second half FY 2024-25: up to INR 21000 nil; INR 21001-30000 tax INR 180; INR 30001-45000 tax INR 425; INR 45001-60000 tax INR 930; INR 60001-75000 tax INR 1025; above INR 75000 tax INR 1250. Verify current assessment and exemptions; this is half-year income, not monthly salary.'
   source: https://chennaicorporation.gov.in/gcc/department/revenue/
-  checked: '2026-11-22'
-  next_check: '2026-12-01'
+  checked: "2026-11-26"
+  next_check: "2027-01-18"
   screening_states:
   - Tamil Nadu
+  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+
 - rule: Tamil Nadu shops registration workflow
   applies_to: Covered Tamil Nadu establishments; Chennai reseller fixture
   value: Official registration procedure accepts worker count 10 and above, including direct and contractor workmen. Use Labour portal, select Act and registration, prepare establishment/employer/address/workforce evidence and declaration. Payment and submission require founder approval; track returned applications, rectify and obtain certificate. This procedure does not establish exemption below that count; verify Act coverage separately.
   source: https://labour.tn.gov.in/pdf/Shop_Act_Registration_procedure.pdf
-  checked: '2026-11-26'
-  next_check: '2027-01-16'
+  checked: "2026-11-26"
+  next_check: "2027-01-23"
+  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+
 - rule: Karnataka shops registration baseline
   applies_to: Covered Karnataka establishments, subject to exemptions and later amendments
   value: 'Section 4(3) baseline requires new establishment statement within 30 days from commencing work. Obtain commencement date, activity, workforce and existing registrations. Current consolidated text predates recent amendments: do not apply its renewal or exemption provisions without current gazette verification.'
   source: https://indiacode.gov.in/server/api/core/bitstreams/dffe7b32-c693-4a90-9bdd-3a6a412a28b5/content
-  checked: '2026-11-26'
-  next_check: '2027-01-10'
+  checked: "2026-11-26"
+  next_check: "2027-01-28"
+  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+
 - rule: Haryana no profession tax
   applies_to: Haryana employers and employees; non-levy list entry
   value: Official state memo confirms no profession tax levy or employer registration for this tax. Check later changes before payroll; another-state workplace can create separate liability. This says nothing about other employment taxes.
@@ -77,13 +85,13 @@
   - Haryana
   source: https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-04'
+  next_check: "2026-12-01"
 - rule: Odisha profession tax repeal
   applies_to: Odisha periods from 2026-04-01, with ordinance continuity verification
   value: Repeal Act gazetted 2026-10-23, notification 14298, section 1(2) deemed effective 2026-04-01. Section 2 replaces Ordinance 02 of 2026 and preserves actions under it, without prejudice to section 5 of the Odisha General Clauses Act 1937. Skip the current-period employer certificate question for periods from 2026-04-01. Preserve pre-repeal arrears, assessments and proceedings; route these to Tax separately. No current-period deduction or payment is authorised by this screening result.
   source: https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-05'
+  next_check: "2026-12-01"
   non_levying_states:
   - Odisha
   effective_from: '2026-04-01'
@@ -94,7 +102,7 @@
   - Andhra Pradesh
   source: https://www.indiacode.nic.in/bitstream/123456789/16343/1/act_no_22_of_1987.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-06'
+  next_check: "2026-12-01"
 - rule: Assam profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department lists the Assam Professions, Trades, Callings and Employments Taxation Act 1947 and amendments. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -102,7 +110,7 @@
   - Assam
   source: https://www.tax.assam.gov.in/content/assam_professional_tax.html
   checked: '2026-11-22'
-  next_check: '2026-12-01'
+  next_check: "2026-12-01"
 - rule: Bihar profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Bihar Act 10 of 2011 provides for the levy and collection of tax on professions, trades, callings and employments. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -110,7 +118,7 @@
   - Bihar
   source: https://www.indiacode.nic.in/bitstream/123456789/7872/1/10-11.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-02'
+  next_check: "2026-12-01"
 - rule: Gujarat profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department publishes profession-tax schedule under the state Act 1976, including employees and enrolled persons. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -118,7 +126,7 @@
   - Gujarat
   source: https://commercialtax.gujarat.gov.in/vatwebsite/download/schedule/Rate_of_Profession_Tax.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-03'
+  next_check: "2026-12-01"
 - rule: Kerala profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Municipality Act 1994 section 245 provides profession tax where the council resolves to levy; section 252 covers employer recovery. Establish the actual local body and its assessment before proposing an amount. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -126,7 +134,7 @@
   - Kerala
   source: https://lsgd.kerala.gov.in/wp-content/uploads/2024/08/kerala__municipality__act_1994.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-04'
+  next_check: "2026-12-01"
 - rule: Madhya Pradesh profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department publishes Profession Tax Rules 1995 under the Madhya Pradesh Vritti Kar Adhiniyam 1995. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -134,7 +142,7 @@
   - Madhya Pradesh
   source: https://mptax.mp.gov.in/mpvatweb/download/act/pdf/PTACTRules.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-05'
+  next_check: "2026-12-01"
 - rule: Meghalaya profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department lists the Meghalaya Professions, Trades, Calling and Employments Taxation Act 1947 and amendments, including 2022. Establish the responsible district council or authority. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -142,7 +150,7 @@
   - Meghalaya
   source: https://megtaxation.nic.in/acts_1.html
   checked: '2026-11-22'
-  next_check: '2026-12-06'
+  next_check: "2026-12-01"
 - rule: Sikkim profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department lists the Sikkim Tax on Professions, Trades, Callings and Employments Act 2006. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -150,15 +158,17 @@
   - Sikkim
   source: https://www.sikkimtax.gov.in/category/acts-rules/acts/the-sikkim-tax-on-professions-trades-callings-and-employments-act-2006/
   checked: '2026-11-22'
-  next_check: '2026-12-01'
+  next_check: "2026-12-01"
 - rule: Telangana profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department publishes First Schedule of the Telangana Tax on Professions, Trades, Callings and Employments Act 1987. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
   screening_states:
   - Telangana
   source: https://ptax.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx
-  checked: '2026-11-26'
-  next_check: '2027-01-14'
+  checked: "2026-11-26"
+  next_check: "2027-02-02"
+  confirmed: "2026-11-26 automated: source fetched (HTTP 200) and every figure in value found in its text. Amending notifications not read; a human or the Tax desk must read them at next_check."
+
 - rule: Tripura profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department publishes profession-tax schedule notification in the Tripura Gazette dated 2013-11-07. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -166,7 +176,7 @@
   - Tripura
   source: https://taxes.tripura.gov.in/sites/default/files/2024-04/PTAX_NOTF_1.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-03'
+  next_check: "2026-12-01"
 - rule: West Bengal profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department operates profession-tax services and lists current profession-tax schedule notices. Request existing enrolment and employer registration evidence separately. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -174,7 +184,7 @@
   - West Bengal
   source: https://comtax.wb.gov.in/?cat=Y
   checked: '2026-11-22'
-  next_check: '2026-12-04'
+  next_check: "2026-12-01"
 - rule: Punjab profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Punjab State Development Tax Act 2018, Act 11 of 2018, levies tax on professions, trades, callings and employment. Department lists current clarifications and professional-tax registrations. Do not classify this state as non-levying merely because the levy is named Development Tax. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -182,7 +192,7 @@
   - Punjab
   source: https://psdt.punjab.gov.in/
   checked: '2026-11-22'
-  next_check: '2026-12-05'
+  next_check: "2026-12-01"
 - rule: Uttar Pradesh profession tax repeal routing
   applies_to: Current Uttar Pradesh employer onboarding
   value: Official Nivesh Mitra Paying Taxes reform states Professional Tax repealed in UP. Skip the current employer profession-tax evidence question. Preserve any historical notices for Tax review; this does not waive historical liabilities or another-state obligations.
@@ -190,7 +200,7 @@
   - Uttar Pradesh
   source: https://niveshmitra.up.nic.in/eodbp.aspx
   checked: '2026-11-22'
-  next_check: '2026-12-06'
+  next_check: "2026-12-01"
 - rule: Delhi profession tax local-body screening
   applies_to: Delhi employer onboarding evidence collection, including Cantonment workplaces
   value: 'Directorate General Defence Estates Annual Administration Report 2023-24, Delhi revenue section 3(b), reports profession tax on trades in Delhi Cantonment and non-levy in adjoining municipalities. Ask for existing employer evidence and identify the actual workplace local body within that answer. Do not infer an entire-NCT exemption or employee withholding from a tax on trades. This screening asks for evidence only; it sets no payroll rate, threshold or filing date and authorises no deduction. Historical notices and any other-state workplaces remain separately reviewable.'
@@ -198,7 +208,7 @@
   - Delhi
   source: https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2025/03/20250313722768798.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-01'
+  next_check: "2026-12-01"
 - rule: Rajasthan profession tax notification rescission
   applies_to: Rajasthan current employer onboarding; historical periods require separate review
   value: 'S.O.319, notification F.4(5)FD/Tax-Div./91-Part-113 dated 2004-01-14, gazetted 2004-01-15 under sections 3, 4 and 7 of Act 12 of 2000, rescinds notifications 143 and 144 dated 2003-01-15 and 316 dated 2000-03-30 with effect from 2004-04-01. The state investor guide confirms profession-tax repeal. Skip the current employer profession-tax evidence question; preserve pre-effective-period assessments and arrears for Tax review. Rescission of levy notifications does not mean the entire parent Act was repealed or every municipal charge abolished. This gate makes no payment or filing proposal.'
@@ -208,7 +218,7 @@
   source: https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf
   corroborating_source: https://environment.rajasthan.gov.in/content/dam/agriculture/Agriculture%20Department/gram/publications/investor_guide.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-02'
+  next_check: "2026-12-01"
 - rule: Mizoram profession tax evidence routing
   applies_to: Mizoram employer onboarding
   value: The 1995 Act authorises profession tax and excludes Lai, Mara and Chakma autonomous district council areas from its extent. Gather workplace and employer evidence. For council workplaces verify their separate regulations. Confirm current local scope before withholding.
@@ -216,7 +226,7 @@
   source: https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf
   corroborating_source: https://dpar.mizoram.gov.in/uploads/qms/83f352e77e1f58e930379d267ce5d5d3/notification-of-public-services-under-mrtps-act-2015.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-03'
+  next_check: "2026-12-01"
 - rule: Puducherry profession tax local-body screening
   applies_to: Puducherry employer onboarding
   value: The Municipalities Amendment Act 2017 and the Local Administration Department taxation register support municipal evidence collection. Identify the workplace municipality or commune and confirm its law and assessment before advising on withholding.
@@ -224,7 +234,7 @@
   source: https://lad.py.gov.in/sites/default/files/profession-tax-municipalities-act-no.5.pdf
   corroborating_source: https://lad.py.gov.in/taxation
   checked: '2026-11-22'
-  next_check: '2026-12-04'
+  next_check: "2026-12-01"
 - rule: Chhattisgarh state profession tax exemption
   applies_to: Chhattisgarh current state employer onboarding
   value: Notification F-10/22/2011/CT/V(22) exempts operation of the Vritti Kar Adhiniyam from 2011-04-01. Skip the state certificate question after that date. Check historical periods and any separate local levy independently.
@@ -232,11 +242,11 @@
   effective_from: '2011-04-01'
   source: https://comtax.cg.nic.in/pages/74.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-05'
+  next_check: "2026-12-01"
 - rule: Jammu and Kashmir profession tax applicability
   applies_to: Jammu and Kashmir current employer onboarding
   value: The State Taxes Department inventory explicitly lists profession tax as inapplicable in Jammu and Kashmir. Skip the state employer evidence question and verify any separate workplace jurisdiction.
   non_levying_states: [Jammu and Kashmir]
   source: https://singlewindow.jk.gov.in/assets/pdfs/State_Taxes.pdf
   checked: '2026-11-22'
-  next_check: '2026-12-06'
+  next_check: "2026-12-01"

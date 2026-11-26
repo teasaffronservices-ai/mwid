@@ -16,26 +16,37 @@ def rule_name_key(name):
 
 
 MAX_SHARED_NEXT_CHECK = 1 / 3  # BUILD_BOARD.md [rule-renewal-2026-12], 2026-11-25.
+WINDOW_DAYS = 7  # reviewer ask 2026-11-26: a window, not one date, so adjacent days cannot hide a cliff.
+CAP_FROM = datetime.date(2026, 11, 26)  # rules re-verified from this date are capped; older ones stay overdue, see HOLES.md.
 
 
 def next_check_concentration_errors(documents):
-    """Fail when more than a third of rules share one next_check date (expiry cliff)."""
-    counts, total = {}, 0
+    """Fail when more than a third of re-verified rules fall due inside any 7-day span."""
+    dues, total = [], 0
     for _, text in documents:
         try:
             blocks = yaml.safe_load(text)
         except yaml.YAMLError:
             continue
         for block in blocks if isinstance(blocks, list) else []:
-            if isinstance(block, dict) and block.get('next_check'):
-                counts[str(block['next_check'])] = counts.get(str(block['next_check']), 0) + 1
+            if not isinstance(block, dict) or not block.get('next_check'):
+                continue
+            try:
+                checked = datetime.date.fromisoformat(str(block.get('checked')))
+                due = datetime.date.fromisoformat(str(block['next_check']))
+            except ValueError:
+                continue
+            if checked >= CAP_FROM:
+                dues.append(due)
                 total += 1
     if total < 3:
         return []
-    day, size = max(counts.items(), key=lambda item: item[1])
-    if size > total * MAX_SHARED_NEXT_CHECK:
-        return [f'rules: {size} of {total} rules share next_check {day}; '
-                f'spread re-checks so no date holds more than a third']
+    dues.sort()
+    for start in dues:
+        size = sum(1 for d in dues if 0 <= (d - start).days < WINDOW_DAYS)
+        if size > total * MAX_SHARED_NEXT_CHECK:
+            return [f'rules: {size} of {total} re-verified rules fall due in the {WINDOW_DAYS} days from {start}; '
+                    f'spread re-checks so no {WINDOW_DAYS}-day span holds more than a third']
     return []
 
 
