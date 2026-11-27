@@ -1,6 +1,6 @@
 # How MWID is built (for Codex, Claude builder A and the reviewer)
 
-- Codex is the main builder. Claude builder A is a fallback: at the start of each run, refresh `origin/build` and run `python3 tools/builder_gate.py`. On `skip`, stop without claiming or committing. On `go`, check the board. If Git cannot read the remote-tracking ref, stop and retry the sync before claiming. The independent reviewer (Claude, a different model on purpose) runs every 6 hours and is the only one who marks `[x]`.
+- Codex is the main builder. Claude builder A is a fallback: at the start of each run, refresh `origin/build` and run `python3 tools/builder_gate.py --record-silence`. On `skip`, stop without claiming or committing. On `go`, check the board. If Git cannot read the remote-tracking ref, stop and retry the sync before claiming. The independent reviewer (Claude, a different model on purpose) runs every 6 hours and is the only one who marks `[x]`.
 - Every build commit names the board item it changed.
 
 - Work only from BUILD_BOARD.md. Claim the first unclaimed, unbuilt item by writing `CLAIMED <name> <IST time>` under it and pushing that claim first, so the other builder skips it. Claims older than 3 hours are free.
@@ -14,6 +14,16 @@
 The gate exits nonzero in a shallow checkout because a Codex commit may be missing from the visible history. Run `git fetch --unshallow origin build`, refresh `origin/build`, and rerun the gate before claiming. See [git rev-parse](https://git-scm.com/docs/git-rev-parse#Documentation/git-rev-parse.txt---is-shallow-repository) and [git fetch](https://git-scm.com/docs/git-fetch#Documentation/git-fetch.txt---unshallow), checked 2026-11-25.
 
 The gate uses the last Codex build on the first-parent history of `origin/build`. It compares the Git committer timestamp with the current Unix time and allows fallback once the four-hour window has elapsed. The policy comes from the [build board](../BUILD_BOARD.md). Git describes first-parent history and the committer timestamp in the [git log reference](https://git-scm.com/docs/git-log), checked 2026-11-24 UTC.
+
+On `Codex silent`, builder A includes the generated dated Waiting on Faiz
+line in its next normal board push, even when no item is buildable. Repeat
+runs keep one alert for the same last Codex build. Claim-only commits do
+not reset the clock. The reviewer runs the read-only gate without the flag
+after refreshing `origin/build`. While the gate reports silence, re-fetch one
+additional source for every reviewed item and record the result with its
+verdict. Once a fresher Codex build ends the silence, use the usual rubric.
+The threshold and extra re-fetch come from [codex-silence-alert](../BUILD_BOARD.md),
+checked 2026-11-27 UTC.
 
 ## Build commit names and runner handoff
 

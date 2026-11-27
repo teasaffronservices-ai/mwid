@@ -46,6 +46,24 @@ class BuilderGateTests(unittest.TestCase):
         build = self.commit("build codex: [fixture] build", 4 * 3600 + 60)
         self.assertEqual(decision(self.root, self.now), f"go last Codex build {build}, age 14460s")
 
+    def test_silence_threshold_ignores_claims_and_records_one_alert(self):
+        build = self.commit("build codex: [fixture] build", 24 * 3600)
+        self.commit("build codex: [fixture] claim next item", 20)
+        board = self.root / "BUILD_BOARD.md"
+        original = "# Build board\n\n## Waiting on Faiz\n\n- Existing item\n"
+        board.write_text(original)
+        self.assertNotIn("silent", decision(self.root, self.now - 1, record_silence=True))
+        self.assertEqual(board.read_text(), original)
+        self.assertIn("silent", decision(self.root, self.now))
+        self.assertEqual(board.read_text(), original)
+        self.assertIn(build, decision(self.root, self.now, record_silence=True))
+        decision(self.root, self.now + 1, record_silence=True)
+        updated = board.read_text()
+        self.assertEqual(updated.count("[codex-silence-alert]"), 1)
+        self.assertRegex(updated, r"2026-11-\d{2} \d{2}:\d{2} IST")
+        self.assertIn(f"last Codex build `{build}`", updated)
+        self.assertIn("- Existing item", updated)
+
     def test_shallow_clone_refuses_fallback_when_build_is_hidden(self):
         self.commit("build codex: [fixture] build", 3600)
         self.commit("review: fixture", 20)
