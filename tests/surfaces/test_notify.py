@@ -14,6 +14,12 @@ from surfaces import notify
 
 
 class NotificationTests(unittest.TestCase):
+    def test_direct_adapter_requires_approval_before_transport(self):
+        with patch.object(notify, "post") as deliver:
+            with self.assertRaises(PermissionError):
+                notify.send_notification({"channel": "ntfy"}, "Title", "Body")
+        deliver.assert_not_called()
+
     def test_http_routes_encode_payload_auth_and_reject_redirects(self):
         link = "https://example.com/review"
         base = {"token_env": "TOKEN", "url_env": "HOOK"}
@@ -32,7 +38,7 @@ class NotificationTests(unittest.TestCase):
                     patch.object(notify, "build_opener") as opener:
                 client = opener.return_value
                 client.open.return_value.__enter__.return_value.read.return_value = b'{"ok":true}'
-                notify.send_notification(dict(route, channel=channel), "Title", "Body", link)
+                notify.send_notification(dict(route, channel=channel), "Title", "Body", link, recorded_yes=True)
                 handler = opener.call_args.args[0]
                 self.assertIsNone(handler.redirect_request(None))
                 request = client.open.call_args.args[0]
@@ -72,7 +78,7 @@ class NotificationTests(unittest.TestCase):
                     patch.object(notify.smtplib, transport) as smtp:
                 server = smtp.return_value.__enter__.return_value
                 server.send_message.return_value = {}
-                notify.send_notification(dict(route, tls=mode), "Title", "Body")
+                notify.send_notification(dict(route, tls=mode), "Title", "Body", recorded_yes=True)
                 server.login.assert_called_once_with("sender", "fixture")
                 self.assertEqual(server.starttls.called, mode == "starttls")
                 self.assertEqual(server.send_message.call_args.args[0].get_content().strip(), "Body")

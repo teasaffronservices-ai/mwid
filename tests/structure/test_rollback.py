@@ -106,8 +106,9 @@ class RollbackTests(unittest.TestCase):
     def test_refuses_without_founder_yes(self):
         name = self.rb.snapshot()
         (self.tmp / "founder" / "f.txt").write_text("changed")
-        with self.assertRaises(SystemExit) as e:
-            self.rb.restore(name)
+        with mock.patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}):
+            with self.assertRaises(SystemExit) as e:
+                self.rb.restore(name)
         self.assertIn("--founder-yes", str(e.exception))
         self.assertEqual(self.read("founder"), "changed")
         self.assertEqual(len(self.rb.listed()), 1)

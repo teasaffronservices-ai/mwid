@@ -16,6 +16,10 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 import yaml
 
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from governance.action_guard import require_action
+
 
 TIMEOUT = 15
 
@@ -117,8 +121,9 @@ def whatsapp_template(route, title, message, approval_url):
     return template
 
 
-def send_notification(route, title, message, approval_url=None):
+def send_notification(route, title, message, approval_url=None, *, recorded_yes=False):
     """Deliver a caller-authorised message once. The approval URL is navigation."""
+    require_action("send_notification", recorded_yes=recorded_yes)
     channel = required(route, "channel")
     if approval_url:
         https_url(approval_url, "approval_url")
@@ -199,7 +204,7 @@ def main():
         message = sys.stdin.read()
         if not args.title.strip() or not message.strip():
             raise RouteError("title and message are required")
-        send_notification(route, args.title, message.strip(), args.approval_url)
+        send_notification(route, args.title, message.strip(), args.approval_url, recorded_yes=args.send)
     except RouteError as error:
         print(f"Notification configuration: {error}.", file=sys.stderr)
         return 1

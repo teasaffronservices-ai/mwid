@@ -261,10 +261,13 @@ class ScheduledStateTests(unittest.TestCase):
                     patch.object(sys, "argv", ["heartbeat_review", "--notify"]), \
                     patch.object(review_report, "send_notification") as adapter:
                 self.assertEqual(review_report.main(), 0)
+                adapter.assert_not_called()
+                with patch.dict(review_report.os.environ, {"MWID_HEARTBEAT_NOTIFY_APPROVED": "true"}):
+                    self.assertEqual(review_report.main(), 0)
                 adapter.assert_called_once_with(
                     {"channel": "fake"}, "MWID heartbeat",
                     "MWID heartbeat: 1 review results, 0 new failures. "
-                    "https://github.com/example/mwid/actions/runs/123", None,
+                    "https://github.com/example/mwid/actions/runs/123", recorded_yes=True,
                 )
 
     def test_workflow_restores_before_work_and_saves_partial_progress(self):

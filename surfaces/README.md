@@ -25,7 +25,7 @@ After authorising the exact route, recipient and content, run
 Use `--approval-url` for a trusted HTTPS review page that authenticates the
 founder and requires confirmation. A link preview or visit must never
 approve an action. Use private destinations. An API caller can use
-`send_notification(route, title, message, approval_url=None)` after applying
+`send_notification(route, title, message, approval_url=None, recorded_yes=True)` after applying
 the same authorisation checks. On timeout or failure, reconcile provider
 status before retrying. Transport acceptance is distinct from final delivery.
 

@@ -24,6 +24,7 @@ from pathlib import Path
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from governance import ledger
+from governance.action_guard import require_action
 
 ROOT = Path(os.environ.get("MWID_ROOT") or Path(__file__).resolve().parents[1]).resolve()
 SNAP = ROOT / "governance" / "snapshots"
@@ -107,8 +108,10 @@ def interrupted():
 
 def restore(name, founder_yes=False):
     interrupted()
-    if not founder_yes:
-        sys.exit("restore needs the founder's recorded yes: re-run with --founder-yes")
+    try:
+        require_action("delete_files", recorded_yes=founder_yes)
+    except PermissionError as error:
+        sys.exit(f"Restore blocked: {error}. Use --founder-yes after recording approval.")
     if name not in listed():
         sys.exit("no such snapshot: use a name printed by 'list'")
     src = SNAP / name

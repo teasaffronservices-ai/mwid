@@ -92,6 +92,7 @@ jobs:
       - name: Notify founder of review output
         if: steps.review.outputs.has_review == 'true' && vars.MWID_HEARTBEAT_NOTIFY_APPROVED == 'true'
         env:
+          MWID_HEARTBEAT_NOTIFY_APPROVED: ${{ vars.MWID_HEARTBEAT_NOTIFY_APPROVED }}
           MWID_HEARTBEAT_NOTIFY_ROUTE: ${{ secrets.MWID_HEARTBEAT_NOTIFY_ROUTE }}
           MWID_HEARTBEAT_NOTIFY_TOKEN: ${{ secrets.MWID_HEARTBEAT_NOTIFY_TOKEN }}
           MWID_HEARTBEAT_NOTIFY_URL: ${{ secrets.MWID_HEARTBEAT_NOTIFY_URL }}
