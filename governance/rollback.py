@@ -2,9 +2,9 @@
 
 python3 governance/rollback.py snapshot --reason "Before changing the automation"
 python3 governance/rollback.py list
-python3 governance/rollback.py restore <name from list> --founder-yes
+python3 governance/rollback.py restore <name from list> --approval-id recorded-id
 
-Restore refuses to run without --founder-yes (the founder's recorded yes).
+Restore requires scoped ledger approval or an interactive founder attestation.
 It accepts only a name that `list` returns, builds the restored copy in a
 temporary directory first, and only then swaps it in. If anything fails
 before the swap, live data is untouched; if a swap fails, earlier swaps are
@@ -89,10 +89,10 @@ def snapshot_folders(src):
     return folders, True
 
 
-def restore_receipt(name, pre_restore, swapped, outcome):
+def restore_receipt(name, pre_restore, swapped, outcome, approval_id):
     ledger.add("rollback", "restore", json.dumps({
         "snapshot": name, "pre_restore": pre_restore, "folders": swapped,
-        "outcome": outcome,
+        "outcome": outcome, "approval_id": approval_id,
     }), directory=Path(os.environ.get("MWID_LEDGER_DIR", ROOT / "governance" / "ledger")))
 
 
@@ -106,18 +106,20 @@ def interrupted():
         )
 
 
-def restore(name, founder_yes=False):
+def restore(name, founder_yes=False, *, approval_id=None):
     interrupted()
     try:
-        require_action("delete_files", recorded_yes=founder_yes)
+        require_action("delete_files", target=name, approval_id=approval_id,
+                       directory=Path(os.environ.get("MWID_LEDGER_DIR", ROOT / "governance" / "ledger")),
+                       recorded_yes=founder_yes)
     except PermissionError as error:
-        sys.exit(f"Restore blocked: {error}. Use --founder-yes after recording approval.")
+        sys.exit(f"Restore blocked: {error}. Supply --approval-id for a ledger approval or use --founder-yes in a local terminal.")
     if name not in listed():
         sys.exit("no such snapshot: use a name printed by 'list'")
     src = SNAP / name
     folders, has_manifest = snapshot_folders(src)
     pre_restore = snapshot(f"Before restoring {name}")
-    restore_receipt(name, pre_restore, [], "started")
+    restore_receipt(name, pre_restore, [], "started", approval_id)
     stage = ROOT / (".restore-" + pre_restore)
     old = ROOT / (".restore-old-" + pre_restore)
     swapped = []
@@ -134,7 +136,7 @@ def restore(name, founder_yes=False):
                 os.replace(ROOT / k, old / k)
             if k in folders:
                 os.replace(stage / k, ROOT / k)
-        restore_receipt(name, pre_restore, [k for k, _ in swapped], "restored")
+        restore_receipt(name, pre_restore, [k for k, _ in swapped], "restored", approval_id)
     except BaseException as exc:
         try:
             for k, had_live in reversed(swapped):
@@ -145,11 +147,11 @@ def restore(name, founder_yes=False):
                 if had_live:
                     os.replace(old / k, ROOT / k)
         except OSError:
-            restore_receipt(name, pre_restore, [k for k, _ in swapped], "recovery needed")
+            restore_receipt(name, pre_restore, [k for k, _ in swapped], "recovery needed", approval_id)
             sys.exit(f"Restore interrupted. Preserve staging and recover from {pre_restore}.")
         shutil.rmtree(stage, ignore_errors=True)
         shutil.rmtree(old, ignore_errors=True)
-        restore_receipt(name, pre_restore, [k for k, _ in swapped], "rolled back")
+        restore_receipt(name, pre_restore, [k for k, _ in swapped], "rolled back", approval_id)
         sys.exit(f"restore failed, live data put back as it was: {exc}")
     shutil.rmtree(stage)
     shutil.rmtree(old)
@@ -176,6 +178,7 @@ def main():
     commands.add_parser("list")
     recover = commands.add_parser("restore")
     recover.add_argument("name")
+    recover.add_argument("--approval-id")
     recover.add_argument("--founder-yes", action="store_true")
     args = parser.parse_args()
 
@@ -196,7 +199,7 @@ def main():
                 else:
                     print(f"{name}  legacy timestamp zone and reason unknown")
         else:
-            restore(args.name, args.founder_yes)
+            restore(args.name, args.founder_yes, approval_id=args.approval_id)
 
 
 if __name__ == "__main__":

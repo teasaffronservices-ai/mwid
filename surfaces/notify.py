@@ -3,6 +3,7 @@
 import argparse
 from base64 import b64encode
 from email.message import EmailMessage
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -19,6 +20,7 @@ import yaml
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from governance.action_guard import require_action
+from governance import ledger
 
 
 TIMEOUT = 15
@@ -121,9 +123,23 @@ def whatsapp_template(route, title, message, approval_url):
     return template
 
 
-def send_notification(route, title, message, approval_url=None, *, recorded_yes=False):
+def route_target(route):
+    """Fingerprint the route and resolved webhook destination without storing the URL."""
+    destination = os.environ.get(route["url_env"]) if route.get("url_env") else None
+    canonical = json.dumps([route, destination], sort_keys=True).encode()
+    return "route:" + hashlib.sha256(canonical).hexdigest()
+
+
+def send_notification(route, title, message, approval_url=None, *, recorded_yes=False, approval_id=None):
     """Deliver a caller-authorised message once. The approval URL is navigation."""
-    require_action("send_notification", recorded_yes=recorded_yes)
+    directory = Path(os.environ.get("MWID_LEDGER_DIR", ledger.L))
+    target = route_target(route)
+    require_action("send_notification", recorded_yes=recorded_yes,
+                   approval_id=approval_id, target=target, directory=directory)
+    if approval_id:
+        ledger.add("notify", "delivery-authorized", json.dumps({
+            "approval_id": approval_id, "target": target,
+        }), directory=directory)
     channel = required(route, "channel")
     if approval_url:
         https_url(approval_url, "approval_url")
@@ -192,6 +208,7 @@ def main():
     parser.add_argument("--route", required=True)
     parser.add_argument("--title", required=True)
     parser.add_argument("--approval-url", help="HTTPS link to a review page")
+    parser.add_argument("--approval-id", help="scoped approval ID in the ledger")
     parser.add_argument("--send", action="store_true", help="send the approved message from stdin")
     args = parser.parse_args()
     if not args.send:
@@ -204,8 +221,8 @@ def main():
         message = sys.stdin.read()
         if not args.title.strip() or not message.strip():
             raise RouteError("title and message are required")
-        send_notification(route, args.title, message.strip(), args.approval_url, recorded_yes=args.send)
-    except RouteError as error:
+        send_notification(route, args.title, message.strip(), args.approval_url, recorded_yes=args.send, approval_id=args.approval_id)
+    except (RouteError, PermissionError) as error:
         print(f"Notification configuration: {error}.", file=sys.stderr)
         return 1
     except HTTPError as error:

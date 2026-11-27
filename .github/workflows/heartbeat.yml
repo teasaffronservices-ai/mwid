@@ -71,12 +71,6 @@ jobs:
           else
             python tools/heartbeat.py
           fi
-      - name: Save scheduled state including partial progress
-        if: ${{ !cancelled() && (steps.heartbeat.outcome == 'success' || steps.heartbeat.outcome == 'failure') }}
-        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4, fetched 2026-11-22
-        with:
-          path: scouts/state
-          key: ${{ steps.state.outputs.cache-primary-key }}
       - name: Summarize founder review
         id: review
         if: ${{ !cancelled() && vars.MWID_HEARTBEAT_REPORT_APPROVED == 'true' && (steps.heartbeat.outcome == 'success' || steps.heartbeat.outcome == 'failure') }}
@@ -92,8 +86,16 @@ jobs:
       - name: Notify founder of review output
         if: steps.review.outputs.has_review == 'true' && vars.MWID_HEARTBEAT_NOTIFY_APPROVED == 'true'
         env:
+          MWID_LEDGER_DIR: ${{ github.workspace }}/scouts/state/ledger
+          MWID_HEARTBEAT_NOTIFY_APPROVAL_ID: ${{ vars.MWID_HEARTBEAT_NOTIFY_APPROVAL_ID }}
           MWID_HEARTBEAT_NOTIFY_APPROVED: ${{ vars.MWID_HEARTBEAT_NOTIFY_APPROVED }}
           MWID_HEARTBEAT_NOTIFY_ROUTE: ${{ secrets.MWID_HEARTBEAT_NOTIFY_ROUTE }}
           MWID_HEARTBEAT_NOTIFY_TOKEN: ${{ secrets.MWID_HEARTBEAT_NOTIFY_TOKEN }}
           MWID_HEARTBEAT_NOTIFY_URL: ${{ secrets.MWID_HEARTBEAT_NOTIFY_URL }}
         run: python tools/heartbeat_review.py --notify
+      - name: Save scheduled state including partial progress
+        if: ${{ !cancelled() && (steps.heartbeat.outcome == 'success' || steps.heartbeat.outcome == 'failure') }}
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4, fetched 2026-11-22
+        with:
+          path: scouts/state
+          key: ${{ steps.state.outputs.cache-primary-key }}

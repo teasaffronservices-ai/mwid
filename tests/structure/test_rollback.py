@@ -30,6 +30,22 @@ class RollbackTests(unittest.TestCase):
             (self.tmp / k).mkdir()
             (self.tmp / k / "f.txt").write_text(v)
 
+    def approve(self, name):
+        self.rb.ledger.add(
+            "founder", "restore-approved",
+            json.dumps({"action": "delete_files", "target": name,
+                        "expires": "9999-01-01T00:00:00+00:00"}),
+            details={"category": "approvals", "approval_id": "restore-trial", "approval_status": "approved"},
+            directory=self.tmp / "governance" / "ledger",
+        )
+        return "restore-trial"
+
+    def test_scheduled_flag_without_ledger_approval_is_refused(self):
+        name = self.rb.snapshot()
+        with mock.patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}):
+            with self.assertRaisesRegex(SystemExit, "scoped ledger approval"):
+                self.rb.restore(name, founder_yes=True)
+
     def read(self, k):
         return (self.tmp / k / "f.txt").read_text()
 
@@ -37,7 +53,7 @@ class RollbackTests(unittest.TestCase):
         name = self.rb.snapshot()
         (self.tmp / "founder" / "f.txt").write_text("changed")
         (self.tmp / "founder" / "extra.txt").write_text("x")
-        self.rb.restore(name, founder_yes=True)
+        self.rb.restore(name, approval_id=self.approve(name))
         self.assertEqual(self.read("founder"), "v1")
         self.assertFalse((self.tmp / "founder" / "extra.txt").exists())
         self.assertEqual(len(self.rb.listed()), 2)  # original plus pre-restore snapshot
@@ -48,13 +64,14 @@ class RollbackTests(unittest.TestCase):
         name = self.rb.snapshot()
         (self.tmp / "drafts").mkdir()
         (self.tmp / "drafts" / "f.txt").write_text("new draft")
-        self.rb.restore(name, founder_yes=True)
+        self.rb.restore(name, approval_id=self.approve(name))
         self.assertFalse((self.tmp / "drafts").exists())
         ledger_dir = self.tmp / "governance" / "ledger"
         entries = next(ledger_dir.glob("*.jsonl")).read_text().splitlines()
         receipt = json.loads(json.loads(entries[-1])["note"])
         self.assertEqual(receipt["snapshot"], name)
         self.assertEqual(receipt["outcome"], "restored")
+        self.assertEqual(receipt["approval_id"], "restore-trial")
         self.assertIn("drafts", receipt["folders"])
         pre_restore = self.rb.SNAP / receipt["pre_restore"]
         self.assertEqual((pre_restore / "drafts" / "f.txt").read_text(), "new draft")
@@ -64,7 +81,7 @@ class RollbackTests(unittest.TestCase):
         spec = importlib.util.spec_from_file_location("rb_windows_test", SRC)
         rollback = importlib.util.module_from_spec(spec)
         output = io.StringIO()
-        with mock.patch.dict(sys.modules, {"fcntl": None, "msvcrt": windows}), redirect_stdout(output):
+        with mock.patch.dict(sys.modules, {"fcntl": None, "msvcrt": windows, "yaml": None}), redirect_stdout(output):
             spec.loader.exec_module(rollback)
             with mock.patch.object(sys, "argv", ["rollback", "snapshot", "--reason", "Windows trial"]):
                 rollback.main()
@@ -83,7 +100,7 @@ class RollbackTests(unittest.TestCase):
         name, = self.rb.listed()
         result = subprocess.check_output([sys.executable, str(SRC), "list"], text=True)
         self.assertIn("IST  'Before automation'", result)
-        subprocess.run([sys.executable, str(SRC), "restore", "--founder-yes", name],
+        subprocess.run([sys.executable, str(SRC), "restore", "--approval-id", self.approve(name), name],
                        check=True, capture_output=True)
 
     def test_interrupted_restore_blocks_cli_and_keeps_staging(self):
@@ -100,7 +117,7 @@ class RollbackTests(unittest.TestCase):
         name = self.rb.snapshot()
         (self.rb.SNAP / name / self.rb.MANIFEST).unlink()
         (self.tmp / "drafts").mkdir()
-        self.rb.restore(name, founder_yes=True)
+        self.rb.restore(name, approval_id=self.approve(name))
         self.assertTrue((self.tmp / "drafts").is_dir())
 
     def test_refuses_without_founder_yes(self):
@@ -118,7 +135,7 @@ class RollbackTests(unittest.TestCase):
         for bad in ("../..", "..", ".", "", str(self.tmp), "/etc", "../snapshots/x", "nope"):
             with self.subTest(bad=bad):
                 with self.assertRaises(SystemExit):
-                    self.rb.restore(bad, founder_yes=True)
+                    self.rb.restore(bad, approval_id=self.approve(bad))
                 self.assertEqual(self.read("founder"), "v1")
         self.assertEqual(len(self.rb.listed()), 1)
 
@@ -136,7 +153,7 @@ class RollbackTests(unittest.TestCase):
             return real(src, dst, *a, **kw)
         with mock.patch.object(self.rb.shutil, "copytree", flaky):
             with self.assertRaises(SystemExit):
-                self.rb.restore(name, founder_yes=True)
+                self.rb.restore(name, approval_id=self.approve(name))
         for k in ("founder", "memory", "drafts"):
             self.assertEqual(self.read(k), "live-" + k)
 
@@ -153,7 +170,7 @@ class RollbackTests(unittest.TestCase):
             return real(a, b)
         with mock.patch.object(self.rb.os, "replace", flaky):
             with self.assertRaises(SystemExit):
-                self.rb.restore(name, founder_yes=True)
+                self.rb.restore(name, approval_id=self.approve(name))
         for k in ("founder", "memory", "drafts"):
             self.assertEqual(self.read(k), "live-" + k)
 

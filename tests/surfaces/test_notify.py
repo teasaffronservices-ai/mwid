@@ -1,4 +1,5 @@
 from contextlib import redirect_stderr
+from datetime import datetime, timedelta, timezone
 from io import StringIO
 import json
 import os
@@ -14,6 +15,38 @@ from surfaces import notify
 
 
 class NotificationTests(unittest.TestCase):
+    def setUp(self):
+        self.enterContext(patch("governance.action_guard.sys.stdin.isatty", return_value=True))
+
+    def test_scheduled_flag_without_ledger_approval_is_refused(self):
+        with patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}), patch.object(notify, "post") as deliver:
+            with self.assertRaisesRegex(PermissionError, "scoped ledger approval"):
+                notify.send_notification({"channel": "ntfy"}, "Title", "Body", recorded_yes=True)
+        deliver.assert_not_called()
+
+    def test_scheduled_ledger_approval_is_scoped_and_revocable(self):
+        route = {"channel": "ntfy", "topic": "approved", "url": "https://example.com"}
+        with TemporaryDirectory() as directory, patch.dict(os.environ, {
+            "GITHUB_ACTIONS": "true", "MWID_LEDGER_DIR": directory,
+        }), patch.object(notify, "post") as deliver:
+            scope = json.dumps({
+                "action": "send_notification", "target": notify.route_target(route),
+                "expires": (datetime.now(timezone.utc) + timedelta(minutes=10)).isoformat(),
+            })
+            details = {"category": "approvals", "approval_id": "notice-trial", "approval_status": "approved"}
+            notify.ledger.add("founder", "notice-approved", scope, details=details, directory=Path(directory))
+            with self.assertRaises(PermissionError):
+                notify.send_notification(dict(route, topic="other"), "Title", "Body", approval_id="notice-trial")
+            notify.send_notification(route, "Title", "Body", approval_id="notice-trial")
+            deliver.assert_called_once()
+            rows = [json.loads(line) for line in next(Path(directory).glob("*.jsonl")).read_text().splitlines()]
+            self.assertEqual(json.loads(rows[-1]["note"])["approval_id"], "notice-trial")
+            details["approval_status"] = "cancelled"
+            notify.ledger.add("founder", "notice-cancelled", scope, details=details, directory=Path(directory))
+            with self.assertRaises(PermissionError):
+                notify.send_notification(route, "Title", "Body", approval_id="notice-trial")
+            self.assertEqual(deliver.call_count, 1)
+
     def test_direct_adapter_requires_approval_before_transport(self):
         with patch.object(notify, "post") as deliver:
             with self.assertRaises(PermissionError):
@@ -90,7 +123,9 @@ class NotificationTests(unittest.TestCase):
             arguments = ["notify.py", "--config", str(config), "--route", "route",
                          "--title", "Title", "--send"]
             output = StringIO()
-            with patch.object(sys, "argv", arguments), patch.object(sys, "stdin", StringIO("Body")), \
+            stdin = StringIO("Body")
+            stdin.isatty = lambda: True
+            with patch.object(sys, "argv", arguments), patch.object(sys, "stdin", stdin), \
                     patch.dict(os.environ, {"HOOK": "http://example.com/private-token"}), \
                     redirect_stderr(output), patch.object(notify, "build_opener") as opener:
                 self.assertEqual(notify.main(), 1)

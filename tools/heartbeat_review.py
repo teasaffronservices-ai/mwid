@@ -34,12 +34,13 @@ def main():
     if args.notify:
         route_json = os.environ.get("MWID_HEARTBEAT_NOTIFY_ROUTE")
         if has_review and route_json:
-            if os.environ.get("MWID_HEARTBEAT_NOTIFY_APPROVED") != "true":
+            if (os.environ.get("MWID_HEARTBEAT_NOTIFY_APPROVED") != "true"
+                    or not os.environ.get("MWID_HEARTBEAT_NOTIFY_APPROVAL_ID")):
                 return 0
             run_url = (f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}"
                        f"/actions/runs/{os.environ['GITHUB_RUN_ID']}")
             try:
-                send_notification(json.loads(route_json), "MWID heartbeat", f"{message} {run_url}", recorded_yes=True)
+                send_notification(json.loads(route_json), "MWID heartbeat", f"{message} {run_url}", approval_id=os.environ.get("MWID_HEARTBEAT_NOTIFY_APPROVAL_ID"))
             except Exception:
                 print("MWID heartbeat notification failed. Check the approved route.", file=sys.stderr)
                 return 1

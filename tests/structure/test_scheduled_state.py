@@ -262,12 +262,13 @@ class ScheduledStateTests(unittest.TestCase):
                     patch.object(review_report, "send_notification") as adapter:
                 self.assertEqual(review_report.main(), 0)
                 adapter.assert_not_called()
-                with patch.dict(review_report.os.environ, {"MWID_HEARTBEAT_NOTIFY_APPROVED": "true"}):
+                with patch.dict(review_report.os.environ, {"MWID_HEARTBEAT_NOTIFY_APPROVED": "true",
+                                                            "MWID_HEARTBEAT_NOTIFY_APPROVAL_ID": "fixture"}):
                     self.assertEqual(review_report.main(), 0)
                 adapter.assert_called_once_with(
                     {"channel": "fake"}, "MWID heartbeat",
                     "MWID heartbeat: 1 review results, 0 new failures. "
-                    "https://github.com/example/mwid/actions/runs/123", recorded_yes=True,
+                    "https://github.com/example/mwid/actions/runs/123", approval_id="fixture",
                 )
 
     def test_workflow_restores_before_work_and_saves_partial_progress(self):
@@ -283,7 +284,8 @@ class ScheduledStateTests(unittest.TestCase):
         self.assertLess(restore, work)
         self.assertLess(work, save)
         self.assertTrue(steps[work]['env']['MWID_LEDGER_DIR'].endswith('/scouts/state/ledger'))
-        review, upload = steps[save + 1:save + 3]
+        review, upload, notify = steps[work + 1:save]
+        self.assertIn("MWID_HEARTBEAT_NOTIFY_APPROVAL_ID", notify["env"])
         self.assertIn("MWID_HEARTBEAT_REPORT_APPROVED", review["if"])
         self.assertIn("steps.heartbeat.outcome == 'failure'", review["if"])
         self.assertIn("steps.review.outputs.has_review", upload["if"])

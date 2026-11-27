@@ -21,11 +21,11 @@ of the configuration file and ledger.
 | sms | account_sid, from, to, token_env for Twilio |
 
 After authorising the exact route, recipient and content, run
-`python surfaces/notify.py --config /path/to/private.yaml --route founder --title "Approval requested" --send < approved-message.txt`.
+`python surfaces/notify.py --config /path/to/private.yaml --route founder --title "Approval requested" --approval-id recorded-id --send < approved-message.txt`.
 Use `--approval-url` for a trusted HTTPS review page that authenticates the
 founder and requires confirmation. A link preview or visit must never
 approve an action. Use private destinations. An API caller can use
-`send_notification(route, title, message, approval_url=None, recorded_yes=True)` after applying
+`send_notification(route, title, message, approval_url=None, approval_id=recorded_id)` after applying
 the same authorisation checks. On timeout or failure, reconcile provider
 status before retrying. Transport acceptance is distinct from final delivery.
 

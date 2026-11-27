@@ -162,7 +162,9 @@ does not fail the workflow. Configuration, state and runtime errors still
 fail it. Empty reports are not uploaded.
 
 For an optional counts-only notification, approve the intended recipient and
-set repository variable `MWID_HEARTBEAT_NOTIFY_APPROVED` to `true`. Store a
+set repository variable `MWID_HEARTBEAT_NOTIFY_APPROVED` to `true`. Set
+`MWID_HEARTBEAT_NOTIFY_APPROVAL_ID` to an unexpired, scoped approval ID in
+the retained ledger, following [runtime security](../governance/security.md#approval-checks-in-the-runtime). Store a
 single route object in the Actions secret `MWID_HEARTBEAT_NOTIFY_ROUTE`. Use
 the route fields in [the notification guide](../surfaces/README.md). For
 example, configure its `token_env` or `url_env` field to refer to the Actions
