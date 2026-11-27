@@ -11,7 +11,7 @@ L = Path(os.environ.get("MWID_LEDGER_DIR") or Path(__file__).resolve().parent / 
 STRUCTURED_FIELDS = {"category", "amount_inr", "approval_id", "approval_status"}
 
 
-def add(agent, action, note="", *, details=None):
+def add(agent, action, note="", *, details=None, directory=None):
     details = {} if details is None else details
     if not isinstance(details, dict) or details.keys() - STRUCTURED_FIELDS:
         raise ValueError("unsupported structured ledger fields")
@@ -40,8 +40,9 @@ def add(agent, action, note="", *, details=None):
     row = {"t": timestamp.isoformat(), "agent": agent, "action": action,
            "note": note, **details}
     line = json.dumps(row, allow_nan=False)
-    L.mkdir(exist_ok=True)
-    with (L / (timestamp.strftime("%Y-%m") + ".jsonl")).open("a", encoding="utf-8") as stream:
+    directory = L if directory is None else directory
+    directory.mkdir(exist_ok=True)
+    with (directory / (timestamp.strftime("%Y-%m") + ".jsonl")).open("a", encoding="utf-8") as stream:
         stream.write(line + "\n")
 
 

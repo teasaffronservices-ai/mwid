@@ -1,8 +1,11 @@
 """Offline tests for governance/rollback.py (traversal, absolute names, partial failure, round trip)."""
 import importlib.util
+import json
 import os
 from pathlib import Path
 import shutil
+import subprocess
+import sys
 import tempfile
 import unittest
 from unittest import mock
@@ -14,8 +17,10 @@ class RollbackTests(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp()).resolve()
         self.addCleanup(shutil.rmtree, self.tmp, True)
-        os.environ["MWID_ROOT"] = str(self.tmp)
-        self.addCleanup(os.environ.pop, "MWID_ROOT", None)
+        ledger_directory = self.tmp / "governance" / "ledger"
+        self.enterContext(mock.patch.dict(os.environ, {
+            "MWID_ROOT": str(self.tmp), "MWID_LEDGER_DIR": str(ledger_directory),
+        }))
         spec = importlib.util.spec_from_file_location("rb_under_test", SRC)
         self.rb = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(self.rb)
@@ -35,6 +40,48 @@ class RollbackTests(unittest.TestCase):
         self.assertFalse((self.tmp / "founder" / "extra.txt").exists())
         self.assertEqual(len(self.rb.listed()), 2)  # original plus pre-restore snapshot
         self.assertEqual([p.name for p in self.tmp.iterdir() if p.name.startswith(".restore")], [])
+
+    def test_manifest_restores_absence_and_records_receipt(self):
+        shutil.rmtree(self.tmp / "drafts")
+        name = self.rb.snapshot()
+        (self.tmp / "drafts").mkdir()
+        (self.tmp / "drafts" / "f.txt").write_text("new draft")
+        self.rb.restore(name, founder_yes=True)
+        self.assertFalse((self.tmp / "drafts").exists())
+        ledger_dir = self.tmp / "governance" / "ledger"
+        entries = next(ledger_dir.glob("*.jsonl")).read_text().splitlines()
+        receipt = json.loads(json.loads(entries[-1])["note"])
+        self.assertEqual(receipt["snapshot"], name)
+        self.assertEqual(receipt["outcome"], "restored")
+        self.assertIn("drafts", receipt["folders"])
+        pre_restore = self.rb.SNAP / receipt["pre_restore"]
+        self.assertEqual((pre_restore / "drafts" / "f.txt").read_text(), "new draft")
+
+    def test_cli_reason_ist_and_flag_first(self):
+        subprocess.run([sys.executable, str(SRC), "snapshot", "--reason", "Before automation"],
+                       check=True, capture_output=True)
+        name, = self.rb.listed()
+        result = subprocess.check_output([sys.executable, str(SRC), "list"], text=True)
+        self.assertIn("IST  'Before automation'", result)
+        subprocess.run([sys.executable, str(SRC), "restore", "--founder-yes", name],
+                       check=True, capture_output=True)
+
+    def test_interrupted_restore_blocks_cli_and_keeps_staging(self):
+        staging = self.tmp / ".restore-old-saved"
+        staging.mkdir()
+        result = subprocess.run([sys.executable, str(SRC), "list"], capture_output=True, text=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn(staging.name, result.stderr)
+        self.assertIn("ledger-and-rollback.md", result.stderr)
+        self.assertTrue(staging.is_dir())
+
+    def test_legacy_snapshot_preserves_unrecorded_folder(self):
+        shutil.rmtree(self.tmp / "drafts")
+        name = self.rb.snapshot()
+        (self.rb.SNAP / name / self.rb.MANIFEST).unlink()
+        (self.tmp / "drafts").mkdir()
+        self.rb.restore(name, founder_yes=True)
+        self.assertTrue((self.tmp / "drafts").is_dir())
 
     def test_refuses_without_founder_yes(self):
         name = self.rb.snapshot()
