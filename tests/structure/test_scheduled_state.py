@@ -1,5 +1,5 @@
 """Offline runner replacement tests, not a hosted Actions execution."""
-from contextlib import redirect_stderr, redirect_stdout
+from contextlib import closing, redirect_stderr, redirect_stdout
 import importlib.util
 import io
 import json
@@ -87,7 +87,7 @@ class ScheduledStateTests(unittest.TestCase):
             shutil.copytree(first, archive)
             shutil.copytree(archive, second)
             self.assertEqual(run_heartbeat(second), 0)
-            with sqlite3.connect(second / 'heartbeat.sqlite3') as database:
+            with closing(sqlite3.connect(second / 'heartbeat.sqlite3')) as database:
                 rows = database.execute('SELECT result FROM runs').fetchall()
             self.assertEqual(len(rows), 1)
             self.assertEqual(json.loads(rows[0][0])['draft'], 'Synthetic INR review draft')

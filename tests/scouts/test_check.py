@@ -1,4 +1,4 @@
-from contextlib import redirect_stdout
+from contextlib import closing, redirect_stdout
 from io import StringIO
 import importlib.util
 import json
@@ -24,7 +24,7 @@ class ScoutCheckTests(unittest.TestCase):
             url = "https://www.rbi.org.in/"
             registry.write_text(json.dumps([{"id": "rbi", "kind": "page", "url": url}]))
             database = root / "baselines.sqlite3"
-            with sqlite3.connect(database) as connection:
+            with closing(sqlite3.connect(database)) as connection, connection:
                 connection.execute(
                     "CREATE TABLE baselines (id TEXT, url TEXT, kind TEXT, digest TEXT NOT NULL,"
                     "PRIMARY KEY (id, url, kind))"

@@ -27,10 +27,10 @@ OWN_FILE_URL = re.compile(
 )
 for f in files:
     if f.suffix not in (".md", ".yaml", ".yml", ".py", ".json", ".mdc", ".txt", ".html"): continue
-    t = f.read_text(errors="ignore"); rel = f.relative_to(R)
+    t = f.read_text(errors="ignore"); rel = f.relative_to(R).as_posix()
     if chr(0x2014) in t or chr(0x2013) in t: fail.append(f"en or em dash: {rel}")
     if SECRET.search(t): fail.append(f"possible secret: {rel}")
-    if f.suffix in (".md", ".mdc", ".yaml", ".yml", ".json") and rel.as_posix() != "docs/BUILD_LOG.md":
+    if f.suffix in (".md", ".mdc", ".yaml", ".yml", ".json") and rel != "docs/BUILD_LOG.md":
         for number, line in enumerate(t.splitlines(), 1):
             if OWN_FILE_URL.search(line):
                 fail.append(f"{rel}:{number}: cite MWID repository files using a relative path")
@@ -39,7 +39,7 @@ for f in (R / "org/agents").rglob("*.md"):
     t = f.read_text(); fm = t.split("---")[1] if t.startswith("---") else ""
     keys = {l.split(":")[0].strip() for l in fm.splitlines() if ":" in l}
     for k in schema["required"]:
-        if k not in keys: fail.append(f"{f.relative_to(R)}: missing {k}")
+        if k not in keys: fail.append(f"{f.relative_to(R).as_posix()}: missing {k}")
     m = re.search(r"model_tier:\s*(\w+)", fm)
     if m and m.group(1) not in schema["enums"]["model_tier"]: fail.append(f"{f.name}: bad model_tier")
     st = re.search(r"status:\s*(\w+)", fm)
@@ -54,10 +54,10 @@ for f in (R / "playbooks").rglob("*.md"):
     if f.name == "README.md": continue
     t = f.read_text()
     for h in need:
-        if f"## {h}" not in t: fail.append(f"{f.relative_to(R)}: missing section {h}")
+        if f"## {h}" not in t: fail.append(f"{f.relative_to(R).as_posix()}: missing section {h}")
     srcs = re.findall(r"\(checked (\d{4}-\d{2}-\d{2})\)", t)
-    if not srcs: fail.append(f"{f.relative_to(R)}: no dated sources")
-    if re.search(r"\b(TODO|TBD|lorem|placeholder)\b", t, re.I): fail.append(f"{f.relative_to(R)}: placeholder text")
+    if not srcs: fail.append(f"{f.relative_to(R).as_posix()}: no dated sources")
+    if re.search(r"\b(TODO|TBD|lorem|placeholder)\b", t, re.I): fail.append(f"{f.relative_to(R).as_posix()}: placeholder text")
 # rules: a valid neighbour must never hide missing provenance in another block.
 from rule_validation import validate_rules, duplicate_rule_errors, next_check_concentration_errors, unreachable_rules_from_runbook, rule_runbook_errors
 from hole_validation import check_holes
@@ -66,7 +66,7 @@ fail.extend(hole_errors)
 rule_documents = []
 for f in sorted((R / "rules").rglob("*.yaml")):
     rule_documents.append((f.relative_to(R).as_posix(), f.read_text()))
-    errors, warnings = validate_rules(f.read_text(), str(f.relative_to(R)))
+    errors, warnings = validate_rules(f.read_text(), f.relative_to(R).as_posix())
     fail.extend(errors)
     warn.extend(warnings)
 fail.extend(duplicate_rule_errors(rule_documents))
