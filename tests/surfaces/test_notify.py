@@ -31,16 +31,20 @@ class NotificationTests(unittest.TestCase):
         with TemporaryDirectory() as directory, patch.dict(os.environ, {
             "GITHUB_ACTIONS": "true", "MWID_LEDGER_DIR": directory,
         }), patch.object(notify, "post") as deliver:
+            issued = datetime.now(timezone.utc)
             scope = json.dumps({
+                "approval_id": "notice-trial", "issued": issued.isoformat(),
                 "action": "send_notification", "target": notify.route_target(route),
-                "expires": (datetime.now(timezone.utc) + timedelta(minutes=10)).isoformat(),
+                "expires": (issued + timedelta(minutes=10)).isoformat(),
             })
             details = {"category": "approvals", "approval_id": "notice-trial", "approval_status": "approved"}
-            notify.ledger.add("founder", "notice-approved", scope, details=details, directory=Path(directory))
+            os.environ["MWID_HOSTED_ACTION_APPROVAL"] = scope
             with self.assertRaises(PermissionError):
                 notify.send_notification(dict(route, topic="other"), "Title", "Body", approval_id="notice-trial")
             notify.send_notification(route, "Title", "Body", approval_id="notice-trial")
             deliver.assert_called_once()
+            with self.assertRaisesRegex(PermissionError, "already used"):
+                notify.send_notification(route, "Title", "Body", approval_id="notice-trial")
             rows = [json.loads(line) for line in next(Path(directory).glob("*.jsonl")).read_text().splitlines()]
             self.assertEqual(json.loads(rows[-1]["note"])["approval_id"], "notice-trial")
             details["approval_status"] = "cancelled"

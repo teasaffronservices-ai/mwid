@@ -1,6 +1,7 @@
 """Offline tests for governance/rollback.py (traversal, absolute names, partial failure, round trip)."""
 import importlib.util
 from contextlib import redirect_stdout
+from datetime import datetime, timedelta, timezone
 import io
 import json
 import os
@@ -21,7 +22,7 @@ class RollbackTests(unittest.TestCase):
         self.addCleanup(shutil.rmtree, self.tmp, True)
         ledger_directory = self.tmp / "governance" / "ledger"
         self.enterContext(mock.patch.dict(os.environ, {
-            "MWID_ROOT": str(self.tmp), "MWID_LEDGER_DIR": str(ledger_directory),
+            "MWID_ROOT": str(self.tmp), "MWID_LEDGER_DIR": str(ledger_directory), "GITHUB_ACTIONS": "",
         }))
         spec = importlib.util.spec_from_file_location("rb_under_test", SRC)
         self.rb = importlib.util.module_from_spec(spec)
@@ -31,14 +32,27 @@ class RollbackTests(unittest.TestCase):
             (self.tmp / k / "f.txt").write_text(v)
 
     def approve(self, name):
-        self.rb.ledger.add(
-            "founder", "restore-approved",
-            json.dumps({"action": "delete_files", "target": name,
-                        "expires": "9999-01-01T00:00:00+00:00"}),
-            details={"category": "approvals", "approval_id": "restore-trial", "approval_status": "approved"},
-            directory=self.tmp / "governance" / "ledger",
-        )
+        with mock.patch.dict(os.environ, {"GITHUB_ACTIONS": ""}), \
+                mock.patch.object(sys.stdin, "isatty", return_value=True), \
+                mock.patch("builtins.input", return_value=f"delete_files {name}"):
+            self.rb.ledger.add(
+                "founder", "runtime-approval",
+                json.dumps({"action": "delete_files", "target": name,
+                            "expires": (datetime.now(timezone.utc) + timedelta(minutes=10)).isoformat()}),
+                details={"category": "approvals", "approval_id": "restore-trial", "approval_status": "approved"},
+                directory=self.tmp / "governance" / "ledger",
+            )
         return "restore-trial"
+
+    def test_noninteractive_ledger_cannot_issue_approval(self):
+        response = subprocess.run([
+            sys.executable, str(SRC.with_name("ledger.py")), "add-structured",
+            "scheduled", "runtime-approval",
+            '{"action":"delete_files","target":"fixture","expires":"2099-01-01T00:00:00+00:00"}',
+        ], input='{"category":"approvals","approval_id":"trial","approval_status":"approved"}',
+            text=True, capture_output=True)
+        self.assertEqual(response.returncode, 1)
+        self.assertFalse(list((self.tmp / "governance" / "ledger").glob("*.jsonl")))
 
     def test_scheduled_flag_without_ledger_approval_is_refused(self):
         name = self.rb.snapshot()

@@ -136,7 +136,8 @@ Record brief or review ID, period, source references, routed owner, decision sta
 Structured ledger rows (read by surfaces/dashboard.py; a plain `add` row is evidence only and leaves every total at unknown):
 
 - `echo '{"category":"approvals","approval_id":"DEC-2026-11-24-01","approval_status":"pending"}' | python3 governance/ledger.py add-structured founder-office.chief-of-staff decision-queued 'Founder decision needed, owner and due date in brief'`
-- `echo '{"category":"approvals","approval_id":"DEC-2026-11-24-01","approval_status":"approved"}' | python3 governance/ledger.py add-structured founder-office.chief-of-staff decision-recorded 'Founder answered in their own words'`
+- `echo '{"category":"approvals","approval_id":"DEC-2026-11-24-01","approval_status":"declined"}' | python3 governance/ledger.py add-structured founder-office.chief-of-staff decision-recorded 'Founder declined the decision'`
+- To record a yes, the founder runs `python3 governance/ledger.py approve-decision DEC-2026-11-24-01 'Founder approved'` in a local terminal and types the displayed confirmation. This records the decision for review. Use the distinct runtime approval procedure for a protected action.
 
 Amounts are INR strings with two decimals. Every item the founder must decide gets one pending row with a stable approval_id, and the same ID is closed by one approved, declined or cancelled row. Other desks reuse the ID, so the dashboard counts each decision once. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and write one JSON object per line inside a fenced `jsonl` block in `governance/ledger/manual.md` with `t` (observed ISO timestamp with `+05:30` in India), `agent`, `action`, `note` and any structured fields named above. See the [chat-only ledger instructions](../../governance/ledger/README.md#chat-only-ledger-and-draft-approval-playbook).
 

@@ -28,6 +28,18 @@ def add(agent, action, note="", *, details=None, directory=None):
                 or not approval_id.strip() or details.get("approval_status") not in
                 ("pending", "approved", "declined", "cancelled")):
             raise ValueError("invalid structured approval")
+    if action == "runtime-approval" and details.get("approval_status") != "approved":
+        raise ValueError("runtime-approval requires approved status")
+    if details.get("approval_status") == "approved":
+        if os.environ.get("GITHUB_ACTIONS") or not sys.stdin.isatty():
+            raise PermissionError("Founder approval must be recorded in a local terminal")
+        if action == "runtime-approval":
+            scope = json.loads(note)
+            confirmation = f"{scope['action']} {scope['target']}"
+        else:
+            confirmation = f"{action} {details['approval_id']}"
+        if input(f"Founder: type {confirmation!r} to approve: ") != confirmation:
+            raise PermissionError("Approval confirmation did not match")
     if "amount_inr" in details:
         try:
             amount = Decimal(str(details["amount_inr"]))
@@ -47,13 +59,31 @@ def add(agent, action, note="", *, details=None, directory=None):
 
 
 def main():
+    command = sys.argv[1:2]
+    if ((command == ["approve-runtime"] and len(sys.argv) == 6)
+            or (command == ["approve-decision"] and len(sys.argv) == 4)):
+        approval_id = sys.argv[2]
+        action, note = "decision-recorded", sys.argv[3]
+        if command == ["approve-runtime"]:
+            protected_action, target, expires = sys.argv[3:]
+            action = "runtime-approval"
+            note = json.dumps({"action": protected_action, "target": target, "expires": expires})
+        try:
+            add("founder", action, note, details={
+                "category": "approvals", "approval_id": approval_id, "approval_status": "approved",
+            })
+        except (OSError, ValueError, EOFError, KeyError, TypeError) as error:
+            print(f"Approval refused: {error}", file=sys.stderr)
+            return 1
+        print("logged")
+        return 0
     if len(sys.argv) >= 4 and sys.argv[1] in {"add", "add-structured"}:
         try:
             details = json.load(sys.stdin) if sys.argv[1] == "add-structured" else None
             if sys.argv[1] == "add-structured" and not isinstance(details, dict):
                 raise ValueError("structured details must be an object")
             add(sys.argv[2], sys.argv[3], " ".join(sys.argv[4:]), details=details)
-        except (OSError, ValueError):
+        except (OSError, ValueError, EOFError, KeyError, TypeError):
             print("Ledger write failed. Check structured fields and file access.", file=sys.stderr)
             return 1
         print("logged")

@@ -17,25 +17,29 @@
 | `post_publicly_without_approval` | MWID has no public publishing tool. The generic notification adapter gates all delivery on an operator's recorded yes. |
 | `share_founder_data_outside` | Model instruction for content. Heartbeat protects scoped founder facts at the model destination check. The scheduled notifier sends counts and the run URL to the approved route. |
 
-For noninteractive use, a trusted operator writes an approved row to the
-same private JSONL ledger the runner reads. Use `ledger.py add-structured`
-with `category: approvals`, a unique `approval_id` and
-`approval_status: approved`. The note is a JSON object with `action`,
-`target` and an offset-aware `expires` timestamp. For a restore, use
-action `delete_files` and the exact snapshot name. For a notification use
-`send_notification` and the SHA-256 route fingerprint returned by
-`surfaces.notify.route_target(route)` in the configured transport environment.
-Review the exact route and notice purpose before approving. Revoke by
-appending a later cancelled approval row with the same ID. Keep the ledger
-under operator control because anyone who can write it can create approvals.
+The founder records a local runtime approval in a terminal:
+`python governance/ledger.py approve-runtime ID ACTION TARGET EXPIRES`.
+Type the displayed action and target exactly. Use `delete_files` with the
+snapshot name, or `send_notification` with the fingerprint from
+`surfaces.notify.route_target(route)`. Use an offset-aware expiry within
+24 hours of issuance. Pass the ID to the protected command. Revoke by
+appending a later cancelled row for the same ID. An attempted action
+consumes its ID before side effects. A retry requires a fresh approval.
 
-The scheduled notifier requires `MWID_HEARTBEAT_NOTIFY_APPROVED=true`, a
-configured route and `MWID_HEARTBEAT_NOTIFY_APPROVAL_ID`. Store only generic
-scope metadata in scheduled state. Local interactive operators may attest
-to approval with the corresponding CLI flag after checking the founder's
-decision. Noninteractive and GitHub Actions processes require the ledger ID.
-The check gates built-in actions. External tools and shell access require
-their own permissions.
+GitHub Actions takes approval scope from the owner-managed repository variable
+`MWID_HOSTED_ACTION_APPROVAL`, a JSON object with `approval_id`, `action`,
+`target`, `issued` and `expires`. Match the ID in
+`MWID_HEARTBEAT_NOTIFY_APPROVAL_ID` and keep the used-ID receipt in retained
+state. GitHub approval requires a trusted workflow and intact retained state.
+Keep the local ledger under operator control and separate arbitrary agent shell
+access from the operator. A process with permission to edit the ledger files
+or receipt state directly can circumvent these application-level checks.
+
+The 24-hour limit comes from the [permission review](../BUILD_BOARD.md),
+checked 2026-11-27 UTC. GitHub Actions provides the variable through the
+[vars context](https://docs.github.com/en/actions/learn-github-actions/contexts#vars-context).
+TTY behavior follows [Python IOBase](https://docs.python.org/3/library/io.html#io.IOBase.isatty),
+checked by the reviewer on 2026-11-27 UTC.
 
 Sources checked 2026-11-27 UTC are [default permissions](permissions.yaml),
 the [scheduled workflow](../.github/workflows/heartbeat.yml), and the

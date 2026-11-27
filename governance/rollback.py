@@ -108,14 +108,14 @@ def interrupted():
 
 def restore(name, founder_yes=False, *, approval_id=None):
     interrupted()
+    if name not in listed():
+        sys.exit("no such snapshot: use a name printed by 'list'")
     try:
         require_action("delete_files", target=name, approval_id=approval_id,
                        directory=Path(os.environ.get("MWID_LEDGER_DIR", ROOT / "governance" / "ledger")),
                        recorded_yes=founder_yes)
     except PermissionError as error:
         sys.exit(f"Restore blocked: {error}. Supply --approval-id for a ledger approval or use --founder-yes in a local terminal.")
-    if name not in listed():
-        sys.exit("no such snapshot: use a name printed by 'list'")
     src = SNAP / name
     folders, has_manifest = snapshot_folders(src)
     pre_restore = snapshot(f"Before restoring {name}")

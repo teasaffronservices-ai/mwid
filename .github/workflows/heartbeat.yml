@@ -87,6 +87,7 @@ jobs:
         if: steps.review.outputs.has_review == 'true' && vars.MWID_HEARTBEAT_NOTIFY_APPROVED == 'true'
         env:
           MWID_LEDGER_DIR: ${{ github.workspace }}/scouts/state/ledger
+          MWID_HOSTED_ACTION_APPROVAL: ${{ vars.MWID_HOSTED_ACTION_APPROVAL }}
           MWID_HEARTBEAT_NOTIFY_APPROVAL_ID: ${{ vars.MWID_HEARTBEAT_NOTIFY_APPROVAL_ID }}
           MWID_HEARTBEAT_NOTIFY_APPROVED: ${{ vars.MWID_HEARTBEAT_NOTIFY_APPROVED }}
           MWID_HEARTBEAT_NOTIFY_ROUTE: ${{ secrets.MWID_HEARTBEAT_NOTIFY_ROUTE }}

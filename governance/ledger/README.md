@@ -16,8 +16,8 @@ structured event once.
 
 For a heartbeat draft, find its exact pending `approval_id` in the dashboard
 or ledger and inspect the draft privately. After the founder explicitly
-approves or declines the exact draft, append an `approved` or `declined`
-row with that same ID. When the agreed review deadline passes, append
+approves the exact draft, have them run `python governance/ledger.py approve-decision ID NOTE`
+in a local terminal with that same ID. For a decline, append a `declined` row. When the agreed review deadline passes, append
 `cancelled` with a note that the review expired. If the founder is silent and
 there is no agreed deadline, leave it pending. For example, after a documented
 deadline expires:
