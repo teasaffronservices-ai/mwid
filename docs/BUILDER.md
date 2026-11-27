@@ -6,7 +6,7 @@
 - Work only from BUILD_BOARD.md. Claim the first unclaimed, unbuilt item by writing `CLAIMED <name> <IST time>` under it and pushing that claim first, so the other builder skips it. Claims older than 3 hours are free.
 - Read docs/PLAN.md, DECISIONS.md, docs/REVIEW_RUBRIC.md and schemas/ before each run.
 - Write real depth: steps a founder's AI can follow, India-first, with sources fetched and dated. No filler, no placeholders, no em dashes.
-- Before marking an item `[b]`, run `python3 tools/check_all.py` in a full Git checkout and require every step to pass. Record its summary in the build log. Only the reviewer marks `[x]`.
+- Run `python3 tools/check_all.py` in a full Git checkout and require every step to pass. Push the implementation to `build` with the item still open. Verify the hosted `ci` run for the pushed SHA, including every job. Mark `[b]` in a follow-up board commit only after it is green. If CI is red, pending or inaccessible, keep the item open. Record the offline summary, tested SHA and hosted run URL in the build log when the URL is available. Only the reviewer marks `[x]`.
 - Push conflicts: `git pull --rebase origin build`, re-run validate, push again.
 - Log every run at the bottom of docs/BUILD_LOG.md.
 - Anything that needs Faiz goes under "Waiting on Faiz" in BUILD_BOARD.md; move on to the next item.
@@ -29,7 +29,8 @@ The [offline CI runner](../tools/check_all.py) covers the local validation,
 unittest and simulation steps in the [hosted workflow](../.github/workflows/ci.yml),
 checked 2026-11-27 UTC. It assumes CI dependencies are installed. The hosted
 event checks and the current token budget require GitHub event data and the
-pinned tokenizer download. Saved inference and budget evidence is bound to
+pinned tokenizer download. The hosted Windows job also checks the native runtime
+and founder-only installation. Saved inference and budget evidence is bound to
 Git commit `66daff4dce4423741cb2efa5327d3d4ac9703058`. Its tests verify provenance
 without implying that current payloads were measured or that the model passed.
 

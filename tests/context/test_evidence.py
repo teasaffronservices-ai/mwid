@@ -19,6 +19,11 @@ EVIDENCE_COMMIT = "66daff4dce4423741cb2efa5327d3d4ac9703058"
 
 
 def historical_payloads():
+    shallow = subprocess.check_output(
+        ["git", "rev-parse", "--is-shallow-repository"], cwd=ROOT, text=True,
+    ).strip()
+    if shallow == "true":
+        raise AssertionError("Historical context evidence requires full Git history. Run git fetch --unshallow.")
     archive = subprocess.check_output([
         "git", "archive", EVIDENCE_COMMIT, "AGENTS.md", "START_HERE.md",
         "org", "governance", "models.yaml", "heartbeats.yaml", "playbooks",

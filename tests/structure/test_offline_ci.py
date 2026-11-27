@@ -23,9 +23,19 @@ HOSTED_COMMANDS = {
 }
 
 
+HOSTED_JOBS = {
+    "windows-runtime": "Native Windows and clean founder dependency setup require a hosted Windows runner.",
+}
+
+
 class OfflineCITests(unittest.TestCase):
     def test_workflow_run_steps_are_covered(self):
         workflow = yaml.safe_load((ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8"))
+        jobs = workflow["jobs"]
+        self.assertEqual(set(jobs), {"validate", *HOSTED_JOBS})
+        for name, reason in HOSTED_JOBS.items():
+            self.assertTrue(reason.strip(), name)
+            self.assertIn("python tools/check_all.py", [s.get("run") for s in jobs[name]["steps"]])
         commands = []
         for step in workflow["jobs"]["validate"]["steps"]:
             command = step.get("run")
