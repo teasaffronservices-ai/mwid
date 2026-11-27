@@ -65,7 +65,7 @@ open_holes, hole_errors = check_holes(R)
 fail.extend(hole_errors)
 rule_documents = []
 for f in sorted((R / "rules").rglob("*.yaml")):
-    rule_documents.append((str(f.relative_to(R)), f.read_text()))
+    rule_documents.append((f.relative_to(R).as_posix(), f.read_text()))
     errors, warnings = validate_rules(f.read_text(), str(f.relative_to(R)))
     fail.extend(errors)
     warn.extend(warnings)
