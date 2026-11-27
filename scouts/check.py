@@ -32,7 +32,7 @@ DIFF_RECORD_LENGTH = 240
 USER_AGENT = "MWID-Scout/1.0 (+https://github.com/teasaffronservices-ai/mwid)"
 
 
-def load_sources(path, selected):
+def load_sources(path, selected, *, include_disabled=False):
     entries = yaml.safe_load(path.read_text(encoding="utf-8"))
     if not isinstance(entries, list):
         raise ValueError("expected a YAML list of sources")
@@ -71,7 +71,7 @@ def load_sources(path, selected):
         raise ValueError(f"unknown source IDs: {', '.join(sorted(unknown))}")
     return [
         item for key, item in sources.items()
-        if item.get("enabled", True) and (not selected or key in selected)
+        if (include_disabled or item.get("enabled", True)) and (not selected or key in selected)
     ]
 
 
@@ -244,9 +244,19 @@ def main():
     parser.add_argument("--sources", type=Path, default=SCOUTS / "sources.yaml")
     parser.add_argument("--state-dir", type=Path, default=SCOUTS / "state")
     parser.add_argument("--source", action="append", default=[], metavar="ID")
+    parser.add_argument("--inventory", action="store_true",
+                        help="list configured polling and manual coverage without fetching")
     args = parser.parse_args()
     try:
-        sources = load_sources(args.sources, args.source)
+        sources = load_sources(args.sources, args.source, include_disabled=args.inventory)
+        if args.inventory:
+            for source in sources:
+                print(json.dumps({
+                    "source": source["id"],
+                    "url": source.get("url"),
+                    "coverage": "configured polling" if source.get("enabled", True) else "manual checklist",
+                }))
+            return 0
         if not sources:
             return 0
         args.state_dir.mkdir(parents=True, exist_ok=True)

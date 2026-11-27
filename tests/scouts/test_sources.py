@@ -1,7 +1,10 @@
 """Offline registry coverage and safe activation checks. No live account access."""
 import datetime
 import importlib.util
+import json
 from pathlib import Path
+import subprocess
+import sys
 import unittest
 from urllib.parse import urlsplit
 
@@ -37,6 +40,16 @@ class SourceRegistryTests(unittest.TestCase):
                 self.assertIn(entry['access'], ('public', 'api'))
                 self.assertEqual(entry['verification']['result'], 'fetched')
                 self.assertEqual(entry['verification']['status'], 200)
+
+    def test_inventory_distinguishes_polling_from_manual_checklist(self):
+        output = subprocess.check_output(
+            [sys.executable, str(ROOT / "scouts/check.py"), "--inventory"], text=True,
+        )
+        rows = {row["source"]: row for row in map(json.loads, output.splitlines())}
+        self.assertEqual(set(rows), {entry["id"] for entry in self.entries})
+        for entry in self.entries:
+            expected = "configured polling" if entry["enabled"] else "manual checklist"
+            self.assertEqual(rows[entry["id"]]["coverage"], expected)
 
     def test_references_have_honest_fetch_evidence(self):
         for entry in self.entries:

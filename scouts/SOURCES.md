@@ -92,6 +92,50 @@ The registry implements the local contracts in `scouts/check.py`,
 `governance/security.md`, `docs/PLAN.md` sections 7 to 9 and `DECISIONS.md`,
 read 2026-11-20. It does not claim authenticated integration or live pilot coverage.
 
+## Polling coverage and manual checklist
+
+Run `python scouts/check.py --inventory` to list the current registry without
+network access. Only rows marked `configured polling` count toward automated
+coverage. The 31 disabled tasks are a manual checklist outside that coverage
+count. Follow their setup notes and record what the operator verified. The
+inventory is configuration evidence. Run the checker to learn which sources
+actually respond, and see the private heartbeat report for newly unavailable
+scheduled sources. An ongoing outage is retained in heartbeat state.
+
+**Verification hole: scout topic endpoints and cloud reachability.** On
+2026-11-27 UTC, the checker attempted all 21 enabled URLs in a fresh state
+directory. 20 failed at the cloud proxy CONNECT step with HTTP 403. The topic
+page completed the checker. That verifies one fetch and parse in this run.
+The [registry](sources.yaml) supplies the URLs and original evidence.
+The [reopened review](../BUILD_BOARD.md) requires topic-specific endpoints
+and executable or counted manual work. The topic endpoint verification
+stays open until the actual response contains the relevant announcements
+or records and the checker can consume them.
+
+| Scout | Source attempted on 2026-11-27 UTC | Checker outcome |
+| --- | --- | --- |
+| scout-07 | [GST, CBDT, MCA notifications and circulars](https://www.gst.gov.in/) | Proxy blocked CONNECT (403) |
+| scout-08 | [State labour, FSSAI and licence rule changes for founder's state](https://www.fssai.gov.in/) | Proxy blocked CONNECT (403) |
+| scout-13 | [Industry news](https://www.pib.gov.in/) | Proxy blocked CONNECT (403) |
+| scout-16 | [Ad platform policy changes](https://support.google.com/adspolicy/) | Proxy blocked CONNECT (403) |
+| scout-18 | [Phishing and scams targeting small businesses](https://www.cert-in.org.in/) | Proxy blocked CONNECT (403) |
+| scout-19 | [AI model releases and price cuts](https://ai.google.dev/gemini-api/docs/changelog) | Proxy blocked CONNECT (403) |
+| scout-20 | [Exchange rate and interest rate moves (if relevant)](https://www.rbi.org.in/) | Proxy blocked CONNECT (403) |
+| scout-21 | [New AI tools and agent skills for each desk](https://github.com/topics/ai-agents) | Fetch and parse succeeded |
+| scout-22 | [New GitHub repos that could replace a playbook step](https://api.github.com/search/repositories?q=topic%3Aautomation&sort=updated&per_page=10) | Proxy blocked CONNECT (403) |
+| scout-23 | [Cheaper or free model that passes the same desk test](https://ai.google.dev/gemini-api/docs/pricing) | Proxy blocked CONNECT (403) |
+| scout-24 | [Video editing techniques and templates](https://www.blackmagicdesign.com/products/davinciresolve/training) | Proxy blocked CONNECT (403) |
+| scout-27 | [Marketing strategies and case studies](https://developers.google.com/search/case-studies) | Proxy blocked CONNECT (403) |
+| scout-28 | [SEO ranking changes and algorithm updates](https://developers.google.com/search/blog) | Proxy blocked CONNECT (403) |
+| scout-32 | [Government schemes, grants, subsidies](https://www.myscheme.gov.in/) | Proxy blocked CONNECT (403) |
+| scout-33 | [Events, fairs, exhibitions near the founder](https://www.indiatradefair.com/) | Proxy blocked CONNECT (403) |
+| scout-39 | [New business opportunities and adjacent products](https://www.data.gov.in/) | Proxy blocked CONNECT (403) |
+| scout-40 | [New sales channels (marketplaces, quick commerce, export)](https://ondc.org/) | Proxy blocked CONNECT (403) |
+| scout-42 | [Insurance and risk changes](https://irdai.gov.in/) | Proxy blocked CONNECT (403) |
+| scout-46 | [Data protection rule changes (DPDP)](https://www.meity.gov.in/) | Proxy blocked CONNECT (403) |
+| scout-47 | [Market size and segment shifts](https://www.mospi.gov.in/) | Proxy blocked CONNECT (403) |
+| scout-52 | [Union budget and annual tax changes](https://www.indiabudget.gov.in/) | Proxy blocked CONNECT (403) |
+
 ## Draft summaries
 
 Run `python scouts/check.py | python scouts/summarise.py` for local Ollama
