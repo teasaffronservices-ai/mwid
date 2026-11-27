@@ -136,6 +136,25 @@ or records and the checker can consume them.
 | scout-47 | [Market size and segment shifts](https://www.mospi.gov.in/) | Proxy blocked CONNECT (403) |
 | scout-52 | [Union budget and annual tax changes](https://www.indiabudget.gov.in/) | Proxy blocked CONNECT (403) |
 
+## Official topic pages for manual checks
+
+Web retrieval on 2026-11-27 UTC identified the listings below. Direct cloud
+requests to the same URLs failed at proxy CONNECT with HTTP 403. These paths
+can be used for a manual check from an authorised connection. Automated
+coverage and stable parsing remain unverified.
+
+| Scout | Page checked on 2026-11-27 UTC | Manual check |
+| --- | --- | --- |
+| scout-07 | [GST Council CGST notifications](https://www.gstcouncil.gov.in/en/cgst-tax-notification?page=0) | Open the linked notification and confirm the operative text and effective date. The listing covers CGST. CBDT, MCA and other GST categories need separate checks. |
+| scout-08 | [FSSAI Gazette notification listing](https://fssai.gov.in/notifications.php?pages=11) | Inspect the relevant notification. Search indexed a paginated listing. A separate web open of the unfiltered index returned no readable lines. State labour and licensing sources remain separate. |
+| scout-13 | [PIB releases by date and ministry](https://www.pib.gov.in/AllReleasem.aspx?lang=1&reg=3) | Select the founder's relevant ministries and read the dated release. An announcement can precede an operative rule. |
+| scout-20 | [RBI monetary policy statements](https://www.rbi.org.in/Scripts/AnnualPolicy.aspx) | Check the dated monetary policy release for a policy-rate change. Exchange-rate series coverage remains open. |
+
+Before switching a poll to one of these paths, run `scouts/check.py` with a
+separate state directory on the intended runner. Check that the first response
+contains the expected listings and that a stable second response stays quiet.
+Record the date and any missing scope in the registry.
+
 ## Draft summaries
 
 Run `python scouts/check.py | python scouts/summarise.py` for local Ollama
