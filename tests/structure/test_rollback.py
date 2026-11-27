@@ -1,5 +1,7 @@
 """Offline tests for governance/rollback.py (traversal, absolute names, partial failure, round trip)."""
 import importlib.util
+from contextlib import redirect_stdout
+import io
 import json
 import os
 from pathlib import Path
@@ -56,6 +58,24 @@ class RollbackTests(unittest.TestCase):
         self.assertIn("drafts", receipt["folders"])
         pre_restore = self.rb.SNAP / receipt["pre_restore"]
         self.assertEqual((pre_restore / "drafts" / "f.txt").read_text(), "new draft")
+
+    def test_snapshot_and_list_without_fcntl(self):
+        windows = mock.Mock(LK_LOCK=1)
+        spec = importlib.util.spec_from_file_location("rb_windows_test", SRC)
+        rollback = importlib.util.module_from_spec(spec)
+        output = io.StringIO()
+        with mock.patch.dict(sys.modules, {"fcntl": None, "msvcrt": windows}), redirect_stdout(output):
+            spec.loader.exec_module(rollback)
+            with mock.patch.object(sys, "argv", ["rollback", "snapshot", "--reason", "Windows trial"]):
+                rollback.main()
+            with mock.patch.object(sys, "argv", ["rollback", "list"]):
+                rollback.main()
+        name, = rollback.listed()
+        self.assertIn(f"snapshot {name}", output.getvalue())
+        self.assertIn("IST  'Windows trial'", output.getvalue())
+        self.assertEqual(windows.locking.call_count, 2)
+        for call in windows.locking.call_args_list:
+            self.assertEqual(call.args[1:], (windows.LK_LOCK, 1))
 
     def test_cli_reason_ist_and_flag_first(self):
         subprocess.run([sys.executable, str(SRC), "snapshot", "--reason", "Before automation"],

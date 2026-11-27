@@ -11,8 +11,7 @@ before the swap, live data is untouched; if a swap fails, earlier swaps are
 undone. Set MWID_ROOT to point at another checkout (used by the tests).
 """
 import argparse
-from datetime import datetime
-import fcntl
+from datetime import datetime, timedelta, timezone
 import json
 import os
 import re
@@ -21,7 +20,6 @@ import sys
 import time
 import uuid
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -29,7 +27,7 @@ from governance import ledger
 
 ROOT = Path(os.environ.get("MWID_ROOT") or Path(__file__).resolve().parents[1]).resolve()
 SNAP = ROOT / "governance" / "snapshots"
-IST = ZoneInfo("Asia/Kolkata")
+IST = timezone(timedelta(hours=5, minutes=30), "IST")
 MANIFEST = "manifest.json"
 KEEP = ["founder", "memory", "drafts"]
 NAME = re.compile(r"^\d{8}-\d{6}(-\d{6}-[0-9a-f]{6})?$")  # older snapshots lack the suffix
@@ -155,6 +153,18 @@ def restore(name, founder_yes=False):
     print("restored", name)
 
 
+def lock_snapshots(lock):
+    try:
+        import fcntl
+    except ModuleNotFoundError:
+        import msvcrt
+
+        lock.seek(0)
+        msvcrt.locking(lock.fileno(), msvcrt.LK_LOCK, 1)
+    else:
+        fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Manage company restore points.")
     commands = parser.add_subparsers(dest="command", required=True)
@@ -168,8 +178,8 @@ def main():
 
     interrupted()
     SNAP.mkdir(parents=True, exist_ok=True)
-    with (SNAP / ".lock").open("a", encoding="utf-8") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+    with (SNAP / ".lock").open("a+b") as lock:
+        lock_snapshots(lock)
         interrupted()
         if args.command == "snapshot":
             snapshot(args.reason)

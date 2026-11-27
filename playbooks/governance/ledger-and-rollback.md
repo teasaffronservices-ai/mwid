@@ -54,4 +54,4 @@ A snapshot is incomplete, recovery would discard unrelated work, ledger writing 
 - Local implementation inspected: governance/ledger.py and governance/rollback.py (checked 2026-11-20).
 - Python file copying and removal semantics: https://docs.python.org/3/library/shutil.html (checked 2026-11-20)
 
-- [Rollback review requirements](../../BUILD_BOARD.md), checked 2026-11-27 UTC. This is the source for the folder inventory, IST display and recovery receipt. The Python documentation re-fetch from the cloud returned proxy HTTP 403 on 2026-11-27 UTC. The operating system claims above retain their original checked date.
+- [Python Windows byte-range locking](https://docs.python.org/3/library/msvcrt.html#msvcrt.locking), checked 2026-11-27 UTC via web retrieval. On Windows, rollback locks the first byte of its lock file before accessing snapshots. If the lock cannot be acquired, wait for the other rollback command to finish and retry.
