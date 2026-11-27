@@ -1,5 +1,7 @@
 """tools/figure_match.py: word numbers, lakh and crore forms, no match inside longer numbers."""
 from pathlib import Path
+from subprocess import CompletedProcess
+from unittest.mock import patch
 import sys
 import unittest
 
@@ -38,6 +40,26 @@ class FigureMatchTests(unittest.TestCase):
         root = Path(__file__).resolve().parents[2]
         report = rule_figures.main(root, fetch=lambda url: (403, ""))
         self.assertTrue(report and all(r["http"] == 403 and not r["matched"] for r in report))
+
+    def test_quote_reports_found_missing_and_unreadable(self):
+        rule = {"quote": "The Official Sentence"}
+        self.assertEqual(rule_figures.quote_result(rule, 200, "the OFFICIAL\n sentence"), "found")
+        self.assertEqual(rule_figures.quote_result(rule, 200, "The Official\fSentence"), "missing")
+        self.assertEqual(rule_figures.quote_result(rule, 403, ""), "source_unreadable")
+
+    def test_scanned_pdf_invokes_ocr(self):
+        def run(args, **kwargs):
+            if args[0] == "pdftotext":
+                return CompletedProcess(args, 0, b"\f")
+            if args[0] == "pdftoppm":
+                Path(args[-1] + "-01.pgm").touch()
+                return CompletedProcess(args, 0, b"")
+            self.assertEqual(args[0], "tesseract")
+            self.assertEqual(Path(args[1]).name, "page-01.pgm")
+            return CompletedProcess(args, 0, b"A scanned sentence.")
+        with patch.object(rule_figures.subprocess, "run", side_effect=run):
+            text = rule_figures.pdf_text(b"%PDF synthetic")
+        self.assertEqual(rule_figures.quote_result({"quote": "A scanned sentence."}, 200, text), "found")
 
     def test_runbook_rows_use_the_run_http_status_and_skip_confirmed(self):
         import tempfile

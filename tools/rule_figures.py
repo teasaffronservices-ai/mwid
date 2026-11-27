@@ -1,6 +1,11 @@
 """Fetch each rule source, run tools/figure_match.py and print what matched.
 Read-only: never edits a rule. A human still reads amendments (docs/RULE_RENEWAL.md)."""
-import argparse, json, subprocess, sys, tempfile
+import json
+import subprocess
+import sys
+import tempfile
+from html import unescape
+from time import monotonic
 from pathlib import Path
 import re
 import yaml
@@ -10,21 +15,66 @@ from figure_match import match_report
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def pdf_text(body):
+    """Use the text layer when available, otherwise OCR the rendered pages."""
+    try:
+        result = subprocess.run(
+            ["pdftotext", "-layout", "-", "-"], input=body, capture_output=True, timeout=25,
+        )
+        text = result.stdout.decode("utf-8", "replace")
+        if result.returncode == 0 and text.strip():
+            return text
+        with tempfile.TemporaryDirectory() as directory:
+            prefix = Path(directory) / "page"
+            subprocess.run(
+                ["pdftoppm", "-gray", "-scale-to", "1800", "-", str(prefix)],
+                input=body, capture_output=True, timeout=60, check=True,
+            )
+            deadline = monotonic() + 120
+            pages = []
+            for page in sorted(prefix.parent.glob("page-*.pgm")):
+                remaining = deadline - monotonic()
+                if remaining <= 0:
+                    return ""
+                result = subprocess.run(
+                    ["tesseract", str(page), "stdout"], capture_output=True,
+                    timeout=remaining, check=True,
+                )
+                pages.append(result.stdout.decode("utf-8", "replace"))
+            return "\n\f\n".join(pages)
+    except (OSError, subprocess.SubprocessError):
+        return ""
+
+
 def fetch_text(url):
-    """Return (http_status, text). Status 0 means no response. Redirects are followed for reading only."""
-    with tempfile.NamedTemporaryFile() as tmp:
-        proc = subprocess.run(['curl', '-sL', '-m', '25', '-o', tmp.name, '-w', '%{http_code}|%{content_type}', url],
-                              capture_output=True, text=True)
-        code, _, ctype = (proc.stdout or '0|').partition('|')
-        status = int(code) if code.isdigit() else 0
-        body = Path(tmp.name).read_bytes()
-    if status != 200 or not body:
-        return status, ''
-    if body[:4] == b'%PDF':
-        out = subprocess.run(['pdftotext', '-layout', '-', '-'], input=body, capture_output=True)
-        return status, out.stdout.decode('utf-8', 'replace')
+    """Return (HTTP status, readable text). Status 0 means no HTTP response."""
+    with tempfile.TemporaryDirectory() as directory:
+        target = Path(directory) / "source"
+        proc = subprocess.run(
+            ["curl", "-sL", "-m", "25", "-o", str(target), "-w", "%{http_code}", url],
+            capture_output=True, text=True,
+        )
+        status = int(proc.stdout) if proc.stdout.isdigit() else 0
+        if status != 200 or not target.is_file():
+            return status, ""
+        body = target.read_bytes()
+    if body.startswith(b"%PDF"):
+        return status, pdf_text(body)
     text = re.sub(r'<(script|style).*?</\1>', ' ', body.decode('utf-8', 'replace'), flags=re.S | re.I)
-    return status, re.sub(r'<[^>]+>', ' ', text)
+    return status, unescape(re.sub(r'<[^>]+>', ' ', text))
+
+
+def quote_result(rule, status, text):
+    quote = rule.get("quote")
+    if not isinstance(quote, str) or not quote.strip():
+        if rule.get("confirmed_by") in ("builder-read", "person"):
+            return "quote_not_recorded"
+        return "not_applicable"
+    if status != 200 or not text.strip():
+        return "source_unreadable"
+    normalized = " ".join(quote.casefold().split())
+    return "found" if any(normalized in " ".join(page.casefold().split())
+                          for page in text.split("\f")) else "missing"
 
 
 def main(root=ROOT, fetch=fetch_text):
@@ -38,7 +88,8 @@ def main(root=ROOT, fetch=fetch_text):
     for name, rule in rules:
         status, text = fetched[rule['source']]
         matched, missing = match_report(rule['value'], text) if text else ([], [])
-        report.append({'file': name, 'rule': rule['rule'], 'http': status, 'matched': matched, 'missing': missing})
+        report.append({'file': name, 'rule': rule['rule'], 'http': status, 'matched': matched, 'missing': missing,
+                       'quote_status': quote_result(rule, status, text)})
     return report
 
 

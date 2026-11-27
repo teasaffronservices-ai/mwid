@@ -181,6 +181,15 @@ def validate_rules(text, label, today=None):
         source_problem = source_error(block)
         if source_problem:
             errors.append(f'{at}: {source_problem}')
+        if block.get('confirmed_by') in ('builder-read', 'person'):
+            quote, locator = block.get('quote'), block.get('locator')
+            if 'quote' not in block and 'locator' not in block:
+                warnings.append(f'{at}: {name}: source quote and locator pending migration')
+            else:
+                if not isinstance(quote, str) or not quote.strip() or len(quote) > 300:
+                    errors.append(f'{at}: quote must contain 1 to 300 characters')
+                if not isinstance(locator, str) or not locator.strip():
+                    errors.append(f'{at}: missing quote locator')
         dates = {}
         for field in ('checked', 'next_check'):
             try:

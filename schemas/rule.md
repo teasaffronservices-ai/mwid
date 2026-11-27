@@ -23,3 +23,18 @@ The [state memo](https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%2
 returned a transport failure without an HTTP status on 2026-11-22. Its existing
 dates remain in place. An expired matching rule is named in onboarding's Tax
 and Compliance verification entry.
+
+
+For `builder-read` and `person` confirmations, record `quote` as a verbatim
+sentence of at most 300 characters and `locator` as its page or section.
+The [rule quote review](../BUILD_BOARD.md), checked 2026-11-27 UTC, sets these
+fields. The reporter checks the quote against fetched text after normalizing
+case and whitespace. For PDFs with an empty text layer it attempts OCR using
+Poppler and Tesseract. Unavailable text is reported separately from a missing
+quote. A match only confirms the presence of the text.
+
+**Verification hole: historical confirmation quotes.** Existing manual
+confirmations without either field warn during migration. Direct access to
+[MeitY](https://www.meity.gov.in/) returned proxy HTTP 403 on 2026-11-27 UTC.
+Use the actual source text to backfill each entry before switching the validator
+to require both fields for every manual confirmation.
