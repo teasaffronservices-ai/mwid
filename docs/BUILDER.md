@@ -1,6 +1,6 @@
 # How MWID is built (for Codex, Claude builder A and the reviewer)
 
-- Codex is the main builder. Claude builder A is a fallback: at the start of each run, refresh `origin/build` and run `python3 tools/builder_gate.py --record-silence`. On `skip`, stop without claiming or committing. On `go`, check the board. If Git cannot read the remote-tracking ref, stop and retry the sync before claiming. The independent reviewer (Claude, a different model on purpose) runs every 6 hours and is the only one who marks `[x]`.
+- Codex is the main builder. Claude builder A is a fallback: at the start of each run, refresh `origin/build` and run `python3 tools/builder_gate.py --record-silence`. On `skip`, stop without claiming work. If the gate removed a stale silence alert, commit and push that board change. On `go`, check the board. If Git cannot read the remote-tracking ref, stop and retry the sync before claiming. The independent reviewer (Claude, a different model on purpose) runs every 6 hours and is the only one who marks `[x]`.
 - Every build commit names the board item it changed.
 
 - Work only from BUILD_BOARD.md. Claim the first unclaimed, unbuilt item by writing `CLAIMED <name> <IST time>` under it and pushing that claim first, so the other builder skips it. Claims older than 3 hours are free.
@@ -17,7 +17,7 @@ The gate uses the last Codex build on the first-parent history of `origin/build`
 
 On `Codex silent`, builder A includes the generated dated Waiting on Faiz
 line in its next normal board push, even when no item is buildable. Repeat
-runs keep one alert for the same last Codex build. Claim-only commits do
+runs keep only the current alert. A new Codex build clears the previous alert, including when the gate returns `skip`. Claim-only commits do
 not reset the clock. The reviewer runs the read-only gate without the flag
 after refreshing `origin/build`. While the gate reports silence, re-fetch one
 additional source for every reviewed item and record the result with its

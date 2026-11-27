@@ -8,7 +8,11 @@ import shutil
 import tempfile
 import unittest
 
+from tools import builder_gate
 from tools.builder_gate import BUILD_REF, decision
+from unittest.mock import patch
+from contextlib import redirect_stderr
+from io import StringIO
 
 
 class BuilderGateTests(unittest.TestCase):
@@ -63,6 +67,34 @@ class BuilderGateTests(unittest.TestCase):
         self.assertRegex(updated, r"2026-11-\d{2} \d{2}:\d{2} IST")
         self.assertIn(f"last Codex build `{build}`", updated)
         self.assertIn("- Existing item", updated)
+
+    def test_recovery_and_second_silence_leave_one_current_alert(self):
+        first = self.commit("build codex: [fixture] first build", 24 * 3600)
+        board = self.root / "BUILD_BOARD.md"
+        board.write_text("# Build board\n\n## Waiting on Faiz\n\n- Existing item\n\n## Next\n")
+        decision(self.root, self.now, record_silence=True)
+        self.assertIn(first, board.read_text())
+        second = self.commit("build codex: [fixture] resumed build", 1)
+        self.assertTrue(decision(self.root, self.now, record_silence=True).startswith("skip"))
+        self.assertNotIn("[codex-silence-alert]", board.read_text())
+        decision(self.root, self.now + 24 * 3600, record_silence=True)
+        updated = board.read_text()
+        self.assertEqual(updated.count("[codex-silence-alert]"), 1)
+        self.assertNotIn(first, updated)
+        self.assertIn(second, updated)
+        self.assertIn("- Existing item\n\n## Next", updated)
+
+    def test_missing_waiting_section_has_one_line_cli_error(self):
+        self.commit("build codex: [fixture] build", 24 * 3600)
+        (self.root / "BUILD_BOARD.md").write_text("# Build board\n")
+        errors = StringIO()
+        with patch.object(builder_gate, "ROOT", self.root), patch.object(sys, "argv", [
+            "builder_gate.py", "--record-silence",
+        ]), redirect_stderr(errors):
+            self.assertEqual(builder_gate.main(), 1)
+        self.assertEqual(errors.getvalue().splitlines(), [
+            "Cannot update BUILD_BOARD.md: Waiting on Faiz section missing.",
+        ])
 
     def test_shallow_clone_refuses_fallback_when_build_is_hidden(self):
         self.commit("build codex: [fixture] build", 3600)
