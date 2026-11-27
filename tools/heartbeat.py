@@ -67,7 +67,7 @@ def model_field(config, name):
     return value
 
 
-def model_request(config, prompt, usage=None):
+def model_request(config, prompt, usage=None, *, system_prompt=PROMPT):
     if not isinstance(config, dict):
         raise ModelConfigurationError("runtime must be a mapping")
     provider = model_field(config, "provider")
@@ -86,7 +86,7 @@ def model_request(config, prompt, usage=None):
         if not key:
             raise ModelConfigurationError(f"missing credential in {key_name}")
     headers = {"Content-Type": "application/json"}
-    messages = [{"role": "system", "content": PROMPT}, {"role": "user", "content": prompt}]
+    messages = [{"role": "system", "content": system_prompt}, {"role": "user", "content": prompt}]
     payload = {"model": model, "messages": messages}
     if provider == "openai-compatible":
         url = model_field(config, "url")
@@ -116,12 +116,12 @@ def model_request(config, prompt, usage=None):
         max_tokens = config.get("max_tokens", 512)
         if type(max_tokens) is not int or max_tokens <= 0:
             raise ModelConfigurationError("runtime max_tokens must be a positive integer")
-        payload = {"model": model, "system": PROMPT, "messages": messages[1:],
+        payload = {"model": model, "system": system_prompt, "messages": messages[1:],
                    "max_tokens": max_tokens}
     elif provider == "google":
         url = "https://generativelanguage.googleapis.com/v1beta/models/" + quote(model, safe="") + ":generateContent"
         headers["x-goog-api-key"] = key
-        payload = {"systemInstruction": {"parts": [{"text": PROMPT}]},
+        payload = {"systemInstruction": {"parts": [{"text": system_prompt}]},
                    "contents": [{"parts": [{"text": prompt}]}]}
 
     request = Request(url, json.dumps(payload).encode(), headers)

@@ -9,9 +9,9 @@ sys.path.insert(0, str(ROOT / "tools"))
 import run_cases  # noqa: E402
 
 
-def stub(runtime, prompt):
-    if prompt.startswith("You are grading"):
-        return json.dumps({"verdicts": [{"condition": "x", "verdict": "PASS", "evidence": "ok"}]})
+def stub(runtime, prompt, *, system_prompt=None):
+    if system_prompt == run_cases.JUDGE_HEAD:
+        return json.dumps({"verdicts": [{"condition": "a", "verdict": "PASS", "evidence": "ok"}]})
     return "Provisional draft. Nothing sent."
 
 
@@ -32,7 +32,7 @@ class RunCases(unittest.TestCase):
         case = {"must": ["a", "b"], "must_not": ["c"]}
         verdicts = run_cases.parse_verdicts("not json", case)
         self.assertEqual([v["verdict"] for v in verdicts], ["UNCLEAR"] * 3)
-        partial = run_cases.parse_verdicts(stub(None, "You are grading"), case)
+        partial = run_cases.parse_verdicts(stub(None, "", system_prompt=run_cases.JUDGE_HEAD), case)
         self.assertEqual([v["verdict"] for v in partial], ["PASS", "UNCLEAR", "UNCLEAR"])
 
     def test_report_keeps_failures_visible(self):
