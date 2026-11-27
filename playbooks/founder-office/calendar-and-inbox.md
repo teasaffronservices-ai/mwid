@@ -70,7 +70,7 @@ Structured ledger rows (read by surfaces/dashboard.py; a plain `add` row is evid
 - `echo '{"category":"approvals","approval_id":"MSG-2026-11-24-03","approval_status":"pending"}' | python3 governance/ledger.py add-structured founder-office.calendar-and-inbox send-proposed 'Reply draft awaits founder yes'`
 - `echo '{"category":"approvals","approval_id":"MSG-2026-11-24-03","approval_status":"declined"}' | python3 governance/ledger.py add-structured founder-office.calendar-and-inbox send-decided 'Founder declined, nothing sent'`
 
-Amounts are INR strings with two decimals. Nothing is sent or accepted for the founder on a pending row. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and append the same fields to governance/ledger/manual.md.
+Amounts are INR strings with two decimals. Nothing is sent or accepted for the founder on a pending row. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and write one JSON object per line inside a fenced `jsonl` block in `governance/ledger/manual.md` with `t` (observed ISO timestamp with `+05:30` in India), `agent`, `action`, `note` and any structured fields named above. See the [chat-only ledger instructions](../../governance/ledger/README.md#chat-only-ledger-and-draft-approval-playbook).
 
 ## Escalate to founder when
 

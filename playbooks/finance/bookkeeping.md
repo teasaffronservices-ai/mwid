@@ -56,7 +56,7 @@ Structured ledger rows (read by surfaces/dashboard.py; a plain `add` row is evid
 - `echo '{"category":"money","amount_inr":"1180.00"}' | python3 governance/ledger.py add-structured finance.bookkeeping receipt-recorded 'INV-0042 matched to UPI settlement'`
 - `echo '{"category":"money","amount_inr":"-450.00"}' | python3 governance/ledger.py add-structured finance.bookkeeping expense-recorded 'BILL-0017 stationery, GST input checked'`
 
-Amounts are INR strings with two decimals. Receipts are positive and expenses negative, taken from the reconciled source record, never from a guess. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and append the same fields to governance/ledger/manual.md.
+Amounts are INR strings with two decimals. Receipts are positive and expenses negative, taken from the reconciled source record, never from a guess. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and write one JSON object per line inside a fenced `jsonl` block in `governance/ledger/manual.md` with `t` (observed ISO timestamp with `+05:30` in India), `agent`, `action`, `note` and any structured fields named above. See the [chat-only ledger instructions](../../governance/ledger/README.md#chat-only-ledger-and-draft-approval-playbook).
 
 ## Escalate to founder when
 

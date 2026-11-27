@@ -1,5 +1,7 @@
 """Offline dashboard safety and real ledger compatibility tests."""
+from contextlib import redirect_stderr
 from datetime import date
+from io import StringIO
 import importlib.util
 import json
 from pathlib import Path
@@ -56,6 +58,16 @@ class DashboardTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 dashboard.build(self.ledger, self.output)
             self.assertEqual(self.output.read_text(), 'previous verified snapshot')
+
+    def test_manual_unfenced_object_warns_with_location(self):
+        row = self.row(category='sales', amount_inr='1000.00')
+        (self.ledger / 'manual.md').write_text(
+            '# Notes\n  ' + json.dumps(row) + '\n', encoding='utf-8',
+        )
+        warning = StringIO()
+        with redirect_stderr(warning):
+            self.assertEqual(dashboard.read_ledger(self.ledger), [])
+        self.assertIn('manual.md:2: JSON outside a fenced jsonl block', warning.getvalue())
 
     def test_empty_missing_and_naive_timestamps(self):
         dashboard.build(self.ledger, self.output)

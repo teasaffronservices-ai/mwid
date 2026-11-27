@@ -57,7 +57,7 @@ Sponsored disclosure and queue that exact version for founder approval.
 
 ## What to log
 
-Append with `python3 governance/ledger.py add brand-and-creative.copy <action> '<note>'`. Record job ID, task, input and output paths and versions, source URL and checked date for each factual claim, rights evidence reference, checks actually performed, failed checks, limitations, model tier and measured usage when available, approval reference and handoff owner. Do not log secrets, customer identities or private source text. Keep reusable lessons in memory/brand-and-creative/ only after removing personal data. Record blocked work as blocked, never completed. An unavailable script means append the same action to governance/ledger/manual.md.
+Append with `python3 governance/ledger.py add brand-and-creative.copy <action> '<note>'`. Record job ID, task, input and output paths and versions, source URL and checked date for each factual claim, rights evidence reference, checks actually performed, failed checks, limitations, model tier and measured usage when available, approval reference and handoff owner. Do not log secrets, customer identities or private source text. Keep reusable lessons in memory/brand-and-creative/ only after removing personal data. Record blocked work as blocked, never completed. If the script is unavailable, write one JSON object per line inside a fenced `jsonl` block in `governance/ledger/manual.md` with `t` (observed ISO timestamp with `+05:30` in India), `agent`, `action`, `note` and any structured fields named above. See the [chat-only ledger instructions](../../governance/ledger/README.md#chat-only-ledger-and-draft-approval-playbook).
 
 ## Escalate to founder when
 

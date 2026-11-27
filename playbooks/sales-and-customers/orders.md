@@ -47,7 +47,7 @@ Structured ledger rows (read by surfaces/dashboard.py; a plain `add` row is evid
 - `echo '{"category":"sales","amount_inr":"1000.00"}' | python3 governance/ledger.py add-structured sales-and-customers.orders order-reconciled 'ORD-0001 payment and fulfilment agree'`
 - `echo '{"category":"approvals","approval_id":"REF-ORD-0001","approval_status":"pending","amount_inr":"1000.00"}' | python3 governance/ledger.py add-structured sales-and-customers.orders refund-proposed 'Refund needs founder yes'`
 
-Amounts are INR strings with two decimals. Log one sales row per order whose payment state and fulfilment state both agree with the source. A refund or new commercial term is an approval row, never a sales row. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and append the same fields to governance/ledger/manual.md.
+Amounts are INR strings with two decimals. Log one sales row per order whose payment state and fulfilment state both agree with the source. A refund or new commercial term is an approval row, never a sales row. Never put names, phone numbers, account numbers or message text in the note. If the script is unavailable, say so and write one JSON object per line inside a fenced `jsonl` block in `governance/ledger/manual.md` with `t` (observed ISO timestamp with `+05:30` in India), `agent`, `action`, `note` and any structured fields named above. See the [chat-only ledger instructions](../../governance/ledger/README.md#chat-only-ledger-and-draft-approval-playbook).
 
 ## Escalate to founder when
 

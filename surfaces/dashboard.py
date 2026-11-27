@@ -34,6 +34,9 @@ def ledger_lines(path):
                     in_jsonl = False
                     continue
                 if not in_jsonl:
+                    if marker.startswith('{'):
+                        print(f'Warning: {path.name}:{line_number}: JSON outside a fenced jsonl block',
+                              file=sys.stderr)
                     continue
             if line.strip():
                 yield line_number, line
