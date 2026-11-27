@@ -16,6 +16,8 @@ from surfaces import notify
 
 class NotificationTests(unittest.TestCase):
     def setUp(self):
+        self.enterContext(patch.dict(os.environ))
+        os.environ.pop("GITHUB_ACTIONS", None)
         self.enterContext(patch("governance.action_guard.sys.stdin.isatty", return_value=True))
 
     def test_scheduled_flag_without_ledger_approval_is_refused(self):

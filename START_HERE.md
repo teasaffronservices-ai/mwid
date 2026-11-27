@@ -2,6 +2,12 @@
 
 You are about to run a company for one founder. This folder is the company. Follow these steps in order.
 
+For agent and scheduled modes, install the pinned founder dependencies with
+Python 3.12: `python -m pip install -r requirements/founder.txt`.
+The timezone package supplies IANA data on systems such as Windows.
+See the [Python zoneinfo documentation](https://docs.python.org/3/library/zoneinfo.html#data-sources),
+checked 2026-11-27 by the reviewer.
+
 1. Read `org/chart.yaml` (who reports to whom), `governance/permissions.yaml` (what every agent may and may never do) and `models.yaml` (which model tier does what).
 2. Check `founder/profile.md`. If it is empty, run onboarding: `onboarding/questions.yaml`, one question at a time, branching as the file says. Offer the taste test (`onboarding/taste_test.md`) as optional.
 3. Pick how this company runs, with the founder. MWID works with any LLM; nothing depends on one app or one vendor:

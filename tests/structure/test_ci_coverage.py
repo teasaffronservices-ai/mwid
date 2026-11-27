@@ -1,4 +1,5 @@
 """CI coverage contract with isolated synthetic workflows."""
+import os
 import importlib.util
 from pathlib import Path
 import subprocess
@@ -27,7 +28,7 @@ class CoverageTests(unittest.TestCase):
         for flag, expected in (("true", 1), ("", 1), ("false", 0)):
             with self.subTest(flag=flag):
                 result = subprocess.run(
-                    ["sh", "-c", guard["run"]], env={"PUSH_FORCED": flag, "PUSH_BEFORE": before, "PUSH_AFTER": after},
+                    ["sh", "-c", guard["run"]], env={**os.environ, "PUSH_FORCED": flag, "PUSH_BEFORE": before, "PUSH_AFTER": after},
                     capture_output=True, check=False,
                 )
                 self.assertEqual(result.returncode, expected)

@@ -1,4 +1,5 @@
 """Build naming and executable hook regression checks, without making commits."""
+import sys
 import importlib.util
 from pathlib import Path
 import subprocess
@@ -37,18 +38,20 @@ class CommitMessageTests(unittest.TestCase):
             self.assertTrue(module.check_message("build codex: [sample-item] enforce" + dash + "naming", BOARD))
 
     def test_hook_accepts_valid_and_rejects_bad_message(self):
-        self.assertTrue((ROOT / ".githooks/commit-msg").stat().st_mode & 0o111)
+        entry = subprocess.check_output(["git", "ls-files", "--stage", ".githooks/commit-msg"],
+                                        cwd=ROOT, text=True)
+        self.assertTrue(entry.startswith("100755 "), entry)
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "message with spaces"
             for message, success in (("build codex: work in progress", False),
                                      ("build codex: [build-commit-naming] enforce board naming", True)):
                 path.write_text(message)
-                result = subprocess.run([str(ROOT / ".githooks/commit-msg"), str(path)],
+                result = subprocess.run(["sh", ".githooks/commit-msg", str(path)],
                                         cwd=ROOT, capture_output=True, text=True)
                 self.assertEqual(result.returncode == 0, success, result.stdout + result.stderr)
 
     def test_missing_message_file_fails(self):
-        result = subprocess.run(["python3", "tools/validate.py", "--commit-message", "/no/such/message"],
+        result = subprocess.run([sys.executable, "tools/validate.py", "--commit-message", "/no/such/message"],
                                 cwd=ROOT, capture_output=True, text=True)
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("cannot read commit message", result.stdout)

@@ -224,7 +224,8 @@ class ScheduledStateTests(unittest.TestCase):
             self.assertEqual([entry["id"] for entry in data["failed_jobs"]], ["unavailable"])
             self.assertNotIn("Synthetic private draft", output.getvalue())
             self.assertNotIn("Synthetic new circular", output.getvalue())
-            self.assertEqual(report.stat().st_mode & 0o777, 0o600)
+            if os.name == "posix":
+                self.assertEqual(report.stat().st_mode & 0o777, 0o600)
 
     def test_blocked_rule_source_is_in_report_and_summary(self):
         with tempfile.TemporaryDirectory() as directory:

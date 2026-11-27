@@ -4,6 +4,7 @@ from datetime import date
 from io import StringIO
 import importlib.util
 import json
+import os
 from pathlib import Path
 import tempfile
 import unittest
@@ -38,7 +39,8 @@ class DashboardTests(unittest.TestCase):
         self.assertIn('2026-11-20T15:30:00+05:30', page)
         self.assertIn('INR 125.50, USD 2.00; not a balance', page)
         self.assertIn('2026-11.jsonl:1', page)
-        self.assertEqual(self.output.stat().st_mode & 0o777, 0o600)
+        if os.name == "posix":
+            self.assertEqual(self.output.stat().st_mode & 0o777, 0o600)
 
     def test_untrusted_text_and_no_active_actions(self):
         self.write([self.row(note='<script>alert(1)</script><img src="https://bad">')])

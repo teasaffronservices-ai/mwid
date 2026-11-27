@@ -51,3 +51,27 @@ jobs:
       - run: python3 tools/context_budget.py --tokenizer /tmp/mwid-tokenizer.json
       - run: python3 -m unittest discover -s tests/sim -p 'test_*.py'
       - run: python3 tools/simulate.py --output /tmp/mwid-sim-ci
+
+  windows-runtime:
+    runs-on: windows-latest
+    env:
+      MWID_PYTHON: python
+      PYTHONUTF8: '1'
+      PYTHONTZPATH: ''
+    steps:
+      - name: Preserve repository line endings for evidence checks
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with: {python-version: '3.12'}
+      - name: Install only founder dependencies
+        run: "python -m pip install --only-binary=:all: -r requirements/founder.txt"
+      - name: Make Git shell available to shell wrapper tests
+        run: |
+          $git = (Get-Command git).Source
+          Join-Path (Split-Path (Split-Path $git)) 'bin' | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+      - name: Run offline suites and founder command smoke tests
+        run: python tools/check_all.py

@@ -173,8 +173,8 @@ def check_route(route):
     playbook = ROOT / metadata['playbook']
     if metadata['id'] != route or not playbook.is_file():
         raise ValueError('missing desk or playbook: ' + route)
-    return {str(agent.relative_to(ROOT)): digest(agent.read_text()),
-            str(playbook.relative_to(ROOT)): digest(playbook.read_text())}
+    return {agent.relative_to(ROOT).as_posix(): digest(agent.read_text()),
+            playbook.relative_to(ROOT).as_posix(): digest(playbook.read_text())}
 
 
 def run(scenario, processor=process):
@@ -183,7 +183,7 @@ def run(scenario, processor=process):
     if scenario['business'] not in ('food-d2c', 'service-freelancer', 'marketplace-reseller'):
         raise ValueError('unknown sample business')
     fixture_path = ROOT / 'tests/businesses' / scenario['business'] / 'fixture.json'
-    if scenario['fixture'] != str(fixture_path.relative_to(ROOT)):
+    if scenario['fixture'] != fixture_path.relative_to(ROOT).as_posix():
         raise ValueError('fixture path does not match business')
     fixture = json.loads(fixture_path.read_text())
     if fixture['id'] != scenario['business'] or fixture.get('synthetic') is not True:

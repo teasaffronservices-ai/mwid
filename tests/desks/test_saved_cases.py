@@ -27,7 +27,7 @@ class SavedDeskCases(unittest.TestCase):
                     self.assertTrue((ROOT / 'tests/businesses' / case['business'] / 'fixture.json').is_file())
                     self.assertTrue(case.get('expected') or case.get('must'))
                 if data.get('status') == 'not_run':
-                    self.assertEqual(data['agent'], str(agent.relative_to(ROOT)))
+                    self.assertEqual(data['agent'], agent.relative_to(ROOT).as_posix())
                     self.assertTrue((ROOT / data['playbook']).is_file())
                     self.assertTrue(data['source_basis'])
                     self.assertEqual({c['business'] for c in data['cases']},

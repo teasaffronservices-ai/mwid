@@ -5,6 +5,6 @@ if [ "$#" -ne 1 ]; then
     echo 'Usage: sh tools/commit_build.sh MESSAGE_FILE' >&2
     exit 2
 fi
-python3 tools/validate.py --commit-message "$1"
-python3 tests/check_structure.py
+"${MWID_PYTHON:-python3}" tools/validate.py --commit-message "$1"
+"${MWID_PYTHON:-python3}" tests/check_structure.py
 git commit -F "$1"

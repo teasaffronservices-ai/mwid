@@ -7,7 +7,7 @@
   "events": 119,
   "scenario_sha256": "6829eaccaca76475266fba2bca1cc39333883d742079672d2485741a923721b5",
   "fixture_sha256": "c358d0e096bb889c7ac350edc756b7903c1672d6d3caeef343da643bce0c4877",
-  "code_sha256": "8add2ebd20d26200a74ed38923e899b90b3b69fc9b39505a984b2f9ac1dbba1f",
+  "code_sha256": "1a0d2ea65eea9d4a93d1fb058bb9c0a5d1f8d003ce5015e9ac3b057ee09e7f8e",
   "desk_versions": {
     "org/agents/sales-and-customers/pipeline.md": "0a2236910c148715b998bf5b5d3353ce41ec382e8d7acb530ef84385ca2802c1",
     "playbooks/sales-and-customers/pipeline.md": "c01bc3bbff6a8a25866e56652b81351f4d19da10302e479c8165c840c7b7e896",
