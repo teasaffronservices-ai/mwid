@@ -95,7 +95,7 @@ jobs:
         run: python tools/heartbeat_review.py --notify
       - name: Save scheduled state including partial progress
         if: ${{ !cancelled() && (steps.heartbeat.outcome == 'success' || steps.heartbeat.outcome == 'failure') }}
-        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4, fetched 2026-11-22
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v4, fetched 2026-11-22
         with:
           path: scouts/state
           key: ${{ steps.state.outputs.cache-primary-key }}
