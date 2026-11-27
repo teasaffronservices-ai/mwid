@@ -59,7 +59,7 @@ for f in (R / "playbooks").rglob("*.md"):
     if not srcs: fail.append(f"{f.relative_to(R)}: no dated sources")
     if re.search(r"\b(TODO|TBD|lorem|placeholder)\b", t, re.I): fail.append(f"{f.relative_to(R)}: placeholder text")
 # rules: a valid neighbour must never hide missing provenance in another block.
-from rule_validation import validate_rules, duplicate_rule_errors, next_check_concentration_errors, unreachable_rules_from_runbook
+from rule_validation import validate_rules, duplicate_rule_errors, next_check_concentration_errors, unreachable_rules_from_runbook, rule_runbook_errors
 from hole_validation import check_holes
 open_holes, hole_errors = check_holes(R)
 fail.extend(hole_errors)
@@ -71,8 +71,11 @@ for f in sorted((R / "rules").rglob("*.yaml")):
     warn.extend(warnings)
 fail.extend(duplicate_rule_errors(rule_documents))
 _runbook = R / 'docs' / 'RULE_RENEWAL.md'
-fail.extend(next_check_concentration_errors(
-    rule_documents, unreachable_rules_from_runbook(_runbook.read_text() if _runbook.exists() else '')))
+runbook_text = _runbook.read_text() if _runbook.exists() else ''
+runbook_errors = rule_runbook_errors(rule_documents, runbook_text)
+fail.extend(runbook_errors)
+if not runbook_errors:
+    fail.extend(next_check_concentration_errors(rule_documents, unreachable_rules_from_runbook(runbook_text)))
 print(f"INFO open verification holes: {open_holes} (HOLES.md)")
 print("\n".join(["FAIL " + x for x in fail] + ["WARN " + x for x in warn]) or "PASS")
 sys.exit(1 if fail else 0)

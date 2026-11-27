@@ -21,15 +21,49 @@ CONFIRMED_BY = ('figure-match', 'builder-read', 'person')  # schemas/rule.md: on
 RUNBOOK = 'docs/RULE_RENEWAL.md'
 
 
-def unreachable_rules_from_runbook(text):
-    """Rule names whose runbook row records an HTTP result other than 200 (docs/RULE_RENEWAL.md column 3).
-    Only these are exempt from the spread cap; a reachable unconfirmed rule still counts."""
-    names = set()
+def runbook_rows(text):
     for line in text.splitlines():
-        cells = [c.strip() for c in line.strip().strip('|').split('|')]
-        if line.startswith('|') and len(cells) >= 4 and cells[2].isdigit() and int(cells[2]) != 200:
-            names.add(rule_name_key(cells[1]))
-    return names
+        if line.startswith('|'):
+            cells = [cell.strip() for cell in line.strip().strip('|').split('|')]
+            if cells and cells[0].endswith('.yaml'):
+                yield cells
+
+
+def rule_runbook_errors(documents, text):
+    expected = {}
+    for filename, document in documents:
+        if not filename.startswith('rules/india/'):
+            continue
+        try:
+            blocks = yaml.safe_load(document)
+        except yaml.YAMLError:
+            continue
+        for block in blocks if isinstance(blocks, list) else []:
+            if isinstance(block, dict) and isinstance(block.get('rule'), str) and not block.get('confirmed_by'):
+                expected[(filename.rsplit('/', 1)[-1], block['rule'])] = block.get('source')
+    seen = set()
+    errors = []
+    for cells in runbook_rows(text):
+        if len(cells) != 5 or not cells[2].isascii() or not cells[2].isdigit():
+            errors.append(f'{RUNBOOK}: malformed rule row for {cells[0]}')
+            continue
+        filename, rule, _, _, source = cells
+        key = filename, rule
+        if key in seen:
+            errors.append(f'{RUNBOOK}: duplicate row for {filename}: {rule}')
+        seen.add(key)
+        if key not in expected:
+            errors.append(f'{RUNBOOK}: unexpected row for {filename}: {rule}')
+        elif source != expected[key]:
+            errors.append(f'{RUNBOOK}: source mismatch for {filename}: {rule}')
+    errors.extend(f'{RUNBOOK}: missing row for {filename}: {rule}' for filename, rule in sorted(expected.keys() - seen))
+    return errors
+
+
+def unreachable_rules_from_runbook(text):
+    """Return rules whose validated runbook rows record a non-200 result."""
+    return {rule_name_key(cells[1]) for cells in runbook_rows(text)
+            if len(cells) == 5 and cells[2].isascii() and cells[2].isdigit() and int(cells[2]) != 200}
 
 
 def next_check_concentration_errors(documents, unreachable=()):

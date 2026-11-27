@@ -5,7 +5,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-from tools.rule_validation import next_check_concentration_errors, unreachable_rules_from_runbook
+from tools.rule_validation import next_check_concentration_errors, rule_runbook_errors, unreachable_rules_from_runbook
 
 
 def doc(dates):
@@ -49,6 +49,22 @@ class RenewalSpreadTests(unittest.TestCase):
     def test_runbook_http_column_decides_unreachable(self):
         md = "| File | Rule | HTTP | Why | Confirm at |\n|---|---|---|---|---|\n| a.yaml | R One | 403 | x | u |\n| a.yaml | R Two | 200 | x | u |\n| a.yaml | R Three | 0 | x | u |\n"
         self.assertEqual(unreachable_rules_from_runbook(md), {"r one", "r three"})
+
+    def test_runbook_requires_exact_pending_rules_and_sources(self):
+        source = "https://example.invalid/rule"
+        docs = [("rules/india/sample.yaml", f"- rule: Pending\n  source: {source}\n"
+                 "- rule: Renewed\n  confirmed_by: person\n")]
+        row = f"| sample.yaml | Pending | 403 | fixture | {source} |"
+        self.assertEqual(rule_runbook_errors(docs, row), [])
+        for table, diagnostic in (
+            ("", "missing row"),
+            (row + f"\n| sample.yaml | Renewed | 0 | fixture | {source} |", "unexpected row"),
+            (row.replace(source, source + "-old"), "source mismatch"),
+            (row + "\n" + row, "duplicate row"),
+            (row.replace("sample.yaml", "other.yaml"), "unexpected row"),
+        ):
+            with self.subTest(diagnostic=diagnostic):
+                self.assertTrue(any(diagnostic in error for error in rule_runbook_errors(docs, table)))
 
     def test_registry_is_spread(self):
         docs = [(str(f), f.read_text()) for f in sorted((ROOT / "rules").rglob("*.yaml"))]

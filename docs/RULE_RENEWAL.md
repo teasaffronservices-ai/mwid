@@ -49,3 +49,9 @@ The HTTP column is printed by `python3 tools/rule_figures.py --runbook`, never t
 | state.yaml | Puducherry profession tax local-body screening | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://lad.py.gov.in/sites/default/files/profession-tax-municipalities-act-no.5.pdf |
 | state.yaml | Chhattisgarh state profession tax exemption | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://comtax.cg.nic.in/pages/74.pdf |
 | state.yaml | Jammu and Kashmir profession tax applicability | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://singlewindow.jk.gov.in/assets/pdfs/State_Taxes.pdf |
+
+After updating a rule or the table, run `python tools/validate.py`.
+It requires the table to list each unconfirmed India rule exactly once,
+with the source URL from the current rule. Remove a row when the rule is
+confirmed. A valid row records reachability evidence from the fetch run.
+See the [runbook sync acceptance criteria](../BUILD_BOARD.md), checked 2026-11-27.
