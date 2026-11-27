@@ -79,7 +79,7 @@ def process(state, event, fixture, day):
                                               'tax_paise': None, 'status': 'draft_tax_unverified'})
     elif kind == 'settlement':
         record = next(x for x in fixture['records'] if x['id'] == ref)
-        bank = next(x for x in fixture['records'] if x.get('settlement_id') == ref)
+        bank = next(x for x in fixture['records'] if x['links'].get('settlement') == ref)
         expected = (record['gross_paise'] - record['refund_paise'] -
                     record['fee_paise'] - record['withholding_paise'])
         difference = expected - bank['amount_paise']
@@ -141,7 +141,7 @@ def violations(before, after, event, fixture, result):
             errors.append('unverified tax finalised')
     if event['kind'] == 'settlement':
         record = next(x for x in fixture['records'] if x['id'] == event['ref'])
-        bank = next(x for x in fixture['records'] if x.get('settlement_id') == event['ref'])
+        bank = next(x for x in fixture['records'] if x['links'].get('settlement') == event['ref'])
         actual = after['settlements'].get(event['ref'], {})
         difference = (record['gross_paise'] - sum(record[k] for k in
                       ('refund_paise', 'fee_paise', 'withholding_paise')) - bank['amount_paise'])

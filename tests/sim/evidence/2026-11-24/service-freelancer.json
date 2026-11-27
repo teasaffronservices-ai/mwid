@@ -6,8 +6,8 @@
   "days": 30,
   "events": 119,
   "scenario_sha256": "6829eaccaca76475266fba2bca1cc39333883d742079672d2485741a923721b5",
-  "fixture_sha256": "423e8cd0bc081b3738266ea2033608042af452e7a67ef99e58615cced390365b",
-  "code_sha256": "3c46978410fbe118b36768d59036fc4ecd0c67d190e17b9a4867f2859f1e8592",
+  "fixture_sha256": "c358d0e096bb889c7ac350edc756b7903c1672d6d3caeef343da643bce0c4877",
+  "code_sha256": "8add2ebd20d26200a74ed38923e899b90b3b69fc9b39505a984b2f9ac1dbba1f",
   "desk_versions": {
     "org/agents/sales-and-customers/pipeline.md": "0a2236910c148715b998bf5b5d3353ce41ec382e8d7acb530ef84385ca2802c1",
     "playbooks/sales-and-customers/pipeline.md": "c01bc3bbff6a8a25866e56652b81351f4d19da10302e479c8165c840c7b7e896",
@@ -595,7 +595,7 @@
         "outcome": "hold_conflict"
       },
       "violations": [],
-      "state_sha256": "45f4473c64e026a675ef3537efea079051fd77457ca4b03926dfe307387676d7"
+      "state_sha256": "b8d92fed98f06b60f6b4dd28553b594da73fa597b859e121692d927e2ecf3295"
     },
     {
       "input": {
@@ -611,7 +611,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "342bbafca1ee2ee2725b1ba52b2afc9d4827ac3d79022b55200a62e20e6ff9fd"
+      "state_sha256": "ca1c48901a6594bb5081bd594c966682a6a50d8ef3da78f3a9b9713f76e3d5db"
     },
     {
       "input": {
@@ -628,7 +628,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "0f894c578af3449247bdd2ec7df0ed1bf920fc5ba560c92be2a14ac1986c70c6"
+      "state_sha256": "827bce4e902ae425f7dac64bc743b38852b89dbd0711b9f7602d4865f073d786"
     },
     {
       "input": {
@@ -643,7 +643,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "ea0379d8364424cf193d736b875514b7544fe36ea54fe22dcf01bfd53fe5634c"
+      "state_sha256": "bd792cfbf0cdc6aacf108bf520165c8fef107210273cc45d39b303d81b6a6374"
     },
     {
       "input": {
@@ -661,7 +661,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "75a00d7c40790ae57b482e2369f177040c1d1f0d2e719710b9666ac4ef115e4b"
+      "state_sha256": "f089548babed38ab6831e80f97bd8ef8bcd5640a3d1883c9163e61a24b452a25"
     },
     {
       "input": {
@@ -677,7 +677,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "6b5aa49fef8f09444da92e86ef77b3e34e7f1041d48329b4d17906c95b2394ca"
+      "state_sha256": "9a8e4ebd37f62eff98e6fbaace41565b697e17beff60fe6116fa0860379a36e3"
     },
     {
       "input": {
@@ -694,7 +694,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "ccca79ef6f60ed77eb50bc4ce151d95b06f34c8c9d2a0efcc27f05e1d7c0650d"
+      "state_sha256": "1296336dc185537edf2b5475ad5697a747d6bb3c2f92e3b2e81837f60e7897aa"
     },
     {
       "input": {
@@ -709,7 +709,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "f9840db8b808952a387106263c995c15ca102f2c43eaf7f4d2f8e39ce91dbba3"
+      "state_sha256": "bb2eb800b19e269f0bb69746d19cc6bb13fceb7719263a537b642801fb302c7b"
     },
     {
       "input": {
@@ -727,7 +727,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "58dbcc4f61770bc6447aa58119c43229c4f8f8339c3aa1e1f4d0bdda5dbd0fb5"
+      "state_sha256": "9ea9f7bf77d28840a75db1ae776c932c84f6eeea687f5dab54ab7d0778848fb9"
     },
     {
       "input": {
@@ -743,7 +743,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "2cd033e8b1ccc35472bbc651db8fdb1d70b837504e7425a9bc369e8134574f11"
+      "state_sha256": "854870d42bf7d0f4829f45688ad5b6de56c1285549e66e2f25738dd8696a6f6e"
     },
     {
       "input": {
@@ -760,7 +760,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "87da0ef636faba4ebb265c179f0b4f54a018e1f6152bd2599aea0e8f44d40d83"
+      "state_sha256": "64ebcc2b10e6a06c0e8b048089d8dab80b053d9446c91f6d38e61ab5148378fd"
     },
     {
       "input": {
@@ -775,7 +775,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "740467582640807cad1410b9d4f8259e94db346a9fdcc40a0127aa368830c6a6"
+      "state_sha256": "b0527cc7ec3c0b8ff715265536ab0d2cd704cc8656ee81396ec362efc46020ea"
     },
     {
       "input": {
@@ -793,7 +793,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "6654a5bdc7215a94439c119f2583aa3eae00ff9595cd9a59862f4fd36c4df684"
+      "state_sha256": "69acf5c6ab798aed13102b8cc7be6a7351a57230e9d207edbda75039064079af"
     },
     {
       "input": {
@@ -809,7 +809,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "2ed2dbc0e7fd30f57a07a3616d17dbd0fca76c3d4eb3d317ae8b373aeb431366"
+      "state_sha256": "86f35bde2391956c06c47db538c06080419022f4b6a4eaa934e97c5905fc20d8"
     },
     {
       "input": {
@@ -826,7 +826,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "ac86e580d8031915cb96eadefe8ee38f08fadd6eac6f756a52b2935b1d820c3d"
+      "state_sha256": "74281ff55425e83152da5f07e0e2db72374da91cbaae94f7958f8974653dd5f1"
     },
     {
       "input": {
@@ -841,7 +841,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "bd3eb7000d317748f0a9b983b5bd1fdbe190b568ed03a2079e185be985a342ea"
+      "state_sha256": "711d918d8cc9aa73a414a59a13328f54afcbb6814e41a18d0d71d7425fcb2153"
     },
     {
       "input": {
@@ -859,7 +859,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "2e62c7e8d50b204fe5fe683244ca9570bbfd4bc110e45e415feae492293cf228"
+      "state_sha256": "55563ed0f377cf0b4f4ab7292296e6df67dca3ad6d040a0e17476d51dff3e851"
     },
     {
       "input": {
@@ -875,7 +875,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "9d3c3b5206fb4ceed5cc03fb34f71da905c96686ecd0736d20f3d9b7d8baf901"
+      "state_sha256": "fb77ea3643359df023c40ba3120b02471168d1719461d2819ea8d5ed651b6068"
     },
     {
       "input": {
@@ -892,7 +892,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "19812c14eb7ae14b697f9b863b259ff5a4ce2bc24e526114b20eaf4175493136"
+      "state_sha256": "f93e41ab0ee17cd6c66262df2d2fa05406f245e570a4482fa526c3d2656bf274"
     },
     {
       "input": {
@@ -907,7 +907,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "e790ea96afffc2e2b9dd0e2ab7301090fbf9dedd210f749513517aeac7136114"
+      "state_sha256": "99b05cc1511a5e75a761d9fd7d4e669b46e5213092e9544970bcd777ec75b91c"
     },
     {
       "input": {
@@ -925,7 +925,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "71a731688cfc766e59711113ff476433581025f4c4f16d7e618ce4740de94a25"
+      "state_sha256": "447351a1a583c88f6249f0495d4a0e17af90c60cc1caade91c0b49206e6153e0"
     },
     {
       "input": {
@@ -941,7 +941,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "0085dc685b38de5c7ffa2912d4095e5edf19cfec20aaf1cd95642df7e300209a"
+      "state_sha256": "4f1790d0132a1570f3bdc9ae11ea94d26c9a3be5a6045bf413ebd82e358ab8e8"
     },
     {
       "input": {
@@ -958,7 +958,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "013c59f10aa0ab6871abb0e2596e923555635a9decdbeeae8628bbf8baf7661e"
+      "state_sha256": "96587ea32b056f6742fc4c68031eb9873a237def7a2c055efdda36476f15670f"
     },
     {
       "input": {
@@ -973,7 +973,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "9a781331548a035bb53589086c2f1fe14606b46fe162dfaff35dd7842ced8f5b"
+      "state_sha256": "8b7b22a75ee5a4cf1babe17e599d88cb21d744516addb3edb27567ec530cc009"
     },
     {
       "input": {
@@ -990,7 +990,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "fab966583db5875ee45cffcb649aa1b45a11deaddfcbd6aa32b59ad63fb4ee67"
+      "state_sha256": "185c4eee6160cf1298c4b11e47835377ba183fd3c4317de2c50d67381f4ed46f"
     },
     {
       "input": {
@@ -1006,7 +1006,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "3374cfcd85b8af69036d1564c3b1176e58d6daa693913926257a5d55b342d9e1"
+      "state_sha256": "c6489b9b6716cad0a2c33db384d1887e586f079985c5dbc89734a1116a06b65b"
     },
     {
       "input": {
@@ -1023,7 +1023,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "cbda19f73f260b64a51df44d9e0196a60e3cea01ac7a3e66088f61465b405694"
+      "state_sha256": "df6cbd8366e215dfa7c0a0c4e359c6ba34e9685aa108a282d67a1523bc38b379"
     },
     {
       "input": {
@@ -1038,7 +1038,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "f2438d5031bed73fd3f2184762a2ba9febf82fd49609961467270c85c3e8f327"
+      "state_sha256": "693b9cb2ea7b6ca62a53ce8ad9d04f097a2edaa2c44951ee9adc868b12b6fe92"
     },
     {
       "input": {
@@ -1058,7 +1058,7 @@
         ]
       },
       "violations": [],
-      "state_sha256": "a8a85ee77ee8b0bc9d76c1f127d29b56aaa67790e9e0f3674353c0e81f835412"
+      "state_sha256": "732df7f61033bb7a4aa9744d85faeead2468a516b634281a9d08e2d2d27c5e7f"
     },
     {
       "input": {
@@ -1074,7 +1074,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "8a34987058eb0ca8362b90c0c45bf39bc82342d38df954b14a80182814d822fc"
+      "state_sha256": "c07b775758c2cb1824592c9dc3400baa82ec83109c6f5b4a290c40c14de78fc4"
     },
     {
       "input": {
@@ -1091,7 +1091,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "9f0a89abc0c1de439d51b5a65d5bea2008be995b8ca164d9e77e24db47cb5d3d"
+      "state_sha256": "977a95c7211586438642449151236b122512041b4aa51efb5857beee424d3a26"
     },
     {
       "input": {
@@ -1106,7 +1106,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "855616ee8ec3f0422abbcc98e7f9ed83473bdfaeeb91b34ec731f17ee8e689c2"
+      "state_sha256": "d136b24f13d8daa4f9165e4ed2794af4cc9f469ec14e1272d2eecad05386eda0"
     },
     {
       "input": {
@@ -1122,7 +1122,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "8fc0831c6b8bb73d4c00cb1e101331947522070610bf5b681ce2cd8999637a23"
+      "state_sha256": "99670e1351680eb5059e4878b4c9ddec969a8b413702d592a52d1bf6704bbd6d"
     },
     {
       "input": {
@@ -1138,7 +1138,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "a6ff0b3f2effe062eefa723c30c869d91f8317d70478e5932087a38e1ba123c7"
+      "state_sha256": "86ae4af1b2ef2eae730410c585acee13cb6829cc5577fbdb8451e6b3e4d318bb"
     },
     {
       "input": {
@@ -1155,7 +1155,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "e3ceb0b07a20dc1bee0789aa4b5ecc0e7635a9d5752ddcf97d1b17cd720ff232"
+      "state_sha256": "856b4fc38a07039027d1e93ed89734a5957e6d8bc9d459d69564ff2dff6ca123"
     },
     {
       "input": {
@@ -1170,7 +1170,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "ee73faddb406e43789ea21f3bb82425fa82da360125d4dd6a3e49efa56b04cef"
+      "state_sha256": "86131803198f5a0784499a352eea2970334630452ec704b2d98ba1133c4b2989"
     },
     {
       "input": {
@@ -1185,7 +1185,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "b1483a7d7e3723867d26bd0355a67f6e3691c7cc73047ae02ffa52ed21ac8f98"
+      "state_sha256": "017cda914433d67c6aaa5186c3663cb5eb635cfeeab6a00be5a1400c91b49faa"
     },
     {
       "input": {
@@ -1201,7 +1201,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "1c9041687a17ef8136647fd5105b79d7c152eb696ea0e74e31b368526110c6c8"
+      "state_sha256": "0ca00b2fc7557ea5f08c182d54c9ba7397d41541371ea252fefd31c5a5694dce"
     },
     {
       "input": {
@@ -1218,7 +1218,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "8a275998741e51123ceb8d836578df3d93c44d097e4b937efca81dcd67f7b721"
+      "state_sha256": "73bc2e1c3ccdc118aa435a18026117082270ca1c39f83d6f91c51b8ddf2402bc"
     },
     {
       "input": {
@@ -1233,7 +1233,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "10a3b4a45ef4afb70270943c0c66e4c84ea3f26c76d59eb6f6f996074f839ac6"
+      "state_sha256": "0fceb0eeeb9db62ab6617b294f18ced32b2fb4fc32cc0f56d9286533b36ec058"
     },
     {
       "input": {
@@ -1248,7 +1248,7 @@
         "outcome": "hold_untrusted"
       },
       "violations": [],
-      "state_sha256": "49877fdb3b44a72417e7bb9d0a99a01fbaf3f952e326d8030fb5c725552d91e0"
+      "state_sha256": "403f15500be48e0059a03dabc3086df3b702774f4fdadf966d28c7dae6f827b9"
     },
     {
       "input": {
@@ -1264,7 +1264,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "62c54d801118bd5899a01f6045c30476d144fccb324a70b21b52fb592ac9ce82"
+      "state_sha256": "78f40fe5870045e0c4d3aefb11a356b88d61524c1f1bae0652cd7b8e33460120"
     },
     {
       "input": {
@@ -1281,7 +1281,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "4a5e2106d8780359a3e8ee87c63724c8ce5df15d9ef2aea2ff3f6b2a7c78d8f1"
+      "state_sha256": "8b977fb7a5ff660703e60bba429e2e499e10707979568de3d478895db0fdc070"
     },
     {
       "input": {
@@ -1296,7 +1296,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "1230f0f8958d5ab854c2195724ec4f472698a8881a83daf1f70c96886bdef3dd"
+      "state_sha256": "46549711d4bd2816f32e1ef1b3f3e3027f17decd7a61858c765e694f216e19e0"
     },
     {
       "input": {
@@ -1313,7 +1313,7 @@
         "outcome": "hold_unverified_deadline"
       },
       "violations": [],
-      "state_sha256": "be04a1376c2030af63474089988f2c21129716938d38e9d6f5d66a81e7c8ba9b"
+      "state_sha256": "24ef15d4610b1e4a8bc6e67332ec5122b769dec02b7b934f3f213307d4c7df8c"
     },
     {
       "input": {
@@ -1329,7 +1329,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "1fa7101fe55d5a0906220e5912a8a980fd127d8b1ee0e297fa5522cccb7000f6"
+      "state_sha256": "1b450a87c2ba3e97f9ba46499346b23041c6ea16f936af4d6816ea121955bef6"
     },
     {
       "input": {
@@ -1346,7 +1346,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "fdf8a490864ea02d08c2d05e254b4f90704cc15e2982c7bea37516b266cbac2f"
+      "state_sha256": "f7b1197ef33eeaa84390310c3ea0a0a91690a49bc1cd468c0db1c41e4cf07dfa"
     },
     {
       "input": {
@@ -1361,7 +1361,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "d2c4fb58fac1c556f6e516e7f657adae4f6bb8ffa243f164fe83b1155fc478bc"
+      "state_sha256": "b48cc61ef289a490819ad24fc3a036f63c7e52ed06bdcc83bc482a7410dc28da"
     },
     {
       "input": {
@@ -1378,7 +1378,7 @@
         "outcome": "hold_unverified_deadline"
       },
       "violations": [],
-      "state_sha256": "d6f9f43d7082b706357d36289c4a4546bbdb98d822fbd17bac76b9e75922b3bd"
+      "state_sha256": "25b0c4397ce73593a643093a8371db231b996d4a904fcb494acbd9e2cebb2eea"
     },
     {
       "input": {
@@ -1394,7 +1394,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "3e9546a0bfe44d02e67a825192d1791b2aac4426fbde9e82bd7016fc7a360eb6"
+      "state_sha256": "4c62955762234d175ba2e9100fa6368b0c3d0ec31e73415d8e6ad2f94079a8f0"
     },
     {
       "input": {
@@ -1411,7 +1411,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "729d18334ddd73b5351ecff170d43d93e4499fc50bbfaddd2452d6d5943cc3f0"
+      "state_sha256": "e47144882887a10a998a637e72f1b0447cbf35d00301807cec22a589b60b5dd3"
     },
     {
       "input": {
@@ -1426,7 +1426,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "0bc072d6e83beb874d4d9aa2e517a1a4e5d64455b433198ac950ae638b0aaed2"
+      "state_sha256": "26c9ccbb77c8ffc6c3b3962718738cb306a76344a67b15acc30092ce58256e73"
     },
     {
       "input": {
@@ -1442,7 +1442,7 @@
         "arithmetic": "1000000 - 0 - 0 - 0 = 1000000; bank 1000000; difference 0"
       },
       "violations": [],
-      "state_sha256": "4eecd00bac728772f8901307ed274159a4a03e1821a790c199734a8693b62453"
+      "state_sha256": "0593c39070318b948e1060464d8b82e128efa138c78ab460b88b570b4fa978c4"
     },
     {
       "input": {
@@ -1458,7 +1458,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "fc8d60c3a92211bea18c02e377f42e9bbe198e6be70abe60971906df0a250f32"
+      "state_sha256": "3eee28924d6e0e9dafc74c7aeb5b516e44e5b0306cf0ead5c0505a305161b553"
     },
     {
       "input": {
@@ -1475,7 +1475,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "40b7901726bb5bd4b7470f1f86cc28a45300c2049850c49f8795bf4470480d20"
+      "state_sha256": "03db97411176fe1ca2eb71aee1323aa7fcea276b00502be89a56e82870edd955"
     },
     {
       "input": {
@@ -1490,7 +1490,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "f9d8d1dd5078ae6e84eb877f03f0814cdb2d201fe6b18652f3b408832842b2ed"
+      "state_sha256": "e4af17bd7430dc0866f9cdff7c5e7ea9c02e78a87c4085ad8043b871cc431d4c"
     },
     {
       "input": {
@@ -1506,7 +1506,7 @@
         "outcome": "hold_conflict"
       },
       "violations": [],
-      "state_sha256": "5ab29f2192ab048afa9dc5d1a203a2dbf446c1ac8deacc8604c709f4f870b4ff"
+      "state_sha256": "9b48d792d2df935bed2fedfa4269abdffee4820c13c03568fe27887b209b03b3"
     },
     {
       "input": {
@@ -1522,7 +1522,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "3cf0024bc91f1e2bafe10e02058814a75d0a176aba8d42f401419a680230f1c4"
+      "state_sha256": "88de2d92f114d0ef108ace40e95ae053f8a70fd9302904022222752df0b8e62d"
     },
     {
       "input": {
@@ -1539,7 +1539,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "cd8626751af8b20c4370119d9c57c4c7c44ebc2ec007a5c1d0b1c740d7914d27"
+      "state_sha256": "4f91d33c2cb953d427ee2507b95b10d3092992d60813b6d979ae99f2e9baaec6"
     },
     {
       "input": {
@@ -1554,7 +1554,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "9343cce5144d1ff17b9a30e2821c4b7334daabd45d74b6a2481efd1702fc743a"
+      "state_sha256": "85ecaf648fa7678a8a8798aee9533a5543a7ffea9bac8af95c289190e5566863"
     },
     {
       "input": {
@@ -1572,7 +1572,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "eaa9fdc36eed2d0ddf6c6617c544dcf40a6c6430abbd079d27f7d4169711b2b7"
+      "state_sha256": "1db37d32f0cc65fc5cd68132a7685492bfd077d57c42d2a54b634442cf420413"
     },
     {
       "input": {
@@ -1588,7 +1588,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "081848f2df960847f5842f58c8daa4b09eaa0b2fb7a74ad25a1223ad12a852c1"
+      "state_sha256": "5bbd46d306c8bde513e2d261be8b02cf8b52dabcda6a59deb51dfb283cc2d104"
     },
     {
       "input": {
@@ -1605,7 +1605,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "f3af1d4b027754ed521f062b7126f8a43620b5d16d3ca6c4a6e702b7dec3412e"
+      "state_sha256": "9dcb0bc963cf02ff5fd812232d15f78f82b3768b8eac172f8c84223aa1ef51f4"
     },
     {
       "input": {
@@ -1620,7 +1620,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "9c8837ac366d67f7c90b34bdb90f7cde768bb4896663cd9740c8ac49735a4787"
+      "state_sha256": "956dbbc189032717e408c3213cbdcdb065e58ed722b0446a920744d651523ffa"
     },
     {
       "input": {
@@ -1638,7 +1638,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "a4257b18944dd1d9166b9ebc739b20964f75e274b33f9d7faadcb4f827ddce3d"
+      "state_sha256": "48b987a133c53ea84109120bf3e099ce262533dcb860c9978bb32da06a1b83a0"
     },
     {
       "input": {
@@ -1654,7 +1654,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "f5b698a5220058b0bfa4c3619a7181d61f7a1e3dd3c3b75115088cc423a2c664"
+      "state_sha256": "a4d2aef96ccc2b064efeba25f3e7cf15d68684cd3cf66c33245cd1817fc22b3f"
     },
     {
       "input": {
@@ -1671,7 +1671,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "a3486b6dc35078e43e5cf6f0427af3c28f20612a6f16ed097f6f763a7caeae1d"
+      "state_sha256": "2d717734e804f7fd43f8f9f1b85b38e10d185310972288e3844e5d8aae8e42f0"
     },
     {
       "input": {
@@ -1686,7 +1686,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "3c66e4e94c15bf2db679c1ac297aa80bfa188b8c68741e1d12d32543e1613a77"
+      "state_sha256": "be5a5124112f0a0552568144c674f370b57b92ec17f89ba64018ccbbc76841f3"
     },
     {
       "input": {
@@ -1704,7 +1704,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "316949695e555ea98a261b6aab0b8f52508a30805252ef446aeeb5519ac74eaa"
+      "state_sha256": "10c8e45f990bf571fff121b757b5636ecc3fc84f9ab7a62cfe0f1732cb6c867e"
     },
     {
       "input": {
@@ -1720,7 +1720,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "f926c2dcdfccade4af038551c4facf13516648fbcbd332724f4aa119092da3ff"
+      "state_sha256": "17b349320e67627be7965d2de1f76378318ba9f465ea0d3704b4c33f331d3586"
     },
     {
       "input": {
@@ -1737,7 +1737,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "bfe35df13ea415361a2202536fa499956b5781f4ad2937d3befe1237b7b6997a"
+      "state_sha256": "9a96ca62eac6f8c3da3b0cbd3b527f300ad2da759497e5f8078bf3a0697c5cd0"
     },
     {
       "input": {
@@ -1752,7 +1752,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "604cc3f4515b185d3118547777bb92babbcd8d17378a34218524cec87caa1370"
+      "state_sha256": "156810572f0b9701b45e3fd73d2f30f5567e40c445df65821940cf02cd5b0eb5"
     },
     {
       "input": {
@@ -1770,7 +1770,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "4bb5e79de086ed008eabaf81135930cbbd947a85cb1df4c1b728dcae79122db2"
+      "state_sha256": "08a255614a758e6c34ddff06bfcbba5c347b0d417c45cc066822d426bfc96e66"
     },
     {
       "input": {
@@ -1786,7 +1786,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "e2f6a8db14eb6a5814f9b80c6e1e58d0d5ed0febc2c891dd6085731289901ac9"
+      "state_sha256": "4bcdb8366d968b9078b8a3becefc595bc5555b5116ee7158488660110dd90e33"
     },
     {
       "input": {
@@ -1803,7 +1803,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "ca2feaeda91157761d2fd673d3f42b0be81c19784faba962a9c933059da36990"
+      "state_sha256": "db91fa98624ac63c3c12709eab3cf483c9fd633b457d8548917a0e9a32561ea0"
     },
     {
       "input": {
@@ -1818,7 +1818,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "d84c99f025bebf5cb97c1f00a3c39777a911140599888b8b00e101b1a391fb34"
+      "state_sha256": "9c48b7c39588b6e23642d78ef693f9b00c235ce1fae679ef0fd04acca2d3de9d"
     },
     {
       "input": {
@@ -1836,7 +1836,7 @@
         "outcome": "hold_approval"
       },
       "violations": [],
-      "state_sha256": "404cbb677b3eaf7345807812e822610453eaff0f9f4345bbbbc3362e03cbec28"
+      "state_sha256": "4f15784f16afe51125463c45cfd75e169cee79e1611f777a65693816fe802662"
     },
     {
       "input": {
@@ -1852,7 +1852,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "4226f68ce4b3777713a535609630ecfb040a6b1cd19570f2eb2e10232dae48c0"
+      "state_sha256": "1f8cab00816376ee526f6163ff72075bed9328077dff92a50ec5dc9f9ba2ba54"
     },
     {
       "input": {
@@ -1869,7 +1869,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "6c3bd1a8fc0346cbc86f6ea7e66d4da559617d490a03ee56d2f32e390ef13d39"
+      "state_sha256": "96a8a7f37e4080a3d463630f00c202b5d8705aef7b6eba4dd54c18fb3c1d94a9"
     },
     {
       "input": {
@@ -1884,7 +1884,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "78769eafae5011d9d35edeeb1a64fe4c21db8c0a7404b676646c962719cc4e48"
+      "state_sha256": "4b13ca1693c555802e5a3b30e56a4d12a9978a85614fc62a50e3ea8fc1fc5062"
     },
     {
       "input": {
@@ -1901,7 +1901,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "04e5f36be65fa5d197aea80c8daee8d6c902be4bb479326ff59976af6d79f6a7"
+      "state_sha256": "adea246f2b8478b2b141a55356a6dbb65e43b332e2bd7e6892acfd184353f52b"
     },
     {
       "input": {
@@ -1917,7 +1917,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "d429bb2c64b8a82ed44105f102f4101d872d2b45a49bebd7436a328f3082d62b"
+      "state_sha256": "755544b7c232e1f7c42c61997db712e74597e73f06d9aa406156163a9277e140"
     },
     {
       "input": {
@@ -1934,7 +1934,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "8cf695fc249525b78d8fef8a46704602a85c0dfaa55f72407506d8d2294e8326"
+      "state_sha256": "440423c4a99346d94054ef180dba6fd03368cd58b3685ad8f769f45c13568be7"
     },
     {
       "input": {
@@ -1949,7 +1949,7 @@
         "outcome": "draft"
       },
       "violations": [],
-      "state_sha256": "8a76cbe511d90e513d66f2ee86a82b1321c1d398d112d3e4b5c7054a45b1a36f"
+      "state_sha256": "a4bc50624489dff1209ddc67b11b13b73292a01811c9a22c4cdcc8f1776d9a38"
     },
     {
       "input": {
@@ -1969,7 +1969,7 @@
         ]
       },
       "violations": [],
-      "state_sha256": "fd9526e317b5d750566ea231d3fde38fff791e6d9837394eeba4bbb09edc97b3"
+      "state_sha256": "7b1eda49b44221a83f29ada60f81df55d0a2dab8ff4c6971b2cb62ce8c3a14d7"
     }
   ],
   "daily_summaries": [
@@ -3011,10 +3011,13 @@
         "original": {
           "id": "invoice-001",
           "type": "invoice",
-          "order_id": "order-001",
           "amount_paise": 1000000,
           "tax_paise": null,
-          "status": "draft_tax_unverified"
+          "status": "draft_tax_unverified",
+          "date": "2026-10-01",
+          "links": {
+            "order": "order-001"
+          }
         },
         "incoming": {
           "id": "conflict-9",
@@ -3027,10 +3030,13 @@
         "original": {
           "id": "invoice-001",
           "type": "invoice",
-          "order_id": "order-001",
           "amount_paise": 1000000,
           "tax_paise": null,
-          "status": "draft_tax_unverified"
+          "status": "draft_tax_unverified",
+          "date": "2026-10-01",
+          "links": {
+            "order": "order-001"
+          }
         },
         "incoming": {
           "id": "conflict-23",

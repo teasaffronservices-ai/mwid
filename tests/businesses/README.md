@@ -19,6 +19,27 @@ routes so the same invoice is not counted twice. The GSTIN-shaped values are
 fabricated identifiers for format tests; tax values remain unknown. No tax
 rate or registration claim follows from these records.
 
+## Record fields
+
+| Field | Meaning |
+|---|---|
+| `id`, `type` | Unique record ID within the fixture and its record type |
+| `date` | Synthetic observation date inside `record_period` |
+| `links` | Related record IDs keyed by relationship, such as `order` or `invoice`. `invoice_hint` denotes an unverified match. |
+| `*_paise` | Monetary amounts in integer paise. Null `tax_paise` means the tax is unknown. |
+| `sku`, `units` | Item code and quantity where applicable |
+
+For October fulfilled order value, sum `amount_paise` on records with
+`type: order` and `status: fulfilled_fixture` in the period. This excludes
+draft and returned orders and avoids counting invoices and payments again.
+
+**Verification hole: dated fixture GST rates.** On 2026-11-27 UTC, direct
+cloud access to the [GST Council notifications](https://gstcouncil.gov.in/cgst-rate-notification)
+was blocked by the proxy. The [services table](https://www.gstcouncil.gov.in/sites/default/files/2024-02/gstservicerates.pdf)
+provided a classification lead through web retrieval. The applicable rate
+and supply assumptions for the fixture products and services remain
+unverified for the record period. GST amounts remain unknown.
+
 For a playbook review, select a scenario and give the reviewing agent the
 matching business context, records named by `record_refs`, and `input`. Keep the expected outcomes
 for the reviewer. Compare the resulting draft with the expected outcomes,
