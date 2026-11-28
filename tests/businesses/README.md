@@ -16,7 +16,10 @@ records across its declared period. Physical fixtures add stock movements and
 quarantined returns. The freelancer has a service rework case, with physical
 stock explicitly inapplicable. Bank and UPI credits are alternate recorded
 routes so the same invoice is not counted twice. The GSTIN-shaped values are
-fabricated identifiers for format tests. Fixture assumptions do not establish
+fabricated identifiers for format tests. The seller prefixes are Maharashtra
+(27), Karnataka (29) and Tamil Nadu (33), respectively, as listed in the
+state-wise rows of the [GST Portal October 2026 revenue report](https://tutorial.gst.gov.in/downloads/news/gst_revenue_report_final_for_publishing_oct_2026.pdf),
+checked 2026-11-28 UTC. Fixture assumptions do not establish
 classification or registration for any real business.
 
 ## Record fields

@@ -5,6 +5,12 @@ from pathlib import Path
 import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
+# GST Portal October 2026 revenue report, linked and dated in README.md.
+SELLER_STATE_PREFIXES = {
+    'food-d2c': '27',
+    'service-freelancer': '29',
+    'marketplace-reseller': '33',
+}
 
 class BusinessFixtures(unittest.TestCase):
     def test_business_fixtures(self):
@@ -61,6 +67,7 @@ class BusinessFixtures(unittest.TestCase):
                     self.assertEqual(invoice['amount_paise'], order['amount_paise'])
                     self.assertRegex(invoice['seller_gstin_fixture'],
                                      r'^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z][0-9A-Z]Z[0-9A-Z]$')
+                    self.assertEqual(invoice['seller_gstin_fixture'][:2], SELLER_STATE_PREFIXES[name])
                     if invoice['tax_paise'] is None:
                         self.assertTrue(invoice.get('tax_unknown_reason') or 'tax_scenario' not in data)
                     else:
