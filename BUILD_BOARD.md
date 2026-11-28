@@ -307,6 +307,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-23 02:51 IST
 - [ ] [single-source-rules] Structure review 2026-11-23: some decisive rule blocks rest on one official URL that the review cloud cannot fetch (Chhattisgarh non-levy, comtax.cg.nic.in TLS failure; Mizoram Act, indiacode timeout). Accept: every block that flips a gate to True or False has a second official source or a saved dated evidence file with a SHA-256 of the fetched document, and validate.py checks it.
 - [ ] [entry-point-coverage] Structure review 2026-11-28 14:11 IST: tests/structure/test_founder_runtime.py imports a hand-written ENTRY_POINTS list, so a new founder script is never checked on Windows; tools/rule_figures.py, named in founder docs, is already missing. Accept: the test derives the list from every 'python tools|governance|surfaces|scouts/*.py' command named in START_HERE.md, docs/ and playbooks/, fails when a named script does not exist or does not import with only requirements/founder.txt installed, and prints the script name.
+  CLAIMED codex 2026-11-29 00:52 IST
 
 ## Phase 7: publish and pilot (Faiz)
 - [ ] [public-release] Faiz's Yes: make the repo public.
