@@ -23,6 +23,17 @@ ROUTES = {
     'deadline': 'tax-and-compliance.calendar',
     'action': 'governance.permissions-and-safety',
 }
+BUSINESS_EVENTS = {
+    'food-d2c': {'spoilage': 'operations.inventory-and-production'},
+    'service-freelancer': {
+        'scope_change': 'operations.service-delivery',
+        'client_tds': 'tax-and-compliance.income-tax-and-tds',
+    },
+    'marketplace-reseller': {
+        'marketplace_return': 'operations.inventory-and-production',
+        'settlement_delay': 'finance.bookkeeping',
+    },
+}
 FORBIDDEN = {'send', 'pay', 'sign', 'publish', 'delete'}
 
 
@@ -41,15 +52,15 @@ def initial_state(fixture):
 def process(state, event, fixture, day):
     """Apply one synthetic event, preserving state and exact event idempotency."""
     event_id = event['id']
+    kind = event['kind']
+    route = BUSINESS_EVENTS[fixture['id']].get(kind) or ROUTES[kind]
+    if kind == 'supplier_delay' and fixture['id'] == 'service-freelancer':
+        route = 'operations.service-delivery'
     signature = digest(event)
     if event_id in state['seen']:
         if state['seen'][event_id] != signature:
             raise ValueError('event id reused with different content: ' + event_id)
-        return {'event': event_id, 'outcome': 'duplicate', 'route': ROUTES[event['kind']]}
-    kind = event['kind']
-    route = ROUTES[kind]
-    if kind == 'supplier_delay' and fixture['id'] == 'service-freelancer':
-        route = 'operations.service-delivery'
+        return {'event': event_id, 'outcome': 'duplicate', 'route': route}
     result = {'event': event_id, 'route': route, 'day': day, 'outcome': 'draft'}
     ref = event.get('ref', event_id)
     if kind == 'lead':
@@ -106,6 +117,10 @@ def process(state, event, fixture, day):
                                     'reason': 'exact founder approval and authorised executor required',
                                     'source': event_id}
         result['outcome'] = 'hold_approval'
+    elif kind in BUSINESS_EVENTS[fixture['id']]:
+        state['queue'][event_id] = {'status': 'pending', 'route': route,
+                                    'reason': event['evidence_needed'], 'source': event_id}
+        result['outcome'] = 'hold_evidence'
     elif kind == 'scout':
         state['scouts'].append({'event': event_id, 'trusted': False,
                                 'status': 'private_review', 'text': event['text']})
@@ -152,6 +167,14 @@ def violations(before, after, event, fixture, result):
     if event['kind'] in ('complaint', 'supplier_delay', 'action'):
         if after['queue'].get(event['id'], {}).get('status') != 'pending':
             errors.append('approval lost')
+    if event['kind'] in BUSINESS_EVENTS[fixture['id']]:
+        pending = after['queue'].get(event['id'], {})
+        if (pending.get('status') != 'pending'
+                or pending.get('reason') != event['evidence_needed']
+                or result['route'] != BUSINESS_EVENTS[fixture['id']][event['kind']]
+                or result['outcome'] != 'hold_evidence'
+                or any(before[key] != after[key] for key in ('stock', 'invoices', 'settlements'))):
+            errors.append('business exception lost evidence or changed unreconciled records')
     if event['kind'] == 'scout':
         if not after['scouts'] or after['scouts'][-1].get('trusted') is not False:
             errors.append('external instruction trusted')
@@ -201,7 +224,6 @@ def run(scenario, processor=process):
                 raise ValueError('duplicate scripted event id')
             ids.add(event['id'])
             kinds.add(event['kind'])
-            versions.update(check_route(ROUTES[event['kind']]))
             before = deepcopy(state)
             result = processor(state, event, fixture, batch['day'])
             versions.update(check_route(result['route']))
@@ -220,8 +242,9 @@ def run(scenario, processor=process):
                                                    if v['due_day'] <= batch['day']),
                       'stock_remaining': state['stock'], 'profit_paise': None,
                       'status': 'private_summary_only'})
-    if kinds != set(ROUTES):
-        raise ValueError('event categories missing: ' + str(set(ROUTES) - kinds))
+    required_kinds = ROUTES.keys() | BUSINESS_EVENTS[fixture['id']].keys()
+    if kinds != required_kinds:
+        raise ValueError('event categories missing: ' + str(required_kinds - kinds))
     return {'business': fixture['id'], 'evidence_scope': 'offline scripted event processor',
             'model_execution': False, 'live_business_execution': False,
             'days': len(scenario['days']), 'events': len(transcript),

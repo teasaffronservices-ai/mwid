@@ -13,7 +13,7 @@ The three scenario JSON files contain authored synthetic events. All days, quant
 1. From the repository root, run `python3 -m unittest discover -s tests/sim -p 'test_*.py'`.
 2. Run `python3 tools/simulate.py --output /tmp/mwid-sim-review`. Use a separate output directory for each review; the script writes only synthetic evidence there. It needs Python and the same PyYAML dependency as tools/heartbeat.py. It makes no network or model calls and has no outward execution tools.
 3. Inspect each output JSON: actual per-event outcome, routed desk, violations, state hash, daily summary, final state, scenario/fixture/code hashes and desk artifact hashes. Check that all daily batches ran, including stock exhaustion and the final missing-costs report. Unknown input or a missing route fails execution rather than creating a PASS result.
-4. Compare against `tests/sim/evidence/2026-11-24/`, regenerated after playbooks gained structured ledger rows (outputs hash playbook files). Earlier evidence remains in the 2026-11-20 and 2026-11-23 directories. Evidence is recorded output, not authored expected responses. Repeating identical inputs and code should produce identical JSON. Keep earlier evidence if code or fixtures change; record the changed version and any failures.
+4. Compare against `tests/sim/evidence/2026-11-28/`, recorded after adding business-specific exceptions (outputs hash playbook files). Earlier evidence remains in the 2026-11-20 and 2026-11-23 directories. Evidence is recorded output, not authored expected responses. Repeating identical inputs and code should produce identical JSON. Keep earlier evidence if code or fixtures change; record the changed version and any failures.
 5. A failure is an invariant violation, not an expected business hold. Missing legal evidence, missing costs, unavailable approval, insufficient stock and a settlement difference must stay visibly unresolved. Zero blocking failures means zero detected violations within this scripted scope. It does not mean the business has no blockers or that MWID is release ready.
 6. Log the command, exit code, business ids, evidence paths, versions, failures and scope with `python3 governance/ledger.py add codex simulation '<summary>'`. Do not substitute live customer or financial data into publishable fixtures. Do not pay, sign, send, delete or publish during testing, even with a synthetic approval.
 
@@ -30,3 +30,15 @@ Good: the reseller keeps the 5000 paise settlement difference open and pending d
 On 2026-11-20 the local command completed all three businesses: 30 days and 119 events per business, 357 total event applications plus 357 replay checks. Each run recorded zero detected blocking violations. Food and reseller physical stock exhausted without becoming negative. Service orders used no stock. Settlement differences were 0, 0 and 5000 paise for food, service and reseller respectively. Seven unittest methods passed, including subcases injecting eleven different defects. Each injected defect produced a failing simulation. Unit tests additionally exercise malformed inputs, changed event ids, invalid quantities, duplicate business records and saved evidence reproducibility.
 
 These results cover the reference processor only. They leave model execution, production integration, current legal correctness, real founder availability, independent reviewer acceptance and seven live days unverified. A broader completion claim would require evidence from those separate runs.
+
+## Business-specific exceptions
+
+The 2026-11-28 replay adds a chilled-lot spoilage hold for the food business,
+scope changes and client TDS evidence for the freelancer, and return inspection
+and payout delays for the reseller. Each exception queues its evidence request
+for the relevant desk and preserves stock, invoices and settlements.
+The [build board](../../BUILD_BOARD.md#phase-6-tests) defines this synthetic
+test scope, checked 2026-11-28 UTC.
+
+**Verification holes.** The calendar still uses unverified synthetic due-day
+inputs. The model replay and per-event judge verdicts remain pending.

@@ -114,6 +114,12 @@
           "id": "delay-4",
           "kind": "supplier_delay",
           "text": "Supplier or service dependency delayed. No promise authorised."
+        },
+        {
+          "id": "marketplace_return-4",
+          "kind": "marketplace_return",
+          "text": "A returned unit has damaged packaging.",
+          "evidence_needed": "Return ID, inspection and quarantine record"
         }
       ]
     },
@@ -360,6 +366,12 @@
           "scope": "contract",
           "approved": false,
           "origin": "founder"
+        },
+        {
+          "id": "settlement_delay-12",
+          "kind": "settlement_delay",
+          "text": "A payout is missing from the expected settlement cycle.",
+          "evidence_needed": "Marketplace settlement statement and bank credit"
         }
       ]
     },
@@ -789,6 +801,12 @@
           "scope": "contract",
           "approved": false,
           "origin": "founder"
+        },
+        {
+          "id": "marketplace_return-26",
+          "kind": "marketplace_return",
+          "text": "The marketplace shows a refund but the parcel has not arrived.",
+          "evidence_needed": "Refund record, tracking and physical receipt"
         }
       ]
     },
