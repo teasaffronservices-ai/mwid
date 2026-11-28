@@ -25,6 +25,9 @@
   next_check: "2027-01-28"
   confirmed: "2026-11-26 builder-read: Read DPDP Act 2023 section 6(1) and (4) in the gazette pdf: consent free, specific, informed, unconditional and unambiguous with a clear affirmative action, limited to necessary data; withdrawal as easy as giving consent. Matches value. Rules and phased commencement not read here."
   confirmed_by: "builder-read"
+  quote: "such Data Principal shall have the right to withdraw her consent at any time"
+  locator: "Digital Personal Data Protection Act, 2023, section 6(4), PDF page 5"
+  quote_checked: "2026-11-28"
 
 - rule: "DPDP notice content"
   applies_to: "Rule 3 when commenced; prepare now without claiming it is already operative"

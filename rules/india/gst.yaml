@@ -132,6 +132,9 @@
   next_check: "2027-01-07"
   confirmed: "2026-11-26 builder-read: Read Notification 19/2021 Central Tax table: late fee waived above two hundred and fifty rupees if central tax nil, one thousand rupees up to Rs 1.5 crore turnover, two thousand and five hundred rupees above Rs 1.5 crore up to Rs 5 crore, for June 2021 onwards. The pdf text splits the figures across table columns, so a digit search misses them. Later amending notifications not searched."
   confirmed_by: "builder-read"
+  quote: "Two thousand and five hundred rupees"
+  locator: "Notification 19/2021 Central Tax, PDF page 3, table row 3, Amount column"
+  quote_checked: "2026-11-28"
 
 - rule: "GST delayed payment interest"
   applies_to: "Section 50(1) delayed payment"
@@ -174,3 +177,6 @@
   next_check: "2027-01-21"
   confirmed: "2026-11-26 builder-read: Read the Telangana GST composition handbook (Feb 26): section 10(4), a composition person shall not collect tax from the recipient, issues a bill of supply, and gets no input tax credit. Matches value. Channel and eligibility amendments not searched."
   confirmed_by: "builder-read"
+  quote: "nor shall he be entitled to any credit of input tax."
+  locator: "Telangana GST composition handbook, PDF page 40, section on collection and input tax credit"
+  quote_checked: "2026-11-28"

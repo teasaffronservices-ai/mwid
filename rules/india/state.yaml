@@ -44,6 +44,9 @@
   next_check: "2027-02-23"
   confirmed: "2026-11-26 builder-read: Read the Nagaland Professions, Trades, Callings and Employments Taxation Act 1968: it levies tax on professions, trades, callings and employment, schedule from nil up to Rs 3,500 salary to Rs 250 above Rs 35,000. Confirms the state belongs on the evidence-routing list. Current rates and operative notifications not read; the rule sets no rate."
   confirmed_by: "builder-read"
+  quote: "An Act to levy a tax on professions, trades, callings and employments."
+  locator: "Nagaland Professions, Trades, Callings and Employments Taxation Act, 1968, long title, PDF page 1"
+  quote_checked: "2026-11-28"
 - rule: Karnataka profession tax routing
   applies_to: Bengaluru freelancer and employers operating in Karnataka
   value: 'Employees: employer registration, deduction and remittance apply under the state schedule. Self-employed persons use enrolment rather than assuming payroll registration covers them. Obtain occupation, standing, GST status and salary details, then verify the current schedule and exemptions before proposing an amount.'
