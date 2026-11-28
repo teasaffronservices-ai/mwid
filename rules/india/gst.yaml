@@ -120,6 +120,9 @@
   next_check: "2027-01-05"
   confirmed: "2026-11-26 builder-read: Read Notification 76/2018 Central Tax: late fee waived above Rs 25 per day, and above Rs 10 per day where central tax payable is nil. Matches the central figures. The State levy that doubles it is in State notifications, not read here. Later amnesty and cap notifications not searched."
   confirmed_by: "builder-read"
+  quote: "in excess of an amount of twenty-five rupees for every day during which such failure continues:"
+  locator: "Notification 76/2018 Central Tax, page 1, paragraph before the first proviso"
+  quote_checked: "2026-11-28"
 
 - rule: "GSTR-3B late fee caps"
   applies_to: "June 2021 onwards, Notification 19/2021, central component"
