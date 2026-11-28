@@ -277,6 +277,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-28 05:44 IST
   Hosted CI verified 2026-11-28 UTC for 42fbc8b. Scheduled desks require a tested model or an explicit founder trial override. The tested Qwen3 rejection remains recorded. https://github.com/teasaffronservices-ai/mwid/actions/runs/46086892368
 - [ ] [operator-approval-channel] Structure review 2026-11-28 14:11 IST: governance/security.md says the approval checks hold only if 'arbitrary agent shell access' is separated from the operator, but START_HERE.md runs the founder's AI in the same folder and shell. An agent with a pseudo-terminal can type the approve-runtime confirmation itself, and 'governance/rollback.py restore NAME --founder-yes' in any TTY deletes and replaces founder folders with no typed confirmation and no approvals row. Accept: --founder-yes asks the founder to type the snapshot name and appends an approvals row before any change (test: no row, no restore); one approval path the AI cannot complete on its own (for example a tap on an ntfy action or an owner-only GitHub variable) is documented in START_HERE.md as the default for scheduled mode; security.md states plainly which approvals a same-shell agent can still forge.
+  CLAIMED codex 2026-11-28 21:52 IST
 
 ## Phase 6: tests
 - [b] [sample-businesses] tests/businesses/: food D2C brand (Saffron-like), service freelancer, marketplace reseller, each with sample data.
