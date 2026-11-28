@@ -14,6 +14,9 @@
   next_check: '2027-03-02'
   confirmed: '2026-11-27 builder-read: Read the Maharashtra Shops and Establishments (Regulation of Employment and Conditions of Service) Act 2017 consolidated pdf (HTTP 200): section 6(1) requires registration for every establishment employing ten or more workers; section 7(1) requires intimation for one employing less than ten, and moving to ten or more brings section 6 registration. Matches value. Amendments after the 2026-03-02 text and exemptions not read.'
   confirmed_by: builder-read
+  quote: "The provisions of sections 7 and 36A shall apply to the establishments employing less than ten workers."
+  locator: "Section 1(3)(b), PDF page 5"
+  quote_checked: '2026-11-28'
 
 - rule: Jharkhand profession tax screening
   applies_to: Onboarding screening for employers
@@ -51,6 +54,9 @@
   - Karnataka
   confirmed: "2026-11-26 builder-read: Read ptax.karnataka.gov.in FAQ: employers deduct, register and remit for employees; self-employed professionals enrol with PAN or GSTIN and pay online; the physically challenged are exempt. Matches value. Current schedule not read."
   confirmed_by: "builder-read"
+  quote: "The self-employed professionals may enroll using their PAN or GSTIN and then make the payment online."
+  locator: "General FAQ, How to pay Professional Tax?"
+  quote_checked: '2026-11-28'
 - rule: Karnataka profession tax online applications
   applies_to: Karnataka registration and enrolment applications
   value: Government order FD 7 CSL 2025 dated 2025-02-04 requires online processing without physical applications. Keep registration and enrolment evidence separately; use current department amendments for amounts and dates.

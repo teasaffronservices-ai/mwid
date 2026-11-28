@@ -93,4 +93,7 @@
   next_check: "2027-03-01"
   confirmed: "2026-11-26 builder-read: Read CBDT Circular 07/2026 dated 28 Sep 2026: return date for the table sl.no.2 persons extended from 31.10.2026 to 21.11.2026, audit report date to 21.10.2026. Matches value. Both dates have passed; keep only as history for late-filing questions. Later orders not searched."
   confirmed_by: "builder-read"
+  quote: "Explanation 2 to sub-section (1) of section 139 of the Act, from 31.10.2026 to 21.11.2026."
+  locator: "Circular 7/2026, PDF page 1, paragraph 2"
+  quote_checked: '2026-11-28'
 

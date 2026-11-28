@@ -20,3 +20,6 @@
   next_check: "2027-02-24"
   confirmed: "2026-11-26 builder-read: Read Companies Act 2013 section 128(5) in the indiacode text: books of account and vouchers kept for not less than eight financial years immediately preceding, or all preceding years for a company younger than that, with a longer direction possible under Chapter XIV. Matches value. Amendments not searched."
   confirmed_by: "builder-read"
+  quote: "The books of account of every company relating to a period of not less than eight financial years"
+  locator: "Companies Act, section 128(5), PDF page 86"
+  quote_checked: '2026-11-28'
