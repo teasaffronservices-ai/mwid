@@ -41,12 +41,17 @@ recorded gross using the schedule rate, rounding tax to the nearest paise
 with halves up as a fixture convention. Gross order and payment totals stay
 consistent. One chai invoice deliberately omits its breakdown.
 
-**Verification hole: operative amendment and service coverage.** The goods
-fixtures use the verified original schedule for synthetic arithmetic.
-A full amendment chain for the October fixture period was not verified.
-The [GST Council services table](https://www.gstcouncil.gov.in/sites/default/files/2024-02/gstservicerates.pdf)
-is a lead for the freelancer. The service invoices retain unknown tax until
-the applicable classification and operative rate have been confirmed.
+The service fixture assumes an interstate supply of original graphic design.
+It uses the [GST Council explanatory notes](https://gstcouncil.gov.in/sites/default/files/2024-02/explanatory_notes_01oct19.pdf)
+for SAC 998391 and the [consolidated IGST services notification](https://www.gstcouncil.gov.in/sites/default/files/2024-02/8-rate_notification-igst-01.04.2019.pdf),
+entry 21(ii), heading 9983, for the historical 18% rate. These sources were
+checked through web retrieval on 2026-11-28 UTC. The same fixture-only
+gross-to-tax calculation applies.
+
+**Verification hole: operative amendment coverage.** The fixtures exercise
+arithmetic using the cited historical schedules. The full amendment chain
+for the October fixture period remains unverified. The fixture rates do
+not establish a filing position.
 
 For a playbook review, select a scenario and give the reviewing agent the
 matching business context, records named by `record_refs`, and `input`. Keep the expected outcomes
