@@ -61,7 +61,16 @@ class BusinessFixtures(unittest.TestCase):
                     self.assertEqual(invoice['amount_paise'], order['amount_paise'])
                     self.assertRegex(invoice['seller_gstin_fixture'],
                                      r'^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z][0-9A-Z]Z[0-9A-Z]$')
-                    self.assertIsNone(invoice['tax_paise'])
+                    if invoice['tax_paise'] is None:
+                        self.assertTrue(invoice.get('tax_unknown_reason') or 'tax_scenario' not in data)
+                    else:
+                        scope = data['tax_scenario']
+                        self.assertEqual(invoice['taxable_paise'] + invoice['tax_paise'], invoice['amount_paise'])
+                        self.assertEqual(invoice['tax_paise'], (
+                            invoice['amount_paise'] * scope['rate_bps'] * 2 + 10000 + scope['rate_bps']
+                        ) // (2 * (10000 + scope['rate_bps'])))
+                        self.assertTrue(scope['source'].startswith('https://'))
+                        date.fromisoformat(scope['checked'])
                     payment = records[order['id'].replace('order', 'payment')]
                     self.assertEqual(payment['links']['invoice'], invoice['id'])
                     self.assertEqual(payment['amount_paise'], invoice['amount_paise'])

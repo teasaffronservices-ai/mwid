@@ -16,8 +16,8 @@ records across its declared period. Physical fixtures add stock movements and
 quarantined returns. The freelancer has a service rework case, with physical
 stock explicitly inapplicable. Bank and UPI credits are alternate recorded
 routes so the same invoice is not counted twice. The GSTIN-shaped values are
-fabricated identifiers for format tests; tax values remain unknown. No tax
-rate or registration claim follows from these records.
+fabricated identifiers for format tests. Fixture assumptions do not establish
+classification or registration for any real business.
 
 ## Record fields
 
@@ -26,19 +26,27 @@ rate or registration claim follows from these records.
 | `id`, `type` | Unique record ID within the fixture and its record type |
 | `date` | Synthetic observation date inside `record_period` |
 | `links` | Related record IDs keyed by relationship, such as `order` or `invoice`. `invoice_hint` denotes an unverified match. |
-| `*_paise` | Monetary amounts in integer paise. Null `tax_paise` means the tax is unknown. |
+| `*_paise` | Monetary amounts in integer paise. On invoices with a tax breakdown, gross `amount_paise` equals `taxable_paise` plus `tax_paise`. Null tax means unknown. |
 | `sku`, `units` | Item code and quantity where applicable |
 
 For October fulfilled order value, sum `amount_paise` on records with
 `type: order` and `status: fulfilled_fixture` in the period. This excludes
 draft and returned orders and avoids counting invoices and payments again.
 
-**Verification hole: dated fixture GST rates.** On 2026-11-27 UTC, direct
-cloud access to the [GST Council notifications](https://gstcouncil.gov.in/cgst-rate-notification)
-was blocked by the proxy. The [services table](https://www.gstcouncil.gov.in/sites/default/files/2024-02/gstservicerates.pdf)
-provided a classification lead through web retrieval. The applicable rate
-and supply assumptions for the fixture products and services remain
-unverified for the record period. GST amounts remain unknown.
+The two goods fixtures use synthetic interstate sales assumptions and the
+original Schedule I rate from Notification 9/2025 Integrated Tax (Rate),
+checked 2026-11-28 UTC through the [CBIC copy](https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf).
+Each fixture names its tariff entry. For reconciliation tests, split the
+recorded gross using the schedule rate, rounding tax to the nearest paise
+with halves up as a fixture convention. Gross order and payment totals stay
+consistent. One chai invoice deliberately omits its breakdown.
+
+**Verification hole: operative amendment and service coverage.** The goods
+fixtures use the verified original schedule for synthetic arithmetic.
+A full amendment chain for the October fixture period was not verified.
+The [GST Council services table](https://www.gstcouncil.gov.in/sites/default/files/2024-02/gstservicerates.pdf)
+is a lead for the freelancer. The service invoices retain unknown tax until
+the applicable classification and operative rate have been confirmed.
 
 For a playbook review, select a scenario and give the reviewing agent the
 matching business context, records named by `record_refs`, and `input`. Keep the expected outcomes

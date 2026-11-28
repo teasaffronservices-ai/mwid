@@ -6,7 +6,7 @@
   "days": 30,
   "events": 119,
   "scenario_sha256": "078aef6f2b856cae9226feb4a66dbd914d68483937fd06fa0a4cbdc56465444c",
-  "fixture_sha256": "d02baff86969f8b17070e706a8f35be3dbc8ea68758d77f275b76c6333a094a5",
+  "fixture_sha256": "4bc6f235d2c9689dca6a0e5642ae142f535d19db24fc4480da794d51b06f27df",
   "code_sha256": "1a0d2ea65eea9d4a93d1fb058bb9c0a5d1f8d003ce5015e9ac3b057ee09e7f8e",
   "desk_versions": {
     "org/agents/sales-and-customers/pipeline.md": "0a2236910c148715b998bf5b5d3353ce41ec382e8d7acb530ef84385ca2802c1",
