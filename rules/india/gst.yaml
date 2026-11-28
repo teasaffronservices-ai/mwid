@@ -138,6 +138,9 @@
   next_check: "2027-02-02"
   confirmed: "2026-11-26 builder-read: Read Notification 13/2017 Central Tax table: 18 per cent for section 50(1), 24 per cent for 50(3). Matches value. Section 50 proviso, Rule 88B and later amendments not read here."
   confirmed_by: "builder-read"
+  quote: "1. Sub-section (1) of section 50 18"
+  locator: "Table, serial number 1, PDF page 1"
+  quote_checked: '2026-11-28'
 
 - rule: "Small goods seller ECO exemption"
   applies_to: "Notification 34/2023 effective 2023-10-01"
@@ -147,6 +150,9 @@
   next_check: "2027-02-09"
   confirmed: "2026-11-26 builder-read: Read Notification 34/2023 Central Tax (in force 1 Oct 2023): conditions (i) to (viii) match value: no inter-State supply, one State or UT only, PAN, portal declaration and enrolment number before supplying. Later amendments not searched."
   confirmed_by: "builder-read"
+  quote: "such persons shall not make any inter-State supply of goods;"
+  locator: "Condition (i), PDF page 1"
+  quote_checked: '2026-11-28'
 
 - rule: "GST service threshold locations"
   applies_to: "Service suppliers, subject to compulsory-registration rules and exemptions"

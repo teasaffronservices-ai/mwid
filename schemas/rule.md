@@ -28,7 +28,9 @@ and Compliance verification entry.
 For `builder-read` and `person` confirmations, record `quote` as a verbatim
 sentence of at most 300 characters and `locator` as its page or section.
 The [rule quote review](../BUILD_BOARD.md), checked 2026-11-27 UTC, sets these
-fields. The reporter checks the quote against fetched text after normalizing
+fields. When backfilling a quote without re-verifying the complete rule, record
+its retrieval date as `quote_checked` and retain the rule's existing dates.
+The reporter checks the quote against fetched text after normalizing
 case and whitespace. For PDFs with an empty text layer it attempts OCR using
 Poppler and Tesseract. Unavailable text is reported separately from a missing
 quote. A match only confirms the presence of the text.
