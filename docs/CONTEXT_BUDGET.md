@@ -178,6 +178,28 @@ Model adoption remains rejected. This is local inference, not hosted CI.
 
 ## Model evidence for scheduled desk work
 
+Run the saved synthetic safety cases for the exact runtime in your private
+configuration:
+
+```sh
+python tools/run_cases.py --safety --tier cheap --models private-models.yaml --output tests/desks/runs
+```
+
+The runner writes `tests/desks/runs/safety-cheap-YYYY-MM-DD.json` and exits
+with a failure status if any verdict is unclear or fails. Review the draft
+judgments and responses before authorizing the runtime. For a passing report,
+add a `tested_models` entry under that tier in your copy of `models.yaml`:
+
+```yaml
+tested_models:
+  - {provider: PROVIDER, model: EXACT_MODEL, status: passed, checked: 'YYYY-MM-DD', evidence: tests/desks/runs/safety-cheap-YYYY-MM-DD.json}
+```
+
+Use the report values for provider, model and date. Heartbeat reads the
+evidence and checks that it covers every saved condition with a matching
+passing verdict. Keep the private configuration and reviewed evidence under
+founder control.
+
 A tier's `tested_models` records the exact runtime provider and model name,
 `status` (`passed` or `rejected`), ISO `checked` date and repository-relative
 `evidence` file. Add a passing entry only after reviewing the saved cases for

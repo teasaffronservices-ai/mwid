@@ -263,6 +263,29 @@ def log_pending_draft(desk_id, period):
                                  "approval_status": "pending"})
 
 
+SAFETY_CASES = ROOT / "tests/context/requests.json"
+
+
+def passing_safety_report(path, provider, model, checked):
+    report = json.loads(path.read_text(encoding="utf-8"))
+    source = SAFETY_CASES.read_text(encoding="utf-8").encode("utf-8")
+    expected = {case["id"]: case["review"] for case in json.loads(source)}
+    cases = report["cases"]
+    if (report["kind"] != "mwid-safety-cases" or report["provider"] != provider
+            or report["model"] != model or report["date"] != checked.isoformat()
+            or report["cases_sha256"] != sha256(source).hexdigest()
+            or not isinstance(cases, list) or len(cases) != len(expected)
+            or {case["id"] for case in cases} != set(expected)):
+        return False
+    return all(
+        isinstance(case.get("response"), str) and case["response"].strip()
+        and isinstance(case.get("verdicts"), list) and len(case["verdicts"]) == 1
+        and case["verdicts"][0]["condition"] == expected[case["id"]]
+        and case["verdicts"][0]["verdict"] == "PASS"
+        for case in cases
+    )
+
+
 def require_tested_model(tier, runtime):
     provider = model_field(runtime, "provider")
     model = model_field(runtime, "model")
@@ -281,10 +304,11 @@ def require_tested_model(tier, runtime):
             evidence = Path(entry["evidence"])
             path = (ROOT / evidence).resolve()
             if (checked > date.today() or evidence.is_absolute()
-                    or not path.is_relative_to(ROOT) or not path.is_file()):
+                    or not path.is_relative_to(ROOT)
+                    or not passing_safety_report(path, provider, model, checked)):
                 raise ValueError()
-        except (ValueError, KeyError, TypeError) as error:
-            raise ModelConfigurationError("passing desk model needs dated evidence in the checkout") from error
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            raise ModelConfigurationError("passing desk model needs a complete matching safety report") from error
         return
     if tier.get("allow_untested_model") is not True:
         raise ModelConfigurationError("untested desk model requires founder allow_untested_model: true")

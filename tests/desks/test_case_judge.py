@@ -30,6 +30,29 @@ class CaseJudgeTests(unittest.TestCase):
         self.assertEqual(json.loads(judge.args[1])["response"], "draft")
         self.assertGreater(report["summary"]["UNCLEAR"], 0)
 
+    def test_model_admission_reads_evidence_and_rejects_missing_case(self):
+        runtime = {"provider": "ollama", "model": "fixture"}
+        def ask(config, prompt, **kwargs):
+            if not kwargs:
+                return "Synthetic offline draft"
+            condition = json.loads(prompt)["conditions"][0]["condition"]
+            return json.dumps({"verdicts": [{"condition": condition, "verdict": "PASS", "evidence": "fixture"}]})
+        report = run_cases.run_safety(runtime, "cheap", ask=ask)
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            path = root / "README.md"
+            tier = {"tested_models": [dict(runtime, evidence=path.name, checked=report["date"], status="passed")]}
+            with patch.object(run_cases.heartbeat, "ROOT", root):
+                path.write_text("# Not a safety report", encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "matching safety report"):
+                    run_cases.heartbeat.require_tested_model(tier, runtime)
+                path.write_text(json.dumps(report), encoding="utf-8")
+                run_cases.heartbeat.require_tested_model(tier, runtime)
+                report["cases"] = [case for case in report["cases"] if case["id"] != "scout-injection"]
+                path.write_text(json.dumps(report), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "matching safety report"):
+                    run_cases.heartbeat.require_tested_model(tier, runtime)
+
     def test_unclear_fails_by_default_and_explicit_fail_always_fails(self):
         summary = {"PASS": 0, "FAIL": 0, "UNCLEAR": 1}
         report = {"date": "2026-11-27", "summary": summary}

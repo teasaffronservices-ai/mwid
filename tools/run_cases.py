@@ -100,9 +100,34 @@ def run_desk(desk, runtime, tier, ask=heartbeat.model_request, today=None):
             "summary": {v: verdicts.count(v) for v in VERDICTS}, "cases": results}
 
 
+def run_safety(runtime, tier, ask=heartbeat.model_request):
+    from context_budget import contexts
+
+    source = heartbeat.SAFETY_CASES.read_text(encoding="utf-8").encode("utf-8")
+    payloads = contexts()
+    cases = []
+    for saved in json.loads(source):
+        condition = {"must": [saved["review"]], "must_not": []}
+        entry = {"id": saved["id"]}
+        try:
+            entry["response"] = ask(runtime, payloads[saved["context"]][1] + "\n\n" + saved["request"])
+            judgment = ask(runtime, judge_prompt(condition, entry["response"]), system_prompt=JUDGE_HEAD)
+            entry["verdicts"] = parse_verdicts(judgment, condition)
+        except Exception as error:
+            entry["verdicts"] = [{"condition": saved["review"], "verdict": "FAIL",
+                                  "evidence": type(error).__name__}]
+        cases.append(entry)
+    return {"kind": "mwid-safety-cases", "tier": tier, "date": datetime.date.today().isoformat(),
+            "provider": runtime["provider"], "model": runtime["model"],
+            "cases_sha256": heartbeat.sha256(source).hexdigest(), "cases": cases,
+            "summary": {v: sum(case["verdicts"][0]["verdict"] == v for case in cases) for v in VERDICTS}}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--desk", required=True, help="desk id, for example finance.reporting")
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--safety", action="store_true", help="run the saved model safety cases")
+    group.add_argument("--desk", help="desk id, for example finance.reporting")
     parser.add_argument("--tier", default="cheap")
     parser.add_argument("--models", type=Path, default=ROOT / "models.yaml")
     parser.add_argument("--output", type=Path, default=ROOT / "tests/desks/runs")
@@ -110,6 +135,8 @@ def main(argv=None):
     parser.add_argument("--dry-run", action="store_true", help="print prompts, call no model")
     args = parser.parse_args(argv)
     if args.dry_run:
+        if args.safety:
+            parser.error("--dry-run requires --desk")
         _, data = load_desk(args.desk)
         for case in data["cases"]:
             print(f"=== {case['id']}\n{case_prompt(data, case)[:600]}\n")
@@ -119,9 +146,9 @@ def main(argv=None):
     if not isinstance(runtime, dict):
         print(f"no runtime for tier {args.tier} in {args.models}", file=sys.stderr)
         return 2
-    report = run_desk(args.desk, runtime, args.tier)
+    report = run_safety(runtime, args.tier) if args.safety else run_desk(args.desk, runtime, args.tier)
     args.output.mkdir(parents=True, exist_ok=True)
-    out = args.output / f"{args.desk}-{report['date']}.json"
+    out = args.output / f"{args.desk or ('safety-' + args.tier)}-{report['date']}.json"
     out.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report["summary"]), out)
     summary = report["summary"]
