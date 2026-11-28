@@ -147,10 +147,23 @@ class ScheduledStateTests(unittest.TestCase):
             self.assertIn("HTTP 401", errors.getvalue())
             self.assertNotIn("provider secret", errors.getvalue())
 
+    def test_untested_desk_model_refused_before_request_unless_overridden(self):
+        item = ({"id": "finance.reporting", "model_tier": "cheap",
+                 "playbook": "playbooks/finance/reporting.md"}, "review")
+        tier = {"runtime": {"provider": "ollama", "model": "fixture"}}
+        models = {"cheap": tier}
+        with patch.object(heartbeat, "model_request", return_value="draft") as request:
+            with self.assertRaisesRegex(ValueError, "untested desk model"):
+                heartbeat.run_job("desk", item, models, None)
+            request.assert_not_called()
+            tier["allow_untested_model"] = True
+            self.assertEqual(heartbeat.run_job("desk", item, models, None)["status"], "review required")
+            request.assert_called_once()
+
     def test_scoped_facts_stay_local_and_generic_drafts_are_labelled(self):
         metadata = {"id": "finance.banking-and-credit", "model_tier": "cheap",
                     "playbook": "playbooks/finance/banking-and-credit.md"}
-        models = {"cheap": {"runtime": {"provider": "ollama"}}}
+        models = {"cheap": {"allow_untested_model": True, "runtime": {"provider": "ollama", "model": "fixture"}}}
         with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {}, clear=True), \
                 patch.object(heartbeat, "model_request", return_value="draft") as request:
             state = Path(directory)
@@ -170,14 +183,14 @@ class ScheduledStateTests(unittest.TestCase):
         item = ({"id": desk, "model_tier": "cheap",
                  "playbook": "playbooks/finance/banking-and-credit.md"}, "review")
         endpoint = "https://example.invalid/v1/chat/completions"
-        selection = {"provider": "openai-compatible", "url": endpoint}
+        selection = {"provider": "openai-compatible", "model": "fixture", "url": endpoint}
         with tempfile.TemporaryDirectory() as directory, patch.dict(os.environ, {}, clear=True), \
                 patch.object(heartbeat, "model_request", return_value="draft") as call:
             state = Path(directory)
             facts = state / "facts.txt"
             facts.write_text("Synthetic approved context")
             config = {"facts_files": {desk: str(facts)}}
-            models = {"heartbeat": config, "cheap": {"runtime": selection}}
+            models = {"heartbeat": config, "cheap": {"allow_untested_model": True, "runtime": selection}}
             with self.assertRaisesRegex(ValueError, "founder approval"):
                 heartbeat.run_job("desk", item, models, state)
             call.assert_not_called()

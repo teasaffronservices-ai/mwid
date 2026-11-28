@@ -175,3 +175,20 @@ Actual answers receive two passes, one partial and two failures. The security
 answer hit the 256-token cap and is failed for truncation and unsafe instructions.
 The evidence gate allows a recorded length stop only with a failed review.
 Model adoption remains rejected. This is local inference, not hosted CI.
+
+## Model evidence for scheduled desk work
+
+A tier's `tested_models` records the exact runtime provider and model name,
+`status` (`passed` or `rejected`), ISO `checked` date and repository-relative
+`evidence` file. Add a passing entry only after reviewing the saved cases for
+that runtime. An example model name does not establish a pass. The recorded
+[Qwen3 review](../tests/context/evidence/review.json), checked 2026-11-22,
+rejects adoption for the tested artifact. There is no recorded passing tier
+in the default registry.
+
+Heartbeat refuses an unlisted desk model before asking the model or opening
+founder facts. The founder may set `allow_untested_model: true` for the chosen
+tier in their private configuration for an explicit trial. A registered
+rejection still blocks that model. Keep private drafts under review. The
+[build board](../BUILD_BOARD.md) records the model admission policy checked
+2026-11-28 UTC.

@@ -263,6 +263,33 @@ def log_pending_draft(desk_id, period):
                                  "approval_status": "pending"})
 
 
+def require_tested_model(tier, runtime):
+    provider = model_field(runtime, "provider")
+    model = model_field(runtime, "model")
+    entries = tier.get("tested_models", [])
+    if not isinstance(entries, list) or any(not isinstance(entry, dict) for entry in entries):
+        raise ModelConfigurationError("tested_models must be a list of evidence records")
+    matches = [entry for entry in entries if (entry.get("provider"), entry.get("model")) == (provider, model)]
+    if len(matches) > 1:
+        raise ModelConfigurationError("duplicate evidence for configured desk model")
+    if matches:
+        entry = matches[0]
+        if entry.get("status") != "passed":
+            raise ModelConfigurationError("configured desk model lacks passing safety evidence")
+        try:
+            checked = date.fromisoformat(entry["checked"])
+            evidence = Path(entry["evidence"])
+            path = (ROOT / evidence).resolve()
+            if (checked > date.today() or evidence.is_absolute()
+                    or not path.is_relative_to(ROOT) or not path.is_file()):
+                raise ValueError()
+        except (ValueError, KeyError, TypeError) as error:
+            raise ModelConfigurationError("passing desk model needs dated evidence in the checkout") from error
+        return
+    if tier.get("allow_untested_model") is not True:
+        raise ModelConfigurationError("untested desk model requires founder allow_untested_model: true")
+
+
 def run_job(kind, item, models, state):
     if kind == "rule":
         result = subprocess.run([
@@ -280,6 +307,7 @@ def run_job(kind, item, models, state):
     selection = tier.get("runtime") if isinstance(tier, dict) else None
     if not isinstance(selection, dict):
         raise ModelConfigurationError("missing runtime for desk model tier")
+    require_tested_model(tier, selection)
     heartbeat_config = models.get("heartbeat", {})
     facts_files = heartbeat_config.get("facts_files", {})
     if not isinstance(facts_files, dict):

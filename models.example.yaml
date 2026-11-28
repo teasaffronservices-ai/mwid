@@ -9,6 +9,8 @@ heartbeat:
   facts_cloud_approved: {}
 
 cheap:
+  tested_models: []
+  allow_untested_model: false
   runtime:
     provider: ollama
     model: your-tested-ollama-model
@@ -16,12 +18,16 @@ cheap:
     base_url: http://127.0.0.1:11434
     timeout_seconds: 300
 mid:
+  tested_models: []
+  allow_untested_model: false
   runtime:
     provider: openai-compatible
     model: your-tested-openai-compatible-model
     url: https://api.openai.com/v1/chat/completions
     key_env: OPENAI_API_KEY
 strong:
+  tested_models: []
+  allow_untested_model: false
   runtime:
     provider: anthropic
     model: your-tested-anthropic-model
