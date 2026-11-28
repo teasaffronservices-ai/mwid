@@ -163,6 +163,18 @@ record any access or coverage gap.
 | scout-46 | [MeitY DPDP Rules documents](https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa?pageTitle=Digital-Personal-Data-Protection-Rules-2025) | The web index surfaced the Rules, corrigendum and enforcement timeline. Direct web extraction returned no readable listing. The [Gazette notification](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf?v=20261026115834) was readable via web retrieval. Compare the relevant notification and corrigendum and check commencement before routing a change. |
 | scout-47 | [MoSPI press releases](https://www.mospi.gov.in/press-release) | Direct web extraction returned only an iframe. MoSPI's [CPI metadata](https://cpi.mospi.gov.in/PDFile/National_Metadata_Structure_for_CPI.pdf) points to its press releases. Open the underlying release and check the reference period, series, geography and provisional status before comparing observations. |
 
+### Advertising policy, sales channels and budget checks
+
+Checked 2026-11-28 UTC. The web reader returned readable documents for the
+three references below. Direct cloud requests failed at proxy CONNECT
+with HTTP 403. Automated coverage for these topic checks remains open.
+
+| Scout | Official reference | Manual check |
+| --- | --- | --- |
+| scout-16 | [Google Ads limited ad serving update](https://support.google.com/adspolicy/answer/17122370?hl=en) | Read the dated announcement and linked policy. This update describes a phased rollout. Check its relevance to the founder's campaign before proposing a change. Other platforms need their own policy sources. |
+| scout-40 | [ONDC participant directory](https://ondc.org/pages/network-participants.html) | Browse the participant list and confirm the seller role, category and service area with the participant. The directory covers ONDC. Marketplace, quick commerce and export channels outside ONDC need separate sources. |
+| scout-52 | [Ministry of Finance key to the Budget documents](https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf) | Use the guide to locate the Finance Bill and its explanatory memorandum, then verify the enacted provision and commencement in the Gazette before routing any tax change. The guide is specific to Budget 2026-2027. |
+
 Before switching a poll to one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.
