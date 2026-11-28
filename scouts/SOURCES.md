@@ -175,6 +175,18 @@ with HTTP 403. Automated coverage for these topic checks remains open.
 | scout-40 | [ONDC participant directory](https://ondc.org/pages/network-participants.html) | Browse the participant list and confirm the seller role, category and service area with the participant. The directory covers ONDC. Marketplace, quick commerce and export channels outside ONDC need separate sources. |
 | scout-52 | [Ministry of Finance key to the Budget documents](https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf) | Use the guide to locate the Finance Bill and its explanatory memorandum, then verify the enacted provision and commencement in the Gazette before routing any tax change. The guide is specific to Budget 2026-2027. |
 
+### Scam alerts, trade fairs and dataset discovery
+
+Checked 2026-11-28 UTC. Direct cloud requests to the CERT-In activity page,
+ITPO event page and OGD catalog failed at proxy CONNECT with HTTP 403.
+These references support manual discovery. Polling coverage remains open.
+
+| Scout | Official reference | Evidence and manual check |
+| --- | --- | --- |
+| scout-18 | [CERT-In current activity](https://www.cert-in.org.in/s2cMainServlet?pageid=PUBWEL03) | Web retrieval initially surfaced the activity page and timed out on recheck. Read a relevant dated consumer scam alert and route defensive steps through the security desk. Verify suspicious messages through a known official channel. |
+| scout-33 | [ITPO event detail](https://www.itpo.gov.in/itpo-event-detail?id=e2b38bb8-e2e3-4e3d-ad35-87c605579624) and [PIB trade fair release](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335428&lang=1&reg=1) | The ITPO page had no extractable lines. The PIB release was readable. Confirm venue, category, dates and application status with the organiser before proposing attendance or a stall. Local fairs outside ITPO need separate sources. |
+| scout-39 | [Open Government Data catalog](https://www.data.gov.in/catalogs) | Web retrieval initially surfaced the catalog and timed out on recheck. Select a dataset by sector and geography, then read its publisher, reference period and coverage before drawing a market inference. |
+
 Before switching a poll to one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.
