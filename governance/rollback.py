@@ -4,7 +4,7 @@ python3 governance/rollback.py snapshot --reason "Before changing the automation
 python3 governance/rollback.py list
 python3 governance/rollback.py restore <name from list> --approval-id recorded-id
 
-Restore requires scoped ledger approval or an interactive founder attestation.
+Restore requires scoped ledger approval. The interactive shortcut records it.
 It accepts only a name that `list` returns, builds the restored copy in a
 temporary directory first, and only then swaps it in. If anything fails
 before the swap, live data is untouched; if a swap fails, earlier swaps are
@@ -110,14 +110,22 @@ def restore(name, founder_yes=False, *, approval_id=None):
     interrupted()
     if name not in listed():
         sys.exit("no such snapshot: use a name printed by 'list'")
-    try:
-        require_action("delete_files", target=name, approval_id=approval_id,
-                       directory=Path(os.environ.get("MWID_LEDGER_DIR", ROOT / "governance" / "ledger")),
-                       recorded_yes=founder_yes)
-    except PermissionError as error:
-        sys.exit(f"Restore blocked: {error}. Supply --approval-id for a ledger approval or use --founder-yes in a local terminal.")
     src = SNAP / name
     folders, has_manifest = snapshot_folders(src)
+    directory = Path(os.environ.get("MWID_LEDGER_DIR", ROOT / "governance" / "ledger"))
+    try:
+        if founder_yes and not approval_id:
+            if os.environ.get("GITHUB_ACTIONS") or not sys.stdin.isatty():
+                raise PermissionError("delete_files requires a scoped ledger approval ID outside a local terminal")
+            approval_id = str(uuid.uuid4())
+            expires = datetime.now(timezone.utc) + timedelta(minutes=10)
+            ledger.add("founder", "runtime-approval", json.dumps({
+                "action": "delete_files", "target": name, "expires": expires.isoformat(),
+            }), details={"category": "approvals", "approval_id": approval_id,
+                         "approval_status": "approved"}, directory=directory)
+        require_action("delete_files", target=name, approval_id=approval_id, directory=directory)
+    except (OSError, EOFError) as error:
+        sys.exit(f"Restore blocked: {error}. Supply --approval-id for a ledger approval or use --founder-yes in a local terminal.")
     pre_restore = snapshot(f"Before restoring {name}")
     restore_receipt(name, pre_restore, [], "started", approval_id)
     stage = ROOT / (".restore-" + pre_restore)

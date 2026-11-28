@@ -60,6 +60,37 @@ class RollbackTests(unittest.TestCase):
             with self.assertRaisesRegex(SystemExit, "scoped ledger approval"):
                 self.rb.restore(name, founder_yes=True)
 
+    def test_interactive_restore_issues_and_consumes_scoped_approval(self):
+        name = self.rb.snapshot()
+        (self.tmp / "founder" / "f.txt").write_text("changed")
+        directory = self.tmp / "governance" / "ledger"
+        with mock.patch.object(sys.stdin, "isatty", return_value=True), mock.patch(
+                "builtins.input", return_value=f"delete_files {name}") as prompt:
+            self.rb.restore(name, founder_yes=True)
+        prompt.assert_called_once()
+        self.assertIn(name, prompt.call_args.args[0])
+        with next(directory.glob("*.jsonl")).open(encoding="utf-8") as stream:
+            approval, started, restored = map(json.loads, stream)
+        self.assertEqual(approval["category"], "approvals")
+        self.assertEqual(json.loads(approval["note"])["target"], name)
+        self.assertEqual(json.loads(started["note"])["approval_id"], approval["approval_id"])
+        self.assertEqual(json.loads(restored["note"])["approval_id"], approval["approval_id"])
+        self.assertEqual(self.read("founder"), "v1")
+
+    def test_interactive_restore_cannot_proceed_without_approval_row(self):
+        name = self.rb.snapshot()
+        (self.tmp / "founder" / "f.txt").write_text("changed")
+        with mock.patch.object(sys.stdin, "isatty", return_value=True):
+            with mock.patch("builtins.input", return_value="wrong snapshot"):
+                with self.assertRaisesRegex(SystemExit, "confirmation did not match"):
+                    self.rb.restore(name, founder_yes=True)
+            with mock.patch.object(self.rb.ledger, "add", return_value=None):
+                with self.assertRaisesRegex(SystemExit, "approval missing"):
+                    self.rb.restore(name, founder_yes=True)
+        self.assertFalse(list((self.tmp / "governance" / "ledger").glob("*.jsonl")))
+        self.assertEqual(self.read("founder"), "changed")
+        self.assertEqual(self.rb.listed(), [name])
+
     def read(self, k):
         return (self.tmp / k / "f.txt").read_text()
 

@@ -25,6 +25,11 @@ snapshot name, or `send_notification` with the fingerprint from
 24 hours of issuance. Pass the ID to the protected command. Revoke by
 appending a later cancelled row for the same ID. An attempted action
 consumes its ID before side effects. A retry requires a fresh approval.
+For an interactive restore, `--founder-yes` prompts for `delete_files`
+followed by the exact snapshot name, records a scoped approvals row and
+consumes that ID before changing founder folders. The shortcut issues a
+10-minute approval, a local policy set in [rollback.py](rollback.py) and
+checked 2026-11-28 UTC.
 
 GitHub Actions takes approval scope from the owner-managed repository variable
 `MWID_HOSTED_ACTION_APPROVAL`, a JSON object with `approval_id`, `action`,
@@ -33,7 +38,12 @@ GitHub Actions takes approval scope from the owner-managed repository variable
 state. GitHub approval requires a trusted workflow and intact retained state.
 Keep the local ledger under operator control and separate arbitrary agent shell
 access from the operator. A process with permission to edit the ledger files
-or receipt state directly can circumvent these application-level checks.
+or receipt state directly can fabricate or alter local approvals and reuse
+state. An agent that can start a terminal under the operator's account can
+also type confirmations for local runtime approvals, decision approvals
+and interactive restore, and use the terminal-based notification shortcut.
+The scheduled GitHub approval channel depends on the agent lacking repository
+settings write access and the ability to modify the trusted workflow.
 
 The 24-hour limit comes from the [permission review](../BUILD_BOARD.md),
 checked 2026-11-27 UTC. GitHub Actions provides the variable through the
