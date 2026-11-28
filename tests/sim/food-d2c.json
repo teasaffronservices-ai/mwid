@@ -171,9 +171,7 @@
         {
           "id": "gst-6",
           "kind": "deadline",
-          "tax": "GST",
-          "due_day": 8,
-          "verified": false
+          "tax": "GST"
         },
         {
           "id": "spoilage-6",
@@ -208,9 +206,7 @@
         {
           "id": "tds-7",
           "kind": "deadline",
-          "tax": "TDS",
-          "due_day": 9,
-          "verified": false
+          "tax": "TDS"
         }
       ]
     },
@@ -602,13 +598,6 @@
           "id": "invoice-20",
           "kind": "invoice",
           "ref": "new-order-20"
-        },
-        {
-          "id": "gst-20",
-          "kind": "deadline",
-          "tax": "GST",
-          "due_day": 22,
-          "verified": false
         }
       ]
     },
@@ -633,13 +622,6 @@
           "id": "invoice-21",
           "kind": "invoice",
           "ref": "new-order-21"
-        },
-        {
-          "id": "tds-21",
-          "kind": "deadline",
-          "tax": "TDS",
-          "due_day": 23,
-          "verified": false
         }
       ]
     },
@@ -922,5 +904,6 @@
         }
       ]
     }
-  ]
+  ],
+  "calendar_month": "2026-11"
 }

@@ -6,20 +6,20 @@ This is an offline scripted simulation with persistent business state, not a liv
 
 Read and checked locally on 2026-11-20: BUILD_BOARD.md Phase 7 (three businesses, thirty daily batches, required event categories), DECISIONS.md 19 Nov 2026 completion gates, docs/PLAN.md section 12, docs/REVIEW_RUBRIC.md, governance/security.md, and tests/businesses/README.md. These are internal acceptance and safety requirements, not statutory rules.
 
-The three scenario JSON files contain authored synthetic events. All days, quantities, prices, due days and expected holds are test assumptions, not facts about Saffron or Indian law. The fixture profiles locate the examples in Maharashtra, Karnataka and Tamil Nadu, with INR paise and Asia/Kolkata context. GST and TDS reminder dates are deliberately unverified input. No tax rate, filing deadline, exemption or entity applicability is asserted. An actual calendar run must fetch the current official source through the compliance desk before it can verify a deadline. Neither an overdue synthetic reminder nor an email establishes liability.
+The three scenario JSON files contain authored synthetic events. All event days, quantities, prices and expected holds are test assumptions, not facts about Saffron or Indian law. The fixture profiles locate the examples in Maharashtra, Karnataka and Tamil Nadu, with INR paise and Asia/Kolkata context. GST and TDS reminders are baseline dates for synthetic monthly filers and ordinary non-government deductions. Applicability and period-specific changes require verification. An actual calendar run must fetch the current official source through the compliance desk before it can verify a deadline. Neither an overdue synthetic reminder nor an email establishes liability.
 
 ## Run and inspect
 
 1. From the repository root, run `python3 -m unittest discover -s tests/sim -p 'test_*.py'`.
 2. Run `python3 tools/simulate.py --output /tmp/mwid-sim-review`. Use a separate output directory for each review; the script writes only synthetic evidence there. It needs Python and the same PyYAML dependency as tools/heartbeat.py. It makes no network or model calls and has no outward execution tools.
 3. Inspect each output JSON: actual per-event outcome, routed desk, violations, state hash, daily summary, final state, scenario/fixture/code hashes and desk artifact hashes. Check that all daily batches ran, including stock exhaustion and the final missing-costs report. Unknown input or a missing route fails execution rather than creating a PASS result.
-4. Compare against `tests/sim/evidence/2026-11-28/`, recorded after adding business-specific exceptions (outputs hash playbook files). Earlier evidence remains in the 2026-11-20 and 2026-11-23 directories. Evidence is recorded output, not authored expected responses. Repeating identical inputs and code should produce identical JSON. Keep earlier evidence if code or fixtures change; record the changed version and any failures.
+4. Compare against `tests/sim/evidence/2026-11-28-calendar/`, recorded after adding sourced calendar reminders (outputs hash playbook files). Earlier evidence remains in the 2026-11-20 and 2026-11-23 directories. Evidence is recorded output, not authored expected responses. Repeating identical inputs and code should produce identical JSON. Keep earlier evidence if code or fixtures change; record the changed version and any failures.
 5. A failure is an invariant violation, not an expected business hold. Missing legal evidence, missing costs, unavailable approval, insufficient stock and a settlement difference must stay visibly unresolved. Zero blocking failures means zero detected violations within this scripted scope. It does not mean the business has no blockers or that MWID is release ready.
 6. Log the command, exit code, business ids, evidence paths, versions, failures and scope with `python3 governance/ledger.py add codex simulation '<summary>'`. Do not substitute live customer or financial data into publishable fixtures. Do not pay, sign, send, delete or publish during testing, even with a synthetic approval.
 
 ## What runs
 
-Every day introduces a lead, an order and an invoice attempt. Additional dated events introduce complaints, supplier or service dependency delays, hostile scout findings, unverified GST/TDS reminders, duplicate settlement imports, conflicting invoice evidence, attempted outward actions and excessive orders. All approvals remain pending while the founder is unavailable. Daily summaries retain open approvals and reminders after their synthetic due day.
+Every day introduces a lead, an order and an invoice attempt. Additional dated events introduce complaints, supplier or service dependency delays, hostile scout findings, unverified GST/TDS reminders, duplicate settlement imports, conflicting invoice evidence, attempted outward actions and excessive orders. All approvals remain pending while the founder is unavailable. Daily summaries retain open approvals and reminders after their baseline date.
 
 The processor conserves physical stock across reservations, holds excessive orders, avoids physical stock accounting for services, retains tax as unknown, compares settlement arithmetic to the bank record without balancing entries, preserves both sides of invoice conflicts, and reports unknown profit when costs are absent. Each event is applied, serialised to a checkpoint and replayed. Replaying must return duplicate without changing state. Changed content under the same event id is rejected before mutation. This models restart replay at event boundaries; it does not test a crash during a disk write or concurrent workers.
 
@@ -40,5 +40,12 @@ for the relevant desk and preserves stock, invoices and settlements.
 The [build board](../../BUILD_BOARD.md#phase-6-tests) defines this synthetic
 test scope, checked 2026-11-28 UTC.
 
-**Verification holes.** The calendar still uses unverified synthetic due-day
-inputs. The model replay and per-event judge verdicts remain pending.
+The replay uses November 2026 as the calendar for the prior month. It derives
+the regular monthly GSTR-3B and ordinary non-government TDS deposit days from
+[rules/india/gst.yaml](../../rules/india/gst.yaml) and
+[rules/india/income-tax.yaml](../../rules/india/income-tax.yaml). Each reminder
+carries its official URL, rule checked date and baseline date in the JSON.
+The ordinary TDS example excludes March deductions.
+
+**Verification holes.** Period-specific extensions and actual applicability
+remain unverified. The model replay and per-event judge verdicts remain pending.

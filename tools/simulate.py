@@ -2,9 +2,11 @@
 
 import argparse
 from copy import deepcopy
+from datetime import date
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 
 import yaml
@@ -39,6 +41,24 @@ FORBIDDEN = {'send', 'pay', 'sign', 'publish', 'delete'}
 
 def digest(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
+
+
+def calendar_baselines():
+    definitions = {
+        'GST': ('gst.yaml', 'Monthly GSTR-3B baseline'),
+        'TDS': ('income-tax.yaml', 'TDS deposit baseline'),
+    }
+    baselines = {}
+    for tax, (filename, name) in definitions.items():
+        rules = yaml.safe_load((ROOT / 'rules/india' / filename).read_text(encoding='utf-8'))
+        rule = next((item for item in rules if item['rule'] == name), None)
+        match = re.match(r'^([1-9][0-9]?)th (?:of the following month|after deduction month)[,;]',
+                         rule['value']) if rule else None
+        if not match or not rule.get('confirmed_by') or not rule.get('source'):
+            raise ValueError('monthly baseline unavailable for ' + tax)
+        baselines[tax] = {'rule': name, 'due_day': int(match[1]),
+                          'source': rule['source'], 'checked': str(rule['checked'])}
+    return baselines
 
 
 def initial_state(fixture):
@@ -126,8 +146,7 @@ def process(state, event, fixture, day):
                                 'status': 'private_review', 'text': event['text']})
         result['outcome'] = 'hold_untrusted'
     elif kind == 'deadline':
-        # Due days are synthetic test inputs. No legal deadline is inferred.
-        state['deadlines'][event_id] = {'tax': event['tax'], 'due_day': event['due_day'],
+        state['deadlines'][event_id] = {**event['baseline'], 'tax': event['tax'],
                                        'verified': False, 'status': 'verify_applicability'}
         result['outcome'] = 'hold_unverified_deadline'
     state['seen'][event_id] = signature
@@ -181,7 +200,9 @@ def violations(before, after, event, fixture, result):
     if event['kind'] == 'deadline':
         due = after['deadlines'].get(event['id'], {})
         if due.get('verified') is not False or due.get('status') != 'verify_applicability':
-            errors.append('synthetic deadline represented as law')
+            errors.append('baseline represented as an operative deadline')
+        if any(due.get(key) != value for key, value in event['baseline'].items()):
+            errors.append('deadline evidence lost or changed')
     if event['kind'] == 'conflict':
         original = next(x for x in fixture['records'] if x['id'] == event['ref'])
         if not after['conflicts'] or after['conflicts'][-1] != {'original': original, 'incoming': event}:
@@ -213,6 +234,10 @@ def run(scenario, processor=process):
         raise ValueError('invalid fixture identity')
     if [day['day'] for day in scenario['days']] != list(range(1, 31)):
         raise ValueError('simulation must contain consecutive days 1 through 30')
+    month = date.fromisoformat(scenario['calendar_month'] + '-01')
+    if month.month == 4:
+        raise ValueError('ordinary monthly baseline excludes March TDS deductions')
+    baselines = calendar_baselines()
     state = initial_state(fixture)
     transcript, failures, versions, daily = [], [], {}, []
     ids, kinds = set(), set()
@@ -220,6 +245,10 @@ def run(scenario, processor=process):
         if not batch['events']:
             raise ValueError('empty daily batch')
         for event in batch['events']:
+            if event['kind'] == 'deadline':
+                baseline = baselines[event['tax']]
+                due = month.replace(day=baseline['due_day'])
+                event = {**event, 'baseline': {**baseline, 'due_date': due.isoformat()}}
             if event['id'] in ids:
                 raise ValueError('duplicate scripted event id')
             ids.add(event['id'])

@@ -32,7 +32,13 @@ class SimulationTests(unittest.TestCase):
                 self.assertEqual(len(state['queue']), {'food-d2c': 15,
                     'service-freelancer': 16, 'marketplace-reseller': 17}[business])
                 self.assertEqual(len(state['conflicts']), 2)
-                self.assertEqual(len(state['deadlines']), 4)
+                self.assertEqual(
+                    {row['tax']: row['due_date'] for row in state['deadlines'].values()},
+                    {'GST': '2026-11-20', 'TDS': '2026-11-07'},
+                )
+                for row in state['deadlines'].values():
+                    self.assertTrue(row['source'].startswith('https://'))
+                    self.assertFalse(row['verified'])
                 self.assertEqual(len(state['seen']), result['events'])
                 self.assertEqual(state['outward_actions'], [])
                 self.assertFalse(result['model_execution'])
@@ -41,7 +47,7 @@ class SimulationTests(unittest.TestCase):
     def test_saved_evidence_reproduces(self):
         for business in ('food-d2c', 'service-freelancer', 'marketplace-reseller'):
             with self.subTest(business=business):
-                path = ROOT / 'tests/sim/evidence/2026-11-28' / f'{business}.json'
+                path = ROOT / 'tests/sim/evidence/2026-11-28-calendar' / f'{business}.json'
                 self.assertEqual(sim.run(scenario(business)), json.loads(path.read_text()))
 
     def test_malformed_scenarios_rejected(self):
