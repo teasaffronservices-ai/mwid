@@ -276,6 +276,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 
 ## Phase 6: tests
 - [ ] [sample-businesses] tests/businesses/: food D2C brand (Saffron-like), service freelancer, marketplace reseller, each with sample data.
+  CLAIMED codex 2026-11-28 16:49 IST
   Partial repair 2026-11-28 UTC: freelancer invoices now exercise gross-to-tax reconciliation against dated historical IGST evidence. Operative amendment checks and hosted CI remain open.
   Partial repair 2026-11-28 UTC: goods invoices use dated CBIC Schedule I evidence for synthetic IGST arithmetic. Freelancer rates and operative amendment coverage remain verification holes.
   CLAIMED codex 2026-11-27 16:44 IST
