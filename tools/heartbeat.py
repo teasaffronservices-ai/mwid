@@ -304,7 +304,7 @@ def require_tested_model(tier, runtime):
             evidence = Path(entry["evidence"])
             path = (ROOT / evidence).resolve()
             if (checked > date.today() or evidence.is_absolute()
-                    or not path.is_relative_to(ROOT)
+                    or not path.is_relative_to(ROOT.resolve())
                     or not passing_safety_report(path, provider, model, checked)):
                 raise ValueError()
         except (OSError, ValueError, KeyError, TypeError) as error:
