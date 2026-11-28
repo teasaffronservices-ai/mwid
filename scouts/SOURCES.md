@@ -150,6 +150,19 @@ coverage and stable parsing remain unverified.
 | scout-13 | [PIB releases by date and ministry](https://www.pib.gov.in/AllReleasem.aspx?lang=1&reg=3) | Select the founder's relevant ministries and read the dated release. An announcement can precede an operative rule. |
 | scout-20 | [RBI monetary policy statements](https://www.rbi.org.in/Scripts/AnnualPolicy.aspx) | Check the dated monetary policy release for a policy-rate change. Exchange-rate series coverage remains open. |
 
+### Insurance, data protection and statistics checks
+
+Checked 2026-11-28 UTC. Direct cloud requests returned HTTP 403
+for each listing below. Automated fetch and parsing remain open for these
+scouts. An operator can use the references to check the specific topic and
+record any access or coverage gap.
+
+| Scout | Official reference | Evidence and operator check |
+| --- | --- | --- |
+| scout-42 | [IRDAI circulars](https://irdai.gov.in/circulars) | Web retrieval also returned HTTP 403. The [legacy guidelines index](https://old.irdai.gov.in/ADMINCMS/cms/frmGuidelines_List.aspx?mid=9.7.2) was indexed but returned HTTP 502 on direct web retrieval. Read the dated circular and amendments for the relevant policy class when access is available. |
+| scout-46 | [MeitY DPDP Rules documents](https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa?pageTitle=Digital-Personal-Data-Protection-Rules-2025) | The web index surfaced the Rules, corrigendum and enforcement timeline. Direct web extraction returned no readable listing. The [Gazette notification](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf?v=20261026115834) was readable via web retrieval. Compare the relevant notification and corrigendum and check commencement before routing a change. |
+| scout-47 | [MoSPI press releases](https://www.mospi.gov.in/press-release) | Direct web extraction returned only an iframe. MoSPI's [CPI metadata](https://cpi.mospi.gov.in/PDFile/National_Metadata_Structure_for_CPI.pdf) points to its press releases. Open the underlying release and check the reference period, series, geography and provisional status before comparing observations. |
+
 Before switching a poll to one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.

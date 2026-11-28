@@ -209,6 +209,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [ ] [scout-sources] scouts/sources.yaml: real sources for all 52 scouts.
   CLAIMED codex 2026-11-28 15:45 IST
   CLAIMED codex 2026-11-28 01:51 IST
+  Partial repair 2026-11-28 UTC: added dated manual references and fetch evidence for IRDAI, MeitY and MoSPI. HTTP 403 still blocks cloud checks of those listings.
   Partial repair 2026-11-27 UTC: dated official topic paths and manual checks for CGST, FSSAI, PIB and RBI in scouts/SOURCES.md. Cloud proxy 403 blocked automated verification.
   CLAIMED codex 2026-11-27 11:49 IST
   Partial repair 2026-11-27 UTC: checker inventory separates manual work from polling; scouts/SOURCES.md records dated per-source probe outcomes. Topic endpoint coverage is still open because cloud access blocked verification.
