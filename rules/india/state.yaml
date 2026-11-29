@@ -51,6 +51,9 @@
   applies_to: Bengaluru freelancer and employers operating in Karnataka
   value: 'Employees: employer registration, deduction and remittance apply under the state schedule. Self-employed persons use enrolment rather than assuming payroll registration covers them. Obtain occupation, standing, GST status and salary details, then verify the current schedule and exemptions before proposing an amount.'
   source: https://ptax.karnataka.gov.in/faq
+  corroborating_source: https://www.gst.karnataka.gov.in/Profession.aspx
+  corroborating_checked: '2026-11-29'
+  corroborating_note: The Commercial Taxes Department lists employer records and registration issuances. Read the applicable notification separately before assessing current rates or exemptions.
   checked: "2026-11-26"
   next_check: "2027-01-12"
   screening_states:
@@ -150,6 +153,9 @@
   screening_states:
   - Kerala
   source: https://lsgd.kerala.gov.in/wp-content/uploads/2024/08/kerala__municipality__act_1994.pdf
+  corroborating_source: https://ksad.kerala.gov.in/wp-content/uploads/2024/11/ProfessionTax.pdf
+  corroborating_checked: '2026-11-29'
+  corroborating_note: State Audit Department guidance covers the employer list and the employer role in assessment and remittance. Check the local body resolution and assessment separately.
   checked: "2026-11-26"
   next_check: "2027-02-04"
   confirmed: "2026-11-26 figure match (tools/rule_figures.py): source HTTP 200, figures 245, 252, 1994 found in its text. Amending notifications not read; a person must read them at next_check."
