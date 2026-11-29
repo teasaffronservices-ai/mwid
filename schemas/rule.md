@@ -37,3 +37,17 @@ quote. A match only confirms the presence of the text.
 
 The validator requires both fields for every manual confirmation. Source
 availability can still limit verification during a subsequent recheck.
+
+An official `corroborating_source` must differ from the primary URL and
+satisfy the same primary-source URL checks. Record `corroborating_checked`
+and `corroborating_note` for new entries, with the scope the source supports.
+See the [single-source rule review](../BUILD_BOARD.md), checked 2026-11-29 UTC.
+
+**Verification hole: state gate corroboration.** Rules governing whether to ask
+for profession tax evidence can still lack a second official source. The
+validator names those rules. Direct cloud retrieval of the state gate sources
+failed on 2026-11-29 UTC. The Finance Department's
+[response to the Third State Finance Commission](https://finance.cg.gov.in/state_finance_commission/TSFC/Reports/English/Com_book.pdf)
+was indexed with the state response in web search and corroborates Chhattisgarh's non-levy.
+Direct web retrieval timed out. The response leaves the effective date of the
+original notification unverified.

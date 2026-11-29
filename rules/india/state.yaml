@@ -273,6 +273,9 @@
   non_levying_states: [Chhattisgarh]
   effective_from: '2011-04-01'
   source: https://comtax.cg.nic.in/pages/74.pdf
+  corroborating_source: https://finance.cg.gov.in/state_finance_commission/TSFC/Reports/English/Com_book.pdf
+  corroborating_checked: '2026-11-29'
+  corroborating_note: The state response to the Third State Finance Commission says profession tax had been abolished and declines to revive it. It does not date the exemption notification.
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Jammu and Kashmir profession tax applicability

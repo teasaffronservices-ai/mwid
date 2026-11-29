@@ -181,6 +181,15 @@ def validate_rules(text, label, today=None):
         source_problem = source_error(block)
         if source_problem:
             errors.append(f'{at}: {source_problem}')
+        if 'corroborating_source' in block:
+            corroboration = block['corroborating_source']
+            problem = source_error({'source': corroboration})
+            if problem:
+                errors.append(f'{at}: corroborating {problem}')
+            elif corroboration == block.get('source'):
+                errors.append(f'{at}: corroborating source must differ from the primary source')
+        elif block.get('screening_states') or block.get('non_levying_states'):
+            warnings.append(f'{at}: {name}: independent authority evidence pending')
         if block.get('confirmed_by') in ('builder-read', 'person'):
             quote, locator = block.get('quote'), block.get('locator')
             if not isinstance(quote, str) or not quote.strip() or len(quote) > 300:

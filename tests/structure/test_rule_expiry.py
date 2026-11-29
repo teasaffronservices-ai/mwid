@@ -33,7 +33,7 @@ class RuleRecheckExitTests(unittest.TestCase):
 def rule():
     return dict(rule='Synthetic payroll rule', applies_to='Synthetic employer', value='Evidence only',
                 source='https://example.gov.in/act', checked='2026-11-22', next_check='2026-12-01',
-                screening_states=['Demo State'])
+                screening_states=['Demo State'], corroborating_source='https://other.gov.in/act')
 
 
 class RuleExpiryTests(unittest.TestCase):
@@ -48,6 +48,19 @@ class RuleExpiryTests(unittest.TestCase):
                 self.assertFalse(validate_rules(
                     yaml.safe_dump([block]), "fixture", date(2026, 11, 23)
                 )[0])
+
+    def test_gate_corroboration_must_be_distinct_and_official(self):
+        block = rule()
+        today = date(2026, 11, 23)
+        for source in (block["source"], "https://example.com/summary"):
+            with self.subTest(source=source):
+                block["corroborating_source"] = source
+                errors, _ = validate_rules(yaml.safe_dump([block]), "fixture", today)
+                self.assertTrue(any("corroborating" in error for error in errors))
+        del block["corroborating_source"]
+        errors, warnings = validate_rules(yaml.safe_dump([block]), "fixture", today)
+        self.assertFalse(errors)
+        self.assertTrue(any("independent authority evidence pending" in warning for warning in warnings))
 
     def test_warning_starts_seven_days_before_and_names_rule(self):
         text = yaml.safe_dump([rule()])
