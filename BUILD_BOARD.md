@@ -216,6 +216,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-28 18:52 IST
   CLAIMED codex 2026-11-28 15:45 IST
   CLAIMED codex 2026-11-28 01:51 IST
+  Partial repair 2026-11-29 UTC: added manual reference-rate and government scheme discovery checks with dated fetch outcomes. The cloud returned HTTP 403 and automated coverage remains open.
   Partial repair 2026-11-28 UTC: added CERT-In activity, ITPO and OGD catalog manual checks with dated cloud proxy and web extraction results. Automated topic coverage remains open.
   Partial repair 2026-11-28 UTC: recorded readable official references and manual checks for Google Ads policy, ONDC participants and Budget documents. Proxy CONNECT returned HTTP 403 on all three cloud requests.
   Partial repair 2026-11-28 UTC: added dated manual references and fetch evidence for IRDAI, MeitY and MoSPI. HTTP 403 still blocks cloud checks of those listings.

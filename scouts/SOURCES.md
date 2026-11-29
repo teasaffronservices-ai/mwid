@@ -187,6 +187,18 @@ These references support manual discovery. Polling coverage remains open.
 | scout-33 | [ITPO event detail](https://www.itpo.gov.in/itpo-event-detail?id=e2b38bb8-e2e3-4e3d-ad35-87c605579624) and [PIB trade fair release](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335428&lang=1&reg=1) | The ITPO page had no extractable lines. The PIB release was readable. Confirm venue, category, dates and application status with the organiser before proposing attendance or a stall. Local fairs outside ITPO need separate sources. |
 | scout-39 | [Open Government Data catalog](https://www.data.gov.in/catalogs) | Web retrieval initially surfaced the catalog and timed out on recheck. Select a dataset by sector and geography, then read its publisher, reference period and coverage before drawing a market inference. |
 
+### Reference rates and government schemes
+
+Checked 2026-11-29 UTC. Direct cloud requests to the RBI archive, FBIL and
+myScheme returned HTTP 403. The web reader extracted the RBI archive page
+and the myScheme search interface. The FBIL page had no extractable lines.
+Automated retrieval and date coverage remain verification holes.
+
+| Scout | Official reference | Manual check |
+| --- | --- | --- |
+| scout-20 | [RBI reference rate archive](https://www.rbi.org.in/Scripts/ReferenceRateArchive.aspx) and [FBIL](https://www.fbil.org.in/) | Use the RBI archive for historical observations and check FBIL for the current dated reference observation. Record the currency pair, observation date and benchmark before comparing rates. Obtain the actual conversion quote and fees from the bank. |
+| scout-32 | [myScheme search](https://search.myscheme.gov.in/) | Search by state and relevant business category. Open the administering department's current scheme document and verify eligibility, application status and the evidence it requires before recommending an application. |
+
 Before switching a poll to one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.
