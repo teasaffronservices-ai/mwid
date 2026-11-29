@@ -48,4 +48,14 @@ carries its official URL, rule checked date and baseline date in the JSON.
 The ordinary TDS example excludes March deductions.
 
 **Verification holes.** Period-specific extensions and actual applicability
-remain unverified. The model replay and per-event judge verdicts remain pending.
+remain unverified. The configured model replay and per-event verdicts remain pending. The cheap
+tier in this checkout has no runtime, checked 2026-11-29 UTC.
+
+To produce model evidence, configure the cheap tier with a versioned model
+identifier and run `python tools/replay_simulation.py --models /path/to/models.yaml --output /path/to/new-report`.
+The runner sends synthetic inputs to the configured runtime in daily desk
+batches, saves each draft and grades each event against the oracle. FAIL and
+UNCLEAR both produce a failing exit. The model judge is a first pass for
+review. Use a new output directory to preserve earlier evidence.
+The [simulation acceptance](../../BUILD_BOARD.md#phase-6-tests) and
+[heartbeat model adapter](../../tools/heartbeat.py) were checked 2026-11-29 UTC.

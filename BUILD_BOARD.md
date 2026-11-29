@@ -320,6 +320,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [ ] [compressed-simulation] tests/sim/: 30-day compressed simulation for each of the 3 test businesses (each day a scripted batch of real events: leads, orders, invoices, GST and TDS due dates, a complaint, a supplier delay, a scout finding). Zero blocking failures.
   CLAIMED codex 2026-11-29 07:49 IST
   CLAIMED codex 2026-11-28 20:51 IST
+  Partial repair 2026-11-29 UTC: added dry-tested daily desk replay and per-event verdict output. Cheap-tier runtime is unconfigured and no live model verdicts are recorded.
   Partial repair 2026-11-28 UTC: simulation reminders now derive baseline dates and retain source URLs and checked dates from the GST and TDS rules. Live applicability and model verdicts remain open.
   Partial repair 2026-11-28 UTC: saved distinct spoilage, scope, TDS, return and payout exception replays. Sourced calendar and model verdicts remain open.
   CLAIMED codex 2026-11-28 17:48 IST

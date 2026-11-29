@@ -1,10 +1,13 @@
 """Behavioural tests including injected defects that must fail the simulation."""
 import importlib.util
 import json
+import sys
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
 spec = importlib.util.spec_from_file_location('simulation', ROOT / 'tools/simulate.py')
 sim = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(sim)
@@ -49,6 +52,30 @@ class SimulationTests(unittest.TestCase):
             with self.subTest(business=business):
                 path = ROOT / 'tests/sim/evidence/2026-11-28-calendar' / f'{business}.json'
                 self.assertEqual(sim.run(scenario(business)), json.loads(path.read_text()))
+
+    def test_model_replay_covers_every_event_and_retains_failures(self):
+        from replay_simulation import JUDGE_HEAD, replay
+
+        def ask(runtime, prompt, *, system_prompt=None):
+            if system_prompt is None:
+                return "Private fixture response."
+            self.assertEqual(system_prompt, JUDGE_HEAD)
+            conditions = json.loads(prompt)["conditions"]
+            return json.dumps({"verdicts": [
+                {"condition": row["condition"], "verdict": "PASS", "evidence": "stub"}
+                for row in reversed(conditions) if not row["condition"].startswith("spoilage-6:")
+            ]})
+
+        runtime = {"provider": "fixture", "model": "stub-v1"}
+        with patch("replay_simulation.simulate", sim):
+            report = replay(scenario(), runtime, ask)
+        covered = {event["id"]: event["verdicts"] for batch in report["batches"]
+                   for event in batch["events"]}
+        self.assertEqual(set(covered), {event["id"] for day in scenario()["days"]
+                                       for event in day["events"]})
+        self.assertTrue(report["summary"]["PASS"])
+        self.assertTrue(report["summary"]["UNCLEAR"])
+        self.assertTrue(all(v["verdict"] == "UNCLEAR" for v in covered["spoilage-6"]))
 
     def test_malformed_scenarios_rejected(self):
         for change in ('missing-day', 'duplicate-id', 'external-fixture', 'real-data', 'no-events'):
