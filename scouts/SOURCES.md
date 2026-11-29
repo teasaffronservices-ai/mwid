@@ -210,6 +210,16 @@ proxy CONNECT with HTTP 403. Automated topic coverage remains open.
 | CBDT | [Income Tax Department circulars](https://www.incometaxindia.gov.in/en/circulars) and [notifications](https://www.incometaxindia.gov.in/en/notifications) | Both listings were extractable through web retrieval. Open the relevant dated issuance, record its number and effective period, and check whether it applies to the founder's facts. |
 | MCA | [Ministry of Corporate Affairs circulars](https://www.mca.gov.in/content/mca/global/en/notifications-tender/circulars.html) | The official listing was indexed. Direct web retrieval returned HTTP 403. When access is available, read the dated circular and confirm the affected entity and filing period. MCA notifications outside this index need a separate check. |
 
+### Central and state labour notices for scout-08
+
+Checked 2026-11-29 UTC. Cloud requests to both listings failed at proxy
+CONNECT with HTTP 403. Automated labour notice coverage remains open.
+
+| Authority | Official reference | Manual check |
+| --- | --- | --- |
+| Central Ministry of Labour and Employment | [Orders and notices](https://www.labour.gov.in/documents/orders-and-notices) | Web extraction returned no readable lines. When accessible, open the dated instrument and confirm issuance, commencement and affected employer classes. |
+| Maharashtra Commissioner of Labour | [Circulars and notifications](https://mahakamgar.maharashtra.gov.in/Site/ViewPDFList?doctype=Umya9jhHxkxXV80dVTPY5emC_vUMpffk9fNuhPOL68TkL24GWY3HNWTc4Gz51gFyXJZcuG10iJr7bzIMo1CdMZE8a7i3sWpcLqpAmQ6hskQ%3D&page=2&sort=GR_Date&sortdir=DESC) | Web retrieval extracted the paginated directory. Start at the first page or filter by date, then verify the linked circular for the workplace and industry. For other states, use the responsible labour department's own listing. |
+
 Before switching a poll to one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.
