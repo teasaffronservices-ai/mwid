@@ -223,6 +223,11 @@ On 2026-11-29 UTC, scout-07 and scout-08 moved from homepage polling to the
 manual checklist. Both topic URLs in the registry returned proxy CONNECT
 HTTP 403 from the cloud. The table above retains the historical homepage probes.
 
+The PIB and RBI scouts also switched from generic homepages to manual topic
+checks on 2026-11-29 UTC. Fresh direct requests to the PIB release listing and
+RBI policy statements listing failed at proxy CONNECT with HTTP 403.
+The separate RBI reference-rate and FBIL checks above still apply.
+
 Before enabling a poll on one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.

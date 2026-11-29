@@ -248,24 +248,16 @@
   scout: Industry news
   desk: Strategy
   cadence: daily
-  url: https://www.pib.gov.in/
+  url: https://www.pib.gov.in/AllReleasem.aspx?lang=1&reg=3
   kind: page
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
+  checked: '2026-11-29'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.pib.gov.in/index.aspx?reg=48&lang=2
-    bytes: 311134
-    sha256: 59480ceecab3058c33632938e05eaf0d46a64ecb7c22926549c44e0c2910b1af
-    content_type: text/html; charset=utf-8
-    title: \u0939\u094b\u092e \u092a\u0947\u091c:\u092a\u0924\u094d\u0930 \u0938\u0942\u091a\u0928\u093e
-      \u0915\u093e\u0930\u094d\u092f\u093e\u0932\u092f
-  setup: Filter official releases by founder industry and India region; supplement with founder-selected
-    trade publications and distinguish reporting from primary evidence.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Select the relevant ministries and read the dated releases. Confirm the scope in the linked authority before advising action.
+  limitation: Manual check. PIB covers government releases, with separate sources needed for industry coverage.
 - id: scout-14
   scout: Raw material and input price moves
   desk: Operations
@@ -420,26 +412,19 @@
   scout: Exchange rate and interest rate moves (if relevant)
   desk: Finance
   cadence: daily
-  url: https://www.rbi.org.in/
+  url: https://www.rbi.org.in/Scripts/AnnualPolicy.aspx
   kind: page
   normalisation:
     text_aliases: {'More Links :': 'More Links', kb: KB}
     normalise_kilobyte_labels: true
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
+  checked: '2026-11-29'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.rbi.org.in/
-    bytes: 153676
-    sha256: 0f2cdd6978a5cba0183783ad0d66464168234e74e63e5dc7d2cc685d81007fd6
-    content_type: text/html; charset=utf-8
-    title: Home | Official website of Reserve Bank of India
-  setup: Use dated RBI releases for policy rates and reference-rate context; distinguish reference rates
-    from bank conversion quotes and fees.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Read the dated monetary policy statement. Use the RBI archive and FBIL references in scouts/SOURCES.md for exchange rates.
+  limitation: Manual check. The statement listing covers monetary policy. A reference rate does not establish the bank conversion quote.
 - id: scout-21
   scout: New AI tools and agent skills for each desk
   desk: Governance
