@@ -199,6 +199,17 @@ Automated retrieval and date coverage remain verification holes.
 | scout-20 | [RBI reference rate archive](https://www.rbi.org.in/Scripts/ReferenceRateArchive.aspx) and [FBIL](https://www.fbil.org.in/) | Use the RBI archive for historical observations and check FBIL for the current dated reference observation. Record the currency pair, observation date and benchmark before comparing rates. Obtain the actual conversion quote and fees from the bank. |
 | scout-32 | [myScheme search](https://search.myscheme.gov.in/) | Search by state and relevant business category. Open the administering department's current scheme document and verify eligibility, application status and the evidence it requires before recommending an application. |
 
+### CBDT and MCA scope for scout-07
+
+Checked 2026-11-29 UTC. Use these departmental listings alongside the GST
+Council notifications. Direct cloud requests to all three URLs failed at
+proxy CONNECT with HTTP 403. Automated topic coverage remains open.
+
+| Authority | Official reference | Manual check |
+| --- | --- | --- |
+| CBDT | [Income Tax Department circulars](https://www.incometaxindia.gov.in/en/circulars) and [notifications](https://www.incometaxindia.gov.in/en/notifications) | Both listings were extractable through web retrieval. Open the relevant dated issuance, record its number and effective period, and check whether it applies to the founder's facts. |
+| MCA | [Ministry of Corporate Affairs circulars](https://www.mca.gov.in/content/mca/global/en/notifications-tender/circulars.html) | The official listing was indexed. Direct web retrieval returned HTTP 403. When access is available, read the dated circular and confirm the affected entity and filing period. MCA notifications outside this index need a separate check. |
+
 Before switching a poll to one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.
