@@ -224,6 +224,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-28 18:52 IST
   CLAIMED codex 2026-11-28 15:45 IST
   CLAIMED codex 2026-11-28 01:51 IST
+  Partial repair 2026-11-29 UTC: replaced MeitY and MoSPI homepage polling with manual topic checks and recorded proxy HTTP 403 for both URLs.
   Partial repair 2026-11-29 UTC: replaced PIB and RBI homepage polls with manual ministry releases and monetary policy checks. Both listings returned proxy CONNECT HTTP 403.
   Partial repair 2026-11-29 UTC: replaced GST and FSSAI homepage polling with targeted manual registry entries and dated proxy outcomes. Automated topic coverage remains open.
   Partial repair 2026-11-29 UTC: documented central labour notices and Maharashtra circulars for scout-08. Proxy CONNECT returned HTTP 403 and automated coverage remains open.

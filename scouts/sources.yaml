@@ -964,44 +964,30 @@
   scout: Data protection rule changes (DPDP)
   desk: Legal and Risk
   cadence: monthly
-  url: https://www.meity.gov.in/
+  url: https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa?pageTitle=Digital-Personal-Data-Protection-Rules-2025
   kind: page
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
+  checked: '2026-11-29'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.meity.gov.in/
-    bytes: 3292
-    sha256: d5c3c5bb50fb2ad48a91fddd84ed35672ce08187c1d15cdb4950c9e985e06a59
-    content_type: text/html; charset=utf-8
-    title: Home
-  setup: Locate DPDP notifications and Gazette text; record commencement and applicability from the actual
-    instrument, never infer enforcement from a news headline.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Open the dated Gazette notification and any corrigenda. Verify commencement and applicability before routing a change.
+  limitation: Manual check. This page groups a specific rule set and cannot establish coverage of later instruments elsewhere.
 - id: scout-47
   scout: Market size and segment shifts
   desk: Strategy
   cadence: quarterly
-  url: https://www.mospi.gov.in/
+  url: https://www.mospi.gov.in/press-release
   kind: page
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
+  checked: '2026-11-29'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.mospi.gov.in/
-    bytes: 2644
-    sha256: 73cb24e40467e48a1db02df1800f5a08898bd8ab3b7e62857bebba6e74f530c6
-    content_type: text/html; charset=utf-8
-    title: Ministry of Statistics and Program Implementation | Government Of India
-  setup: Use dated releases and dataset definitions; compare matching category and geography, disclose
-    revisions and avoid invented niche market totals.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Open the dated release. Compare the same series, geography and reference period and record revisions.
+  limitation: Manual check. National releases may lack the local or niche segment needed for the decision.
 - id: scout-48
   scout: Pricing benchmarks across the category
   desk: Strategy

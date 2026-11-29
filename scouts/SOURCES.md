@@ -228,6 +228,11 @@ checks on 2026-11-29 UTC. Fresh direct requests to the PIB release listing and
 RBI policy statements listing failed at proxy CONNECT with HTTP 403.
 The separate RBI reference-rate and FBIL checks above still apply.
 
+The MeitY and MoSPI scouts switched to manual topic checks on 2026-11-29 UTC.
+Fresh direct cloud requests to both registry URLs returned HTTP 403 at proxy
+CONNECT. Use the Gazette and statistics release checks above to verify
+individual findings when access is available.
+
 Before enabling a poll on one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.
