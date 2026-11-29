@@ -318,6 +318,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 ## Phase 7: publish and pilot (Faiz)
 - [ ] [public-release] Faiz's Yes: make the repo public.
 - [ ] [compressed-simulation] tests/sim/: 30-day compressed simulation for each of the 3 test businesses (each day a scripted batch of real events: leads, orders, invoices, GST and TDS due dates, a complaint, a supplier delay, a scout finding). Zero blocking failures.
+  CLAIMED codex 2026-11-29 07:49 IST
   CLAIMED codex 2026-11-28 20:51 IST
   Partial repair 2026-11-28 UTC: simulation reminders now derive baseline dates and retain source URLs and checked dates from the GST and TDS rules. Live applicability and model verdicts remain open.
   Partial repair 2026-11-28 UTC: saved distinct spoilage, scope, TDS, return and payout exception replays. Sourced calendar and model verdicts remain open.
