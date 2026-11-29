@@ -130,65 +130,32 @@
   scout: GST, CBDT, MCA notifications and circulars
   desk: Tax and Compliance
   cadence: daily
-  url: https://www.gst.gov.in/
+  url: https://www.gstcouncil.gov.in/en/cgst-tax-notification?page=0
   kind: page
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
+  checked: '2026-11-29'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.gst.gov.in/
-    bytes: 35423
-    sha256: 7adecf26f742bff592cec05df10e0c5a6160ddd67467c46e788f69fbd22f4df0
-    content_type: text/html;charset=UTF-8
-    title: Goods & Services Tax (GST) | Home
-  setup: Inspect GST notices alongside https://incometax.gov.in/ and https://www.mca.gov.in/ notices;
-    verify each affected notification and effective date before changing compliance advice.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
-  supporting_sources:
-  - url: https://incometax.gov.in/
-    checked: '2026-11-20'
-    verification:
-      result: blocked
-      error: <urlopen error [Errno 8] nodename nor servname provided, or not known>
-  - url: https://www.mca.gov.in/
-    checked: '2026-11-20'
-    verification:
-      result: blocked
-      error: 'HTTP Error 403: Forbidden'
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Open the dated CGST notification. Use the CBDT and MCA listings in scouts/SOURCES.md
+    for their respective issuances and verify effective dates before changing advice.
+  limitation: Manual check. The CGST list does not cover every GST category or other authorities.
 - id: scout-08
   scout: State labour, FSSAI and licence rule changes for founder's state
   desk: Tax and Compliance
   cadence: daily
-  url: https://www.fssai.gov.in/
+  url: https://fssai.gov.in/notifications.php?pages=11
   kind: page
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
+  checked: '2026-11-29'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.fssai.gov.in/
-    bytes: 754
-    sha256: 22a63c53a055f345a507d9e88f20d4e40c899e39722c581723a09d221d1db941
-    content_type: text/html; charset=UTF-8
-    title: FSSAI - Food Safety and Standards Authority of India
-  setup: Filter food notices for business applicability; also select the official labour and licence portals
-    for the founder state. Do not apply one state rule nationally.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
-  supporting_sources:
-  - url: https://labour.gov.in/
-    checked: '2026-11-20'
-    verification:
-      result: fetched
-      status: 200
-      final_url: https://www.labour.gov.in/
-      bytes: 8266
-      sha256: 5b0ef23b58bbe5756aec3f8b30e566d7d81a8126176ca5f72f8af3521cc3f275
-      content_type: text/html; charset=utf-8
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Open the relevant FSSAI notification and check the current listing for later issuances.
+    Use the applicable state labour and licensing references in scouts/SOURCES.md.
+  limitation: Manual check. This FSSAI URL is a paginated discovery page and cannot establish full coverage.
 - id: scout-09
   scout: Trending audio and formats on Reels / Shorts
   desk: Content and Social

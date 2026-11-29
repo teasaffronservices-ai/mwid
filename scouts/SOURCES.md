@@ -96,8 +96,7 @@ read 2026-11-20. It does not claim authenticated integration or live pilot cover
 
 Run `python scouts/check.py --inventory` to list the current registry without
 network access. Only rows marked `configured polling` count toward automated
-coverage. The 31 disabled tasks are a manual checklist outside that coverage
-count. Follow their setup notes and record what the operator verified. The
+coverage. Disabled tasks are a manual checklist outside that coverage count. Follow their setup notes and record what the operator verified. The
 inventory is configuration evidence. Run the checker to learn which sources
 actually respond, and see the private heartbeat report for newly unavailable
 scheduled sources. An ongoing outage is retained in heartbeat state.
@@ -220,7 +219,11 @@ CONNECT with HTTP 403. Automated labour notice coverage remains open.
 | Central Ministry of Labour and Employment | [Orders and notices](https://www.labour.gov.in/documents/orders-and-notices) | Web extraction returned no readable lines. When accessible, open the dated instrument and confirm issuance, commencement and affected employer classes. |
 | Maharashtra Commissioner of Labour | [Circulars and notifications](https://mahakamgar.maharashtra.gov.in/Site/ViewPDFList?doctype=Umya9jhHxkxXV80dVTPY5emC_vUMpffk9fNuhPOL68TkL24GWY3HNWTc4Gz51gFyXJZcuG10iJr7bzIMo1CdMZE8a7i3sWpcLqpAmQ6hskQ%3D&page=2&sort=GR_Date&sortdir=DESC) | Web retrieval extracted the paginated directory. Start at the first page or filter by date, then verify the linked circular for the workplace and industry. For other states, use the responsible labour department's own listing. |
 
-Before switching a poll to one of these paths, run `scouts/check.py` with a
+On 2026-11-29 UTC, scout-07 and scout-08 moved from homepage polling to the
+manual checklist. Both topic URLs in the registry returned proxy CONNECT
+HTTP 403 from the cloud. The table above retains the historical homepage probes.
+
+Before enabling a poll on one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.
 Record the date and any missing scope in the registry.
