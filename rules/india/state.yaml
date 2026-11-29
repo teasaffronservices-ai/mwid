@@ -196,6 +196,9 @@
   screening_states:
   - Telangana
   source: https://ptax.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx
+  corroborating_source: https://www.tgct.gov.in/tgportal/PT_Dashboard/PT_Dashboard_Info_Wizard.aspx
+  corroborating_checked: '2026-11-29'
+  corroborating_note: The state department describes employer-deductor registration separately from enrolment only. This supports requesting existing employer evidence.
   checked: "2026-11-26"
   next_check: "2027-02-02"
   confirmed: "2026-11-26 figure match (tools/rule_figures.py): source HTTP 200, figures 1987 found in its text. Amending notifications not read; a person must read them at next_check."
@@ -215,6 +218,9 @@
   screening_states:
   - West Bengal
   source: https://comtax.wb.gov.in/?cat=Y
+  corroborating_source: https://comtax.wb.gov.in/Act_Rule_Schedule_Form/ptforms.htm
+  corroborating_checked: '2026-11-29'
+  corroborating_note: The state department lists registration, enrolment and registered employer return forms. This supports asking for separate records.
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Punjab profession tax evidence routing

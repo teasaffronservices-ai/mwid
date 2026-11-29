@@ -317,6 +317,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [ ] [single-source-rules] Structure review 2026-11-23: some decisive rule blocks rest on one official URL that the review cloud cannot fetch (Chhattisgarh non-levy, comtax.cg.nic.in TLS failure; Mizoram Act, indiacode timeout). Accept: every block that flips a gate to True or False has a second official source or a saved dated evidence file with a SHA-256 of the fetched document, and validate.py checks it.
   CLAIMED codex 2026-11-29 14:48 IST
   CLAIMED codex 2026-11-29 11:46 IST
+  Partial repair 2026-11-29 UTC: added dated Telangana and West Bengal employer evidence corroboration. Other state gates still need coverage.
   Partial repair 2026-11-29 UTC: added dated official corroboration for Karnataka and Kerala employer evidence routing. Other state gates still need coverage.
   Partial repair 2026-11-29 UTC: official Chhattisgarh corroboration and URL checks added. Other state gates still need independent evidence or dated full-document hashes.
   CLAIMED codex 2026-11-29 08:46 IST
