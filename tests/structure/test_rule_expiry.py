@@ -37,6 +37,18 @@ def rule():
 
 
 class RuleExpiryTests(unittest.TestCase):
+    def test_manual_confirmation_requires_quote_and_locator(self):
+        for method in ("builder-read", "person"):
+            with self.subTest(method=method):
+                block = dict(rule(), confirmed_by=method)
+                errors, _ = validate_rules(yaml.safe_dump([block]), "fixture", date(2026, 11, 23))
+                self.assertTrue(any("quote must contain" in error for error in errors))
+                self.assertTrue(any("missing quote locator" in error for error in errors))
+                block.update(quote="Evidence only.", locator="Section 1")
+                self.assertFalse(validate_rules(
+                    yaml.safe_dump([block]), "fixture", date(2026, 11, 23)
+                )[0])
+
     def test_warning_starts_seven_days_before_and_names_rule(self):
         text = yaml.safe_dump([rule()])
         self.assertFalse(validate_rules(text, 'fixture', date(2026, 11, 23))[1])

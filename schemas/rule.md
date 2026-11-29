@@ -35,8 +35,5 @@ case and whitespace. For PDFs with an empty text layer it attempts OCR using
 Poppler and Tesseract. Unavailable text is reported separately from a missing
 quote. A match only confirms the presence of the text.
 
-**Verification hole: historical confirmation quotes.** Existing manual
-confirmations without either field warn during migration. Direct access to
-[MeitY](https://www.meity.gov.in/) returned proxy HTTP 403 on 2026-11-27 UTC.
-Use the actual source text to backfill each entry before switching the validator
-to require both fields for every manual confirmation.
+The validator requires both fields for every manual confirmation. Source
+availability can still limit verification during a subsequent recheck.

@@ -63,6 +63,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-29 06:47 IST
   CLAIMED codex 2026-11-28 23:52 IST
   CLAIMED codex 2026-11-28 19:50 IST
+  Partial repair 2026-11-29 UTC: transcribed dated excerpts from the Delhi report page image and the Meghalaya Gazette. Replaced the unavailable GSTR-1 portal guide with Notification 83/2020 and enabled strict quote and locator validation.
   Partial repair 2026-11-28 UTC: backfilled GST late fee cap, composition credit, DPDP consent withdrawal and Nagaland profession tax excerpts. Delhi returned HTTP 403 from the cloud. Delhi, Meghalaya and GSTR-1 excerpts remain open before strict validation.
   Partial repair 2026-11-28 UTC: added dated excerpts for GSTR-3B daily late fee, DPDP notice content, packaged commodity declarations and endorsements. The GST Portal GSTR-1 source returned HTTP 404 via web retrieval and still needs a readable copy. Other missing excerpts remain open.
   Partial repair 2026-11-28 UTC: added source excerpts for Maharashtra shops, Karnataka profession tax, audit extension and company books retention. Remaining manual confirmations need their own source excerpts.

@@ -172,6 +172,9 @@
   next_check: '2027-03-04'
   confirmed: '2026-11-27 builder-read: The old source megtaxation.nic.in/acts_1.html returned 404, so it was replaced. Read the Meghalaya Gazette 2 March 2023 Part IIA (HTTP 200): notification ERTS(T) 122/2021/Pt.I/33 of 18 January 2023 amends the Meghalaya Professions, Trades, Callings and Employments Taxation Rules under section 19 of the Act (new Rule 5 on Additional and Joint Commissioner), and the Form I A and I AA registration forms are printed. No rates or thresholds were read; the 2022 amending Act 15 of 2022 text was not read from a government host.'
   confirmed_by: builder-read
+  quote: "been registered as an Employer under the Meghalaya Professions, Trades, Callings and"
+  locator: "Meghalaya Gazette, 2 March 2023, Part IIA, PDF page 11, certificate of registration"
+  quote_checked: "2026-11-29"
 
 - rule: Sikkim profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
@@ -234,6 +237,9 @@
   next_check: '2027-03-05'
   confirmed: '2026-11-27 builder-read: The pdf has scanned pages with no text layer, so it was OCRed (pdftoppm, tesseract) and read. The Delhi Cantonment entry says the Cantonment Board imposes Profession Tax on various Trades while the adjoining municipalities (MCD, NDMC) do not levy Profession Tax on Trades. Matches value. OCR page and paragraph numbering is not reliable, so the 3(b) label was not re-checked by the builder. Reviewer 2026-11-27 OCRed all 228 pages: page 87, Delhi, 3. REVENUE, (b) Comparison of Tax rates holds the sentence, so 3(b) is right.'
   confirmed_by: builder-read
+  quote: "The Cantonment Board is imposing Profession Tax on various Trades."
+  locator: "Annual Administration Report 2023-24, PDF page 87, Delhi section 3(b)"
+  quote_checked: "2026-11-29"
 
 - rule: Rajasthan profession tax notification rescission
   applies_to: Rajasthan current employer onboarding; historical periods require separate review
