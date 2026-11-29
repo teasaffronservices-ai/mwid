@@ -60,6 +60,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-27 22:48 IST
 
 - [ ] [rule-read-quote] Structure review 2026-11-27: confirmed_by builder-read and person are self-attested prose; nothing stores what was read, so checking one Delhi label cost the reviewer an OCR of 228 pages, and a future re-check cannot tell if the source changed. Accept: every builder-read or person confirmation carries `quote:` (the verbatim sentence, at most 300 characters) and `locator:` (page or section); schemas/rule.md documents both; tools/rule_figures.py reports per rule whether the quote is still in the fetched text (whitespace and case normalised, OCR fallback for pdfs with no text layer); validate.py fails a builder-read or person rule with no quote; offline tests for found, missing and scanned-pdf cases.
+  CLAIMED codex 2026-11-29 06:47 IST
   CLAIMED codex 2026-11-28 23:52 IST
   CLAIMED codex 2026-11-28 19:50 IST
   Partial repair 2026-11-28 UTC: backfilled GST late fee cap, composition credit, DPDP consent withdrawal and Nagaland profession tax excerpts. Delhi returned HTTP 403 from the cloud. Delhi, Meghalaya and GSTR-1 excerpts remain open before strict validation.
