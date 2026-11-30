@@ -237,6 +237,10 @@ The CERT-In and OGD scouts moved to manual topic checks on 2026-11-30 UTC.
 The current activity page and the dataset catalog both returned HTTP 403 at
 proxy CONNECT on the cloud runner. Use the topic-specific manual steps above.
 
+The myScheme and ONDC scouts switched to manual checks on 2026-11-30 UTC.
+Web retrieval could read both topic pages. Direct cloud requests to both
+registry URLs returned HTTP 403 at proxy CONNECT.
+
 Before enabling a poll on one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.

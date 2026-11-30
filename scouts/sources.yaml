@@ -675,23 +675,16 @@
   scout: Government schemes, grants, subsidies
   desk: Strategy
   cadence: weekly
-  url: https://www.myscheme.gov.in/
+  url: https://search.myscheme.gov.in/
   kind: page
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
+  checked: '2026-11-30'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.myscheme.gov.in/
-    bytes: 79035
-    sha256: b5678b4732f2abcc97d4455af6ab4314b5648cf24195aec40f69c7a9f519d542
-    content_type: text/html; charset=utf-8
-    title: myScheme
-  setup: Filter schemes by founder eligibility and state; verify against issuing authority scheme document
-    before recommending an application.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Search by the founder's state and business category. Verify eligibility and application status in the administering department's current scheme document.
+  limitation: Manual check. A matching catalog entry does not establish eligibility.
 - id: scout-33
   scout: Events, fairs, exhibitions near the founder
   desk: Marketing and Growth
@@ -826,23 +819,16 @@
   scout: New sales channels (marketplaces, quick commerce, export)
   desk: Sales and Customers
   cadence: monthly
-  url: https://ondc.org/
+  url: https://ondc.org/pages/network-participants.html
   kind: page
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
+  checked: '2026-11-30'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://ondc.org/
-    bytes: 2489
-    sha256: b6a76895404d214d327af56fe51aecdcdd9c0681dc307e3700c0a8b7e9718a02
-    content_type: text/html
-    title: Open Network for Digital Commerce (ONDC)
-  setup: Inspect seller participation and network news; confirm onboarding requirements and category economics
-    with the selected participant before proposing a channel.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Browse seller participants and confirm the category, service area and onboarding requirements with the relevant participant.
+  limitation: Manual check. ONDC directory coverage does not extend to other marketplaces, quick commerce or export channels.
 - id: scout-41
   scout: Banking, loan and credit offers
   desk: Finance
