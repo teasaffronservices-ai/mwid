@@ -689,23 +689,18 @@
   scout: Events, fairs, exhibitions near the founder
   desk: Marketing and Growth
   cadence: weekly
-  url: https://www.indiatradefair.com/
+  url: https://www.itpo.gov.in/itpo-event
   kind: page
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
+  checked: '2026-11-30'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.indiatradefair.com/
-    bytes: 13928
-    sha256: 99f444f96a7858b2ada8e6343b79e45d20385a6e073b97e73e73761ddc92467d
-    content_type: text/html
-    title: ITPO
-  setup: Select relevant trade fairs and confirm venue and dates with organiser; no registration or payment
-    automatically.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Select relevant listings and confirm current venue, dates and application status with
+    the organiser. Record them before proposing an application.
+  limitation: Manual check. ITPO covers its own events. Select the relevant official organiser
+    or venue listing for a local fair outside that scope.
 - id: scout-34
   scout: Collab and influencer candidates
   desk: Content and Social

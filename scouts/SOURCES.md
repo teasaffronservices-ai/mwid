@@ -247,6 +247,12 @@ The IRDAI and Union Budget scouts switched to manual topic checks on
 [Ministry of Finance Budget portal](https://www.indiabudget.gov.in/) to locate
 the new guide and record the document and date checked.
 
+On 2026-11-30 UTC, scout-33 moved from homepage polling to the manual
+[ITPO event listing](https://www.itpo.gov.in/itpo-event). Cloud CONNECT
+returned HTTP 403 and web extraction returned no readable lines. The
+dated event and PIB examples above remain discovery references. Automated
+local event coverage remains open.
+
 Before enabling a poll on one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.
