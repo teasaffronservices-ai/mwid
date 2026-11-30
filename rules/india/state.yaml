@@ -121,6 +121,9 @@
   screening_states:
   - Andhra Pradesh
   source: https://www.indiacode.nic.in/bitstream/123456789/16343/1/act_no_22_of_1987.pdf
+  corroborating_source: https://anakapalli.ap.gov.in/industries/
+  corroborating_checked: '2026-11-30'
+  corroborating_note: The district industries office lists professional tax registration as a Commercial Tax service. This supports evidence routing and leaves current statutory scope and rates for separate verification.
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Assam profession tax evidence routing

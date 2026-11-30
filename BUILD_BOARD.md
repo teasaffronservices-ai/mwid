@@ -332,6 +332,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-30 07:48 IST
   CLAIMED codex 2026-11-29 14:48 IST
   CLAIMED codex 2026-11-29 11:46 IST
+  Partial repair 2026-11-30 UTC: added Andhra Pradesh district registration corroboration. India Code Punjab Act copies timed out, and the Punjab approval guide returned HTTP 502. Punjab and other uncovered gates remain open.
   Partial repair 2026-11-30 UTC: verified Gujarat eNagar and Assam tax circular corroboration for employer screening. Remaining state evidence is still open.
   Partial repair 2026-11-30 UTC: added dated Bihar employer registration evidence. Gujarat Form 1 and Surat profession-tax source retrieval timed out. Gujarat and other uncovered gates remain open.
   Partial repair 2026-11-29 UTC: added dated Telangana and West Bengal employer evidence corroboration. Other state gates still need coverage.
