@@ -137,6 +137,9 @@
   screening_states:
   - Bihar
   source: https://www.indiacode.nic.in/bitstream/123456789/7872/1/10-11.pdf
+  corroborating_source: https://betastate.bihar.gov.in/file_2/FileUpload/2024/Oct/01-Oct-2024/25/DyPage/fcfbac6c-262f-4963-abaf-ce692b5ae4fc.pdf
+  corroborating_checked: '2026-11-30'
+  corroborating_note: The state registration manual describes the profession-tax application and required employer documents. It supports requesting employer evidence.
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Gujarat profession tax evidence routing

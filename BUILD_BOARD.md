@@ -326,6 +326,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-30 07:48 IST
   CLAIMED codex 2026-11-29 14:48 IST
   CLAIMED codex 2026-11-29 11:46 IST
+  Partial repair 2026-11-30 UTC: added dated Bihar employer registration evidence. Gujarat Form 1 and Surat profession-tax source retrieval timed out. Gujarat and other uncovered gates remain open.
   Partial repair 2026-11-29 UTC: added dated Telangana and West Bengal employer evidence corroboration. Other state gates still need coverage.
   Partial repair 2026-11-29 UTC: added dated official corroboration for Karnataka and Kerala employer evidence routing. Other state gates still need coverage.
   Partial repair 2026-11-29 UTC: official Chhattisgarh corroboration and URL checks added. Other state gates still need independent evidence or dated full-document hashes.
