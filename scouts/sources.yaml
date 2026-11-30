@@ -349,23 +349,16 @@
   scout: Phishing and scams targeting small businesses
   desk: Digital and Tech
   cadence: daily
-  url: https://www.cert-in.org.in/
+  url: https://www.cert-in.org.in/s2cMainServlet?pageid=PUBWEL03
   kind: page
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
+  checked: '2026-11-30'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.cert-in.org.in/
-    bytes: 447
-    sha256: 056383dd1ceba2678b8cd66facd351e4c6d74229eedf0bdebcba4c459b54272f
-    content_type: text/html;charset=ISO-8859-1
-    title: Indian - Computer Emergency Response Team
-  setup: Inspect advisories for installed software and business exposure; validate remediation against
-    vendor instructions before proposing changes.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Read dated scam advisories for relevant defensive actions. Verify suspicious messages through a known official channel.
+  limitation: Manual check. The activity list does not establish that a specific business received a scam.
 - id: scout-19
   scout: AI model releases and price cuts
   desk: Governance
@@ -819,23 +812,16 @@
   scout: New business opportunities and adjacent products
   desk: Strategy
   cadence: monthly
-  url: https://www.data.gov.in/
+  url: https://www.data.gov.in/catalogs
   kind: page
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
-  verification: &id005
-    result: fetched
-    status: 200
-    final_url: https://www.data.gov.in/
-    bytes: 1365067
-    sha256: 6ceb4350fb4fd9714b828ab11bbd9e95f28b8c034f3fc0bb0f567df40cee8ac7
-    content_type: text/html; charset=utf-8
-    title: Home | Open Government Data (OGD) Platform India
-  setup: Combine relevant dated government datasets with local scout digests and owned demand evidence;
-    label adjacent-product proposals as hypotheses.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+  checked: '2026-11-30'
+  verification:
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Filter by sector and geography and check the original dataset publisher, reference period and coverage.
+  limitation: Manual check. The catalog lists datasets and does not establish demand for a product.
 - id: scout-40
   scout: New sales channels (marketplaces, quick commerce, export)
   desk: Sales and Customers
@@ -1042,7 +1028,14 @@
   enabled: false
   access: internal
   checked: '2026-11-20'
-  verification: *id005
+  verification:
+    result: fetched
+    status: 200
+    final_url: https://www.data.gov.in/
+    bytes: 1365067
+    sha256: 6ceb4350fb4fd9714b828ab11bbd9e95f28b8c034f3fc0bb0f567df40cee8ac7
+    content_type: text/html; charset=utf-8
+    title: Home | Open Government Data (OGD) Platform India
   setup: Combine permission-scoped local financial reports, customer cohorts, strategy decisions and scout
     evidence with relevant government datasets. External data cannot substitute for unit economics.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
