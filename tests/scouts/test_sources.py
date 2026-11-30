@@ -50,6 +50,8 @@ class SourceRegistryTests(unittest.TestCase):
         for entry in self.entries:
             expected = "configured polling" if entry["enabled"] else "manual checklist"
             self.assertEqual(rows[entry["id"]]["coverage"], expected)
+            self.assertEqual(rows[entry["id"]]["registry_checked"], str(entry["checked"]))
+            self.assertEqual(rows[entry["id"]]["registry_result"], entry["verification"]["result"])
 
     def test_references_have_honest_fetch_evidence(self):
         for entry in self.entries:

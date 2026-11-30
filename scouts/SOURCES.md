@@ -97,7 +97,9 @@ read 2026-11-20. It does not claim authenticated integration or live pilot cover
 Run `python scouts/check.py --inventory` to list the current registry without
 network access. Only rows marked `configured polling` count toward automated
 coverage. Disabled tasks are a manual checklist outside that coverage count. Follow their setup notes and record what the operator verified. The
-inventory is configuration evidence. Run the checker to learn which sources
+inventory also shows `registry_checked` and `registry_result` from the saved
+registry entry. These fields describe the historical source check. They do
+not update during an inventory run. Run the checker to learn which sources
 actually respond, and see the private heartbeat report for newly unavailable
 scheduled sources. An ongoing outage is retained in heartbeat state.
 

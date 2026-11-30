@@ -251,9 +251,14 @@ def main():
         sources = load_sources(args.sources, args.source, include_disabled=args.inventory)
         if args.inventory:
             for source in sources:
+                verification = source.get("verification")
+                result = verification.get("result") if isinstance(verification, dict) else None
+                checked = source.get("checked")
                 print(json.dumps({
                     "source": source["id"],
                     "url": source.get("url"),
+                    "registry_checked": str(checked) if checked is not None else None,
+                    "registry_result": result,
                     "coverage": "configured polling" if source.get("enabled", True) else "manual checklist",
                 }))
             return 0
