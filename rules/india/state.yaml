@@ -129,6 +129,9 @@
   screening_states:
   - Assam
   source: https://www.tax.assam.gov.in/content/assam_professional_tax.html
+  corroborating_source: https://tax.assam.gov.in/circular/circular/circular/CTS_81_2007_412_.pdf
+  corroborating_checked: '2026-11-30'
+  corroborating_note: The Commissioner of Taxes circular describes registration for employers liable under the Act and separate enrolment. It supports the evidence request without verifying current rates or deadlines.
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Bihar profession tax evidence routing
@@ -148,6 +151,9 @@
   screening_states:
   - Gujarat
   source: https://commercialtax.gujarat.gov.in/vatwebsite/download/schedule/Rate_of_Profession_Tax.pdf
+  corroborating_source: https://enagar2.gujarat.gov.in/enagarcms/professional-tax
+  corroborating_checked: '2026-11-30'
+  corroborating_note: The Gujarat urban services guide distinguishes the employer registration certificate from individual enrolment. It supports the evidence request without verifying the schedule.
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Kerala profession tax evidence routing
