@@ -135,6 +135,30 @@ or records and the checker can consume them.
 | scout-47 | [Market size and segment shifts](https://www.mospi.gov.in/) | Proxy blocked CONNECT (403) |
 | scout-52 | [Union budget and annual tax changes](https://www.indiabudget.gov.in/) | Proxy blocked CONNECT (403) |
 
+## Enabled poll recheck
+
+Checked 2026-11-30 UTC with the repository's checker and a fresh temporary
+state directory. The successful repeat emitted no change event and left
+no pending digest. The blocked requests emitted no events. These are
+runner observations for the URLs below.
+
+| Scout | Source | Observed outcome |
+| --- | --- | --- |
+| scout-16 | https://support.google.com/adspolicy/ | Exit 1, proxy CONNECT HTTP 403, no baseline. |
+| scout-19 | https://ai.google.dev/gemini-api/docs/changelog | Exit 1, proxy CONNECT HTTP 403, no baseline. |
+| scout-21 | https://github.com/topics/ai-agents | Both checks exited 0. Baseline saved and unchanged on repeat. |
+| scout-22 | https://api.github.com/search/repositories?q=topic%3Aautomation&sort=updated&per_page=10 | Exit 1, proxy CONNECT HTTP 403, no baseline. |
+| scout-23 | https://ai.google.dev/gemini-api/docs/pricing | Exit 1, proxy CONNECT HTTP 403, no baseline. |
+| scout-24 | https://www.blackmagicdesign.com/products/davinciresolve/training | Exit 1, proxy CONNECT HTTP 403, no baseline. |
+| scout-27 | https://developers.google.com/search/case-studies | Exit 1, proxy CONNECT HTTP 403, no baseline. |
+| scout-28 | https://developers.google.com/search/blog | Exit 1, proxy CONNECT HTTP 403, no baseline. |
+
+The sole stored normalised baseline SHA-256 was
+`b5b2d655d0563b37e2ae183fdc57ae1527a410933ef4d1c5927b72448642f105`
+for scout-21. This captures visible page records, subject to manual
+inspection of any listed tool before adoption. Blocked sources remain
+verification holes and should be reported as unavailable.
+
 ## Official topic pages for manual checks
 
 Web retrieval on 2026-11-27 UTC identified the listings below. Direct cloud
