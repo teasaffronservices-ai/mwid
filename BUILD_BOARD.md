@@ -227,6 +227,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-28 18:52 IST
   CLAIMED codex 2026-11-28 15:45 IST
   CLAIMED codex 2026-11-28 01:51 IST
+  Partial repair 2026-11-30 UTC: replaced IRDAI and Budget homepage polling with manual topic checks. Both URLs returned proxy HTTP 403.
   Partial repair 2026-11-30 UTC: replaced myScheme and ONDC homepage polls with manual scheme search and participant checks. Cloud proxy HTTP 403 still blocks automated fetching.
   Partial repair 2026-11-30 UTC: replaced CERT-In and OGD homepage polls with manual activity and catalog checks. Both URLs returned proxy HTTP 403.
   Partial repair 2026-11-29 UTC: replaced MeitY and MoSPI homepage polling with manual topic checks and recorded proxy HTTP 403 for both URLs.

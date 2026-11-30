@@ -241,6 +241,12 @@ The myScheme and ONDC scouts switched to manual checks on 2026-11-30 UTC.
 Web retrieval could read both topic pages. Direct cloud requests to both
 registry URLs returned HTTP 403 at proxy CONNECT.
 
+The IRDAI and Union Budget scouts switched to manual topic checks on
+2026-11-30 UTC. Direct cloud requests to both registry URLs returned HTTP
+403 at proxy CONNECT. For the next Budget, use the
+[Ministry of Finance Budget portal](https://www.indiabudget.gov.in/) to locate
+the new guide and record the document and date checked.
+
 Before enabling a poll on one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.
