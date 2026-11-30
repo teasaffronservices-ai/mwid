@@ -110,6 +110,9 @@
   applies_to: Odisha periods from 2026-04-01, with ordinance continuity verification
   value: Repeal Act gazetted 2026-10-23, notification 14298, section 1(2) deemed effective 2026-04-01. Section 2 replaces Ordinance 02 of 2026 and preserves actions under it, without prejudice to section 5 of the Odisha General Clauses Act 1937. Skip the current-period employer certificate question for periods from 2026-04-01. Preserve pre-repeal arrears, assessments and proceedings; route these to Tax separately. No current-period deduction or payment is authorised by this screening result.
   source: https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf
+  corroborating_source: https://finance.odisha.gov.in/en/notification/tax-profession
+  corroborating_checked: '2026-11-30'
+  corroborating_note: The Finance Department index separately lists the gazetted Repeal Act and preceding Ordinance. Read the instruments for commencement and treatment of earlier assessments.
   checked: '2026-11-22'
   next_check: "2026-12-01"
   non_levying_states:
