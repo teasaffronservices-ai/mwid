@@ -38,6 +38,9 @@
   screening_states:
   - Manipur
   source: https://www.professionaltax.mn.gov.in/Files/FAQ_PTax_08032019.pdf
+  corroborating_source: https://manipurtaxes.gov.in/media/filer_public/aa/ef/aaef5eab-6718-4167-8c39-c9462ee25f64/4_pt_5th_amendment.pdf#page=3
+  corroborating_checked: '2026-12-01'
+  corroborating_note: The Gazette text of the Fifth Amendment describes registration for covered liable employers. This supports asking for registration evidence. Verify current amendments and applicability before taking payroll action.
   checked: '2026-11-21'
   next_check: "2026-12-01"
 - rule: Nagaland profession tax screening
