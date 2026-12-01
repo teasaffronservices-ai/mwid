@@ -212,6 +212,9 @@
   screening_states:
   - Sikkim
   source: https://www.sikkimtax.gov.in/category/acts-rules/acts/the-sikkim-tax-on-professions-trades-callings-and-employments-act-2006/
+  corroborating_source: https://www.sikkimtax.gov.in/wp-content/uploads/2011/08/PT-RULES.pdf#page=4
+  corroborating_checked: '2026-12-01'
+  corroborating_note: Rule 5 of the published Sikkim profession tax rules describes employer registration under the Act. This supports asking for registration evidence. Verify subsequent amendments and current applicability before taking payroll action.
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Telangana profession tax evidence routing
