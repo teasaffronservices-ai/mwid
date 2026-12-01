@@ -40,6 +40,9 @@
   screening_states:
   - Nagaland
   source: https://nagaland.gov.in/storage/actRules/A9AmtfE27n6JFe0dptN1Uof7p9NCNJLnJY5NArC5.pdf
+  corroborating_source: https://nagaland.gov.in/storage/actRules/BHD0INMkgyk1PytLdNP6mu4YaJmHy47nNGYEY4Oy.pdf
+  corroborating_checked: '2026-12-01'
+  corroborating_note: The official amendment refers to the principal Act and substitutes the charging provision and schedule. This corroborates evidence screening. Current rates and later amendments remain subject to separate verification.
   checked: "2026-11-26"
   next_check: "2027-02-23"
   confirmed: "2026-11-26 builder-read: Read the Nagaland Professions, Trades, Callings and Employments Taxation Act 1968: it levies tax on professions, trades, callings and employment, schedule from nil up to Rs 3,500 salary to Rs 250 above Rs 35,000. Confirms the state belongs on the evidence-routing list. Current rates and operative notifications not read; the rule sets no rate."
