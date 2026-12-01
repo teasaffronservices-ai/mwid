@@ -346,6 +346,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-30 07:48 IST
   CLAIMED codex 2026-11-29 14:48 IST
   CLAIMED codex 2026-11-29 11:46 IST
+  Partial repair 2026-12-01 UTC: added Maharashtra Act corroboration for employer registration screening. Current salary slabs and remaining state corroboration are open.
   Partial repair 2026-12-01 UTC: added Jharkhand Gazette corroboration for profession-tax screening. Candidate Tripura and Madhya Pradesh employer references timed out and remain open.
   Partial repair 2026-12-01 UTC: added the Nagaland state portal amendment PDF as corroboration for profession-tax screening. Other state evidence remains open.
   Partial repair 2026-11-30 UTC: added the Odisha Finance Department repeal and ordinance index as corroboration. The Nagaland registration information endpoint timed out and remaining state evidence is open.
