@@ -813,23 +813,19 @@
   scout: Banking, loan and credit offers
   desk: Finance
   cadence: monthly
-  url: https://sbi.co.in/
+  url: https://sbi.bank.in/web/business/sme/sme-loans/asset-backed-loan
   kind: page
   enabled: false
   access: manual
-  checked: '2026-11-20'
+  checked: '2026-12-01'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://sbi.co.in/redirect/
-    bytes: 4297
-    sha256: 928c1e2014d7940545b77e107665426eda2a6dce922311358bff9c1096ab35b2
-    content_type: text/html
-    title: State Bank of India
-  setup: Inspect official bank product terms and a personalised written quote; compare total charges and
-    eligibility without applying or sharing financial documents.
-  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
-    poll this reference as a live business signal.'
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Review SBI asset-backed SME loan terms when relevant. Compare written lender quotes
+    for the same amount and tenure, recording total charges, collateral, repayment and expiry.
+    Use founder-approved quotes already on file and request approval before sharing documents.
+  limitation: Manual product reference. Current borrower pricing and coverage across lenders
+    require separate evidence.
 - id: scout-42
   scout: Insurance and risk changes
   desk: Legal and Risk

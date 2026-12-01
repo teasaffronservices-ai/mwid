@@ -361,3 +361,7 @@ Scout-36 now links directly to the [official Trade Marks Journal](https://search
 ### Advertising standards checked 2026-12-01 UTC
 
 Scout-45 uses the [CCPA misleading advertisements notification](https://consumeraffairs.nic.in/sites/default/files/CCPA_Notification.pdf#page=6) as a baseline. The official PDF was readable through web retrieval. The [ASCI code and guidelines](https://www.ascionline.in/the-asci-code-guidelines/) appeared in indexed results, but opening the page timed out. Cloud CONNECT returned HTTP 403 for both. Current amendments and an official update feed remain verification holes.
+
+### SBI loan reference checked 2026-12-01 UTC
+
+Scout-41 now links to the [SBI asset-backed SME loan product page](https://sbi.bank.in/web/business/sme/sme-loans/asset-backed-loan). Web retrieval showed the product page. Cloud CONNECT returned HTTP 403. Automated fetch and coverage across lenders remain open. Use current written quotes for borrower-specific eligibility and costs.
