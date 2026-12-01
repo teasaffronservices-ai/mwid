@@ -883,28 +883,25 @@
   scout: Consumer law and advertising standard changes
   desk: Legal and Risk
   cadence: monthly
-  url: https://consumeraffairs.nic.in/
+  url: https://consumeraffairs.nic.in/sites/default/files/CCPA_Notification.pdf#page=6
   kind: page
   enabled: false
-  access: public
-  checked: '2026-11-20'
+  access: manual
+  checked: '2026-12-01'
   verification:
     result: blocked
-    error: <urlopen error timed out>
-  setup: Inspect consumer notices and https://www.ascionline.in/ guidance; distinguish law from self-regulatory
-    guidance and check actual effective dates.
-  limitation: 'Disabled: fetch blocked; authorised manual check or working official replacement required.'
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Use the CCPA notification as the baseline for misleading advertisements and
+    endorsements. Check later official notices for amendments and effective dates. Review
+    ASCI guidelines for the campaign category and record self-regulatory changes separately.
+  limitation: Manual check. The CCPA notification is a baseline document. A verified
+    official update feed and automated fetching remain open.
   supporting_sources:
-  - url: https://www.ascionline.in/
-    checked: '2026-11-20'
+  - url: https://www.ascionline.in/the-asci-code-guidelines/
+    checked: '2026-12-01'
     verification:
-      result: fetched
-      status: 200
-      final_url: https://www.ascionline.in/
-      bytes: 110493
-      sha256: b6011dd508cbb65eee771c8bf051254ba2f15f68f495649180d2fac1fc7d4e72
-      content_type: text/html; charset=UTF-8
-      title: Advertising Standards Council of India (ASCI) \u2013 Self-Regulation in Advertising
+      result: blocked
+      error: 'Direct web retrieval timed out and cloud proxy CONNECT returned HTTP 403'
 - id: scout-46
   scout: Data protection rule changes (DPDP)
   desk: Legal and Risk

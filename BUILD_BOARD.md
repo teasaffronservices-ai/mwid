@@ -234,6 +234,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-28 18:52 IST
   CLAIMED codex 2026-11-28 15:45 IST
   CLAIMED codex 2026-11-28 01:51 IST
+  Partial repair 2026-12-01 UTC: replaced consumer affairs and ASCI homepages with the CCPA misleading advertisements baseline and ASCI guidelines. Automated retrieval and a verified official update feed remain open.
   Partial repair 2026-12-01 UTC: linked the official Trade Marks Journal for manual class checks. Web retrieval showed the issue listing. Proxy HTTP 403 leaves automated coverage open.
   Partial repair 2026-12-01 UTC: replaced the postal homepage with the India Post Parcel Retail tariff. Web retrieval showed the rate table. Cloud proxy HTTP 403 leaves automated coverage open.
   Partial repair 2026-12-01 UTC: replaced the generic ad policy poll with a manual Google Ads announcements check. Web retrieval read the listing and the cloud proxy returned HTTP 403.

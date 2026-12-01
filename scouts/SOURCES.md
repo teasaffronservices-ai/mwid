@@ -357,3 +357,7 @@ Scout-31 now links to the [India Post Parcel Retail tariff](https://www.indiapos
 ### Trade Marks Journal checked 2026-12-01 UTC
 
 Scout-36 now links directly to the [official Trade Marks Journal](https://search.ipindia.gov.in/IPOJournal/Journal/Trademark). Web retrieval showed issue 2289, published 2026-11-30, with downloads grouped by class. The cloud proxy returned HTTP 403 at CONNECT. Automated retrieval and the class downloads remain unverified. Use the founder-approved mark and class list for the manual check.
+
+### Advertising standards checked 2026-12-01 UTC
+
+Scout-45 uses the [CCPA misleading advertisements notification](https://consumeraffairs.nic.in/sites/default/files/CCPA_Notification.pdf#page=6) as a baseline. The official PDF was readable through web retrieval. The [ASCI code and guidelines](https://www.ascionline.in/the-asci-code-guidelines/) appeared in indexed results, but opening the page timed out. Cloud CONNECT returned HTTP 403 for both. Current amendments and an official update feed remain verification holes.
