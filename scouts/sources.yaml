@@ -730,23 +730,18 @@
   scout: Trademark journal for conflicting marks
   desk: Legal and Risk
   cadence: weekly
-  url: https://ipindia.gov.in/
+  url: https://search.ipindia.gov.in/IPOJournal/Journal/Trademark
   kind: page
   enabled: false
   access: manual
-  checked: '2026-11-20'
+  checked: '2026-12-01'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://ipindia.gov.in/
-    bytes: 970140
-    sha256: 5a4a7db1c7b30cf5f343ce8680a5ff01c104c44bcabaaf5c1f4bbb9dea5d4091
-    content_type: text/html; charset=utf-8
-    title: IP India - Intellectual Property India | Government of India
-  setup: Open current Trade Marks Journal and search founder marks, classes and variants; preserve journal
-    and page references and route possible conflict to qualified counsel.
-  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
-    poll this reference as a live business signal.'
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Open the latest Trade Marks Journal and select the downloads for the founder's classes.
+    Search the approved mark and close spellings. Record the journal number, publication date,
+    class, page and application number for each possible match. Route it to qualified counsel.
+  limitation: Manual check. A missing match in the selected issue does not clear the mark.
 - id: scout-37
   scout: Copycats of products or content
   desk: Legal and Risk

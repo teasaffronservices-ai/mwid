@@ -353,3 +353,7 @@ checked 2026-11-23. The tests use offline reconstructions of those cases.
 ### India Post parcel tariff checked 2026-12-01 UTC
 
 Scout-31 now links to the [India Post Parcel Retail tariff](https://www.indiapost.gov.in/mailproducts/domesticservices/indiapostparcel). Web retrieval exposed the tariff table by weight and destination. The cloud proxy returned HTTP 403 at CONNECT, leaving automated tariff checks open. Compare the same parcel and lane with a dated contracted quote before proposing a courier change.
+
+### Trade Marks Journal checked 2026-12-01 UTC
+
+Scout-36 now links directly to the [official Trade Marks Journal](https://search.ipindia.gov.in/IPOJournal/Journal/Trademark). Web retrieval showed issue 2289, published 2026-11-30, with downloads grouped by class. The cloud proxy returned HTTP 403 at CONNECT. Automated retrieval and the class downloads remain unverified. Use the founder-approved mark and class list for the manual check.
