@@ -279,6 +279,12 @@ returned HTTP 403 and web extraction returned no readable lines. The
 dated event and PIB examples above remain discovery references. Automated
 local event coverage remains open.
 
+On 2026-12-01 UTC, scout-16 moved to the manual
+[Google Ads announcements listing](https://support.google.com/google-ads/announcements/9048695?hl=en).
+Web retrieval read the listing. Direct cloud requests returned HTTP 403 at
+proxy CONNECT. Read the official policy and applicable campaign notice
+before proposing changes. Automated and cross-platform coverage remains open.
+
 Before enabling a poll on one of these paths, run `scouts/check.py` with a
 separate state directory on the intended runner. Check that the first response
 contains the expected listings and that a stable second response stays quiet.

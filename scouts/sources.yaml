@@ -304,26 +304,21 @@
   scout: Ad platform policy changes
   desk: Marketing and Growth
   cadence: daily
-  url: https://support.google.com/adspolicy/
+  url: https://support.google.com/google-ads/announcements/9048695?hl=en
   kind: page
   normalisation:
     ignore_link_query: [visit_id]
     ignore_numeric_records: true
-  enabled: true
+  enabled: false
   access: public
-  checked: '2026-11-20'
+  checked: '2026-12-01'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://support.google.com/adspolicy/answer/6008942?visit_id=639307574063811967-1428719876&rd=1
-    bytes: 1715825
-    sha256: e10c7361cf2ffb1db32329b2a125a93da92a366f8cefc7ffc753f1254f41fed1
-    content_type: text/html; charset=UTF-8
-    title: Google Ads policies - Advertising Policies Help
-  setup: Inspect official Google Ads policy changes and the owned account notice; also check Meta policies
-    for Meta campaigns. A landing-page diff alone does not establish a policy change.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Review dated announcements and follow applicable items to the official policy text.
+    Compare rollout and account notices for the affected campaigns.
+  limitation: Manual check. Google Ads announcements include product changes and may omit
+    some policy updates. Review other platforms separately.
 - id: scout-17
   scout: New tenders, B2B leads and bulk enquiries
   desk: Sales and Customers
