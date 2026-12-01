@@ -1,5 +1,5 @@
 """Expiry warnings, real heartbeat dispatch and retained re-fetch evidence."""
-from datetime import date, datetime
+from datetime import date
 import importlib.util
 import json
 import sqlite3
@@ -114,10 +114,8 @@ class RuleExpiryTests(unittest.TestCase):
         answers = {q['id']: q['choices'][0] if q['choices'] else 'fixture'
                    for q in onboarding.QUESTIONS}
         answers.update(country='india', state='Demo State', people='yes')
-        with patch.object(Path, 'read_text', return_value=yaml.safe_dump([rule()])), \
-                patch.object(onboarding, 'datetime') as clock:
-            clock.now.return_value = datetime(2026, 12, 2)
-            result = onboarding.next_question({'answers': answers})
+        with patch.object(Path, 'read_text', return_value=yaml.safe_dump([rule()])):
+            result = onboarding.next_question({'answers': answers}, today=date(2026, 12, 2))
         entry = next(x for x in result['unresolved'] if x['id'] == 'professional_tax')
         self.assertEqual(entry['verification']['rules'], ['Synthetic payroll rule'])
         self.assertEqual(entry['verification']['issues'][0]['next_check'], '2026-12-01')

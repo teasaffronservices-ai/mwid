@@ -91,7 +91,7 @@ def professional_tax_gate(state, today=None, period=None, *, stale_rules=None, i
     return result["decision"]
 
 
-def next_question(state):
+def next_question(state, *, today=None):
     answers = dict(state.get('answers', {}))
     evidence = state.get('evidence', {})
     deferred = set(state.get('deferred', []))
@@ -119,7 +119,7 @@ def next_question(state):
             status[key] = "inactive"
             continue
         if key == "professional_tax" and not blockers:
-            verification = professional_tax_status(answers.get("state"))
+            verification = professional_tax_status(answers.get("state"), today=today)
             gate = verification["decision"]
             verification_issues = verification["issues"]
             stale_rules = [issue["rule"] for issue in verification_issues

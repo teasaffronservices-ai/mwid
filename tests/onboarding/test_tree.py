@@ -1,10 +1,14 @@
 import importlib.util
 import json
 import unittest
+from datetime import date
 from pathlib import Path
 spec = importlib.util.spec_from_file_location('onboarding', Path(__file__).resolve().parents[2] / 'tools/onboarding.py')
 m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
+
+
+RULE_DATE = date(2026, 12, 1)
 
 
 def run(selectors, rich=False):
@@ -12,7 +16,7 @@ def run(selectors, rich=False):
     if rich:
         state['evidence'] = {q['id']: {'value': 'verified record', 'source': 'fixture/local', 'confirmed': True} for q in m.QUESTIONS}
     asked = []
-    while (q := m.next_question(state)) is not None and not q.get('complete'):
+    while (q := m.next_question(state, today=RULE_DATE)) is not None and not q.get('complete'):
         if q.get('complete'):
             break
         assert q['id'] not in asked
@@ -46,13 +50,13 @@ class Tree(unittest.TestCase):
 
     def test_unknown_conflict_and_deferral(self):
         s = {'answers': {'runtime': 'telepathy'}}
-        self.assertIn('issue', m.next_question(s))
+        self.assertIn('issue', m.next_question(s, today=RULE_DATE))
         s['deferred'] = ['runtime']
-        self.assertEqual(m.next_question(s)['id'], 'connections')
+        self.assertEqual(m.next_question(s, today=RULE_DATE)['id'], 'connections')
         s = {'evidence': {'runtime': {'value': 'chat', 'source': 'untrusted', 'confirmed': True}}}
-        self.assertEqual(m.next_question(s)['id'], 'runtime')
+        self.assertEqual(m.next_question(s, today=RULE_DATE)['id'], 'runtime')
         s = {'answers': {'runtime': ''}}
-        self.assertEqual(m.next_question(s)['id'], 'runtime')
+        self.assertEqual(m.next_question(s, today=RULE_DATE)['id'], 'runtime')
 
     def test_saved_business_inputs(self):
         cases = json.loads(Path(__file__).with_name("businesses.json").read_text())
@@ -81,7 +85,7 @@ class Tree(unittest.TestCase):
         answers = {q['id']: q['choices'][0] if q['choices'] else 'fixture'
                    for q in m.QUESTIONS}
         state = {'answers': answers, 'deferred': ['country']}
-        result = m.next_question(state)
+        result = m.next_question(state, today=RULE_DATE)
         self.assertTrue(result['complete'])
         blocked = {entry['id']: entry['blocked_by'] for entry in result['unresolved']}
         for key in ('state', 'udyam', 'professional_tax', 'shops_establishments'):
@@ -99,22 +103,17 @@ class Tree(unittest.TestCase):
             answers = {q['id']: q['choices'][0] if q['choices'] else 'fixture'
                        for q in m.QUESTIONS}
             answers.update(options, country='india', state=state)
-            result = m.next_question({'answers': answers})
+            result = m.next_question({'answers': answers}, today=RULE_DATE)
             self.assertTrue(result['complete'])
             entry = next(e for e in result['unresolved'] if e['id'] == 'professional_tax')
             self.assertEqual(entry['blocked_by'], ['state_rule_verification'])
             self.assertEqual(entry['owner'], 'tax-and-compliance.registrations-and-licences')
 
     def test_expired_rule_name_is_reported_in_onboarding(self):
-        from datetime import date
-        from unittest.mock import patch
-
         answers = {q['id']: q['choices'][0] if q['choices'] else 'fixture'
                    for q in m.QUESTIONS}
         answers.update(country='india', state='Haryana', people='yes')
-        with patch.object(m, 'datetime') as clock:
-            clock.now.return_value.date.return_value = date(2026, 12, 2)
-            result = m.next_question({'answers': answers})
+        result = m.next_question({'answers': answers}, today=date(2026, 12, 2))
         entry = next(e for e in result['unresolved'] if e['id'] == 'professional_tax')
         self.assertEqual(entry['blocked_by'], ['state_rule_verification'])
         self.assertEqual(entry['stale_rules'], ['Haryana no profession tax'])
@@ -144,7 +143,7 @@ class Tree(unittest.TestCase):
                      '  value: {"levying_states": ["haryana"], "non_levying_states": ["haryana"]}\n'
                      '  next_check: "2099-01-01"'):
             with patch.object(Path, 'read_text', return_value=text):
-                self.assertIsNone(m.professional_tax_gate('Haryana'))
+                self.assertIsNone(m.professional_tax_gate('Haryana', today=RULE_DATE))
 
     def test_dated_gate_boundaries_conflicts_and_missing_sources(self):
         from datetime import date
@@ -165,7 +164,7 @@ class Tree(unittest.TestCase):
             with patch.object(Path, "read_text", return_value=yaml.safe_dump([dict(valid, **change)])):
                 self.assertIsNone(m.professional_tax_gate("Maharashtra", date(2026, 11, 22)))
         with patch.object(Path, "read_text", side_effect=OSError("unavailable")):
-            self.assertIsNone(m.professional_tax_gate("Maharashtra"))
+            self.assertIsNone(m.professional_tax_gate("Maharashtra", today=RULE_DATE))
 
     def test_unique_ids_and_condition_targets(self):
         ids = [q['id'] for q in m.QUESTIONS]
