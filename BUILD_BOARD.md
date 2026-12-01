@@ -232,6 +232,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-28 18:52 IST
   CLAIMED codex 2026-11-28 15:45 IST
   CLAIMED codex 2026-11-28 01:51 IST
+  Partial repair 2026-12-01 UTC: replaced the postal homepage with the India Post Parcel Retail tariff. Web retrieval showed the rate table. Cloud proxy HTTP 403 leaves automated coverage open.
   Partial repair 2026-12-01 UTC: replaced the generic ad policy poll with a manual Google Ads announcements check. Web retrieval read the listing and the cloud proxy returned HTTP 403.
   Partial repair 2026-11-30 UTC: scout inventory now includes the registry evidence date and fetch result for each source. Live fetch gaps remain open.
   Partial repair 2026-11-30 UTC: reran every enabled poll in fresh state. GitHub Topics fetched and repeated silently. Remaining requests returned proxy HTTP 403 without a baseline.

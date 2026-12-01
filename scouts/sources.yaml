@@ -649,23 +649,18 @@
   scout: Courier rate changes
   desk: Operations
   cadence: weekly
-  url: https://www.indiapost.gov.in/
+  url: https://www.indiapost.gov.in/mailproducts/domesticservices/indiapostparcel
   kind: page
   enabled: false
   access: manual
-  checked: '2026-11-20'
+  checked: '2026-12-01'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.indiapost.gov.in/
-    bytes: 394077
-    sha256: 309cf1b5c99324a27cea5da5e95a9b1f93a020b0fc2dd8e223876640cf84469f
-    content_type: text/html; charset=utf-8
-    title: India Post
-  setup: Retrieve applicable service rate card and compare with contracted courier quotes; record zone,
-    weight, volumetric basis, tax, COD and return costs.
-  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
-    poll this reference as a live business signal.'
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Open the India Post Parcel Retail tariff and record the effective date and rate for
+    the shipment's weight slab and destination category. Compare the same lane and parcel
+    against the founder's courier quote, checking volumetric weight, GST, COD and return fees.
+  limitation: Manual retail baseline. Contracted courier pricing requires a current quote.
 - id: scout-32
   scout: Government schemes, grants, subsidies
   desk: Strategy

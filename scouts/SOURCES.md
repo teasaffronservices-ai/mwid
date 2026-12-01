@@ -349,3 +349,7 @@ repository identities without ranking or metadata. Changes in the returned
 GitHub repository set still require confirmation. These filters and the
 confirmation rule come from the [reviewer cases](../BUILD_BOARD.md),
 checked 2026-11-23. The tests use offline reconstructions of those cases.
+
+### India Post parcel tariff checked 2026-12-01 UTC
+
+Scout-31 now links to the [India Post Parcel Retail tariff](https://www.indiapost.gov.in/mailproducts/domesticservices/indiapostparcel). Web retrieval exposed the tariff table by weight and destination. The cloud proxy returned HTTP 403 at CONNECT, leaving automated tariff checks open. Compare the same parcel and lane with a dated contracted quote before proposing a courier change.
