@@ -1,5 +1,6 @@
 """Fetch each rule source, run tools/figure_match.py and print what matched.
 Read-only: never edits a rule. A human still reads amendments (docs/RULE_RENEWAL.md)."""
+from collections import Counter
 import json
 import subprocess
 import sys
@@ -15,19 +16,22 @@ from figure_match import match_report
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def pdf_text(body):
+def pdf_text(body, *, page=None, force_ocr=False):
     """Use the text layer when available, otherwise OCR the rendered pages."""
+    bounds = ["-f", str(page), "-l", str(page)] if page else []
     try:
-        result = subprocess.run(
-            ["pdftotext", "-layout", "-", "-"], input=body, capture_output=True, timeout=25,
-        )
-        text = result.stdout.decode("utf-8", "replace")
-        if result.returncode == 0 and text.strip():
-            return text
+        if not force_ocr:
+            result = subprocess.run(
+                ["pdftotext", "-layout", *bounds, "-", "-"],
+                input=body, capture_output=True, timeout=25,
+            )
+            text = result.stdout.decode("utf-8", "replace")
+            if result.returncode == 0 and text.strip():
+                return text
         with tempfile.TemporaryDirectory() as directory:
             prefix = Path(directory) / "page"
             subprocess.run(
-                ["pdftoppm", "-gray", "-scale-to", "1800", "-", str(prefix)],
+                ["pdftoppm", *bounds, "-gray", "-scale-to", "1800", "-", str(prefix)],
                 input=body, capture_output=True, timeout=60, check=True,
             )
             deadline = monotonic() + 120
@@ -46,7 +50,7 @@ def pdf_text(body):
         return ""
 
 
-def fetch_text(url):
+def fetch_text(url, *, page=None, force_ocr=False):
     """Return (HTTP status, readable text). Status 0 means no HTTP response."""
     with tempfile.TemporaryDirectory() as directory:
         target = Path(directory) / "source"
@@ -59,9 +63,24 @@ def fetch_text(url):
             return status, ""
         body = target.read_bytes()
     if body.startswith(b"%PDF"):
-        return status, pdf_text(body)
+        return status, pdf_text(body, page=page, force_ocr=force_ocr)
     text = re.sub(r'<(script|style).*?</\1>', ' ', body.decode('utf-8', 'replace'), flags=re.S | re.I)
     return status, unescape(re.sub(r'<[^>]+>', ' ', text))
+
+
+def right_table_column(text):
+    """Reassemble wrapped cells from the rightmost column of a layout PDF."""
+    column = []
+    for line in text.splitlines():
+        if re.match(r"^\s*\d+[.)]?\s+", line):
+            column.append("|")
+        cells = re.split(r" {2,}", line.rstrip())
+        if len(cells) > 1:
+            column.append(cells[-1])
+        else:
+            # Keep a boundary across prose and blank lines.
+            column.append("|")
+    return " ".join(column)
 
 
 def quote_result(rule, status, text):
@@ -73,23 +92,66 @@ def quote_result(rule, status, text):
     if status != 200 or not text.strip():
         return "source_unreadable"
     normalized = " ".join(quote.casefold().split())
-    return "found" if any(normalized in " ".join(page.casefold().split())
-                          for page in text.split("\f")) else "missing"
+    for page in text.split("\f"):
+        if normalized in " ".join(page.casefold().split()):
+            return "found"
+        if "amount column" not in rule.get("locator", "").casefold():
+            continue
+        tokens = re.findall(r"\w+", normalized)
+        if not tokens:
+            continue
+        expected = Counter(tokens)
+        for block in right_table_column(page).split("|"):
+            words = re.findall(r"\w+", block.casefold())
+            if any(Counter(words[i:i + len(tokens)]) == expected
+                   for i in range(len(words) - len(tokens) + 1)):
+                return "found"
+    return "missing"
+
+
+def extraction_scope(rule):
+    locator = rule.get("locator", "")
+    page = re.search(r"\bPDF page ([1-9][0-9]*)\b", locator, flags=re.I)
+    if page and "image transcription" in locator.casefold():
+        return int(page[1]), True
+    if page and "amount column" in locator.casefold():
+        return int(page[1]), False
+    return None, False
 
 
 def main(root=ROOT, fetch=fetch_text):
     from concurrent.futures import ThreadPoolExecutor
     rules = [(path.name, rule) for path in sorted((root / 'rules/india').glob('*.yaml'))
              for rule in yaml.safe_load(path.read_text())]
-    sources = sorted({r['source'] for _, r in rules})  # one list, zipped with its own map, so a source never gets another's text
+    def fetch_key(rule):
+        page, force_ocr = extraction_scope(rule)
+        return rule["source"], page, force_ocr
+
+    def read_source(key):
+        url, page, force_ocr = key
+        if fetch is fetch_text:
+            return fetch(url, page=page, force_ocr=force_ocr)
+        return fetch(url)
+
+    sources = list(dict.fromkeys(fetch_key(rule) for _, rule in rules))
     with ThreadPoolExecutor(8) as pool:
-        fetched = dict(zip(sources, pool.map(fetch, sources)))
+        fetched = dict(zip(sources, pool.map(read_source, sources)))
     report = []
     for name, rule in rules:
-        status, text = fetched[rule['source']]
+        key = fetch_key(rule)
+        status, text = fetched[key]
+        force_ocr = key[2]
         matched, missing = match_report(rule['value'], text) if text else ([], [])
+        quote_status = quote_result(rule, status, text)
+        if quote_status == "found" and missing:
+            matched, missing = match_report(rule["value"], text + "\n" + rule["quote"])
+        reason = None
+        if quote_status == "source_unreadable":
+            reason = "extraction_failed" if status == 200 else "source_unavailable"
+        elif quote_status == "missing":
+            reason = "ocr_low_confidence" if force_ocr else "not_in_text"
         report.append({'file': name, 'rule': rule['rule'], 'http': status, 'matched': matched, 'missing': missing,
-                       'quote_status': quote_result(rule, status, text)})
+                       'quote_status': quote_status, 'quote_reason': reason})
     return report
 
 

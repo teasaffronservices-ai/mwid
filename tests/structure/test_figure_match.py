@@ -61,6 +61,33 @@ class FigureMatchTests(unittest.TestCase):
             text = rule_figures.pdf_text(b"%PDF synthetic")
         self.assertEqual(rule_figures.quote_result({"quote": "A scanned sentence."}, 200, text), "found")
 
+    def test_wrapped_table_amount_matches_with_reordered_words(self):
+        rule = {"quote": "Two thousand and five hundred rupees",
+                "locator": "PDF page 3, table row 3, Amount column"}
+        layout = ("3. Taxpayers with aggregate turnover     Two thousand and\n"
+                  "   above the preceding limit            hundred five\n"
+                  "                                        rupees")
+        self.assertEqual(rule_figures.quote_result(rule, 200, layout), "found")
+        self.assertEqual(rule_figures.quote_result(rule, 200, layout.replace("five", "six")), "missing")
+        self.assertEqual(rule_figures.extraction_scope(rule), (3, False))
+
+    def test_image_transcription_renders_only_cited_page(self):
+        rule = {"quote": "The Cantonment Board is imposing Profession Tax on various Trades.",
+                "locator": "PDF page 87, Delhi section 3(b), image transcription"}
+        page, force_ocr = rule_figures.extraction_scope(rule)
+
+        def run(args, **kwargs):
+            if args[0] == "pdftoppm":
+                self.assertEqual(args[1:5], ["-f", "87", "-l", "87"])
+                Path(args[-1] + "-087.pgm").touch()
+                return CompletedProcess(args, 0, b"")
+            self.assertEqual(args[0], "tesseract")
+            return CompletedProcess(args, 0, rule["quote"].encode())
+
+        with patch.object(rule_figures.subprocess, "run", side_effect=run):
+            text = rule_figures.pdf_text(b"%PDF synthetic", page=page, force_ocr=force_ocr)
+        self.assertEqual(rule_figures.quote_result(rule, 200, text), "found")
+
     def test_runbook_rows_use_the_run_http_status_and_skip_confirmed(self):
         import tempfile
         with tempfile.TemporaryDirectory() as d:
