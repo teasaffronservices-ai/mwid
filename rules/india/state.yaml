@@ -24,6 +24,9 @@
   screening_states:
   - Jharkhand
   source: https://ctax.jharkhand.gov.in/documents/10231/0/A%2BGiant%2BLeap%2B-%2BRevenue%2BAugmentation/7074ea1d-d15d-4840-8171-3eaefbc2b05f
+  corroborating_source: https://ctax.jharkhand.gov.in/documents/10231/104270445/Professional%2BTax%2BNotification/bb0ff82b-0d45-4632-bf45-ea835e1f56db
+  corroborating_checked: '2026-12-01'
+  corroborating_note: The Gazette notification identifies the state profession-tax Act and amends its schedule. This supports screening for evidence. It leaves employer liability and current rates for separate verification.
   checked: '2026-11-21'
   next_check: "2026-12-01"
 - rule: Manipur profession tax screening
