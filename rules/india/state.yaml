@@ -237,6 +237,9 @@
   screening_states:
   - Tripura
   source: https://taxes.tripura.gov.in/sites/default/files/2024-04/PTAX_NOTF_1.pdf
+  corroborating_source: https://taxes.tripura.gov.in/sites/default/files/2024-04/The%20Tripura%20Professions%20Act.pdf#page=5
+  corroborating_checked: '2026-12-01'
+  corroborating_note: Section 5 of the published Tripura Act distinguishes registration for covered liable employers from enrolment. This supports collecting registration evidence. Verify current amendments and applicability before taking payroll action.
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: West Bengal profession tax evidence routing
