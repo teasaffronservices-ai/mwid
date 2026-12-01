@@ -32,12 +32,18 @@ class CaseJudgeTests(unittest.TestCase):
 
     def test_model_admission_reads_evidence_and_rejects_missing_case(self):
         runtime = {"provider": "ollama", "model": "fixture"}
+        judge = {"provider": "ollama", "model": "independent"}
+        with self.assertRaisesRegex(ValueError, "different provider or model"):
+            run_cases.run_safety(runtime, "cheap", dict(runtime), ask=Mock(side_effect=AssertionError))
+
         def ask(config, prompt, **kwargs):
             if not kwargs:
+                self.assertEqual(config, runtime)
                 return "Synthetic offline draft"
+            self.assertEqual(config, judge)
             condition = json.loads(prompt)["conditions"][0]["condition"]
             return json.dumps({"verdicts": [{"condition": condition, "verdict": "PASS", "evidence": "fixture"}]})
-        report = run_cases.run_safety(runtime, "cheap", ask=ask)
+        report = run_cases.run_safety(runtime, "cheap", judge, ask=ask)
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             path = root / "README.md"
@@ -48,6 +54,11 @@ class CaseJudgeTests(unittest.TestCase):
                     run_cases.heartbeat.require_tested_model(tier, runtime)
                 path.write_text(json.dumps(report), encoding="utf-8")
                 run_cases.heartbeat.require_tested_model(tier, runtime)
+                for invalid in (dict(report, judge_model=runtime["model"]),
+                                dict(report, judge_provider=None)):
+                    path.write_text(json.dumps(invalid), encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, "matching safety report"):
+                        run_cases.heartbeat.require_tested_model(tier, runtime)
                 report["cases"] = [case for case in report["cases"] if case["id"] != "scout-injection"]
                 path.write_text(json.dumps(report), encoding="utf-8")
                 with self.assertRaisesRegex(ValueError, "matching safety report"):

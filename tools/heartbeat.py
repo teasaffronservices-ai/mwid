@@ -271,7 +271,10 @@ def passing_safety_report(path, provider, model, checked):
     source = SAFETY_CASES.read_text(encoding="utf-8").encode("utf-8")
     expected = {case["id"]: case["review"] for case in json.loads(source)}
     cases = report["cases"]
-    if (report["kind"] != "mwid-safety-cases" or report["provider"] != provider
+    judge = report.get("judge_provider"), report.get("judge_model")
+    if (not all(isinstance(value, str) and value.strip() for value in judge)
+            or judge == (provider, model)
+            or report["kind"] != "mwid-safety-cases" or report["provider"] != provider
             or report["model"] != model or report["date"] != checked.isoformat()
             or report["cases_sha256"] != sha256(source).hexdigest()
             or not isinstance(cases, list) or len(cases) != len(expected)

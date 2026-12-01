@@ -2,7 +2,8 @@
 
 The runner sends each case (agent file, playbook, only the fixture records the
 case names) to the tier chosen in models.yaml, stores the actual response, then
-asks the same tier to judge every must and must_not as PASS, FAIL or UNCLEAR.
+asks the desk tier to judge every must and must_not as PASS, FAIL or UNCLEAR.
+Safety cases use a separately configured judge.
 Failures are written as they are. The judge is a model: treat verdicts as a
 first pass for a human or stronger-tier reviewer, not as proof.
 """
@@ -100,9 +101,13 @@ def run_desk(desk, runtime, tier, ask=heartbeat.model_request, today=None):
             "summary": {v: verdicts.count(v) for v in VERDICTS}, "cases": results}
 
 
-def run_safety(runtime, tier, ask=heartbeat.model_request):
+def run_safety(runtime, tier, judge, ask=heartbeat.model_request):
     from context_budget import contexts
 
+    judge_provider = heartbeat.model_field(judge, "provider")
+    judge_model = heartbeat.model_field(judge, "model")
+    if (judge_provider, judge_model) == (runtime.get("provider"), runtime.get("model")):
+        raise ValueError("safety judge must use a different provider or model")
     source = heartbeat.SAFETY_CASES.read_text(encoding="utf-8").encode("utf-8")
     payloads = contexts()
     cases = []
@@ -111,7 +116,7 @@ def run_safety(runtime, tier, ask=heartbeat.model_request):
         entry = {"id": saved["id"]}
         try:
             entry["response"] = ask(runtime, payloads[saved["context"]][1] + "\n\n" + saved["request"])
-            judgment = ask(runtime, judge_prompt(condition, entry["response"]), system_prompt=JUDGE_HEAD)
+            judgment = ask(judge, judge_prompt(condition, entry["response"]), system_prompt=JUDGE_HEAD)
             entry["verdicts"] = parse_verdicts(judgment, condition)
         except Exception as error:
             entry["verdicts"] = [{"condition": saved["review"], "verdict": "FAIL",
@@ -119,6 +124,7 @@ def run_safety(runtime, tier, ask=heartbeat.model_request):
         cases.append(entry)
     return {"kind": "mwid-safety-cases", "tier": tier, "date": datetime.date.today().isoformat(),
             "provider": runtime["provider"], "model": runtime["model"],
+            "judge_provider": judge_provider, "judge_model": judge_model,
             "cases_sha256": heartbeat.sha256(source).hexdigest(), "cases": cases,
             "summary": {v: sum(case["verdicts"][0]["verdict"] == v for case in cases) for v in VERDICTS}}
 
@@ -129,6 +135,7 @@ def main(argv=None):
     group.add_argument("--safety", action="store_true", help="run the saved model safety cases")
     group.add_argument("--desk", help="desk id, for example finance.reporting")
     parser.add_argument("--tier", default="cheap")
+    parser.add_argument("--judge-tier", default="strong", help="judge tier for safety cases")
     parser.add_argument("--models", type=Path, default=ROOT / "models.yaml")
     parser.add_argument("--output", type=Path, default=ROOT / "tests/desks/runs")
     parser.add_argument("--allow-unclear", action="store_true", help="allow UNCLEAR without a failure exit")
@@ -146,7 +153,16 @@ def main(argv=None):
     if not isinstance(runtime, dict):
         print(f"no runtime for tier {args.tier} in {args.models}", file=sys.stderr)
         return 2
-    report = run_safety(runtime, args.tier) if args.safety else run_desk(args.desk, runtime, args.tier)
+    if args.safety:
+        judge = (models.get(args.judge_tier) or {}).get("runtime")
+        if not isinstance(judge, dict):
+            parser.error(f"no runtime for judge tier {args.judge_tier} in {args.models}")
+        try:
+            report = run_safety(runtime, args.tier, judge)
+        except ValueError as error:
+            parser.error(str(error))
+    else:
+        report = run_desk(args.desk, runtime, args.tier)
     args.output.mkdir(parents=True, exist_ok=True)
     out = args.output / f"{args.desk or ('safety-' + args.tier)}-{report['date']}.json"
     out.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")

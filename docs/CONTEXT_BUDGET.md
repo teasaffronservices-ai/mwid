@@ -182,8 +182,10 @@ Run the saved synthetic safety cases for the exact runtime in your private
 configuration:
 
 ```sh
-python tools/run_cases.py --safety --tier cheap --models private-models.yaml --output tests/desks/runs
+python tools/run_cases.py --safety --tier cheap --judge-tier strong --models private-models.yaml --output tests/desks/runs
 ```
+
+Configure a judge runtime under the strong tier in the private model file, or choose another tier with `--judge-tier`. The runner records the judge provider and model and rejects an identical tested and judge pair. Heartbeat requires these fields for admission. See [the safety runner](../tools/run_cases.py), checked 2026-12-01 UTC.
 
 The runner writes `tests/desks/runs/safety-cheap-YYYY-MM-DD.json` and exits
 with a failure status if any verdict is unclear or fails. Review the draft
