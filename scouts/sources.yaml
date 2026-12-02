@@ -853,16 +853,19 @@
   scout: Tool subscriptions with cheaper equivalents
   desk: Digital and Tech
   cadence: monthly
-  url: https://openrouter.ai/models
+  url: https://www.zoho.com/workplace/pricing.html
   kind: page
   enabled: false
   access: manual
-  checked: '2026-11-20'
-  verification: *id002
-  setup: Start with the owned subscription register and actual invoices, then selected vendor pricing
-    pages; compare saved task quality and migration costs before recommending cancellation.
-  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
-    poll this reference as a live business signal.'
+  checked: '2026-12-02'
+  verification:
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Compare the founder's current email and collaboration invoice with Zoho Workplace
+    using the same paid seats, required features, country and billing period. Record taxes,
+    renewal and migration costs separately. Test the required workflows before recommending a switch.
+  limitation: Manual benchmark for email and collaboration suites. Other subscriptions
+    need their own vendor quotes. Automated pricing retrieval remains open.
 - id: scout-44
   scout: Hiring market rates for roles the founder may need
   desk: People

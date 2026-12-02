@@ -381,3 +381,7 @@ Scout-24 uses the [DaVinci Resolve and Fusion support listing](https://www.black
 ### Music rights checked 2026-12-02 UTC
 
 Scout-26 uses [YouTube Audio Library help](https://support.google.com/youtube/answer/3376882) to locate track-specific licence and attribution fields, and the [Creative Commons FAQ](https://creativecommons.org/faq/) to check adaptation and commercial-use terms. Web retrieval exposed both references. Direct cloud retrieval of the Creative Commons FAQ returned proxy HTTP 403. Account-specific catalogue access and off-platform rights remain open until reviewed for the selected track.
+
+### Workplace subscription pricing checked 2026-12-02 UTC
+
+Scout-43 uses [Zoho Workplace pricing and edition comparisons](https://www.zoho.com/workplace/pricing.html) as a manual benchmark for email and collaboration suites. Web retrieval showed country-specific currency and monthly and annual billing comparisons, including INR. Cloud CONNECT returned HTTP 403. Confirm current taxes and renewal terms against a quote for the founder’s seat count and plan before recommending a switch.
