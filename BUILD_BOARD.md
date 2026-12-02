@@ -405,8 +405,9 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 - [ ] [rule-expiry-cluster] Structure review 2026-12-02 02:08 IST: 21 state profession tax rules lapsed on the same day with no renewal, so onboarding silently stops asking every founder the employer evidence question. Accept: the 21 rules are renewed per docs/RULE_RENEWAL.md with fresh quotes or formally held; next_check dates are spread so no more than 5 rules lapse in one week; validate.py warns 14 days before a cluster of more than 5 expiries and the daily heartbeat brief names them.
   CLAIMED codex 2026-12-02 09:48 IST
   Partial repair 2026-12-02 UTC: validator and daily heartbeat report identify grouped expiries with source links in the review artifact. The overdue entries remain held for Tax. Fresh legal renewal and a spread of verified dates remain open.
-- [ ] [entry-point-scope] Structure review 2026-12-02 02:08 IST: DOCUMENTED_COMMAND in tests/structure/test_founder_runtime.py matches only 'python[3] path.py' in START_HERE.md, docs/ and playbooks/; it misses 'python -m', AGENTS.md, README.md and org/ agent files that founder AIs read first. Accept: the scan covers those files and forms, and a mutation test per form fails on a missing script.
+- [b] [entry-point-scope] Structure review 2026-12-02 02:08 IST: DOCUMENTED_COMMAND in tests/structure/test_founder_runtime.py matches only 'python[3] path.py' in START_HERE.md, docs/ and playbooks/; it misses 'python -m', AGENTS.md, README.md and org/ agent files that founder AIs read first. Accept: the scan covers those files and forms, and a mutation test per form fails on a missing script.
   CLAIMED codex 2026-12-02 13:51 IST
+  Built 2026-12-02 UTC: discovered local script and module commands in founder and agent docs. Missing targets fail with their source document. Both hosted jobs passed for 21759c3 at https://github.com/teasaffronservices-ai/mwid/actions/runs/46840659669.
 
 ## Phase 7: publish and pilot (Faiz)
 - [ ] [public-release] Faiz's Yes: make the repo public.
