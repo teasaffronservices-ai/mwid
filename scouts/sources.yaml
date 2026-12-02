@@ -853,23 +853,19 @@
   scout: Hiring market rates for roles the founder may need
   desk: People
   cadence: monthly
-  url: https://www.ncs.gov.in/
+  url: https://ncs.gov.in/job-listing
   kind: page
   enabled: false
   access: manual
-  checked: '2026-11-20'
+  checked: '2026-12-02'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://ncs.gov.in/
-    bytes: 302444
-    sha256: 2a2420c4227e655696261d1429df26213b804ede14f62e990149a23e0a990e5b
-    content_type: text/html
-    title: NcsNewWebsite
-  setup: Filter comparable roles by city, scope, experience and employment type; retain advertised currency
-    and period. Advertisements are not verified accepted salaries.
-  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
-    poll this reference as a live business signal.'
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Search domestic listings for the founder's role and city. Compare scope, experience
+    and employment type. Save the public listing URL and checked date, and retain the
+    advertised currency and pay period. Record listings without pay as missing evidence.
+  limitation: Manual sample of advertised pay. Accepted salaries and automated retrieval
+    remain unverified.
 - id: scout-45
   scout: Consumer law and advertising standard changes
   desk: Legal and Risk
