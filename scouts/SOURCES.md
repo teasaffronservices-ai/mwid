@@ -365,3 +365,7 @@ Scout-45 uses the [CCPA misleading advertisements notification](https://consumer
 ### SBI loan reference checked 2026-12-01 UTC
 
 Scout-41 now links to the [SBI asset-backed SME loan product page](https://sbi.bank.in/web/business/sme/sme-loans/asset-backed-loan). Web retrieval showed the product page. Cloud CONNECT returned HTTP 403. Automated fetch and coverage across lenders remain open. Use current written quotes for borrower-specific eligibility and costs.
+
+### YouTube creator search checked 2026-12-02 UTC
+
+Scout-34 links to [YouTube Help for desktop search filters](https://support.google.com/youtube/answer/111997?co=GENIE.Platform%3DDesktop&hl=en). Indexed help text showed Channel as a result type. The cloud proxy returned HTTP 403. Candidate results depend on the founder’s niche and audience, and automated retrieval remains open.

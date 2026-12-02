@@ -695,23 +695,18 @@
   scout: Collab and influencer candidates
   desk: Content and Social
   cadence: weekly
-  url: https://www.youtube.com/
+  url: https://support.google.com/youtube/answer/111997?co=GENIE.Platform%3DDesktop&hl=en
   kind: page
   enabled: false
   access: manual
-  checked: '2026-11-20'
+  checked: '2026-12-02'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.youtube.com/
-    bytes: 1031490
-    sha256: 8788426f82dffe2b6b8da7f9fd55c141add9eea70df5eb139f7fbf05f301dec7
-    content_type: text/html; charset=utf-8
-    title: YouTube
-  setup: Search niche creators with India language and region filters; inspect audience relevance and
-    disclosure history. Save public candidate URLs, not inferred private contact data.
-  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
-    poll this reference as a live business signal.'
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Search YouTube using the founder's niche, target city or region and audience language.
+    Use the Channel result type, then check recent public posts for audience fit and disclosure
+    history. Record public channel URLs and supporting examples for founder review.
+  limitation: Manual discovery. Candidate relevance and automated retrieval remain unverified.
 - id: scout-35
   scout: Customer comment themes (what people ask for)
   desk: Strategy
