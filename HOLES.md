@@ -332,6 +332,44 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
       "rules/india/privacy.yaml",
       "rules/india/consumer-labelling.yaml"
     ]
+  },
+  {
+    "id": "uttar-pradesh-profession-tax-repeal-authority",
+    "source": "https://niveshmitra.up.nic.in/eodbp.aspx",
+    "alternative": "https://www.indiacode.nic.in/bitstream/123456789/10461/1/nagar_.pdf#page=371",
+    "gap": "Independent authority or a dated original-source digest is missing for Uttar Pradesh profession tax repeal.",
+    "result": "Web retrieval showed the original Nivesh Mitra Paying Taxes statement. The Municipal Corporation Act candidate did not establish the statewide repeal. Direct retrieval of Nivesh Mitra returned proxy CONNECT HTTP 403.",
+    "status": "open",
+    "files": [
+      "rules/india/state.yaml"
+    ],
+    "evidence": [
+      "BUILD_BOARD.md",
+      "docs/RULE_RENEWAL.md"
+    ],
+    "owner": "tax-and-compliance.registrations-and-licences",
+    "checked": "2026-12-02",
+    "close_when": "Read a distinct official authority that supports this specific gate, or save dated evidence with a SHA-256 of the full retrieved official document.",
+    "hold": "Keep the overdue rule in Tax verification and verify the workplace jurisdiction before making a payroll decision."
+  },
+  {
+    "id": "jammu-kashmir-profession-tax-nonlevy-authority",
+    "source": "https://singlewindow.jk.gov.in/assets/pdfs/State_Taxes.pdf",
+    "alternative": "https://jkexcise.nic.in/",
+    "gap": "Independent authority or a dated original-source digest is missing for Jammu and Kashmir profession tax non-levy.",
+    "result": "Web retrieval showed the State Taxes inventory row expressly marking profession tax inapplicable. The Excise Department page was inaccessible to web retrieval. Direct retrieval of the inventory returned proxy CONNECT HTTP 403.",
+    "status": "open",
+    "files": [
+      "rules/india/state.yaml"
+    ],
+    "evidence": [
+      "BUILD_BOARD.md",
+      "docs/RULE_RENEWAL.md"
+    ],
+    "owner": "tax-and-compliance.registrations-and-licences",
+    "checked": "2026-12-02",
+    "close_when": "Read a distinct official authority that supports this specific gate, or save dated evidence with a SHA-256 of the full retrieved official document.",
+    "hold": "Keep the overdue rule in Tax verification and verify the workplace jurisdiction before making a payroll decision."
   }
 ]
 ```
