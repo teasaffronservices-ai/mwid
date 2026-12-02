@@ -274,6 +274,9 @@
   screening_states:
   - Punjab
   source: https://psdt.punjab.gov.in/
+  corroborating_source: https://psdt.punjab.gov.in/docs/Form17Document.pdf#page=2
+  corroborating_checked: '2026-12-02'
+  corroborating_note: The Punjab Gazette publishes an amendment to the State Development Tax Act, supporting the existing screening question. Confirm operative commencement notices and current liabilities separately before taking payroll action.
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Uttar Pradesh profession tax repeal routing

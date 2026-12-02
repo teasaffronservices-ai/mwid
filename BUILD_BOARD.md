@@ -380,6 +380,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-30 07:48 IST
   CLAIMED codex 2026-11-29 14:48 IST
   CLAIMED codex 2026-11-29 11:46 IST
+  Partial repair 2026-12-02 UTC: added the published Punjab amending Act as screening corroboration. Operative applicability and remaining state evidence are open.
   Partial repair 2026-12-02 UTC: added Haryana State Finance Commission corroboration for historical non-levy. Current renewal and remaining state evidence are open.
   Partial repair 2026-12-02 UTC: added Tamil Nadu Urban Local Bodies Act corroboration for Chennai municipal screening. The applicable assessment and remaining state evidence are open.
   Partial repair 2026-12-02 UTC: corroborated Meghalaya employer screening with the published amending Act. Current liabilities and remaining state coverage are open.
