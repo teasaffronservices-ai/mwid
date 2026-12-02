@@ -19,8 +19,28 @@ from tools.rule_validation import validate_rules, source_error
 
 
 class RuleRecheckExitTests(unittest.TestCase):
+    def test_daily_recheck_names_cluster_fourteen_days_ahead(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            registry = root / 'rules/india'
+            registry.mkdir(parents=True)
+            rules = [dict(rule(), rule=f'Fixture {index}', checked='2026-11-01',
+                          next_check=('2026-12-01' if index < 3 else '2026-12-07'))
+                     for index in range(6)]
+            (registry / 'state.yaml').write_text(yaml.safe_dump(rules))
+            state = root / 'state'
+            fetch = unittest.mock.Mock(side_effect=AssertionError)
+            early = recheck.recheck(root, state, date(2026, 11, 16), fetch)
+            self.assertEqual(early['expiry_cluster_rules'], [])
+            report = recheck.recheck(root, state, date(2026, 11, 17), fetch)
+            self.assertEqual(report['review_queue'], [])
+            self.assertEqual([row['rule'] for row in report['expiry_cluster_rules']],
+                             [item['rule'] for item in rules])
+            self.assertEqual(report['expiry_cluster_rules'][0]['source'], rules[0]['source'])
+            fetch.assert_not_called()
+
     def test_report_mode_treats_source_outage_as_review_data(self):
-        result = {"review_queue": [{}], "failed_rules": ["blocked"]}
+        result = {"review_queue": [{}], "expiry_cluster_rules": [], "failed_rules": ["blocked"]}
         with patch.object(recheck, "recheck", return_value=result), patch("builtins.print"):
             with patch.object(sys, "argv", ["recheck_rules"]):
                 self.assertEqual(recheck.main(), 1)

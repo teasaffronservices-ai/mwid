@@ -55,3 +55,7 @@ It requires the table to list each unconfirmed India rule exactly once,
 with the source URL from the current rule. Remove a row when the rule is
 confirmed. A valid row records reachability evidence from the fetch run.
 See the [runbook sync acceptance criteria](../BUILD_BOARD.md), checked 2026-11-27.
+
+## Grouped expiry warnings
+
+The validator and daily heartbeat review flag more than five expiries in a seven-day window starting within fourteen days or already overdue. The review artifact lists the rule names, due dates and source URLs. Overdue profession tax decisions remain held for Tax until the operative sources are verified. See the [board requirement](../BUILD_BOARD.md), checked 2026-12-02 UTC.

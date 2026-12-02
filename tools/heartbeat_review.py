@@ -19,6 +19,9 @@ def review_message(report):
         queued = sum(entry["queued_rules"] for entry in rule_reviews)
         unavailable = sum(len(entry["failed_rules"]) for entry in rule_reviews)
         message += f" Rules: {queued} queued, {unavailable} source checks failed."
+        clustered = sum(len(entry.get("expiry_cluster_rules", [])) for entry in rule_reviews)
+        if clustered:
+            message += f" {clustered} rules have grouped expiries; see the review artifact."
     return message, bool(results or failures)
 
 

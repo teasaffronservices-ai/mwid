@@ -95,6 +95,39 @@ def next_check_concentration_errors(documents, unreachable=()):
     return []
 
 
+# BUILD_BOARD.md [rule-expiry-cluster], checked 2026-12-02.
+EXPIRY_CLUSTER_LIMIT = 5
+EXPIRY_CLUSTER_LEAD_DAYS = 14
+
+
+def expiry_cluster_rules(documents, today):
+    """Return named rules in crowded expiry windows that are imminent or overdue."""
+    dated = []
+    for filename, document in documents:
+        try:
+            blocks = yaml.safe_load(document)
+        except yaml.YAMLError:
+            continue
+        for rule in blocks if isinstance(blocks, list) else []:
+            if not isinstance(rule, dict):
+                continue
+            try:
+                due = datetime.date.fromisoformat(str(rule['next_check']))
+                dated.append((due, filename, str(rule['rule']), str(rule['source'])))
+            except (KeyError, ValueError):
+                continue
+    dated.sort()
+    members = set()
+    for start in {entry[0] for entry in dated}:
+        if (start - today).days > EXPIRY_CLUSTER_LEAD_DAYS:
+            continue
+        window = [entry for entry in dated if 0 <= (entry[0] - start).days < WINDOW_DAYS]
+        if len(window) > EXPIRY_CLUSTER_LIMIT:
+            members.update(window)
+    return [{'next_check': str(due), 'file': filename, 'rule': name, 'source': source}
+            for due, filename, name, source in sorted(members)]
+
+
 def duplicate_rule_errors(documents):
     """Check names across labelled YAML texts; validate_rules reports bad YAML."""
     seen, errors = {}, []

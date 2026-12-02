@@ -62,7 +62,7 @@ def main():
         if not srcs: fail.append(f"{f.relative_to(R).as_posix()}: no dated sources")
         if re.search(r"\b(TODO|TBD|lorem|placeholder)\b", t, re.I): fail.append(f"{f.relative_to(R).as_posix()}: placeholder text")
     # rules: a valid neighbour must never hide missing provenance in another block.
-    from rule_validation import validate_rules, duplicate_rule_errors, next_check_concentration_errors, unreachable_rules_from_runbook, rule_runbook_errors
+    from rule_validation import validate_rules, duplicate_rule_errors, next_check_concentration_errors, unreachable_rules_from_runbook, rule_runbook_errors, expiry_cluster_rules, india_today
     from hole_validation import check_holes
     open_holes, hole_errors = check_holes(R)
     fail.extend(hole_errors)
@@ -73,6 +73,10 @@ def main():
         fail.extend(errors)
         warn.extend(warnings)
     fail.extend(duplicate_rule_errors(rule_documents))
+    cluster = expiry_cluster_rules(rule_documents, india_today())
+    if cluster:
+        warn.append("grouped rule expiries: " + ", ".join(
+            f"{entry['rule']} ({entry['next_check']})" for entry in cluster))
     _runbook = R / 'docs' / 'RULE_RENEWAL.md'
     runbook_text = _runbook.read_text() if _runbook.exists() else ''
     runbook_errors = rule_runbook_errors(rule_documents, runbook_text)

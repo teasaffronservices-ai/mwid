@@ -12,9 +12,9 @@ from urllib.request import HTTPRedirectHandler, build_opener
 import yaml
 
 try:
-    from tools.rule_validation import india_today, source_error, validate_rules
+    from tools.rule_validation import expiry_cluster_rules, india_today, source_error, validate_rules
 except ModuleNotFoundError:
-    from rule_validation import india_today, source_error, validate_rules
+    from rule_validation import expiry_cluster_rules, india_today, source_error, validate_rules
 
 ROOT = Path(__file__).resolve().parents[1]
 LEAD_DAYS = 7  # BUILD_BOARD.md [rule-expiry-cliff], checked 2026-11-22.
@@ -57,10 +57,12 @@ def _recheck(root, state_dir, today=None, fetch=fetch_source):
     target = state_dir / 'rule-review.json'
     previous = json.loads(target.read_text()) if target.exists() else {'observations': {}}
     observations = previous['observations']
-    queue, failures = [], []
+    queue, failures, documents = [], [], []
     for path in sorted((root / 'rules/india').rglob('*.yaml')):
         text = path.read_text()
-        errors, _ = validate_rules(text, str(path.relative_to(root)), today)
+        filename = path.relative_to(root).as_posix()
+        documents.append((filename, text))
+        errors, _ = validate_rules(text, filename, today)
         if errors:
             raise ValueError('; '.join(errors))
         for rule in yaml.safe_load(text):
@@ -84,12 +86,13 @@ def _recheck(root, state_dir, today=None, fetch=fetch_source):
                                    old if old.get('status') == 'fetched' else old.get('last_success')}
                     failures.append(rule['rule'])
                 observations[key] = observation
-            queue.append({'rule': rule['rule'], 'file': path.relative_to(root).as_posix(),
+            queue.append({'rule': rule['rule'], 'file': filename,
                           'next_check': str(rule['next_check']), 'source': url,
                           'owner': 'tax-and-compliance.registrations-and-licences',
                           'observation': observation,
                           'action': 'Human review of operative text required; registry dates unchanged'})
     report = {'date': str(today), 'observations': observations, 'review_queue': queue,
+              'expiry_cluster_rules': expiry_cluster_rules(documents, today),
               'failed_rules': failures, 'legal_verification': False}
     # Same-directory replacement keeps the last report intact on write failure.
     temporary = target.with_suffix('.tmp')
@@ -110,6 +113,7 @@ def main():
         print('rule recheck: registry or state invalid; retain existing evidence', file=sys.stderr)
         return 1
     print(json.dumps({'queued_rules': len(result['review_queue']),
+                      'expiry_cluster_rules': result['expiry_cluster_rules'],
                       'failed_rules': result['failed_rules'], 'legal_verification': False}))
     return int(bool(result['failed_rules']) and not args.report_source_outages)
 

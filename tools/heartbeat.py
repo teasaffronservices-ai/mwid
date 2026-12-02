@@ -442,7 +442,8 @@ def main():
                         reference = {"kind": kind, "id": job_id, "period": key[-1]}
                         print(json.dumps(reference), flush=True)
                         if args.report and (kind in ("desk", "scout") or
-                                            kind == "rule" and result.get("queued_rules")):
+                                            kind == "rule" and (result.get("queued_rules") or
+                                                                result.get("expiry_cluster_rules"))):
                             results.append(dict(reference, result=result))
                 except (OSError, ValueError, KeyError, IndexError, TypeError,
                         sqlite3.Error, subprocess.SubprocessError) as error:
