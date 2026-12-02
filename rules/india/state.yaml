@@ -119,6 +119,9 @@
   non_levying_states:
   - Haryana
   source: https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf
+  corroborating_source: https://haryanadp.gov.in/wp-content/uploads/2025/01/6th-State-Finance-Commission-Report.pdf#page=61
+  corroborating_checked: '2026-12-02'
+  corroborating_note: The Haryana State Finance Commission reports that local bodies did not levy profession tax and industrial and commercial employers were not required to register for it. This is historical corroboration. Current applicability still requires renewal.
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Odisha profession tax repeal
