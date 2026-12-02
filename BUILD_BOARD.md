@@ -363,6 +363,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   ACCEPTED 2026-11-24 reviewer: Usable 9, Complete 9, Correct 9, India-first 10, Safe 10, Better than default 9, Clean 9. Re-fetched today: india.gov.in states and UTs list matches the 28 plus 8 in the test; ptax.karnataka.gov.in FAQ confirms self-employed enrolment by PAN or GSTIN as rules/india/state.yaml routes it. assertSetEqual checks both directions. Upgrade note: running the file directly raises ModuleNotFoundError rule_validation; only unittest discover (as in CI) works.
   CLAIMED codex 2026-11-23 02:51 IST
 - [ ] [single-source-rules] Structure review 2026-11-23: some decisive rule blocks rest on one official URL that the review cloud cannot fetch (Chhattisgarh non-levy, comtax.cg.nic.in TLS failure; Mizoram Act, indiacode timeout). Accept: every block that flips a gate to True or False has a second official source or a saved dated evidence file with a SHA-256 of the fetched document, and validate.py checks it.
+  CLAIMED codex 2026-12-02 22:51 IST
   CLAIMED codex 2026-12-02 19:51 IST
   CLAIMED codex 2026-12-02 16:47 IST
   CLAIMED codex 2026-12-02 11:50 IST
