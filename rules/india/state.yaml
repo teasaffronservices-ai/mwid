@@ -204,6 +204,9 @@
   screening_states:
   - Meghalaya
   source: https://megpns.gov.in/gazette/2023/03/02-03-23-IIA.pdf
+  corroborating_source: https://megpns.gov.in/gazette/2022/09/27-09-22-X.pdf#page=58
+  corroborating_checked: '2026-12-02'
+  corroborating_note: The published amendment adds a Registration and Enrolment section covering liable employers. This supports the existing evidence question. Current liabilities and later amendments remain unverified.
   checked: '2026-11-27'
   next_check: '2027-03-04'
   confirmed: '2026-11-27 builder-read: The old source megtaxation.nic.in/acts_1.html returned 404, so it was replaced. Read the Meghalaya Gazette 2 March 2023 Part IIA (HTTP 200): notification ERTS(T) 122/2021/Pt.I/33 of 18 January 2023 amends the Meghalaya Professions, Trades, Callings and Employments Taxation Rules under section 19 of the Act (new Rule 5 on Additional and Joint Commissioner), and the Form I A and I AA registration forms are printed. No rates or thresholds were read; the 2022 amending Act 15 of 2022 text was not read from a government host.'
