@@ -421,6 +421,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-12-02 13:51 IST
   Built 2026-12-02 UTC: discovered local script and module commands in founder and agent docs. Missing targets fail with their source document. Both hosted jobs passed for 21759c3 at https://github.com/teasaffronservices-ai/mwid/actions/runs/46840659669.
 - [ ] [renewal-dry-run] Structure review 2026-12-02 14:20 IST: P0. Three reviews in a row found that renewing overdue rules the documented way turns CI red somewhere new (tests/onboarding, then tests/structure, now tests/desks and tests/sim); each was found only because the reviewer renewed rules by hand in a scratch copy. Nothing in the repo performs that check, so [rule-expiry-cluster] and every future renewal can break CI for every builder. Accept: tools/check_all.py --simulate-renewal copies the repo to a temp folder, renews every rule in rules/ (checked=today, next_check spread per docs/RULE_RENEWAL.md), regenerates any derived evidence by the documented step, runs all suites and reports pass or the failing suite; hosted CI runs it on every push; a test proves it fails when a suite asserts a literal live rule date.
+  CLAIMED codex 2026-12-02 18:46 IST
 
 ## Phase 7: publish and pilot (Faiz)
 - [ ] [public-release] Faiz's Yes: make the repo public.
