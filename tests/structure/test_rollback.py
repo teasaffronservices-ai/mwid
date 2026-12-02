@@ -34,7 +34,7 @@ class RollbackTests(unittest.TestCase):
     def approve(self, name):
         with mock.patch.dict(os.environ, {"GITHUB_ACTIONS": ""}), \
                 mock.patch.object(sys.stdin, "isatty", return_value=True), \
-                mock.patch("builtins.input", return_value=f"delete_files {name}"):
+                mock.patch("builtins.input", return_value=name):
             self.rb.ledger.add(
                 "founder", "runtime-approval",
                 json.dumps({"action": "delete_files", "target": name,
@@ -65,10 +65,10 @@ class RollbackTests(unittest.TestCase):
         (self.tmp / "founder" / "f.txt").write_text("changed")
         directory = self.tmp / "governance" / "ledger"
         with mock.patch.object(sys.stdin, "isatty", return_value=True), mock.patch(
-                "builtins.input", return_value=f"delete_files {name}") as prompt:
+                "builtins.input", return_value=name) as prompt:
             self.rb.restore(name, founder_yes=True)
         prompt.assert_called_once()
-        self.assertIn(name, prompt.call_args.args[0])
+        prompt.assert_called_with(f"Type the snapshot name to restore ({name}): ")
         with next(directory.glob("*.jsonl")).open(encoding="utf-8") as stream:
             approval, started, restored = map(json.loads, stream)
         self.assertEqual(approval["category"], "approvals")
@@ -84,7 +84,11 @@ class RollbackTests(unittest.TestCase):
             with mock.patch("builtins.input", return_value="wrong snapshot"):
                 with self.assertRaisesRegex(SystemExit, "confirmation did not match"):
                     self.rb.restore(name, founder_yes=True)
-            with mock.patch.object(self.rb.ledger, "add", return_value=None):
+            self.assertFalse(list((self.tmp / "governance" / "ledger").glob("*.jsonl")))
+            self.assertEqual(self.read("founder"), "changed")
+            self.assertEqual(self.rb.listed(), [name])
+            with mock.patch("builtins.input", return_value=name), mock.patch.object(
+                    self.rb.ledger, "add", return_value=None):
                 with self.assertRaisesRegex(SystemExit, "approval missing"):
                     self.rb.restore(name, founder_yes=True)
         self.assertFalse(list((self.tmp / "governance" / "ledger").glob("*.jsonl")))

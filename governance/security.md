@@ -25,8 +25,8 @@ snapshot name, or `send_notification` with the fingerprint from
 24 hours of issuance. Pass the ID to the protected command. Revoke by
 appending a later cancelled row for the same ID. An attempted action
 consumes its ID before side effects. A retry requires a fresh approval.
-For an interactive restore, `--founder-yes` prompts for `delete_files`
-followed by the exact snapshot name, records a scoped approvals row and
+For an interactive restore, `--founder-yes` asks the operator to type the
+exact snapshot name, records a scoped approvals row and
 consumes that ID before changing founder folders. The shortcut issues a
 10-minute approval, a local policy set in [rollback.py](rollback.py) and
 checked 2026-11-28 UTC.

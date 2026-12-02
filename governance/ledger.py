@@ -38,7 +38,11 @@ def add(agent, action, note="", *, details=None, directory=None):
             confirmation = f"{scope['action']} {scope['target']}"
         else:
             confirmation = f"{action} {details['approval_id']}"
-        if input(f"Founder: type {confirmation!r} to approve: ") != confirmation:
+        prompt = f"Founder: type {confirmation!r} to approve: "
+        if action == "runtime-approval" and scope["action"] == "delete_files":
+            confirmation = scope["target"]
+            prompt = f"Type the snapshot name to restore ({confirmation}): "
+        if input(prompt) != confirmation:
             raise PermissionError("Approval confirmation did not match")
     if "amount_inr" in details:
         try:
