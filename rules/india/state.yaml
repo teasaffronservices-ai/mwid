@@ -85,6 +85,9 @@
   applies_to: Chennai local body; do not apply throughout Tamil Nadu
   value: 'Published half-year income bands from second half FY 2024-25: up to INR 21000 nil; INR 21001-30000 tax INR 180; INR 30001-45000 tax INR 425; INR 45001-60000 tax INR 930; INR 60001-75000 tax INR 1025; above INR 75000 tax INR 1250. Verify current assessment and exemptions; this is half-year income, not monthly salary.'
   source: https://chennaicorporation.gov.in/gcc/department/revenue/
+  corroborating_source: https://www.tnurbantree.tn.gov.in/wp-content/uploads/2023/07/Act-2023.pdf#page=80
+  corroborating_checked: '2026-12-02'
+  corroborating_note: Section 117-B of the published Tamil Nadu Urban Local Bodies Act establishes the municipal levy. It corroborates screening for local evidence. Verify the applicable Chennai assessment and later amendments before using a slab.
   checked: "2026-11-26"
   next_check: "2027-01-18"
   screening_states:

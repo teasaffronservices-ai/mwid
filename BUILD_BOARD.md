@@ -374,6 +374,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-30 07:48 IST
   CLAIMED codex 2026-11-29 14:48 IST
   CLAIMED codex 2026-11-29 11:46 IST
+  Partial repair 2026-12-02 UTC: added Tamil Nadu Urban Local Bodies Act corroboration for Chennai municipal screening. The applicable assessment and remaining state evidence are open.
   Partial repair 2026-12-02 UTC: corroborated Meghalaya employer screening with the published amending Act. Current liabilities and remaining state coverage are open.
   Partial repair 2026-12-02 UTC: added Madhya Pradesh Gazette corroboration for profession tax screening. Current applicability and other state evidence remain open.
   Partial repair 2026-12-01 UTC: added the Manipur Gazette Fifth Amendment as corroboration for employer registration screening. Current applicability and remaining state coverage are open.
