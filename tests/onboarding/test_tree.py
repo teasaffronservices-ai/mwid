@@ -1,13 +1,17 @@
 import importlib.util
 import json
 import unittest
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
+from unittest.mock import patch
+
+import yaml
 spec = importlib.util.spec_from_file_location('onboarding', Path(__file__).resolve().parents[2] / 'tools/onboarding.py')
 m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
 
 
+LIVE_STATE_RULES = m.STATE_RULES
 RULE_DATE = date(2026, 12, 1)
 
 
@@ -26,6 +30,28 @@ def run(selectors, rich=False):
 
 
 class Tree(unittest.TestCase):
+    def setUp(self):
+        self.enterContext(patch.object(m, 'STATE_RULES', Path(__file__).with_name('state-rules.yaml')))
+
+    def test_live_rule_date_shift_does_not_affect_tree(self):
+        rules = yaml.safe_load(LIVE_STATE_RULES.read_text())
+        for rule in rules:
+            for field in ('checked', 'next_check'):
+                rule[field] = (date.fromisoformat(str(rule[field])) + timedelta(days=365)).isoformat()
+        shifted = yaml.safe_dump(rules)
+        read_text = Path.read_text
+
+        def read_with_shift(path, *args, **kwargs):
+            if path == LIVE_STATE_RULES:
+                return shifted
+            return read_text(path, *args, **kwargs)
+
+        with patch.object(Path, 'read_text', read_with_shift):
+            self.test_businesses_and_all_branches()
+            self.test_professional_tax_state_gate_and_unknowns()
+            self.test_expired_missing_or_conflicting_state_rules_hold()
+            self.test_expired_rule_name_is_reported_in_onboarding()
+
     def test_businesses_and_all_branches(self):
         shared = {'runtime': 'chat', 'stage': 'sparse'}
         food = run(dict(shared, physical='yes', food='yes', services='no', marketplace='no'))
@@ -116,14 +142,11 @@ class Tree(unittest.TestCase):
         result = m.next_question({'answers': answers}, today=date(2026, 12, 2))
         entry = next(e for e in result['unresolved'] if e['id'] == 'professional_tax')
         self.assertEqual(entry['blocked_by'], ['state_rule_verification'])
-        self.assertEqual(entry['stale_rules'], ['Haryana no profession tax'])
+        self.assertEqual(entry['stale_rules'], ['Fixture non-levy'])
         self.assertEqual(entry['owner'], 'tax-and-compliance.registrations-and-licences')
         self.assertEqual(entry['verification']['issues'][0]['next_check'], '2026-12-01')
 
     def test_secondary_or_unofficial_evidence_cannot_skip_question(self):
-        from datetime import date
-        from unittest.mock import patch
-        import yaml
         rule = {"rule": "Synthetic scope evidence", "non_levying_states": ["Demo"],
                 "source": "https://example.gov.in/rule", "checked": "2026-11-22",
                 "next_check": "2026-12-01"}
@@ -135,9 +158,7 @@ class Tree(unittest.TestCase):
                 self.assertIsNone(m.professional_tax_gate("Demo", date(2026, 11, 22)))
 
     def test_expired_missing_or_conflicting_state_rules_hold(self):
-        import datetime
-        from unittest.mock import patch
-        self.assertIsNone(m.professional_tax_gate('Maharashtra', datetime.date(2027, 1, 1)))
+        self.assertIsNone(m.professional_tax_gate('Maharashtra', date(2027, 1, 1)))
         for text in ('', '- rule: "Professional tax onboarding state gate"\n  value: invalid',
                      '- rule: "Professional tax onboarding state gate"\n'
                      '  value: {"levying_states": ["haryana"], "non_levying_states": ["haryana"]}\n'
@@ -146,9 +167,6 @@ class Tree(unittest.TestCase):
                 self.assertIsNone(m.professional_tax_gate('Haryana', today=RULE_DATE))
 
     def test_dated_gate_boundaries_conflicts_and_missing_sources(self):
-        from datetime import date
-        from unittest.mock import patch
-        import yaml
         valid = {"rule": "fixture", "screening_states": ["Maharashtra"],
                  "non_levying_states": ["Haryana"], "source": "https://example.gov.in/rule",
                  "checked": "2026-11-22", "next_check": "2026-12-01"}

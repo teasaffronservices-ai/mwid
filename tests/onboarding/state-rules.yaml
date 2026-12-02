@@ -1,0 +1,16 @@
+# Synthetic routing fixtures. Dates and decisions exercise the onboarding tree.
+- rule: Fixture employer screening
+  screening_states: [Maharashtra, Karnataka, Tamil Nadu]
+  source: https://example.gov.in/fixture
+  checked: '2026-11-22'
+  next_check: '2026-12-01'
+- rule: Fixture Delhi local-body screening
+  local_body_states: [Delhi]
+  source: https://example.gov.in/fixture
+  checked: '2026-11-22'
+  next_check: '2026-12-01'
+- rule: Fixture non-levy
+  non_levying_states: [Haryana, Rajasthan]
+  source: https://example.gov.in/fixture
+  checked: '2026-11-22'
+  next_check: '2026-12-01'

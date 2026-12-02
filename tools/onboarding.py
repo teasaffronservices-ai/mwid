@@ -15,6 +15,7 @@ try:
 except ModuleNotFoundError:
     from rule_validation import source_error
 ROOT = Path(__file__).resolve().parents[1]
+STATE_RULES = ROOT / "rules/india/state.yaml"
 QUESTIONS = json.loads((ROOT / 'onboarding/questions.yaml').read_text())['questions']
 
 
@@ -28,7 +29,7 @@ def professional_tax_status(state, today=None, period=None):
     today = today or datetime.now(ZoneInfo("Asia/Kolkata")).date()
     period = period or today
     try:
-        rules = yaml.safe_load((ROOT / "rules/india/state.yaml").read_text())
+        rules = yaml.safe_load(STATE_RULES.read_text())
         if not isinstance(rules, list) or not rules:
             raise ValueError("missing registry")
         known, decisions = set(), set()
