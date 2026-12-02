@@ -14,7 +14,7 @@ DOCUMENTED_COMMAND = re.compile(
     r"(?<![\w./-])python(?:3(?:\.\d+)?)?[ \t]+"
     r"(?:(?P<script>(?:tools|governance|surfaces|scouts)/[\w./-]+\.py)"
     r"|-m[ \t]+(?P<module>(?:tools|governance|surfaces|scouts)(?:\.[a-zA-Z_]\w*)*))"
-    r"(?![\w./-])"
+    r"(?=[.,;:)]?(?:\s|`|$))"
 )
 IMPORT_SCRIPT = """
 from pathlib import Path
@@ -28,14 +28,18 @@ runpy.run_path(str(script))
 
 
 def documented_entry_points(root):
-    documents = [root / name for name in ("START_HERE.md", "AGENTS.md", "README.md")]
-    for folder in ("docs", "playbooks", "org"):
-        documents.extend(sorted((root / folder).rglob("*.md")))
+    # Git internals, test fixtures and unpublished drafts are not founder docs.
+    excluded = {".git", "tests", "drafts"}
     commands = {}
-    for document in documents:
+    for document in sorted(root.rglob("*.md")):
+        relative = document.relative_to(root)
+        # Build records quote intentionally broken commands from review trials.
+        if (excluded.intersection(relative.parts[:-1])
+                or relative.as_posix() in {"BUILD_BOARD.md", "docs/BUILD_LOG.md"}):
+            continue
         for match in DOCUMENTED_COMMAND.finditer(document.read_text(encoding="utf-8")):
             key = match.lastgroup, match.group(match.lastgroup)
-            commands.setdefault(key, document.relative_to(root).as_posix())
+            commands.setdefault(key, relative.as_posix())
     return commands
 
 
@@ -55,7 +59,9 @@ class FounderRuntimeTests(unittest.TestCase):
     def test_founder_entry_points_import(self):
         self.assertEqual(ZoneInfo("Asia/Kolkata").key, "Asia/Kolkata")
         commands = documented_entry_points(ROOT)
-        self.assertTrue(commands, "No documented Python entry points discovered")
+        agent_commands = DOCUMENTED_COMMAND.finditer((ROOT / "AGENTS.md").read_text(encoding="utf-8"))
+        self.assertIn("tools/validate.py", {match.group("script") for match in agent_commands})
+        self.assertIn(("script", "tools/validate.py"), commands)
         for (kind, target), document in sorted(commands.items()):
             with self.subTest(target=target, document=document):
                 print(f"Checking founder command {target}", flush=True)
@@ -71,14 +77,15 @@ class FounderRuntimeTests(unittest.TestCase):
             for name in ("START_HERE.md", "AGENTS.md", "README.md"):
                 (root / name).touch()
             for document, command, kind, target in (
-                ("AGENTS.md", "python3 tools/missing.py", "script", "tools/missing.py"),
+                ("AGENTS.md", "python3 tools/missing.py.", "script", "tools/missing.py"),
+                ("surfaces/README.md", "`python3 surfaces/missing_nested.py`", "script", "surfaces/missing_nested.py"),
                 ("README.md", "python -m tools.missing_readme", "module", "tools.missing_readme"),
                 ("org/agents/desk.md", "python3.12 -m tools.missing_desk", "module", "tools.missing_desk"),
             ):
                 with self.subTest(document=document):
                     path = root / document
                     path.parent.mkdir(parents=True, exist_ok=True)
-                    path.write_text(f"`{command}` and `python -m pip list`", encoding="utf-8")
+                    path.write_text(f"Run {command} and `python -m pip list`", encoding="utf-8")
                     discovered = documented_entry_points(root)
                     self.assertEqual(discovered, {(kind, target): document})
                     with self.assertRaisesRegex(FileNotFoundError, re.escape(document + " names missing")):
