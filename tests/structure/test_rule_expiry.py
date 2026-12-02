@@ -1,5 +1,5 @@
 """Expiry warnings, real heartbeat dispatch and retained re-fetch evidence."""
-from datetime import date
+from datetime import date, timedelta
 import importlib.util
 import json
 import sqlite3
@@ -151,24 +151,50 @@ class RuleExpiryTests(unittest.TestCase):
             self.assertTrue(process.call_args.kwargs['check'])
 
     def test_state_sources_are_primary_official_and_odisha_period_is_guarded(self):
-        rules = yaml.safe_load((ROOT / 'rules/india/state.yaml').read_text())
+        rules = yaml.safe_load(onboarding.STATE_RULES.read_text())
         for entry in rules:
             self.assertIsNone(source_error(entry), entry['rule'])
             self.assertNotEqual(entry.get('source_kind'), 'secondary', entry['rule'])
-        now = date(2026, 11, 27)
-        self.assertIs(onboarding.professional_tax_gate('Odisha', now, date(2026, 4, 1)), False)
-        self.assertIsNone(onboarding.professional_tax_gate('Odisha', now, date(2026, 3, 31)))
-        self.assertIs(onboarding.professional_tax_gate('Punjab', now), True)
-        self.assertIs(onboarding.professional_tax_gate('Uttar Pradesh', now), False)
-        self.assertEqual(onboarding.professional_tax_gate('Delhi', now), 'local_body_evidence')
-        self.assertEqual(onboarding.professional_tax_gate('Puducherry', now), 'local_body_evidence')
-        self.assertIs(onboarding.professional_tax_gate('Mizoram', now), True)
-        self.assertIs(onboarding.professional_tax_gate('Chhattisgarh', now), False)
-        self.assertIs(onboarding.professional_tax_gate('Jammu and Kashmir', now), False)
-        self.assertIsNone(onboarding.professional_tax_gate('Chhattisgarh', now, date(2011, 3, 31)))
-        self.assertIsNone(onboarding.professional_tax_gate('Goa', now))
-        self.assertIs(onboarding.professional_tax_gate('Rajasthan', now), False)
-        self.assertIsNone(onboarding.professional_tax_gate('Rajasthan', now, date(2004, 3, 31)))
+
+        expected = {'Odisha': False, 'Punjab': True, 'Uttar Pradesh': False,
+                    'Delhi': 'local_body_evidence', 'Puducherry': 'local_body_evidence',
+                    'Mizoram': True, 'Chhattisgarh': False, 'Jammu and Kashmir': False,
+                    'Rajasthan': False}
+        for state, decision in expected.items():
+            with self.subTest(state=state):
+                entries = [entry for entry in rules
+                           if any(state in entry.get(key, []) for key in
+                                  ('screening_states', 'non_levying_states', 'local_body_states'))]
+                today = max(date.fromisoformat(str(entry['checked'])) for entry in entries)
+                self.assertEqual(onboarding.professional_tax_gate(state, today=today), decision)
+                for entry in entries:
+                    if entry.get('effective_from'):
+                        effective = date.fromisoformat(str(entry['effective_from']))
+                        self.assertEqual(onboarding.professional_tax_gate(state, today, effective), decision)
+                        self.assertIsNone(onboarding.professional_tax_gate(
+                            state, today, effective - timedelta(days=1)))
+        self.assertIsNone(onboarding.professional_tax_gate('Goa', today=date.min))
+
+    def test_live_rule_audits_survive_renewal(self):
+        path = ROOT / 'tests/onboarding/test_profession_tax_coverage.py'
+        spec = importlib.util.spec_from_file_location('coverage_audit', path)
+        coverage = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(coverage)
+        rules = yaml.safe_load(onboarding.STATE_RULES.read_text())
+        renewal = max(date.fromisoformat(str(entry['checked'])) for entry in rules) + timedelta(days=1)
+        for entry in rules:
+            if str(entry['next_check']) == '2026-12-01':
+                entry['checked'] = renewal.isoformat()
+                entry['next_check'] = (renewal + timedelta(days=45)).isoformat()
+
+        with tempfile.TemporaryDirectory() as folder:
+            registry = Path(folder) / 'state.yaml'
+            registry.write_text(yaml.safe_dump(rules), encoding='utf-8')
+            with patch.object(onboarding, 'STATE_RULES', registry), \
+                    patch.object(coverage.onboarding, 'STATE_RULES', registry):
+                self.test_state_sources_are_primary_official_and_odisha_period_is_guarded()
+                audit = coverage.ProfessionTaxCoverageTests('test_unresolved_jurisdictions_match_open_holes')
+                audit.test_unresolved_jurisdictions_match_open_holes()
 
     def test_corrupt_state_and_secondary_source_fail_closed(self):
         bad = dict(rule(), effective_from='bad-date')

@@ -37,19 +37,18 @@ class ProfessionTaxCoverageTests(unittest.TestCase):
         ]
         self.assertEqual(len(documented), len(set(documented)), "Duplicate jurisdiction in HOLES.md")
 
-        rules = yaml.safe_load((ROOT / "rules/india/state.yaml").read_text())
-        # Audit the current registry revision as of its newest coverage check.
-        # Runtime expiry behavior is exercised separately against explicit dates.
-        as_of = max(
-            date.fromisoformat(str(rule["checked"]))
-            for rule in rules
-            if any(key in rule for key in (
-                "screening_states", "non_levying_states",
-                "local_body_states", "unresolved_states",
-            ))
-        )
+        rules = yaml.safe_load(onboarding.STATE_RULES.read_text())
+        # Audit each jurisdiction at its own latest verification date. The
+        # runtime expiry hold is covered separately by explicit-date tests.
+        checked = {}
+        for rule in rules:
+            for key in ("screening_states", "non_levying_states",
+                        "local_body_states", "unresolved_states"):
+                for jurisdiction in rule.get(key, []):
+                    verified = date.fromisoformat(str(rule["checked"]))
+                    checked[jurisdiction] = max(verified, checked.get(jurisdiction, date.min))
         unresolved = {
             jurisdiction for jurisdiction in JURISDICTIONS
-            if onboarding.professional_tax_gate(jurisdiction, today=as_of) is None
+            if onboarding.professional_tax_gate(jurisdiction, today=checked.get(jurisdiction, date.min)) is None
         }
         self.assertSetEqual(unresolved, set(documented))
