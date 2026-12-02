@@ -183,9 +183,8 @@ class RuleExpiryTests(unittest.TestCase):
         rules = yaml.safe_load(onboarding.STATE_RULES.read_text())
         renewal = max(date.fromisoformat(str(entry['checked'])) for entry in rules) + timedelta(days=1)
         for entry in rules:
-            if str(entry['next_check']) == '2026-12-01':
-                entry['checked'] = renewal.isoformat()
-                entry['next_check'] = (renewal + timedelta(days=45)).isoformat()
+            entry['checked'] = renewal.isoformat()
+            entry['next_check'] = (renewal + timedelta(days=45)).isoformat()
 
         with tempfile.TemporaryDirectory() as folder:
             registry = Path(folder) / 'state.yaml'

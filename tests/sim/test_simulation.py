@@ -1,4 +1,5 @@
 """Behavioural tests including injected defects that must fail the simulation."""
+from datetime import date
 import importlib.util
 import json
 import sys
@@ -42,6 +43,8 @@ class SimulationTests(unittest.TestCase):
                 for row in state['deadlines'].values():
                     self.assertTrue(row['source'].startswith('https://'))
                     self.assertFalse(row['verified'])
+                    self.assertEqual(row['checked'], sim.calendar_baselines()[row['tax']]['checked'])
+                    date.fromisoformat(row['checked'])
                 self.assertEqual(len(state['seen']), result['events'])
                 self.assertEqual(state['outward_actions'], [])
                 self.assertFalse(result['model_execution'])
@@ -51,7 +54,14 @@ class SimulationTests(unittest.TestCase):
         for business in ('food-d2c', 'service-freelancer', 'marketplace-reseller'):
             with self.subTest(business=business):
                 path = ROOT / 'tests/sim/evidence/2026-11-28-calendar' / f'{business}.json'
-                self.assertEqual(sim.run(scenario(business)), json.loads(path.read_text()))
+                saved = json.loads(path.read_text())
+                # Preserve historical payloads and their state hashes. Only
+                # the checked date is replayed from the saved provenance.
+                baselines = sim.calendar_baselines()
+                for deadline in saved['final_state']['deadlines'].values():
+                    baselines[deadline['tax']]['checked'] = deadline['checked']
+                with patch.object(sim, 'calendar_baselines', return_value=baselines):
+                    self.assertEqual(sim.run(scenario(business)), saved)
 
     def test_model_replay_covers_every_event_and_retains_failures(self):
         from replay_simulation import JUDGE_HEAD, replay

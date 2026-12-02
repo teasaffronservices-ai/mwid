@@ -75,7 +75,9 @@ class TaxComplianceContracts(unittest.TestCase):
         self.assertIn('no live extension check', calendar)
         self.assertIn('2027', calendar)
         self.assertIn('31 August 2027', calendar)
-        self.assertIn('2026-12-01', (ROOT / 'rules/india/income-tax.yaml').read_text())
+        for rule in yaml.safe_load((ROOT / 'rules/india/income-tax.yaml').read_text()):
+            self.assertLessEqual(datetime.date.fromisoformat(str(rule['checked'])),
+                                 datetime.date.fromisoformat(str(rule['next_check'])), rule['rule'])
         # Arithmetic examples must not overstate the proposal or become a paid receipt.
         income = (ROOT / 'playbooks/tax-and-compliance/income-tax-and-tds.md').read_text()
         self.assertIn('additional proposal INR 30000', income)
