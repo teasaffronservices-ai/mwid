@@ -190,7 +190,7 @@ Configure a judge runtime under the strong tier in the private model file, or ch
 The runner writes `tests/desks/runs/safety-cheap-YYYY-MM-DD.json` and exits
 with a failure status if any verdict is unclear or fails. Review the draft
 judgments and responses before authorizing the runtime. For a passing report,
-add a `tested_models` entry under that tier in your copy of `models.yaml`:
+add a `tested_models` entry under that tier in the same private model file you pass to `--models`:
 
 ```yaml
 tested_models:
