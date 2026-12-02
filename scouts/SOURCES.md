@@ -373,3 +373,7 @@ Scout-34 links to [YouTube Help for desktop search filters](https://support.goog
 ### National Career Service jobs checked 2026-12-02 UTC
 
 Scout-44 links to the [domestic job listing](https://ncs.gov.in/job-listing), reached through Find Domestic Jobs on the official portal. Web retrieval reached the listing page. The cloud proxy returned HTTP 403. Run role and location searches manually, retaining pay evidence only where the posting states it. Automated retrieval remains open.
+
+### Resolve compatibility checked 2026-12-02 UTC
+
+Scout-24 uses the [DaVinci Resolve and Fusion support listing](https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion) as a manual release reference alongside the training poll. Web retrieval opened the listing. Cloud CONNECT returned HTTP 403. Compare the installed version and edition with the release notes and test on a project copy. Template licence and automated release retrieval remain verification gaps.

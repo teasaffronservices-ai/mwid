@@ -515,10 +515,17 @@
     sha256: beff8a8bbbcfcfc5d70b22bba83e9a38386e50385aff27f67b958f65e4e15558
     content_type: text/html; charset=utf-8
     title: DaVinci Resolve \u2013 Training | Blackmagic Design
-  setup: Select techniques relevant to existing footage and editor; test on a copy and retain narration
-    and music licensing requirements.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+  setup: Select a relevant technique or template. Check the vendor release notes against the
+    installed editor version and edition, then test on a project copy. Retain licence
+    evidence for each template or media asset.
+  limitation: Public response changes are discovery signals. Verify compatibility and asset
+    rights before using a technique or template in production.
+  supporting_sources:
+  - url: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
+    checked: '2026-12-02'
+    verification:
+      result: blocked
+      error: 'Cloud proxy CONNECT returned HTTP 403'
 - id: scout-25
   scout: Design and aesthetic trends
   desk: Brand and Creative
