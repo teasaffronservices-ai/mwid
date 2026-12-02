@@ -406,6 +406,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-12-02 09:48 IST
   Partial repair 2026-12-02 UTC: validator and daily heartbeat report identify grouped expiries with source links in the review artifact. The overdue entries remain held for Tax. Fresh legal renewal and a spread of verified dates remain open.
 - [ ] [entry-point-scope] Structure review 2026-12-02 02:08 IST: DOCUMENTED_COMMAND in tests/structure/test_founder_runtime.py matches only 'python[3] path.py' in START_HERE.md, docs/ and playbooks/; it misses 'python -m', AGENTS.md, README.md and org/ agent files that founder AIs read first. Accept: the scan covers those files and forms, and a mutation test per form fails on a missing script.
+  CLAIMED codex 2026-12-02 13:51 IST
 
 ## Phase 7: publish and pilot (Faiz)
 - [ ] [public-release] Faiz's Yes: make the repo public.
