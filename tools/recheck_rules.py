@@ -66,7 +66,8 @@ def _recheck(root, state_dir, today=None, fetch=fetch_source):
         if errors:
             raise ValueError('; '.join(errors))
         for rule in yaml.safe_load(text):
-            if (date.fromisoformat(str(rule['next_check'])) - today).days > LEAD_DAYS:
+            due = date.fromisoformat(str(rule['next_check']))
+            if (due - today).days > LEAD_DAYS:
                 continue
             url = rule['source']
             key = hashlib.sha256(url.encode()).hexdigest()
@@ -90,7 +91,9 @@ def _recheck(root, state_dir, today=None, fetch=fetch_source):
                           'next_check': str(rule['next_check']), 'source': url,
                           'owner': 'tax-and-compliance.registrations-and-licences',
                           'observation': observation,
-                          'action': 'Human review of operative text required; registry dates unchanged'})
+                          'review_status': 'held' if due < today else 'due',
+                          'action': ('Hold reliance pending human verification of operative text'
+                                     if due < today else 'Human review of operative text required')})
     report = {'date': str(today), 'observations': observations, 'review_queue': queue,
               'expiry_cluster_rules': expiry_cluster_rules(documents, today),
               'failed_rules': failures, 'legal_verification': False}
@@ -113,6 +116,8 @@ def main():
         print('rule recheck: registry or state invalid; retain existing evidence', file=sys.stderr)
         return 1
     print(json.dumps({'queued_rules': len(result['review_queue']),
+                      'held_rules': [entry['rule'] for entry in result['review_queue']
+                                     if entry.get('review_status') == 'held'],
                       'expiry_cluster_rules': result['expiry_cluster_rules'],
                       'failed_rules': result['failed_rules'], 'legal_verification': False}))
     return int(bool(result['failed_rules']) and not args.report_source_outages)

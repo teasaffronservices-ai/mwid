@@ -39,6 +39,19 @@ class RuleRecheckExitTests(unittest.TestCase):
             self.assertEqual(report['expiry_cluster_rules'][0]['source'], rules[0]['source'])
             fetch.assert_not_called()
 
+    def test_expired_rule_remains_held_after_successful_source_check(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            registry = root / 'rules/india'
+            registry.mkdir(parents=True)
+            (registry / 'state.yaml').write_text(yaml.safe_dump([rule()]))
+            fetch = unittest.mock.Mock(return_value={'sha256': 'fixture'})
+            report = recheck.recheck(root, root / 'state', date(2026, 12, 2), fetch)
+            entry = report['review_queue'][0]
+            self.assertEqual(entry['review_status'], 'held')
+            self.assertEqual(entry['observation']['status'], 'fetched')
+            self.assertEqual(entry['next_check'], rule()['next_check'])
+
     def test_report_mode_treats_source_outage_as_review_data(self):
         result = {"review_queue": [{}], "expiry_cluster_rules": [], "failed_rules": ["blocked"]}
         with patch.object(recheck, "recheck", return_value=result), patch("builtins.print"):

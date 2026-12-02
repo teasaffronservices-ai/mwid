@@ -60,7 +60,7 @@ See the [runbook sync acceptance criteria](../BUILD_BOARD.md), checked 2026-11-2
 
 ## Grouped expiry warnings
 
-The validator and daily heartbeat review flag more than five expiries in a seven-day window starting within fourteen days or already overdue. The review artifact lists the rule names, due dates and source URLs. Overdue profession tax decisions remain held for Tax until the operative sources are verified. See the [board requirement](../BUILD_BOARD.md), checked 2026-12-02 UTC.
+The validator and daily heartbeat review flag more than five expiries in a seven-day window starting within fourteen days or already overdue. The review artifact lists the rule names, due dates and source URLs for grouped expiries. It also names the overdue rules held for Tax review, including sources that are reachable but still need a legal reading. Overdue profession tax decisions remain held for Tax until the operative sources are verified. See the [board requirement](../BUILD_BOARD.md), checked 2026-12-02 UTC.
 
 
 ## Profession tax rules held for source verification
