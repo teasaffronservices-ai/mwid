@@ -51,6 +51,9 @@ jobs:
       - run: python3 tools/context_budget.py --tokenizer /tmp/mwid-tokenizer.json
       - run: python3 -m unittest discover -s tests/sim -p 'test_*.py'
       - run: python3 tools/simulate.py --output /tmp/mwid-sim-ci
+      - name: Check all offline suites after a synthetic rule renewal
+        if: github.event_name == 'push'
+        run: python tools/check_all.py --simulate-renewal
 
   windows-runtime:
     runs-on: windows-latest
