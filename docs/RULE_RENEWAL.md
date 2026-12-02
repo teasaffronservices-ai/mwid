@@ -61,3 +61,32 @@ See the [runbook sync acceptance criteria](../BUILD_BOARD.md), checked 2026-11-2
 ## Grouped expiry warnings
 
 The validator and daily heartbeat review flag more than five expiries in a seven-day window starting within fourteen days or already overdue. The review artifact lists the rule names, due dates and source URLs. Overdue profession tax decisions remain held for Tax until the operative sources are verified. See the [board requirement](../BUILD_BOARD.md), checked 2026-12-02 UTC.
+
+
+## Profession tax rules held for source verification
+
+On 2026-12-02 UTC the cloud proxy returned HTTP 403 at CONNECT for every source below. All entries were due on 2026-12-01. Tax and Compliance owns the hold. In onboarding, the expired rules route to state-rule verification. Before removing a hold, confirm the operative text and amendments for the actual workplace, then follow the renewal steps above. The original dates remain as the record of the missed recheck. A new spread of review dates depends on successful verification.
+
+| Held rule | Last verified | Official source attempted 2026-12-02 UTC |
+|---|---|---|
+| Maharashtra profession tax schedule | 2026-11-21 | [Source](https://www.mahagst.gov.in/public/uploads/mvatservices/1761635638Schedule%20of%20Rates%20of%20Tax%20on%20Professions%2C%20Trades%2C%20Callings%20and%20Employments.pdf) |
+| Jharkhand profession tax screening | 2026-11-21 | [Source](https://ctax.jharkhand.gov.in/documents/10231/0/A%2BGiant%2BLeap%2B-%2BRevenue%2BAugmentation/7074ea1d-d15d-4840-8171-3eaefbc2b05f) |
+| Manipur profession tax screening | 2026-11-21 | [Source](https://www.professionaltax.mn.gov.in/Files/FAQ_PTax_08032019.pdf) |
+| Karnataka profession tax online applications | 2026-11-22 | [Source](https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf) |
+| Haryana no profession tax | 2026-11-22 | [Source](https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf) |
+| Odisha profession tax repeal | 2026-11-22 | [Source](https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf) |
+| Andhra Pradesh profession tax evidence routing | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/16343/1/act_no_22_of_1987.pdf) |
+| Assam profession tax evidence routing | 2026-11-22 | [Source](https://www.tax.assam.gov.in/content/assam_professional_tax.html) |
+| Bihar profession tax evidence routing | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/7872/1/10-11.pdf) |
+| Gujarat profession tax evidence routing | 2026-11-22 | [Source](https://commercialtax.gujarat.gov.in/vatwebsite/download/schedule/Rate_of_Profession_Tax.pdf) |
+| Madhya Pradesh profession tax evidence routing | 2026-11-22 | [Source](https://mptax.mp.gov.in/mpvatweb/download/act/pdf/PTACTRules.pdf) |
+| Sikkim profession tax evidence routing | 2026-11-22 | [Source](https://www.sikkimtax.gov.in/category/acts-rules/acts/the-sikkim-tax-on-professions-trades-callings-and-employments-act-2006/) |
+| Tripura profession tax evidence routing | 2026-11-22 | [Source](https://taxes.tripura.gov.in/sites/default/files/2024-04/PTAX_NOTF_1.pdf) |
+| West Bengal profession tax evidence routing | 2026-11-22 | [Source](https://comtax.wb.gov.in/?cat=Y) |
+| Punjab profession tax evidence routing | 2026-11-22 | [Source](https://psdt.punjab.gov.in/) |
+| Uttar Pradesh profession tax repeal routing | 2026-11-22 | [Source](https://niveshmitra.up.nic.in/eodbp.aspx) |
+| Rajasthan profession tax notification rescission | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf) |
+| Mizoram profession tax evidence routing | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf) |
+| Puducherry profession tax local-body screening | 2026-11-22 | [Source](https://lad.py.gov.in/sites/default/files/profession-tax-municipalities-act-no.5.pdf) |
+| Chhattisgarh state profession tax exemption | 2026-11-22 | [Source](https://comtax.cg.nic.in/pages/74.pdf) |
+| Jammu and Kashmir profession tax applicability | 2026-11-22 | [Source](https://singlewindow.jk.gov.in/assets/pdfs/State_Taxes.pdf) |
