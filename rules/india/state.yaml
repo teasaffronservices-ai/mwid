@@ -193,6 +193,9 @@
   screening_states:
   - Madhya Pradesh
   source: https://mptax.mp.gov.in/mpvatweb/download/act/pdf/PTACTRules.pdf
+  corroborating_source: https://mptax.mp.gov.in/mpvatweb/download/home/ptadd_and_notification.pdf#page=5
+  corroborating_checked: '2026-12-02'
+  corroborating_note: The official Gazette amendment identifies the principal Act and amends the schedule entry for persons in employment. This supports screening for evidence. Current applicability and later amendments still require verification.
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Meghalaya profession tax evidence routing

@@ -368,6 +368,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-30 07:48 IST
   CLAIMED codex 2026-11-29 14:48 IST
   CLAIMED codex 2026-11-29 11:46 IST
+  Partial repair 2026-12-02 UTC: added Madhya Pradesh Gazette corroboration for profession tax screening. Current applicability and other state evidence remain open.
   Partial repair 2026-12-01 UTC: added the Manipur Gazette Fifth Amendment as corroboration for employer registration screening. Current applicability and remaining state coverage are open.
   Partial repair 2026-12-01 UTC: added the official Tripura Act as corroboration for employer registration screening. Current applicability and coverage for other states remain open.
   Partial repair 2026-12-01 UTC: added Sikkim Gazette rules corroboration for employer registration screening. Direct PDF retrieval timed out, but the indexed official PDF text was readable. Current applicability and remaining state evidence are open.
