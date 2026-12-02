@@ -242,6 +242,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-28 18:52 IST
   CLAIMED codex 2026-11-28 15:45 IST
   CLAIMED codex 2026-11-28 01:51 IST
+  Partial repair 2026-12-02 UTC: added Creative Commons guidance and track-specific rights steps for the music scout. Automated retrieval and account-specific catalogue coverage remain open.
   Partial repair 2026-12-02 UTC: added the official Resolve and Fusion support listing for manual template compatibility checks. Cloud proxy HTTP 403 leaves automated release retrieval open.
   Partial repair 2026-12-02 UTC: linked the National Career Service domestic jobs listing for manual hiring benchmarks. Cloud proxy HTTP 403 leaves automated retrieval open.
   Partial repair 2026-12-02 UTC: linked YouTube Help for manual channel discovery. The founder supplies the niche and audience. Automated retrieval remains open after a proxy HTTP 403.

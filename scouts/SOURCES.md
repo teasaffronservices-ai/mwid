@@ -377,3 +377,7 @@ Scout-44 links to the [domestic job listing](https://ncs.gov.in/job-listing), re
 ### Resolve compatibility checked 2026-12-02 UTC
 
 Scout-24 uses the [DaVinci Resolve and Fusion support listing](https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion) as a manual release reference alongside the training poll. Web retrieval opened the listing. Cloud CONNECT returned HTTP 403. Compare the installed version and edition with the release notes and test on a project copy. Template licence and automated release retrieval remain verification gaps.
+
+### Music rights checked 2026-12-02 UTC
+
+Scout-26 uses [YouTube Audio Library help](https://support.google.com/youtube/answer/3376882) to locate track-specific licence and attribution fields, and the [Creative Commons FAQ](https://creativecommons.org/faq/) to check adaptation and commercial-use terms. Web retrieval exposed both references. Direct cloud retrieval of the Creative Commons FAQ returned proxy HTTP 403. Account-specific catalogue access and off-platform rights remain open until reviewed for the selected track.

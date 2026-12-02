@@ -564,10 +564,17 @@
     sha256: 87dc3fe0ec7567001d7d601d78c2394bc81cb77c57b17410e6c613b1f21e0ac9
     content_type: text/html; charset=UTF-8
     title: Use music and sound effects from the Audio Library - YouTube Help
-  setup: Inspect YouTube Audio Library inside the authorised account; record track-specific licence and
-    attribution, plus permitted destination. A library article grants no blanket rights.
-  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
-    poll this reference as a live business signal.'
+  setup: Open Audio Library in the authorised YouTube Studio account. For each candidate,
+    save the track name, artist, source, licence version, attribution text and destination.
+    For Creative Commons music paired with video, check adaptation and commercial-use terms.
+    Hold any track whose rights for the proposed channel or campaign remain unclear.
+  limitation: Manual track review. Off-platform and campaign rights need track-specific evidence.
+  supporting_sources:
+  - url: https://creativecommons.org/faq/
+    checked: '2026-12-02'
+    verification:
+      result: blocked
+      error: 'Cloud proxy CONNECT returned HTTP 403'
 - id: scout-27
   scout: Marketing strategies and case studies
   desk: Marketing and Growth
