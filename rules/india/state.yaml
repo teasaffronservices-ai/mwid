@@ -153,16 +153,21 @@
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Assam profession tax evidence routing
-  applies_to: Employer onboarding evidence screening only; not a payroll calculation
-  value: Department lists the Assam Professions, Trades, Callings and Employments Taxation Act 1947 and amendments. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
+  applies_to: Employer onboarding evidence screening only
+  value: Section 5A of the Assam Professions, Trades, Callings and Employments Taxation Act covers employer registration. Section 5B provides deemed registration or enrolment for existing registrations under specified Assam laws. Ask for existing employer profession tax evidence or a registration that may qualify under section 5B. Route eligibility, liability, deductions and filing to Tax.
   screening_states:
   - Assam
-  source: https://www.tax.assam.gov.in/content/assam_professional_tax.html
-  corroborating_source: https://tax.assam.gov.in/circular/circular/circular/CTS_81_2007_412_.pdf
-  corroborating_checked: '2026-11-30'
-  corroborating_note: The Commissioner of Taxes circular describes registration for employers liable under the Act and separate enrolment. It supports the evidence request without verifying current rates or deadlines.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  source: https://tax.assam.gov.in/circular/circular/apt/act/ch1.pdf
+  corroborating_source: https://tax.assam.gov.in/circular/circular/apt/form/f1a.pdf
+  corroborating_checked: '2026-12-03'
+  corroborating_note: The department's Form IA identifies the certificate as employer registration evidence.
+  checked: '2026-12-03'
+  next_check: '2026-12-23'
+  confirmed: Read section 5A and the official Form IA. The 2021 amending Act adds section 5B for deemed registrations. Confirm the actual registration and current coverage before advising on liability or filings.
+  confirmed_by: builder-read
+  quote: "shall obtain a certificate of registration from the assessing authority in the prescribed manner."
+  locator: "Assam Professions Tax Act, PDF page 3, section 5A(1)"
+  quote_checked: '2026-12-03'
 - rule: Bihar profession tax evidence routing
   applies_to: Employer onboarding evidence screening only
   value: Section 6 of Bihar Act 10 of 2011 distinguishes employer registration from individual enrolment. Ask for existing employer profession tax registration evidence. Route liability, deductions, filing and payment to Tax for separate verification.
