@@ -233,17 +233,20 @@
   scout: Competitor new posts and ads
   desk: Strategy
   cadence: daily
-  url: https://www.facebook.com/ads/library/
+  url: https://adstransparency.google.com/
   kind: page
   enabled: false
   access: manual
-  checked: '2026-11-20'
+  checked: '2026-12-03'
   verification:
     result: blocked
-    error: 'HTTP Error 403: Client challenge'
-  setup: Search selected competitor names in India; save ad IDs and active dates. Library visibility does
-    not establish ad spend or performance.
-  limitation: 'Disabled: fetch blocked; authorised manual check or working official replacement required.'
+    error: 'Cloud proxy CONNECT returned HTTP 403 for Google Ads Transparency Center and Meta Ad Library'
+  setup: Use the founder's public competitor names or domains. Search Google Ads Transparency Center
+    with India and the review period selected. Check Meta Ad Library and the competitors' public
+    profile posts separately. Record platform, advertiser or profile, public permalink, visible
+    dates and observation date. Compare with the last review before reporting newly observed material.
+  limitation: Manual review. Report platform coverage gaps and ambiguous advertiser identities.
+    Public creative does not establish spend, performance or a complete campaign history.
 - id: scout-13
   scout: Industry news
   desk: Strategy

@@ -393,3 +393,7 @@ Scout-30 links to the [IndiaMART buyer search guide](https://help.indiamart.com/
 ### LinkedIn advertising policy checked 2026-12-03 UTC
 
 Scout-16 now includes the [LinkedIn Advertising Policies](https://www.linkedin.com/legal/ads-policy). Web retrieval showed a revision date of 2025-11-18 and sections on prohibited and restricted content. Cloud CONNECT returned HTTP 403. Use the policy page as a manual baseline and check affected account notices for rollout details. Automated LinkedIn monitoring and Meta policy verification remain open.
+
+### Competitor posts and ads checked 2026-12-03 UTC
+
+Scout-12 uses the [Google Ads Transparency Center](https://adstransparency.google.com/), [Google's advertiser verification help](https://support.google.com/My-Ad-Center-Help/answer/12155361?hl=EN), and the [Meta Ad Library](https://www.facebook.com/ads/library/). Google Help was readable and explains advertiser or website searches and serving-region and date filters. Both libraries returned proxy CONNECT HTTP 403. A manual reviewer can use the founder's competitor list, select India and compare dated public ads and posts against the prior review. Where identity or coverage is unclear, record the gap. Live advertiser lookup and automated retrieval remain open.
