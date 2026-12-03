@@ -374,6 +374,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-23 02:51 IST
 - [ ] [single-source-rules] Structure review 2026-11-23: some decisive rule blocks rest on one official URL that the review cloud cannot fetch (Chhattisgarh non-levy, comtax.cg.nic.in TLS failure; Mizoram Act, indiacode timeout). Accept: every block that flips a gate to True or False has a second official source or a saved dated evidence file with a SHA-256 of the fetched document, and validate.py checks it.
   CLAIMED codex 2026-12-03 14:48 IST
+  Partial repair 2026-12-03 UTC: located section 2 and the Gazette issue for the Uttar Pradesh repeal through a PRS copy. Official retrieval remains blocked and the Tax hold stays open.
   CLAIMED codex 2026-12-03 10:45 IST
   CLAIMED codex 2026-12-03 06:52 IST
   CLAIMED codex 2026-12-03 03:52 IST

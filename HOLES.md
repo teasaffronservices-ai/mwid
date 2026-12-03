@@ -359,7 +359,7 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
     "source": "https://niveshmitra.up.nic.in/eodbp.aspx",
     "alternative": "https://www.indiacode.nic.in/handle/123456789/21601",
     "gap": "Independent authority or a dated original-source digest is missing for Uttar Pradesh profession tax repeal.",
-    "result": "The India Code index identifies the repealing Act and links to this record. The record could not be opened through web retrieval and direct retrieval returned proxy CONNECT HTTP 403. The index identifies the instrument but does not verify its operative text. Index checked 2026-12-03: https://www.indiacode.nic.in/handle/123456789/2180/simple-search?etal=0&order=desc&query=&rpp=10&sort_by=score&start=4580",
+    "result": "The India Code index identifies the repealing Act and links to this record. The record could not be opened through web retrieval and direct retrieval returned proxy CONNECT HTTP 403. The index identifies the instrument but does not verify its operative text. Index checked 2026-12-03 (https://www.indiacode.nic.in/handle/123456789/2180/simple-search?etal=0&order=desc&query=&rpp=10&sort_by=score&start=4580). A PRS-hosted copy checked 2026-12-03 shows section 2 of UP Act 36 of 1970 on PDF page 12. It limits the repeal to tax liability for income accruing after 1971-03-31. Use it to locate the Uttar Pradesh Gazette Extraordinary dated 1970-12-30. The PRS copy is a discovery lead. Both India Code and the PRS PDF returned proxy CONNECT HTTP 403 to the shell, and no full official document was hashed. PRS copy (https://prsindia.org/files/bills_acts/acts_states/uttar-pradesh/1965/1965UP21.pdf#page=12).",
     "status": "open",
     "files": [
       "rules/india/state.yaml"
