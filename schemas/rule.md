@@ -43,13 +43,6 @@ satisfy the same primary-source URL checks. Record `corroborating_checked`
 and `corroborating_note` for new entries, with the scope the source supports.
 See the [single-source rule review](../BUILD_BOARD.md), checked 2026-11-29 UTC.
 
-**Verification hole: state gate corroboration.** Rules governing whether to ask
-for profession tax evidence can still lack a second official source. The
-validator names those rules. Direct cloud retrieval of the state gate sources
-failed on 2026-11-29 UTC. The Finance Department's
-[response to the Third State Finance Commission](https://finance.cg.gov.in/state_finance_commission/TSFC/Reports/English/Com_book.pdf)
-was indexed with the state response in web search and corroborates Chhattisgarh's non-levy.
-Direct web retrieval timed out. The response leaves the effective date of the
-original notification unverified.
+Rules with `screening_states` or `non_levying_states` require a distinct official corroborating URL. Where corroboration remains unverified, use `unresolved_states` and record the jurisdiction in the open verification hole. The onboarding gate then routes the decision to Tax. See [the build board](../BUILD_BOARD.md), checked 2026-12-03 UTC.
 
 For an image-transcribed PDF quote, include `PDF page N` and `image transcription` in the locator to OCR that page directly. An `Amount column` locator with a PDF page uses layout extraction and matches wrapped table words within the rightmost column. The report gives a `quote_reason` when a quote cannot be verified. See [the checker](../tools/rule_figures.py), checked 2026-12-01 UTC.

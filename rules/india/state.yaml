@@ -291,9 +291,8 @@
   next_check: "2026-12-01"
 - rule: Uttar Pradesh profession tax repeal routing
   applies_to: Current Uttar Pradesh employer onboarding
-  value: Official Nivesh Mitra Paying Taxes reform states Professional Tax repealed in UP. Skip the current employer profession-tax evidence question. Preserve any historical notices for Tax review; this does not waive historical liabilities or another-state obligations.
-  non_levying_states:
-  - Uttar Pradesh
+  value: "Nivesh Mitra reports repeal. Keep the employer decision with Tax until the operative text and workplace period are verified. Verification hole: uttar-pradesh-profession-tax-repeal-authority."
+  unresolved_states: [Uttar Pradesh]
   source: https://niveshmitra.up.nic.in/eodbp.aspx
   checked: '2026-11-22'
   next_check: "2026-12-01"

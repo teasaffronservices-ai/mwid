@@ -371,7 +371,8 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
     "owner": "tax-and-compliance.registrations-and-licences",
     "checked": "2026-12-03",
     "close_when": "Read a distinct official authority that supports this specific gate, or save dated evidence with a SHA-256 of the full retrieved official document.",
-    "hold": "Keep the overdue rule in Tax verification and verify the workplace jurisdiction before making a payroll decision."
+    "hold": "Keep the rule in Tax verification and verify the workplace jurisdiction before making a payroll decision.",
+    "profession_tax_jurisdictions": ["Uttar Pradesh"]
   },
   {
     "id": "jammu-kashmir-profession-tax-nonlevy-authority",

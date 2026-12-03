@@ -91,9 +91,10 @@ class RuleExpiryTests(unittest.TestCase):
                 errors, _ = validate_rules(yaml.safe_dump([block]), "fixture", today)
                 self.assertTrue(any("corroborating" in error for error in errors))
         del block["corroborating_source"]
-        errors, warnings = validate_rules(yaml.safe_dump([block]), "fixture", today)
-        self.assertFalse(errors)
-        self.assertTrue(any("independent authority evidence pending" in warning for warning in warnings))
+        errors, _ = validate_rules(yaml.safe_dump([block]), "fixture", today)
+        self.assertTrue(any("requires a second official source" in error for error in errors))
+        block["unresolved_states"] = block.pop("screening_states")
+        self.assertFalse(validate_rules(yaml.safe_dump([block]), "fixture", today)[0])
 
     def test_warning_starts_seven_days_before_and_names_rule(self):
         text = yaml.safe_dump([rule()])
@@ -169,7 +170,7 @@ class RuleExpiryTests(unittest.TestCase):
             self.assertIsNone(source_error(entry), entry['rule'])
             self.assertNotEqual(entry.get('source_kind'), 'secondary', entry['rule'])
 
-        expected = {'Odisha': False, 'Punjab': True, 'Uttar Pradesh': False,
+        expected = {'Odisha': False, 'Punjab': True, 'Uttar Pradesh': None,
                     'Delhi': 'local_body_evidence', 'Puducherry': 'local_body_evidence',
                     'Mizoram': True, 'Chhattisgarh': False, 'Jammu and Kashmir': None,
                     'Rajasthan': False}
