@@ -216,3 +216,7 @@ tier in their private configuration for an explicit trial. A registered
 rejection still blocks that model. Keep private drafts under review. The
 [build board](../BUILD_BOARD.md) records the model admission policy checked
 2026-11-28 UTC.
+
+### Verification hole [context-budget-local-model-run]
+
+Checked 2026-12-03 UTC. The cloud proxy returned CONNECT HTTP 403 for the [Qwen3 8B model artifact](https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf). This workspace had no model weights or local runner available. The reopened item requires a completed run and reviewed verdicts on the saved cases. When the runtime is available, retain the model artifact hash, runtime version, outputs and verdicts. See the [build board](../BUILD_BOARD.md) and [llama.cpp runtime](https://github.com/ggml-org/llama.cpp).
