@@ -61,6 +61,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
 
 - [ ] [rule-read-quote] Structure review 2026-11-27: confirmed_by builder-read and person are self-attested prose; nothing stores what was read, so checking one Delhi label cost the reviewer an OCR of 228 pages, and a future re-check cannot tell if the source changed. Accept: every builder-read or person confirmation carries `quote:` (the verbatim sentence, at most 300 characters) and `locator:` (page or section); schemas/rule.md documents both; tools/rule_figures.py reports per rule whether the quote is still in the fetched text (whitespace and case normalised, OCR fallback for pdfs with no text layer); validate.py fails a builder-read or person rule with no quote; offline tests for found, missing and scanned-pdf cases.
   CLAIMED codex 2026-12-03 15:51 IST
+  Partial repair 2026-12-03 UTC: added offline quote comparison for saved official PDFs with SHA-256 output. The live GST and Delhi match requirement stays open.
   CLAIMED codex 2026-12-03 12:48 IST
   Partial repair 2026-12-03 UTC: quote reports distinguish proxy CONNECT denials from origin HTTP and extraction failures. Live quote extraction remains open for both PDFs. See [rule-quote-live-fetch] in HOLES.md.
   CLAIMED codex 2026-12-02 03:52 IST

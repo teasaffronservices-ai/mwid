@@ -1,6 +1,8 @@
 """Fetch each rule source, run tools/figure_match.py and print what matched.
 Read-only: never edits a rule. A human still reads amendments (docs/RULE_RENEWAL.md)."""
+import argparse
 from collections import Counter
+from hashlib import sha256
 import json
 import subprocess
 import sys
@@ -180,9 +182,50 @@ def runbook_rows(report, root=ROOT):
     return rows
 
 
+def check_saved_pdf(rule_name, path):
+    rules = [rule for source in sorted((ROOT / "rules/india").glob("*.yaml"))
+             for rule in yaml.safe_load(source.read_text(encoding="utf-8"))
+             if rule["rule"] == rule_name]
+    if len(rules) != 1 or not rules[0].get("quote"):
+        raise ValueError("Select one rule with a recorded quote by its exact name.")
+    rule = rules[0]
+    body = path.read_bytes()
+    if not body.startswith(b"%PDF-"):
+        raise ValueError("The supplied file is not a PDF.")
+    page, force_ocr = extraction_scope(rule)
+    text = pdf_text(body, page=page, force_ocr=force_ocr)
+    status = quote_result(rule, 200, text)
+    reason = None
+    if not text.strip():
+        reason = "extraction_failed"
+    elif status == "missing":
+        reason = "ocr_low_confidence" if force_ocr else "not_in_text"
+    return {
+        "rule": rule_name,
+        "expected_source": rule["source"],
+        "pdf_sha256": sha256(body).hexdigest(),
+        "quote_status": status,
+        "quote_reason": reason,
+    }
+
+
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--runbook", action="store_true")
+    mode.add_argument("--saved-pdf", nargs=2, metavar=("RULE", "PDF"))
+    args = parser.parse_args()
+    if args.saved_pdf:
+        name, path = args.saved_pdf
+        try:
+            result = check_saved_pdf(name, Path(path))
+        except (OSError, ValueError) as exc:
+            parser.error(str(exc))
+        json.dump(result, sys.stdout, indent=1)
+        print()
+        sys.exit(0 if result["quote_status"] == "found" else 1)
     report = main()
-    if '--runbook' in sys.argv:
+    if args.runbook:
         print('\n'.join(runbook_rows(report)))
     else:
         json.dump(report, sys.stdout, indent=1)

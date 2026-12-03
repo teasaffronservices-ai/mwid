@@ -1,5 +1,6 @@
 """tools/figure_match.py: word numbers, lakh and crore forms, no match inside longer numbers."""
 from pathlib import Path
+from hashlib import sha256
 from subprocess import CompletedProcess
 from unittest.mock import patch
 import sys
@@ -12,6 +13,19 @@ import rule_figures
 
 
 class FigureMatchTests(unittest.TestCase):
+    def test_saved_delhi_pdf_checks_cited_page_and_hash(self):
+        body = b"%PDF-synthetic"
+        quote = "The Cantonment Board is imposing Profession Tax on various Trades."
+        with patch.object(Path, "read_bytes", return_value=body), patch.object(
+            rule_figures, "pdf_text", return_value=quote,
+        ) as extract:
+            report = rule_figures.check_saved_pdf(
+                "Delhi profession tax local-body screening", Path("saved.pdf"),
+            )
+        extract.assert_called_once_with(body, page=87, force_ocr=True)
+        self.assertEqual(report["quote_status"], "found")
+        self.assertEqual(report["pdf_sha256"], sha256(body).hexdigest())
+
     def test_proxy_denial_is_distinct_from_origin_response(self):
         response = CompletedProcess([], 56, stdout="000 403")
         with patch.object(rule_figures.subprocess, "run", return_value=response):
