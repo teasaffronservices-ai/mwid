@@ -21,6 +21,27 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
 ```json
 [
   {
+    "id": "rule-quote-live-fetch",
+    "status": "open",
+    "files": [
+      "tools/rule_figures.py",
+      "rules/india/gst.yaml",
+      "rules/india/state.yaml"
+    ],
+    "gap": "Live quote matching needs the original GST late fee notification and Delhi Cantonment report PDFs.",
+    "owner": "tax.compliance",
+    "checked": "2026-12-03",
+    "source": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-19-central-tax-english-2021.pdf",
+    "alternative": "https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2025/03/20250313722768798.pdf",
+    "result": "Both official PDFs returned proxy CONNECT HTTP 403 and no origin HTTP response. The second URL is the separate Delhi source. curl exposes CONNECT status via https://curl.se/docs/manpage.html under --write-out, checked 2026-12-03.",
+    "evidence": [
+      "BUILD_BOARD.md",
+      "tests/structure/test_figure_match.py"
+    ],
+    "close_when": "Run python tools/rule_figures.py with access to both PDFs and record found for the two cited quotes.",
+    "hold": "Keep live extraction verification open. A proxy denial cannot show that the quoted text changed."
+  },
+  {
     "id": "hces-rows",
     "status": "open",
     "files": [

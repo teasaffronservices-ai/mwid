@@ -51,21 +51,21 @@ def pdf_text(body, *, page=None, force_ocr=False):
 
 
 def fetch_text(url, *, page=None, force_ocr=False):
-    """Return (HTTP status, readable text). Status 0 means no HTTP response."""
+    """Return (origin HTTP status, readable text, proxy CONNECT status)."""
     with tempfile.TemporaryDirectory() as directory:
         target = Path(directory) / "source"
         proc = subprocess.run(
-            ["curl", "-sL", "-m", "25", "-o", str(target), "-w", "%{http_code}", url],
+            ["curl", "-sL", "-m", "25", "-o", str(target), "-w", "%{http_code} %{http_connect}", url],
             capture_output=True, text=True,
         )
-        status = int(proc.stdout) if proc.stdout.isdigit() else 0
+        status, proxy_status = map(int, proc.stdout.split()) if proc.stdout.strip() else (0, 0)
         if status != 200 or not target.is_file():
-            return status, ""
+            return status, "", proxy_status
         body = target.read_bytes()
     if body.startswith(b"%PDF"):
-        return status, pdf_text(body, page=page, force_ocr=force_ocr)
+        return status, pdf_text(body, page=page, force_ocr=force_ocr), proxy_status
     text = re.sub(r'<(script|style).*?</\1>', ' ', body.decode('utf-8', 'replace'), flags=re.S | re.I)
-    return status, unescape(re.sub(r'<[^>]+>', ' ', text))
+    return status, unescape(re.sub(r'<[^>]+>', ' ', text)), proxy_status
 
 
 def right_table_column(text):
@@ -131,7 +131,8 @@ def main(root=ROOT, fetch=fetch_text):
         url, page, force_ocr = key
         if fetch is fetch_text:
             return fetch(url, page=page, force_ocr=force_ocr)
-        return fetch(url)
+        status, text = fetch(url)
+        return status, text, 0
 
     sources = list(dict.fromkeys(fetch_key(rule) for _, rule in rules))
     with ThreadPoolExecutor(8) as pool:
@@ -139,7 +140,7 @@ def main(root=ROOT, fetch=fetch_text):
     report = []
     for name, rule in rules:
         key = fetch_key(rule)
-        status, text = fetched[key]
+        status, text, proxy_status = fetched[key]
         force_ocr = key[2]
         matched, missing = match_report(rule['value'], text) if text else ([], [])
         quote_status = quote_result(rule, status, text)
@@ -147,11 +148,14 @@ def main(root=ROOT, fetch=fetch_text):
             matched, missing = match_report(rule["value"], text + "\n" + rule["quote"])
         reason = None
         if quote_status == "source_unreadable":
-            reason = "extraction_failed" if status == 200 else "source_unavailable"
+            if status == 0 and proxy_status >= 400:
+                reason = "proxy_connect_failed"
+            else:
+                reason = "extraction_failed" if status == 200 else "source_unavailable"
         elif quote_status == "missing":
             reason = "ocr_low_confidence" if force_ocr else "not_in_text"
         report.append({'file': name, 'rule': rule['rule'], 'http': status, 'matched': matched, 'missing': missing,
-                       'quote_status': quote_status, 'quote_reason': reason})
+                       'quote_status': quote_status, 'quote_reason': reason, 'proxy_connect_http': proxy_status})
     return report
 
 

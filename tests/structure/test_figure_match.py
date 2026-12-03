@@ -12,6 +12,16 @@ import rule_figures
 
 
 class FigureMatchTests(unittest.TestCase):
+    def test_proxy_denial_is_distinct_from_origin_response(self):
+        response = CompletedProcess([], 56, stdout="000 403")
+        with patch.object(rule_figures.subprocess, "run", return_value=response):
+            report = rule_figures.main()
+        entry = next(row for row in report if row["rule"] == "GSTR-3B late fee caps")
+        self.assertEqual(entry["http"], 0)
+        self.assertEqual(entry["proxy_connect_http"], 403)
+        self.assertEqual(entry["quote_status"], "source_unreadable")
+        self.assertEqual(entry["quote_reason"], "proxy_connect_failed")
+
     def test_digits(self):
         self.assertEqual(match_report("INR 40 lakh", "up to Rs. 40 lakhs"), ([4000000.0], []))
         self.assertEqual(match_report("18%", "interest at 18 per cent")[1], [])
