@@ -175,16 +175,21 @@
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Gujarat profession tax evidence routing
-  applies_to: Employer onboarding evidence screening only; not a payroll calculation
-  value: Department publishes profession-tax schedule under the state Act 1976, including employees and enrolled persons. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
+  applies_to: Employer onboarding evidence screening only
+  value: Section 5 of the Gujarat State Tax on Professions, Trades, Callings and Employments Act distinguishes registration for covered employers from individual enrolment. Ask for existing employer profession tax registration evidence and identify the workplace authority. Route individual liability, deductions and filing to Tax for separate verification.
   screening_states:
   - Gujarat
-  source: https://commercialtax.gujarat.gov.in/vatwebsite/download/schedule/Rate_of_Profession_Tax.pdf
+  source: https://commercialtax.gujarat.gov.in/vatwebsite/download/rule/Ptact.pdf
   corroborating_source: https://enagar2.gujarat.gov.in/enagarcms/professional-tax
-  corroborating_checked: '2026-11-30'
-  corroborating_note: The Gujarat urban services guide distinguishes the employer registration certificate from individual enrolment. It supports the evidence request without verifying the schedule.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  corroborating_checked: '2026-12-03'
+  corroborating_note: Gujarat's eNagar guidance distinguishes the employer registration certificate from individual enrolment.
+  checked: '2026-12-03'
+  next_check: '2026-12-29'
+  confirmed: Read section 5 of the department's consolidated Act and the current eNagar guidance and certificate example. Both support the employer evidence question. The current rate schedule and case-specific liability were outside this review.
+  confirmed_by: builder-read
+  quote: "shall obtain a certificate of registration from the prescribed authority in the prescribed manner."
+  locator: "Gujarat Professions Tax Act, PDF page 8, section 5(1)"
+  quote_checked: '2026-12-03'
 - rule: Kerala profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Municipality Act 1994 section 245 provides profession tax where the council resolves to levy; section 252 covers employer recovery. Establish the actual local body and its assessment before proposing an amount. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
