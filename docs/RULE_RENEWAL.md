@@ -35,7 +35,6 @@ The HTTP column is printed by `python3 tools/rule_figures.py --runbook`, never t
 | state.yaml | Manipur profession tax screening | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.professionaltax.mn.gov.in/Files/FAQ_PTax_08032019.pdf |
 | state.yaml | Karnataka profession tax online applications | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf |
 | state.yaml | Haryana no profession tax | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf |
-| state.yaml | Odisha profession tax repeal | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf |
 | state.yaml | Andhra Pradesh profession tax evidence routing | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.indiacode.nic.in/bitstream/123456789/16343/1/act_no_22_of_1987.pdf |
 | state.yaml | Assam profession tax evidence routing | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.tax.assam.gov.in/content/assam_professional_tax.html |
 | state.yaml | Bihar profession tax evidence routing | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.indiacode.nic.in/bitstream/123456789/7872/1/10-11.pdf |
@@ -74,7 +73,6 @@ On 2026-12-02 UTC the cloud proxy returned HTTP 403 at CONNECT for every source 
 | Manipur profession tax screening | 2026-11-21 | [Source](https://www.professionaltax.mn.gov.in/Files/FAQ_PTax_08032019.pdf) |
 | Karnataka profession tax online applications | 2026-11-22 | [Source](https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf) |
 | Haryana no profession tax | 2026-11-22 | [Source](https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf) |
-| Odisha profession tax repeal | 2026-11-22 | [Source](https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf) |
 | Andhra Pradesh profession tax evidence routing | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/16343/1/act_no_22_of_1987.pdf) |
 | Assam profession tax evidence routing | 2026-11-22 | [Source](https://www.tax.assam.gov.in/content/assam_professional_tax.html) |
 | Bihar profession tax evidence routing | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/7872/1/10-11.pdf) |
@@ -90,3 +88,5 @@ On 2026-12-02 UTC the cloud proxy returned HTTP 403 at CONNECT for every source 
 | Puducherry profession tax local-body screening | 2026-11-22 | [Source](https://lad.py.gov.in/sites/default/files/profession-tax-municipalities-act-no.5.pdf) |
 | Chhattisgarh state profession tax exemption | 2026-11-22 | [Source](https://comtax.cg.nic.in/pages/74.pdf) |
 | Jammu and Kashmir profession tax applicability | 2026-11-22 | [Source](https://singlewindow.jk.gov.in/assets/pdfs/State_Taxes.pdf) |
+
+Odisha’s hold was released on 2026-12-03 UTC after reading the [Repeal Act](https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf), [preceding ordinance](https://www.igrodisha.gov.in/Admin/News/DocumentView.ashx?id=203#page=2) and [Finance Department index](https://finance.odisha.gov.in/en/notification/tax-profession). The next check is 2027-01-05, brought forward from the state-rule interval to avoid adding to the January expiry cluster. Earlier arrears and proceedings remain for Tax review.

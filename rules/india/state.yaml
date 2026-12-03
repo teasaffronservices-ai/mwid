@@ -131,8 +131,13 @@
   corroborating_source: https://finance.odisha.gov.in/en/notification/tax-profession
   corroborating_checked: '2026-11-30'
   corroborating_note: The Finance Department index separately lists the gazetted Repeal Act and preceding Ordinance. Read the instruments for commencement and treatment of earlier assessments.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  checked: '2026-12-03'
+  next_check: '2027-01-05'
+  confirmed: 'Read the Repeal Act sections 1 and 2 and the preceding ordinance section 2 on 2026-12-03. The Act is deemed effective from April 2026 and preserves actions under the ordinance. The ordinance expressly preserves pre-repeal arrears, assessments and proceedings. The official Finance Department index showed no newer profession tax instrument on that check.'
+  confirmed_by: builder-read
+  quote: "It shall be deemed to have come into force with effect from the 1st day of April, 2026."
+  locator: "Odisha Repeal Act, PDF page 2, section 1(2)"
+  quote_checked: '2026-12-03'
   non_levying_states:
   - Odisha
   effective_from: '2026-04-01'
