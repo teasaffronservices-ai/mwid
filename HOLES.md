@@ -355,9 +355,9 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
   {
     "id": "jammu-kashmir-profession-tax-nonlevy-authority",
     "source": "https://singlewindow.jk.gov.in/assets/pdfs/State_Taxes.pdf",
-    "alternative": "https://jkexcise.nic.in/",
-    "gap": "Independent authority or a dated original-source digest is missing for Jammu and Kashmir profession tax non-levy.",
-    "result": "Web retrieval showed the State Taxes inventory row expressly marking profession tax inapplicable. The Excise Department page was inaccessible to web retrieval. Direct retrieval of the inventory returned proxy CONNECT HTTP 403.",
+    "alternative": "https://enyayasarathi.jk.gov.in/jklawData/StaActs/Professions%2C%20Trades%2C%20Callings%20and%20Employment%20Tax%20Act%2C%202005.pdf#page=6",
+    "gap": "The Jammu and Kashmir State Taxes inventory marks profession tax inapplicable, while the official Act as adapted for the Union Territory contains a levy provision.",
+    "result": "Read the official statute page showing the levy provision and the adapted territorial scope on 2026-12-03. These do not reconcile with the inventory. The current operative exemption, repeal or other explanation remains unverified.",
     "status": "open",
     "files": [
       "rules/india/state.yaml"
@@ -367,9 +367,12 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
       "docs/RULE_RENEWAL.md"
     ],
     "owner": "tax-and-compliance.registrations-and-licences",
-    "checked": "2026-12-02",
-    "close_when": "Read a distinct official authority that supports this specific gate, or save dated evidence with a SHA-256 of the full retrieved official document.",
-    "hold": "Keep the overdue rule in Tax verification and verify the workplace jurisdiction before making a payroll decision."
+    "checked": "2026-12-03",
+    "close_when": "Identify and read the operative instrument that reconciles the levy provision with the State Taxes Department inventory for the current workplace and period.",
+    "hold": "Route to Tax for verification. Avoid deduction or a non-levy determination until the conflict is resolved.",
+    "profession_tax_jurisdictions": [
+      "Jammu and Kashmir"
+    ]
   }
 ]
 ```

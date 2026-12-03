@@ -171,13 +171,14 @@ class RuleExpiryTests(unittest.TestCase):
 
         expected = {'Odisha': False, 'Punjab': True, 'Uttar Pradesh': False,
                     'Delhi': 'local_body_evidence', 'Puducherry': 'local_body_evidence',
-                    'Mizoram': True, 'Chhattisgarh': False, 'Jammu and Kashmir': False,
+                    'Mizoram': True, 'Chhattisgarh': False, 'Jammu and Kashmir': None,
                     'Rajasthan': False}
         for state, decision in expected.items():
             with self.subTest(state=state):
                 entries = [entry for entry in rules
                            if any(state in entry.get(key, []) for key in
-                                  ('screening_states', 'non_levying_states', 'local_body_states'))]
+                                  ('screening_states', 'non_levying_states', 'local_body_states',
+                                   'unresolved_states'))]
                 today = max(date.fromisoformat(str(entry['checked'])) for entry in entries)
                 self.assertEqual(onboarding.professional_tax_gate(state, today=today), decision)
                 for entry in entries:

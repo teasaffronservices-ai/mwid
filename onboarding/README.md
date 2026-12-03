@@ -34,8 +34,9 @@ Log the question ID, rule name, checked date, verification owner and unresolved 
 Delhi and Puducherry return `local_body_evidence`. The question collects the
 workplace authority and any notice without classifying the entire territory as
 levying. Mizoram routes employer evidence, including separate checks for
-autonomous districts. Chhattisgarh and Jammu and Kashmir skip the current state
-certificate question under the cited official evidence. See `rules/india/state.yaml`
+autonomous districts. Chhattisgarh skips the current state certificate question.
+Jammu and Kashmir is held for Tax because the official Act and the department
+inventory conflict. See the [authority gap](../HOLES.md), checked 2026-12-03 UTC. See `rules/india/state.yaml`
 for source URLs and checked dates.
 
 Verification hole: profession-tax-jurisdiction-coverage

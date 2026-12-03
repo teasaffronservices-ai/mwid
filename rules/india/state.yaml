@@ -345,8 +345,8 @@
   next_check: "2026-12-01"
 - rule: Jammu and Kashmir profession tax applicability
   applies_to: Jammu and Kashmir current employer onboarding
-  value: The State Taxes Department inventory explicitly lists profession tax as inapplicable in Jammu and Kashmir. Skip the state employer evidence question and verify any separate workplace jurisdiction.
-  non_levying_states: [Jammu and Kashmir]
+  value: "The State Taxes Department inventory lists profession tax as inapplicable. The official adapted Act contains a levy provision. Hold the employer decision for Tax to reconcile the operative sources. Verification hole: jammu-kashmir-profession-tax-nonlevy-authority."
+  unresolved_states: [Jammu and Kashmir]
   source: https://singlewindow.jk.gov.in/assets/pdfs/State_Taxes.pdf
   checked: '2026-11-22'
   next_check: "2026-12-01"
