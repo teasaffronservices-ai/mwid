@@ -397,3 +397,7 @@ Scout-16 now includes the [LinkedIn Advertising Policies](https://www.linkedin.c
 ### Competitor posts and ads checked 2026-12-03 UTC
 
 Scout-12 uses the [Google Ads Transparency Center](https://adstransparency.google.com/), [Google's advertiser verification help](https://support.google.com/My-Ad-Center-Help/answer/12155361?hl=EN), and the [Meta Ad Library](https://www.facebook.com/ads/library/). Google Help was readable and explains advertiser or website searches and serving-region and date filters. Both libraries returned proxy CONNECT HTTP 403. A manual reviewer can use the founder's competitor list, select India and compare dated public ads and posts against the prior review. Where identity or coverage is unclear, record the gap. Live advertiser lookup and automated retrieval remain open.
+
+### Enacted Finance Act checked 2026-12-03 UTC
+
+Scout-52 pairs the [Budget document guide](https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf) with the [gazetted Finance Act, 2026](https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1#page=1). Web retrieval of the Act showed section 1(2), which assigns different commencement treatment to different provisions. Compare the proposal with the enacted section and verify any required Gazette commencement notice before reporting an effective date. Keep that date open if the relevant notice is unavailable. Both direct PDF attempts returned proxy CONNECT HTTP 403, so automated retrieval remains open.
