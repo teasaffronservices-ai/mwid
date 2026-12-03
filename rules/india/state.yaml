@@ -164,16 +164,21 @@
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Bihar profession tax evidence routing
-  applies_to: Employer onboarding evidence screening only; not a payroll calculation
-  value: Bihar Act 10 of 2011 provides for the levy and collection of tax on professions, trades, callings and employments. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
+  applies_to: Employer onboarding evidence screening only
+  value: Section 6 of Bihar Act 10 of 2011 distinguishes employer registration from individual enrolment. Ask for existing employer profession tax registration evidence. Route liability, deductions, filing and payment to Tax for separate verification.
   screening_states:
   - Bihar
   source: https://www.indiacode.nic.in/bitstream/123456789/7872/1/10-11.pdf
-  corroborating_source: https://betastate.bihar.gov.in/file_2/FileUpload/2024/Oct/01-Oct-2024/25/DyPage/fcfbac6c-262f-4963-abaf-ce692b5ae4fc.pdf
-  corroborating_checked: '2026-11-30'
-  corroborating_note: The state registration manual describes the profession-tax application and required employer documents. It supports requesting employer evidence.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  corroborating_source: https://www.biharcommercialtax.gov.in/bweb/download/Help/Guidebook_for_registration.pdf#page=12
+  corroborating_checked: '2026-12-03'
+  corroborating_note: The Commercial Taxes Department guide distinguishes employer registration from individual enrolment.
+  checked: '2026-12-03'
+  next_check: '2026-12-26'
+  confirmed: Read section 6 of the Act, the department registration guide and the published amendment to rule 3. The amendment describes changing or cancelling an employer registration. This check covers evidence collection. Current rates and case-specific liability require separate review.
+  confirmed_by: builder-read
+  quote: "shall be granted a registration number by the Tax assessing authority in the prescribed manner."
+  locator: "Bihar Act 10 of 2011, section 6(1), authoritative English text"
+  quote_checked: '2026-12-03'
 - rule: Gujarat profession tax evidence routing
   applies_to: Employer onboarding evidence screening only
   value: Section 5 of the Gujarat State Tax on Professions, Trades, Callings and Employments Act distinguishes registration for covered employers from individual enrolment. Ask for existing employer profession tax registration evidence and identify the workplace authority. Route individual liability, deductions and filing to Tax for separate verification.
