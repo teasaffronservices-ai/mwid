@@ -15,7 +15,10 @@ import rule_figures
 class FigureMatchTests(unittest.TestCase):
     def test_saved_delhi_pdf_checks_cited_page_and_hash(self):
         body = b"%PDF-synthetic"
-        quote = "The Cantonment Board is imposing Profession Tax on various Trades."
+        quote = (
+            "The Cantonment Board is imposing Profession Tax on various Trades whereas\n"
+            "adjoining Municipalities are not levying Profession Tax on Trades."
+        )
         with patch.object(Path, "read_bytes", return_value=body), patch.object(
             rule_figures, "pdf_text", return_value=quote,
         ) as extract:

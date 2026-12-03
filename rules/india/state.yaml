@@ -311,9 +311,9 @@
   next_check: '2027-03-05'
   confirmed: '2026-11-27 builder-read: The pdf has scanned pages with no text layer, so it was OCRed (pdftoppm, tesseract) and read. The Delhi Cantonment entry says the Cantonment Board imposes Profession Tax on various Trades while the adjoining municipalities (MCD, NDMC) do not levy Profession Tax on Trades. Matches value. OCR page and paragraph numbering is not reliable, so the 3(b) label was not re-checked by the builder. Reviewer 2026-11-27 OCRed all 228 pages: page 87, Delhi, 3. REVENUE, (b) Comparison of Tax rates holds the sentence, so 3(b) is right.'
   confirmed_by: builder-read
-  quote: "The Cantonment Board is imposing Profession Tax on various Trades."
+  quote: "The Cantonment Board is imposing Profession Tax on various Trades whereas adjoining Municipalities are not levying Profession Tax on Trades."
   locator: "Annual Administration Report 2023-24, PDF page 87, Delhi section 3(b), image transcription"
-  quote_checked: "2026-11-29"
+  quote_checked: "2026-12-03"
 
 - rule: Rajasthan profession tax notification rescission
   applies_to: Rajasthan current employer onboarding; historical periods require separate review
