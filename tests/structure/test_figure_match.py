@@ -93,6 +93,10 @@ class FigureMatchTests(unittest.TestCase):
                   "                                        rupees")
         self.assertEqual(rule_figures.quote_result(rule, 200, layout), "found")
         self.assertEqual(rule_figures.quote_result(rule, 200, layout.replace("five", "six")), "missing")
+        shifted = layout.replace("3.", "2.") + "\n3. Other taxpayers                      Six hundred rupees"
+        self.assertEqual(rule_figures.quote_result(rule, 200, shifted), "missing")
+        elsewhere = "Two thousand and five hundred rupees\n" + shifted
+        self.assertEqual(rule_figures.quote_result(rule, 200, elsewhere), "missing")
         self.assertEqual(rule_figures.extraction_scope(rule), (3, False))
 
     def test_image_transcription_renders_only_cited_page(self):

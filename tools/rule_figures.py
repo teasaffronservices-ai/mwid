@@ -70,19 +70,27 @@ def fetch_text(url, *, page=None, force_ocr=False):
     return status, unescape(re.sub(r'<[^>]+>', ' ', text)), proxy_status
 
 
-def right_table_column(text):
-    """Reassemble wrapped cells from the rightmost column of a layout PDF."""
-    column = []
-    for line in text.splitlines():
-        if re.match(r"^\s*\d+[.)]?\s+", line):
-            column.append("|")
-        cells = re.split(r" {2,}", line.rstrip())
-        if len(cells) > 1:
-            column.append(cells[-1])
-        else:
-            # Keep a boundary across prose and blank lines.
-            column.append("|")
-    return " ".join(column)
+def table_amount(text, row):
+    """Extract the wrapped amount at the column offset of a numbered row."""
+    lines = iter(text.splitlines())
+    for line in lines:
+        if not re.match(rf"^ *{row}[.)]? +\S", line):
+            continue
+        columns = list(re.finditer(r" {2,}(?=\S)", line.rstrip()))
+        if not columns:
+            return ""
+        separator = columns[-1]
+        boundary = (separator.start() + separator.end()) // 2
+        amount = [line[separator.end():]]
+        for continuation in lines:
+            if not continuation.strip() or re.match(r"^ *[0-9]+[.)]? +\S", continuation):
+                break
+            gap = next((gap for gap in re.finditer(r" {2,}(?=\S)", continuation)
+                        if gap.start() <= boundary <= gap.end()), None)
+            if gap:
+                amount.append(continuation[gap.end():])
+        return " ".join(amount)
+    return ""
 
 
 def quote_result(rule, status, text):
@@ -94,20 +102,19 @@ def quote_result(rule, status, text):
     if status != 200 or not text.strip():
         return "source_unreadable"
     normalized = " ".join(quote.casefold().split())
+    locator = rule.get("locator", "").casefold()
+    row = re.search(r"\btable row ([1-9][0-9]*)\b", locator)
     for page in text.split("\f"):
-        if normalized in " ".join(page.casefold().split()):
-            return "found"
-        if "amount column" not in rule.get("locator", "").casefold():
+        if "amount column" not in locator or row is None:
+            if normalized in " ".join(page.casefold().split()):
+                return "found"
             continue
         tokens = re.findall(r"\w+", normalized)
-        if not tokens:
-            continue
+        words = re.findall(r"\w+", table_amount(page, row[1]).casefold())
         expected = Counter(tokens)
-        for block in right_table_column(page).split("|"):
-            words = re.findall(r"\w+", block.casefold())
-            if any(Counter(words[i:i + len(tokens)]) == expected
-                   for i in range(len(words) - len(tokens) + 1)):
-                return "found"
+        if tokens and any(Counter(words[i:i + len(tokens)]) == expected
+                          for i in range(len(words) - len(tokens) + 1)):
+            return "found"
     return "missing"
 
 
