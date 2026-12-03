@@ -611,24 +611,19 @@
   scout: SEO ranking changes and algorithm updates
   desk: Marketing and Growth
   cadence: weekly
-  url: https://developers.google.com/search/blog
+  url: https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history
   kind: page
-  enabled: true
-  access: public
-  checked: '2026-11-20'
+  enabled: false
+  access: manual
+  checked: '2026-12-03'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://developers.google.com/search/blog
-    bytes: 628777
-    sha256: 0f5c2b9613f603241046c1c5195a468c59698b3273ddc1c0b4700ec595cbabad
-    content_type: text/html; charset=utf-8
-    title: Search and SEO Blog | Google Search Central &nbsp;|&nbsp; Google Search Central Blog &nbsp;|&nbsp;
-      Google for Developers
-  setup: Pair official algorithm announcements with owned Search Console exports; segment page, device
-    and period before attributing a ranking change.
-  limitation: Public response changes are discovery signals, not verified business events. Inspect content
-    and applicability before acting.
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403 for the ranking history and dashboard feed'
+  setup: Open the official ranking incident and record its permalink and rollout status.
+    For a completed rollout, compare owned Search Console data for comparable periods and
+    segment by page, country and device before drawing conclusions.
+  limitation: Manual check. A rollout and a site traffic change can coincide without
+    establishing causation. Automated dashboard retrieval remains open.
 - id: scout-29
   scout: Sales scripts, offers and objections that work in the niche
   desk: Sales and Customers

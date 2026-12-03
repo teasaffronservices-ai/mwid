@@ -401,3 +401,7 @@ Scout-12 uses the [Google Ads Transparency Center](https://adstransparency.googl
 ### Enacted Finance Act checked 2026-12-03 UTC
 
 Scout-52 pairs the [Budget document guide](https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf) with the [gazetted Finance Act, 2026](https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1#page=1). Web retrieval of the Act showed section 1(2), which assigns different commencement treatment to different provisions. Compare the proposal with the enacted section and verify any required Gazette commencement notice before reporting an effective date. Keep that date open if the relevant notice is unavailable. Both direct PDF attempts returned proxy CONNECT HTTP 403, so automated retrieval remains open.
+
+### Search ranking rollouts checked 2026-12-03 UTC
+
+Scout-28 uses the [official Ranking history](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history). Web retrieval showed dated incident entries. Use the linked incident to separate a pre-announcement from a started or completed rollout. Apply [Google’s ranking update guidance](https://developers.google.com/search/docs/ranking/stay-informed) before comparing owned traffic, and keep any causal claim open until site-specific evidence supports it. Direct cloud requests for the history and dashboard feed returned proxy CONNECT HTTP 403. Automated retrieval remains open. The [Search Central Blog](https://developers.google.com/search/blog) remains a supplementary announcement reference.
