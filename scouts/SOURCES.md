@@ -385,3 +385,7 @@ Scout-26 uses [YouTube Audio Library help](https://support.google.com/youtube/an
 ### Workplace subscription pricing checked 2026-12-02 UTC
 
 Scout-43 uses [Zoho Workplace pricing and edition comparisons](https://www.zoho.com/workplace/pricing.html) as a manual benchmark for email and collaboration suites. Web retrieval showed country-specific currency and monthly and annual billing comparisons, including INR. Cloud CONNECT returned HTTP 403. Confirm current taxes and renewal terms against a quote for the founder’s seat count and plan before recommending a switch.
+
+### Supplier discovery checked 2026-12-03 UTC
+
+Scout-30 links to the [IndiaMART buyer search guide](https://help.indiamart.com/buyer/search-a-product-2/). Web retrieval showed product and city search guidance. The cloud proxy blocked the direct fetch with HTTP 403. Record comparable listings and use written quotes before comparing landed costs. Automated retrieval and supplier verification remain open.

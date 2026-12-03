@@ -643,22 +643,20 @@
   scout: New suppliers and better prices
   desk: Operations
   cadence: weekly
-  url: https://www.indiamart.com/
+  url: https://help.indiamart.com/buyer/search-a-product-2/
   kind: page
   enabled: false
   access: manual
-  checked: '2026-11-20'
+  checked: '2026-12-03'
   verification:
-    result: fetched
-    status: 200
-    final_url: https://www.indiamart.com/
-    bytes: 19675
-    sha256: 56e830e924809f22323037755aead98fde785b876b6b8c7cec32f96b75b6f374
-    content_type: text/html; charset=utf-8
-  setup: Search founder material, quantity and region; verify identity, GST details, samples and landed
-    quote directly. Listing presence is not supplier verification.
-  limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
-    poll this reference as a live business signal.'
+    result: blocked
+    error: 'Cloud proxy CONNECT returned HTTP 403'
+  setup: Follow the buyer guide to search by material and preferred city. Record listing
+    URLs for suppliers who appear to meet the same specification and quantity. Compare
+    written quotes on landed cost, lead time and minimum order quantity. Verify supplier
+    identity, GST details and samples before proposing a purchase.
+  limitation: Manual supplier discovery. Listings require independent supplier and quote
+    verification. Automated retrieval remains open.
 - id: scout-31
   scout: Courier rate changes
   desk: Operations
