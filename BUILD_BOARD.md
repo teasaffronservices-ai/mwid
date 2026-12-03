@@ -386,6 +386,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-30 07:48 IST
   CLAIMED codex 2026-11-29 14:48 IST
   CLAIMED codex 2026-11-29 11:46 IST
+  Partial repair 2026-12-03 UTC: traced the Uttar Pradesh repeal to its India Code record in HOLES.md. The index was readable, but the linked Act returned proxy CONNECT HTTP 403. The operative text and Jammu and Kashmir corroboration remain open.
   Partial repair 2026-12-02 UTC: named the remaining Uttar Pradesh repeal and Jammu and Kashmir non-levy authority gaps in HOLES.md. Web retrieval showed both original statements. Direct fetches returned proxy CONNECT HTTP 403 and the candidate alternatives did not corroborate either gate.
   Partial repair 2026-12-02 UTC: added the published Punjab amending Act as screening corroboration. Operative applicability and remaining state evidence are open.
   Partial repair 2026-12-02 UTC: added Haryana State Finance Commission corroboration for historical non-levy. Current renewal and remaining state evidence are open.

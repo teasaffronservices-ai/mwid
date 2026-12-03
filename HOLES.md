@@ -336,9 +336,9 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
   {
     "id": "uttar-pradesh-profession-tax-repeal-authority",
     "source": "https://niveshmitra.up.nic.in/eodbp.aspx",
-    "alternative": "https://www.indiacode.nic.in/bitstream/123456789/10461/1/nagar_.pdf#page=371",
+    "alternative": "https://www.indiacode.nic.in/handle/123456789/21601",
     "gap": "Independent authority or a dated original-source digest is missing for Uttar Pradesh profession tax repeal.",
-    "result": "Web retrieval showed the original Nivesh Mitra Paying Taxes statement. The Municipal Corporation Act candidate did not establish the statewide repeal. Direct retrieval of Nivesh Mitra returned proxy CONNECT HTTP 403.",
+    "result": "The India Code index identifies the repealing Act and links to this record. The record could not be opened through web retrieval and direct retrieval returned proxy CONNECT HTTP 403. The index identifies the instrument but does not verify its operative text. Index checked 2026-12-03: https://www.indiacode.nic.in/handle/123456789/2180/simple-search?etal=0&order=desc&query=&rpp=10&sort_by=score&start=4580",
     "status": "open",
     "files": [
       "rules/india/state.yaml"
@@ -348,7 +348,7 @@ One JSON block is the machine contract. `files` and `evidence` are existing repo
       "docs/RULE_RENEWAL.md"
     ],
     "owner": "tax-and-compliance.registrations-and-licences",
-    "checked": "2026-12-02",
+    "checked": "2026-12-03",
     "close_when": "Read a distinct official authority that supports this specific gate, or save dated evidence with a SHA-256 of the full retrieved official document.",
     "hold": "Keep the overdue rule in Tax verification and verify the workplace jurisdiction before making a payroll decision."
   },
