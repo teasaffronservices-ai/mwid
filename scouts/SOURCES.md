@@ -389,3 +389,7 @@ Scout-43 uses [Zoho Workplace pricing and edition comparisons](https://www.zoho.
 ### Supplier discovery checked 2026-12-03 UTC
 
 Scout-30 links to the [IndiaMART buyer search guide](https://help.indiamart.com/buyer/search-a-product-2/). Web retrieval showed product and city search guidance. The cloud proxy blocked the direct fetch with HTTP 403. Record comparable listings and use written quotes before comparing landed costs. Automated retrieval and supplier verification remain open.
+
+### LinkedIn advertising policy checked 2026-12-03 UTC
+
+Scout-16 now includes the [LinkedIn Advertising Policies](https://www.linkedin.com/legal/ads-policy). Web retrieval showed a revision date of 2025-11-18 and sections on prohibited and restricted content. Cloud CONNECT returned HTTP 403. Use the policy page as a manual baseline and check affected account notices for rollout details. Automated LinkedIn monitoring and Meta policy verification remain open.

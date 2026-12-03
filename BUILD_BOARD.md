@@ -245,6 +245,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-28 18:52 IST
   CLAIMED codex 2026-11-28 15:45 IST
   CLAIMED codex 2026-11-28 01:51 IST
+  Partial repair 2026-12-03 UTC: added LinkedIn Advertising Policies as a manual revision baseline. Cloud proxy HTTP 403 leaves automated retrieval open.
   Partial repair 2026-12-03 UTC: linked IndiaMART buyer search guidance and manual supplier quote comparison steps. Automated retrieval remains open after proxy HTTP 403.
   Partial repair 2026-12-02 UTC: added a Zoho Workplace benchmark for manual subscription comparisons. Cloud proxy HTTP 403 leaves automated pricing retrieval open.
   Partial repair 2026-12-02 UTC: added Creative Commons guidance and track-specific rights steps for the music scout. Automated retrieval and account-specific catalogue coverage remain open.

@@ -316,9 +316,17 @@
     result: blocked
     error: 'Cloud proxy CONNECT returned HTTP 403'
   setup: Review dated announcements and follow applicable items to the official policy text.
-    Compare rollout and account notices for the affected campaigns.
+    Compare rollout and account notices for the affected campaigns. For LinkedIn, record the
+    published revision date, compare the applicable policy section with the prior review, and
+    check account notices before proposing any campaign change.
   limitation: Manual check. Google Ads announcements include product changes and may omit
     some policy updates. Review other platforms separately.
+  supporting_sources:
+  - url: https://www.linkedin.com/legal/ads-policy
+    checked: '2026-12-03'
+    verification:
+      result: blocked
+      error: 'Cloud proxy CONNECT returned HTTP 403'
 - id: scout-17
   scout: New tenders, B2B leads and bulk enquiries
   desk: Sales and Customers
