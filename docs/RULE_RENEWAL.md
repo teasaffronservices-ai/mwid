@@ -48,7 +48,6 @@ The HTTP column is printed by `python3 tools/rule_figures.py --runbook`, never t
 | state.yaml | Rajasthan profession tax notification rescission | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf |
 | state.yaml | Mizoram profession tax evidence routing | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf |
 | state.yaml | Puducherry profession tax local-body screening | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://lad.py.gov.in/sites/default/files/profession-tax-municipalities-act-no.5.pdf |
-| state.yaml | Chhattisgarh state profession tax exemption | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://comtax.cg.nic.in/pages/74.pdf |
 | state.yaml | Jammu and Kashmir profession tax applicability | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://singlewindow.jk.gov.in/assets/pdfs/State_Taxes.pdf |
 
 After updating a rule or the table, run `python tools/validate.py`.
@@ -86,7 +85,8 @@ On 2026-12-02 UTC the cloud proxy returned HTTP 403 at CONNECT for every source 
 | Rajasthan profession tax notification rescission | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf) |
 | Mizoram profession tax evidence routing | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf) |
 | Puducherry profession tax local-body screening | 2026-11-22 | [Source](https://lad.py.gov.in/sites/default/files/profession-tax-municipalities-act-no.5.pdf) |
-| Chhattisgarh state profession tax exemption | 2026-11-22 | [Source](https://comtax.cg.nic.in/pages/74.pdf) |
 | Jammu and Kashmir profession tax applicability | 2026-11-22 | [Source](https://singlewindow.jk.gov.in/assets/pdfs/State_Taxes.pdf) |
 
 Odisha’s hold was released on 2026-12-03 UTC after reading the [Repeal Act](https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf), [preceding ordinance](https://www.igrodisha.gov.in/Admin/News/DocumentView.ashx?id=203#page=2) and [Finance Department index](https://finance.odisha.gov.in/en/notification/tax-profession). The next check is 2027-01-05, brought forward from the state-rule interval to avoid adding to the January expiry cluster. Earlier arrears and proceedings remain for Tax review.
+
+Chhattisgarh’s hold was released on 2026-12-03 UTC after reading the indexed English text of the [exemption notification](https://comtax.cg.nic.in/pages/74.pdf#page=2) and the [state response to the Third State Finance Commission](https://finance.cg.gov.in/state_finance_commission/TSFC/Reports/English/Com_book.pdf#page=57). The next check is 2027-01-02 to keep every seven-day window containing that date within five reviews. Historical periods and separate local levies remain for Tax review.

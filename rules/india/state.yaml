@@ -339,10 +339,15 @@
   effective_from: '2011-04-01'
   source: https://comtax.cg.nic.in/pages/74.pdf
   corroborating_source: https://finance.cg.gov.in/state_finance_commission/TSFC/Reports/English/Com_book.pdf
-  corroborating_checked: '2026-11-29'
+  corroborating_checked: '2026-12-03'
   corroborating_note: The state response to the Third State Finance Commission says profession tax had been abolished and declines to revive it. It does not date the exemption notification.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  checked: '2026-12-03'
+  next_check: '2027-01-02'
+  confirmed: Read the Commercial Tax Department notification and the state response to the Third State Finance Commission. The notification exempts operation of the state Act from 2011-04-01 and the later response declines revival. The official sources checked yielded no later reinstatement. Historical periods and local levies remain separate.
+  confirmed_by: builder-read
+  quote: "the State Government hereby exempts from the operation of all the provisions of the said Adhiniyam with effect from 01-04-2011."
+  locator: "Notification F-10/22/2011/CT/V (22), PDF page 2, English text"
+  quote_checked: '2026-12-03'
 - rule: Jammu and Kashmir profession tax applicability
   applies_to: Jammu and Kashmir current employer onboarding
   value: "The State Taxes Department inventory lists profession tax as inapplicable. The official adapted Act contains a levy provision. Hold the employer decision for Tax to reconcile the operative sources. Verification hole: jammu-kashmir-profession-tax-nonlevy-authority."
