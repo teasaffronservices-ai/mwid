@@ -60,6 +60,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-11-27 22:48 IST
 
 - [ ] [rule-read-quote] Structure review 2026-11-27: confirmed_by builder-read and person are self-attested prose; nothing stores what was read, so checking one Delhi label cost the reviewer an OCR of 228 pages, and a future re-check cannot tell if the source changed. Accept: every builder-read or person confirmation carries `quote:` (the verbatim sentence, at most 300 characters) and `locator:` (page or section); schemas/rule.md documents both; tools/rule_figures.py reports per rule whether the quote is still in the fetched text (whitespace and case normalised, OCR fallback for pdfs with no text layer); validate.py fails a builder-read or person rule with no quote; offline tests for found, missing and scanned-pdf cases.
+  CLAIMED codex 2026-12-04 00:48 IST
   CLAIMED codex 2026-12-03 20:47 IST
   Partial repair 2026-12-03 UTC: the GST quote checker now requires the cited amount cell rather than a match elsewhere on the page. The GST Council web copy shows the amount in PDF page 3 row 3. Both direct PDF downloads still returned proxy CONNECT HTTP 403.
   CLAIMED codex 2026-12-03 15:51 IST
