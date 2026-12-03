@@ -843,16 +843,19 @@
   scout: Insurance and risk changes
   desk: Legal and Risk
   cadence: monthly
-  url: https://irdai.gov.in/circulars
+  url: https://egazette.gov.in/WriteReadData/2024/253325.pdf#page=21
   kind: page
   enabled: false
-  access: public
-  checked: '2026-11-30'
+  access: manual
+  checked: '2026-12-03'
   verification:
     result: blocked
-    error: 'Cloud proxy CONNECT returned HTTP 403'
-  setup: Read the dated circular and amendments for the relevant policy class. Check applicability against the actual policy.
-  limitation: Manual check. Circulars do not establish cover under a particular contract.
+    error: 'Cloud proxy CONNECT returned HTTP 403 for the regulations and tariff notification'
+  setup: Use the Gazette baseline and look for later IRDAI circulars and amendments for the
+    founder's policy class. Compare the applicable change with the actual wording, endorsements
+    and renewal terms. Route unresolved coverage to the insurer or broker for written confirmation.
+  limitation: Manual check. The Gazette baseline does not establish coverage under an
+    individual contract or capture later circulars. Automated retrieval remains open.
 - id: scout-43
   scout: Tool subscriptions with cheaper equivalents
   desk: Digital and Tech
