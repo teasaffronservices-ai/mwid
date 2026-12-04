@@ -429,3 +429,7 @@ Scout-46 uses the [Act commencement notification](https://www.meity.gov.in/stati
 ### Quick commerce seller route checked 2026-12-04 UTC
 
 Scout-40 uses [Blinkit’s brand guidance](https://blinkit.com/brands) for manual quick commerce screening. The indexed official page directs brands to [Seller Hub](https://seller.blinkit.com/) and warns about third parties claiming to fast-track listings. Record the product category and service area, then verify onboarding and commercial terms through the official route before proposing a listing. Keep applications and payments for founder approval. Direct retrieval of the brand page returned proxy CONNECT HTTP 403. Automated retrieval and account-specific terms remain open.
+
+### Existing trade mark search checked 2026-12-04 UTC
+
+Scout-36 pairs the [Trade Marks Journal](https://search.ipindia.gov.in/IPOJournal/Journal/Trademark) with [IP India’s existing-mark search index](https://www.ipindia.gov.in/trade-marks-before-you-apply-search-existing-trademarks). The indexed page links to the [registry search service](https://tmrsearch.ipindia.gov.in/tmrpublicsearch/), which showed OTP and CAPTCHA prompts. Have an authorised operator use approved search terms and classes, record possible matches for counsel and keep clearance open. The direct search-index request returned proxy CONNECT HTTP 403. Authenticated results and automated retrieval remain open.
