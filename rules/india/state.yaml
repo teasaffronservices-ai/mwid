@@ -219,16 +219,21 @@
   confirmed: "2026-11-26 figure match (tools/rule_figures.py): source HTTP 200, figures 245, 252, 1994 found in its text. Amending notifications not read; a person must read them at next_check."
   confirmed_by: "figure-match"
 - rule: Madhya Pradesh profession tax evidence routing
-  applies_to: Employer onboarding evidence screening only; not a payroll calculation
-  value: Department publishes Profession Tax Rules 1995 under the Madhya Pradesh Vritti Kar Adhiniyam 1995. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
+  applies_to: Employer onboarding evidence screening only
+  value: Section 8 of the Madhya Pradesh Vritti Kar Adhiniyam provides for registration of covered employers. Ask for existing employer profession tax registration evidence and the workplace jurisdiction. Route individual liability, deductions and filing to Tax for separate verification.
   screening_states:
   - Madhya Pradesh
   source: https://mptax.mp.gov.in/mpvatweb/download/act/pdf/PTACTRules.pdf
   corroborating_source: https://mptax.mp.gov.in/mpvatweb/download/home/ptadd_and_notification.pdf#page=5
-  corroborating_checked: '2026-12-02'
-  corroborating_note: The official Gazette amendment identifies the principal Act and amends the schedule entry for persons in employment. This supports screening for evidence. Current applicability and later amendments still require verification.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  corroborating_checked: '2026-12-04'
+  corroborating_note: The Gazette amendment identifies the principal Act and revises the schedule for persons in employment.
+  checked: '2026-12-04'
+  next_check: '2026-12-19'
+  confirmed: Read section 8 of the department's Act compilation, the employer certificate form, and the Gazette amendment to the schedule. This check supports evidence collection. Current rates and case-specific obligations require separate review.
+  confirmed_by: builder-read
+  quote: "shall obtain a certificate of registration from the Profession Tax Assessing Authority in such manner and form as may be prescribed."
+  locator: "Madhya Pradesh Vritti Kar Adhiniyam, PDF page 4, section 8(1)"
+  quote_checked: '2026-12-04'
 - rule: Meghalaya profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: The Meghalaya Professions, Trades, Callings and Employments Taxation Act (Assam Act VI of 1947 as adapted and amended by Meghalaya) applies, and its Rules require employer registration (Form I A application, Form I AA certificate, rule 9). The Meghalaya Gazette of 2 March 2023 Part IIA publishes the Rules amendment of 18 January 2023. Establish the responsible authority and ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
