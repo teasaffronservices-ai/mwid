@@ -825,8 +825,11 @@
   verification:
     result: blocked
     error: 'Cloud proxy CONNECT returned HTTP 403'
-  setup: Browse seller participants and confirm the category, service area and onboarding requirements with the relevant participant.
-  limitation: Manual check. ONDC directory coverage does not extend to other marketplaces, quick commerce or export channels.
+  setup: Browse ONDC seller participants and confirm the category, service area and onboarding
+    requirements with the participant. For export leads, use the dated DGFT handbook in
+    scouts/SOURCES.md to screen the product and documents, then verify current rules for the destination.
+  limitation: Manual check. ONDC covers its own network. Other marketplaces and quick commerce
+    require separate sources. Automated DGFT handbook retrieval remains open.
 - id: scout-41
   scout: Banking, loan and credit offers
   desk: Finance

@@ -417,3 +417,7 @@ Scout-27 uses [Think with Google India’s festive advertising article](https://
 ### Meta ad review checked 2026-12-04 UTC
 
 Scout-16 uses [Meta's ad review guidance](https://business-auth.facebook.com/business/ads/review-policy-guidelines) to interpret campaign notices and the [Advertising Standards](https://transparency.meta.com/policies/ad-standards/) to look up the cited section. The indexed review guidance identifies creative, targeting, and the ad destination as possible review inputs. Record the affected campaign, cited section, observation date and any official revision notice. If no revision can be verified, keep the finding as an account event and leave policy-change coverage open. Both URLs returned proxy CONNECT HTTP 403 from the cloud, so automated Meta retrieval remains open.
+
+### E-commerce export channels checked 2026-12-04 UTC
+
+Scout-40 uses the [DGFT E-Commerce Exports Handbook for MSMEs](https://content.dgft.gov.in/Website/EcommExportHandbookMSME_E.pdf#page=11) for manual export screening alongside the [ONDC participant directory](https://ondc.org/pages/network-participants.html). The indexed handbook distinguishes general documentation from product-specific permissions. Record the product, destination, sales channel and documents already available, then route unresolved permissions and current requirements to Tax or Legal before recommending onboarding. Direct handbook retrieval returned proxy CONNECT HTTP 403. Automated export-source coverage and individual exporter eligibility remain open.
