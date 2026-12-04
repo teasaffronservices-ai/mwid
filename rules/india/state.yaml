@@ -298,16 +298,21 @@
   locator: "Tripura professions tax Act, PDF page 5, section 5(1)"
   quote_checked: '2026-12-04'
 - rule: West Bengal profession tax evidence routing
-  applies_to: Employer onboarding evidence screening only; not a payroll calculation
-  value: Department operates profession-tax services and lists current profession-tax schedule notices. Request existing enrolment and employer registration evidence separately. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
+  applies_to: Employer onboarding evidence screening only
+  value: Section 5 of the West Bengal profession tax Act distinguishes registration for covered employers from individual enrolment. Ask for existing employer registration evidence and record any separate enrolment. Route individual liability, deductions and filing to Tax for verification.
   screening_states:
   - West Bengal
-  source: https://comtax.wb.gov.in/?cat=Y
+  source: https://comtax.wb.gov.in/Act_Rule_Schedule_Form/PT_Act.pdf
   corroborating_source: https://comtax.wb.gov.in/Act_Rule_Schedule_Form/ptforms.htm
   corroborating_checked: '2026-11-29'
   corroborating_note: The state department lists registration, enrolment and registered employer return forms. This supports asking for separate records.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  checked: '2026-12-04'
+  next_check: '2026-12-16'
+  confirmed: Read section 5 of the department's Act PDF. Its registration and enrolment distinction supports evidence collection and agrees with the previously checked department forms. Current rates and case-specific obligations require separate verification.
+  confirmed_by: builder-read
+  quote: "shall obtain a certificate of registration from the prescribed authority in the prescribed manner."
+  locator: "West Bengal profession tax Act, PDF page 3, section 5(1)"
+  quote_checked: '2026-12-04'
 - rule: Punjab profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Punjab State Development Tax Act 2018, Act 11 of 2018, levies tax on professions, trades, callings and employment. Department lists current clarifications and professional-tax registrations. Do not classify this state as non-levying merely because the levy is named Development Tax. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
