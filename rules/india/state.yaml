@@ -22,16 +22,21 @@
   quote_checked: '2026-11-28'
 
 - rule: Jharkhand profession tax screening
-  applies_to: Onboarding screening for employers
-  value: Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption.
+  applies_to: Employer onboarding evidence screening only
+  value: Section 7 of the Jharkhand profession tax Act provides for registration of covered assessees. Ask for existing employer compliance evidence and the workplace jurisdiction. Route eligibility, rates, deductions and filings to Tax for separate verification.
   screening_states:
   - Jharkhand
-  source: https://ctax.jharkhand.gov.in/documents/10231/0/A%2BGiant%2BLeap%2B-%2BRevenue%2BAugmentation/7074ea1d-d15d-4840-8171-3eaefbc2b05f
-  corroborating_source: https://ctax.jharkhand.gov.in/documents/10231/104270445/Professional%2BTax%2BNotification/bb0ff82b-0d45-4632-bf45-ea835e1f56db
-  corroborating_checked: '2026-12-01'
-  corroborating_note: The Gazette notification identifies the state profession-tax Act and amends its schedule. This supports screening for evidence. It leaves employer liability and current rates for separate verification.
-  checked: '2026-11-21'
-  next_check: "2026-12-01"
+  source: https://www.indiacode.nic.in/bitstream/123456789/5445/1/the_jharkhand_tax_on_professions%2C_traders%2C_calling_and_employments_act%2C_2011.pdf
+  corroborating_source: https://upload.indiacode.nic.in/showfile?actid=AC_JH_70_697_00005_00005_1545653616669&filename=jharkhand_professional_tax_rules%2C_2012.pdf&type=rule#page=10
+  corroborating_checked: '2026-12-04'
+  corroborating_note: The published Rules list the application for a registration certificate under section 7.
+  checked: '2026-12-04'
+  next_check: '2026-12-15'
+  confirmed: Read the Act registration provision and the corresponding Rules form index. The previously checked Gazette notification amends the schedule. Current rates and case-specific obligations require separate verification.
+  confirmed_by: builder-read
+  quote: "shall obtain a certificate of registration from the prescribed authority in the prescribed manner."
+  locator: "Jharkhand profession tax Act, PDF page 24, section 7(1)"
+  quote_checked: '2026-12-04'
 - rule: Manipur profession tax screening
   applies_to: Onboarding screening for employers
   value: Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption.
