@@ -38,16 +38,21 @@
   locator: "Jharkhand profession tax Act, PDF page 24, section 7(1)"
   quote_checked: '2026-12-04'
 - rule: Manipur profession tax screening
-  applies_to: Onboarding screening for employers
-  value: Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption.
+  applies_to: Employer onboarding evidence screening only
+  value: The Manipur profession tax legislation distinguishes registration for covered employers from individual enrolment. Ask for existing employer registration evidence and the workplace jurisdiction. Route individual liability, deductions, filing and commencement checks to Tax.
   screening_states:
   - Manipur
-  source: https://www.professionaltax.mn.gov.in/Files/FAQ_PTax_08032019.pdf
-  corroborating_source: https://manipurtaxes.gov.in/media/filer_public/aa/ef/aaef5eab-6718-4167-8c39-c9462ee25f64/4_pt_5th_amendment.pdf#page=3
-  corroborating_checked: '2026-12-01'
-  corroborating_note: The Gazette text of the Fifth Amendment describes registration for covered liable employers. This supports asking for registration evidence. Verify current amendments and applicability before taking payroll action.
-  checked: '2026-11-21'
-  next_check: "2026-12-01"
+  source: https://manipurtaxes.gov.in/media/filer_public/aa/ef/aaef5eab-6718-4167-8c39-c9462ee25f64/4_pt_5th_amendment.pdf
+  corroborating_source: https://professionaltax.mn.gov.in/Files/FAQ_PTax_08032019.pdf
+  corroborating_checked: '2026-12-04'
+  corroborating_note: The department FAQ distinguishes individual enrolment from situations in which the employer pays tax.
+  checked: '2026-12-04'
+  next_check: '2026-12-14'
+  confirmed: Read the Fifth Amendment registration clause and the department FAQ. The Ninth Amendment separately requires a commencement notification. This review supports the evidence question. Current rates, operative commencement and individual obligations need Tax verification.
+  confirmed_by: builder-read
+  quote: "shall obtain a certificate of registration from the prescribed authority in the prescribed manner."
+  locator: "Manipur profession tax Fifth Amendment, PDF page 3, Registration/Enrolment"
+  quote_checked: '2026-12-04'
 - rule: Nagaland profession tax screening
   applies_to: Onboarding screening for employers
   value: Ask for compliance evidence in the listed states. Verify operative local provisions with the responsible desk. Absence from the list does not establish exemption.
