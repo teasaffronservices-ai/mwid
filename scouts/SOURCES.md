@@ -413,3 +413,7 @@ Scout-42 uses the [gazetted Insurance Products Regulations](https://egazette.gov
 ### India campaign case study checked 2026-12-04 UTC
 
 Scout-27 uses [Think with Google India’s festive advertising article](https://business.google.com/in/think/consumer-insights/festive-advertising-strategy-ai-search-india/) as a manual supplement to the [Search Central case studies](https://developers.google.com/search/case-studies). The indexed article describes how Nykaa segmented existing shoppers in a campaign and reports vendor-published outcomes. Record the audience, channel, measurement and available comparison before proposing a private test. Use the founder’s own performance data to assess the test. Direct cloud retrieval of the India article returned proxy CONNECT HTTP 403, so automated coverage of this source remains open.
+
+### Meta ad review checked 2026-12-04 UTC
+
+Scout-16 uses [Meta's ad review guidance](https://business-auth.facebook.com/business/ads/review-policy-guidelines) to interpret campaign notices and the [Advertising Standards](https://transparency.meta.com/policies/ad-standards/) to look up the cited section. The indexed review guidance identifies creative, targeting, and the ad destination as possible review inputs. Record the affected campaign, cited section, observation date and any official revision notice. If no revision can be verified, keep the finding as an account event and leave policy-change coverage open. Both URLs returned proxy CONNECT HTTP 403 from the cloud, so automated Meta retrieval remains open.

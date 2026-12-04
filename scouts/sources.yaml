@@ -322,6 +322,9 @@
     Compare rollout and account notices for the affected campaigns. For LinkedIn, record the
     published revision date, compare the applicable policy section with the prior review, and
     check account notices before proposing any campaign change.
+    For Meta, compare the policy section cited in the campaign notice with the official
+    Advertising Standards and the prior review. Record a rejection as an account event
+    unless an official revision also establishes a policy change.
   limitation: Manual check. Google Ads announcements include product changes and may omit
     some policy updates. Review other platforms separately.
   supporting_sources:
