@@ -955,6 +955,8 @@
     result: blocked
     error: 'Cloud proxy CONNECT returned HTTP 403'
   setup: Open the dated release. Compare the same series, geography and reference period and record revisions.
+    Use the MoSPI advance release calendar in scouts/SOURCES.md to queue relevant releases.
+    Verify the published tables and their coverage before reporting a market or segment change.
   limitation: Manual check. National releases may lack the local or niche segment needed for the decision.
 - id: scout-48
   scout: Pricing benchmarks across the category

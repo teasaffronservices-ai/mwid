@@ -433,3 +433,7 @@ Scout-40 uses [Blinkit’s brand guidance](https://blinkit.com/brands) for manua
 ### Existing trade mark search checked 2026-12-04 UTC
 
 Scout-36 pairs the [Trade Marks Journal](https://search.ipindia.gov.in/IPOJournal/Journal/Trademark) with [IP India’s existing-mark search index](https://www.ipindia.gov.in/trade-marks-before-you-apply-search-existing-trademarks). The indexed page links to the [registry search service](https://tmrsearch.ipindia.gov.in/tmrpublicsearch/), which showed OTP and CAPTCHA prompts. Have an authorised operator use approved search terms and classes, record possible matches for counsel and keep clearance open. The direct search-index request returned proxy CONNECT HTTP 403. Authenticated results and automated retrieval remain open.
+
+### Market statistics release calendar checked 2026-12-04 UTC
+
+Scout-47 uses the [MoSPI Advance Release Calendar](https://www.mospi.gov.in/uploads/documents/releaseCalender/1779709510470-ADVANCE%20RELEASE%20CALENDAR%202026-27%20Updated%2025.05.2026.pdf#page=5) to identify scheduled releases, including the survey of unincorporated enterprises and industrial production series. Check the date and reference period against the actual [MoSPI press release](https://www.mospi.gov.in/press-release). Record geography, sector, units and revisions from the published tables before comparing periods. Leave the estimate open when the published series lacks the founder’s segment. Direct calendar retrieval returned proxy CONNECT HTTP 403. Automated retrieval and coverage of individual market segments remain open.
