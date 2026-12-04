@@ -828,8 +828,10 @@
   setup: Browse ONDC seller participants and confirm the category, service area and onboarding
     requirements with the participant. For export leads, use the dated DGFT handbook in
     scouts/SOURCES.md to screen the product and documents, then verify current rules for the destination.
-  limitation: Manual check. ONDC covers its own network. Other marketplaces and quick commerce
-    require separate sources. Automated DGFT handbook retrieval remains open.
+    For Blinkit leads, check the official brand page and Seller Hub route in scouts/SOURCES.md
+    before reviewing any listing offer. Hold unverified intermediary claims.
+  limitation: Manual check. ONDC covers its own network. Other platforms require separate
+    evidence. Automated DGFT and Blinkit source retrieval remain open.
 - id: scout-41
   scout: Banking, loan and credit offers
   desk: Finance

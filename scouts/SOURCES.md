@@ -425,3 +425,7 @@ Scout-40 uses the [DGFT E-Commerce Exports Handbook for MSMEs](https://content.d
 ### DPDP commencement instruments checked 2026-12-04 UTC
 
 Scout-46 uses the [Act commencement notification](https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf#page=2) and [Rule 1 of the gazetted Rules](https://egazette.gov.in/WriteReadData/2025/267650.pdf#page=24). Indexed official text showed phased commencement in each instrument. Record the affected Act section and Rule, then check the relevant phase and the corrigendum listed in the [MeitY index](https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa). Keep a conclusion open when the applicable instrument or later change cannot be verified. Both direct PDF requests returned proxy CONNECT HTTP 403, leaving automated retrieval open.
+
+### Quick commerce seller route checked 2026-12-04 UTC
+
+Scout-40 uses [Blinkit’s brand guidance](https://blinkit.com/brands) for manual quick commerce screening. The indexed official page directs brands to [Seller Hub](https://seller.blinkit.com/) and warns about third parties claiming to fast-track listings. Record the product category and service area, then verify onboarding and commercial terms through the official route before proposing a listing. Keep applications and payments for founder approval. Direct retrieval of the brand page returned proxy CONNECT HTTP 403. Automated retrieval and account-specific terms remain open.
