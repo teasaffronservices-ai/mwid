@@ -277,16 +277,21 @@
   confirmed_by: "figure-match"
 
 - rule: Tripura profession tax evidence routing
-  applies_to: Employer onboarding evidence screening only; not a payroll calculation
-  value: Department publishes profession-tax schedule notification in the Tripura Gazette dated 2013-11-07. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
+  applies_to: Employer onboarding evidence screening only
+  value: Section 5 of the Tripura professions tax Act distinguishes employer registration from individual enrolment. Ask for existing employer registration evidence and the workplace authority. Route individual liability, deductions and filing to Tax for separate verification.
   screening_states:
   - Tripura
-  source: https://taxes.tripura.gov.in/sites/default/files/2024-04/PTAX_NOTF_1.pdf
-  corroborating_source: https://taxes.tripura.gov.in/sites/default/files/2024-04/The%20Tripura%20Professions%20Act.pdf#page=5
-  corroborating_checked: '2026-12-01'
-  corroborating_note: Section 5 of the published Tripura Act distinguishes registration for covered liable employers from enrolment. This supports collecting registration evidence. Verify current amendments and applicability before taking payroll action.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  source: https://taxes.tripura.gov.in/sites/default/files/2024-04/The%20Tripura%20Professions%20Act.pdf
+  corroborating_source: https://taxes.tripura.gov.in/sites/default/files/2024-05/The_Tripura_Professions_rules.pdf#page=3
+  corroborating_checked: '2026-12-04'
+  corroborating_note: The published rules distinguish employer registration from enrolment and describe the application under section 5.
+  checked: '2026-12-04'
+  next_check: '2026-12-21'
+  confirmed: Read section 5 of the published Act and the Rules on certificates. The later delegation notice still identifies a Commissioner of Profession Tax. This check supports screening only. Current rates, exemptions and individual obligations require separate verification.
+  confirmed_by: builder-read
+  quote: "tax under section 4 shall obtain a certificate of registration"
+  locator: "Tripura professions tax Act, PDF page 5, section 5(1)"
+  quote_checked: '2026-12-04'
 - rule: West Bengal profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department operates profession-tax services and lists current profession-tax schedule notices. Request existing enrolment and employer registration evidence separately. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
