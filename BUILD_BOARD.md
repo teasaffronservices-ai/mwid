@@ -454,6 +454,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   Built 2026-12-02 IST: explicit dates exercise active and expired onboarding rules. All 14 offline checks and both hosted jobs passed on 7a8125f at https://github.com/teasaffronservices-ai/mwid/actions/runs/46746848363.
 - [ ] [rule-expiry-cluster] Structure review 2026-12-02 02:08 IST: 21 state profession tax rules lapsed on the same day with no renewal, so onboarding silently stops asking every founder the employer evidence question. Accept: the 21 rules are renewed per docs/RULE_RENEWAL.md with fresh quotes or formally held; next_check dates are spread so no more than 5 rules lapse in one week; validate.py warns 14 days before a cluster of more than 5 expiries and the daily heartbeat brief names them.
   CLAIMED codex 2026-12-04 08:49 IST
+  Partial repair 2026-12-04 UTC: renewed Sikkim employer evidence screening from the published rules and department notice. The other 14 expired state rules remain held for Tax.
   CLAIMED codex 2026-12-04 05:52 IST
   Partial repair 2026-12-04 UTC: renewed Andhra Pradesh employer evidence screening from the Act and state industrial policy. The other 15 expired state rules remain held for Tax.
   CLAIMED codex 2026-12-04 01:46 IST

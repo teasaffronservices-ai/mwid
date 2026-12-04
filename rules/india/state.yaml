@@ -247,16 +247,21 @@
   quote_checked: "2026-11-29"
 
 - rule: Sikkim profession tax evidence routing
-  applies_to: Employer onboarding evidence screening only; not a payroll calculation
-  value: Department lists the Sikkim Tax on Professions, Trades, Callings and Employments Act 2006. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
+  applies_to: Employer onboarding evidence screening only
+  value: The Sikkim profession tax rules distinguish employer registration from individual enrolment. Ask for existing employer registration evidence and the workplace authority. Route individual liability, deductions and filing to Tax for separate verification.
   screening_states:
   - Sikkim
-  source: https://www.sikkimtax.gov.in/category/acts-rules/acts/the-sikkim-tax-on-professions-trades-callings-and-employments-act-2006/
-  corroborating_source: https://www.sikkimtax.gov.in/wp-content/uploads/2011/08/PT-RULES.pdf#page=4
-  corroborating_checked: '2026-12-01'
-  corroborating_note: Rule 5 of the published Sikkim profession tax rules describes employer registration under the Act. This supports asking for registration evidence. Verify subsequent amendments and current applicability before taking payroll action.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  source: https://www.sikkimtax.gov.in/wp-content/uploads/2011/08/PT-RULES.pdf
+  corroborating_source: https://eservices.sikkimtax.gov.in/index.php/site/login
+  corroborating_checked: '2026-12-04'
+  corroborating_note: The Commercial Tax Division public notice cites the same Rules for profession tax administration. It concerns an earlier financial year.
+  checked: '2026-12-04'
+  next_check: '2026-12-22'
+  confirmed: Read the indexed rule 5 and Form 2 and the department public notice referring to the Rules. This is a screening renewal. Current rates and subsequent amendments affecting individual liability remain for Tax.
+  confirmed_by: builder-read
+  quote: "An application for obtaining a certificate of registration under sub-section (1) of section 7 shall be made in Form 1"
+  locator: "Sikkim profession tax rules, PDF page 4, rule 5(1)"
+  quote_checked: '2026-12-04'
 - rule: Telangana profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: Department publishes First Schedule of the Telangana Tax on Professions, Trades, Callings and Employments Act 1987. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
