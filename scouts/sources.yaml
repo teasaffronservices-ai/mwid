@@ -605,6 +605,8 @@
     title: SEO Case Studies and Success Stories | Google Search Central &nbsp;|&nbsp; Google for Developers
   setup: Extract case-study context and measurable outcome; label vendor selection bias and test relevance
     before changing founder marketing.
+    For Indian campaign examples, review the dated Think with Google India reference
+    in scouts/SOURCES.md and check whether its audience, channel and measurement fit the founder.
   limitation: Public response changes are discovery signals, not verified business events. Inspect content
     and applicability before acting.
 - id: scout-28
