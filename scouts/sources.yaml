@@ -933,8 +933,11 @@
   verification:
     result: blocked
     error: 'Cloud proxy CONNECT returned HTTP 403'
-  setup: Open the dated Gazette notification and any corrigenda. Verify commencement and applicability before routing a change.
-  limitation: Manual check. This page groups a specific rule set and cannot establish coverage of later instruments elsewhere.
+  setup: Use the Gazette links in scouts/SOURCES.md to identify the relevant Act section
+    and Rule. Check each commencement separately against the relevant instrument and
+    review any corrigenda before routing a change.
+  limitation: Manual check. The index groups a specific rule set. Later instruments,
+    current applicability and automated retrieval remain separate verification gaps.
 - id: scout-47
   scout: Market size and segment shifts
   desk: Strategy
