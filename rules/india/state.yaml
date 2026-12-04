@@ -142,16 +142,21 @@
   - Odisha
   effective_from: '2026-04-01'
 - rule: Andhra Pradesh profession tax evidence routing
-  applies_to: Employer onboarding evidence screening only; not a payroll calculation
-  value: Act 22 of 1987 provides for levy and collection of tax on professions, trades, callings and employments. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
+  applies_to: Employer onboarding evidence screening only
+  value: Section 6 of Andhra Pradesh Act 22 of 1987 distinguishes registration for covered employers from individual enrolment. Ask for existing employer profession tax registration evidence and the workplace jurisdiction. Route liability, deductions and filing to Tax for separate verification.
   screening_states:
   - Andhra Pradesh
   source: https://www.indiacode.nic.in/bitstream/123456789/16343/1/act_no_22_of_1987.pdf
-  corroborating_source: https://anakapalli.ap.gov.in/industries/
-  corroborating_checked: '2026-11-30'
-  corroborating_note: The district industries office lists professional tax registration as a Commercial Tax service. This supports evidence routing and leaves current statutory scope and rates for separate verification.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  corroborating_source: https://apmsmeone.ap.gov.in/Data/ExistingPolicy/2025INDS_35747_MS28_E.pdf#page=27
+  corroborating_checked: '2026-12-04'
+  corroborating_note: The state industrial policy refers to profession tax compliance under the same Act. The Act establishes the registration distinction.
+  checked: '2026-12-04'
+  next_check: '2026-12-23'
+  confirmed: Read section 6 of the published Act and the state industrial policy reference to the Act. The review supports an evidence question. Current rates, exemptions and case-specific obligations require separate verification.
+  confirmed_by: builder-read
+  quote: "shall obtain a certificate of registration from the assessing authority in the prescribed manner."
+  locator: "Andhra Pradesh Act 22 of 1987, PDF page 5, section 6(1)"
+  quote_checked: '2026-12-04'
 - rule: Assam profession tax evidence routing
   applies_to: Employer onboarding evidence screening only
   value: Section 5A of the Assam Professions, Trades, Callings and Employments Taxation Act covers employer registration. Section 5B provides deemed registration or enrolment for existing registrations under specified Assam laws. Ask for existing employer profession tax evidence or a registration that may qualify under section 5B. Route eligibility, liability, deductions and filing to Tax.
