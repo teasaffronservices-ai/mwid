@@ -314,16 +314,21 @@
   locator: "West Bengal profession tax Act, PDF page 3, section 5(1)"
   quote_checked: '2026-12-04'
 - rule: Punjab profession tax evidence routing
-  applies_to: Employer onboarding evidence screening only; not a payroll calculation
-  value: Punjab State Development Tax Act 2018, Act 11 of 2018, levies tax on professions, trades, callings and employment. Department lists current clarifications and professional-tax registrations. Do not classify this state as non-levying merely because the levy is named Development Tax. Ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
+  applies_to: Employer onboarding evidence screening only
+  value: The Punjab State Development Tax portal lists professional tax registration. Ask for existing employer registration evidence under the Punjab State Development Tax Act. Route individual liability, deductions, filings and amendment commencement to Tax for separate verification.
   screening_states:
   - Punjab
   source: https://psdt.punjab.gov.in/
   corroborating_source: https://psdt.punjab.gov.in/docs/Form17Document.pdf#page=2
-  corroborating_checked: '2026-12-02'
-  corroborating_note: The Punjab Gazette publishes an amendment to the State Development Tax Act, supporting the existing screening question. Confirm operative commencement notices and current liabilities separately before taking payroll action.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  corroborating_checked: '2026-12-04'
+  corroborating_note: The published amendment refers to employer registration and provides for separate commencement notices.
+  checked: '2026-12-04'
+  next_check: '2026-12-16'
+  confirmed: Read the portal registration listing and the 2025 Gazette amendment. The review supports the employer evidence question. Verify applicable commencement notices and current rates for the actual case.
+  confirmed_by: builder-read
+  quote: 'Timeline for processing of RC Approval for new "Registrations of Professional Tax"'
+  locator: "Punjab State Development Tax portal, Notifications list"
+  quote_checked: '2026-12-04'
 - rule: Uttar Pradesh profession tax repeal routing
   applies_to: Current Uttar Pradesh employer onboarding
   value: "Nivesh Mitra reports repeal. Keep the employer decision with Tax until the operative text and workplace period are verified. Verification hole: uttar-pradesh-profession-tax-repeal-authority."

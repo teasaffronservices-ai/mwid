@@ -35,7 +35,6 @@ The HTTP column is printed by `python3 tools/rule_figures.py --runbook`, never t
 | state.yaml | Manipur profession tax screening | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.professionaltax.mn.gov.in/Files/FAQ_PTax_08032019.pdf |
 | state.yaml | Karnataka profession tax online applications | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf |
 | state.yaml | Haryana no profession tax | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf |
-| state.yaml | Punjab profession tax evidence routing | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://psdt.punjab.gov.in/ |
 | state.yaml | Uttar Pradesh profession tax repeal routing | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://niveshmitra.up.nic.in/eodbp.aspx |
 | state.yaml | Rajasthan profession tax notification rescission | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf |
 | state.yaml | Mizoram profession tax evidence routing | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf |
@@ -64,7 +63,6 @@ On 2026-12-02 UTC the cloud proxy returned HTTP 403 at CONNECT for every source 
 | Manipur profession tax screening | 2026-11-21 | [Source](https://www.professionaltax.mn.gov.in/Files/FAQ_PTax_08032019.pdf) |
 | Karnataka profession tax online applications | 2026-11-22 | [Source](https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf) |
 | Haryana no profession tax | 2026-11-22 | [Source](https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf) |
-| Punjab profession tax evidence routing | 2026-11-22 | [Source](https://psdt.punjab.gov.in/) |
 | Uttar Pradesh profession tax repeal routing | 2026-11-22 | [Source](https://niveshmitra.up.nic.in/eodbp.aspx) |
 | Rajasthan profession tax notification rescission | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf) |
 | Mizoram profession tax evidence routing | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf) |
@@ -94,3 +92,5 @@ Tripura’s evidence-screening hold was released on 2026-12-04 UTC after reading
 Madhya Pradesh’s evidence-screening hold was released on 2026-12-04 UTC after reading [section 8 of the Act](https://mptax.mp.gov.in/mpvatweb/download/act/pdf/PTACTRules.pdf#page=4), the [employer certificate form](https://mptax.mp.gov.in/mpvatweb/download/act/pdf/PTACTRules.pdf#page=24) and the [Gazette amendment](https://mptax.mp.gov.in/mpvatweb/download/home/ptadd_and_notification.pdf#page=5). The original 2026-12-01 review was missed. The next check is 2026-12-19 to keep seven-day windows containing it within five reviews. Current rates and individual liability remain for Tax to verify.
 
 West Bengal’s evidence-screening hold was released on 2026-12-04 UTC after reading [section 5 of the Act](https://comtax.wb.gov.in/Act_Rule_Schedule_Form/PT_Act.pdf#page=3). The department’s [separate forms](https://comtax.wb.gov.in/Act_Rule_Schedule_Form/ptforms.htm) were checked on 2026-11-29 UTC. The original 2026-12-01 review was missed. The next check is 2026-12-16 to keep seven-day windows containing it within five reviews. Current rates, amendments affecting an individual case and liability remain for Tax to verify.
+
+Punjab’s evidence-screening hold was released on 2026-12-04 UTC after reading the [department registration listing](https://psdt.punjab.gov.in/) and the [Gazette amendment](https://psdt.punjab.gov.in/docs/Form17Document.pdf#page=2). The original 2026-12-01 review was missed. The next check is 2026-12-16 to keep seven-day windows containing it within five reviews. Current rates, provision-specific commencement and individual liability remain for Tax to verify.
