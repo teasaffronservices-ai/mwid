@@ -31,7 +31,6 @@ The HTTP column is printed by `python3 tools/rule_figures.py --runbook`, never t
 | income-tax.yaml | ITR category baseline | 403 | no HTTP 200 from the cloud runner (403); open from a machine with open internet | https://www.incometaxindia.gov.in/w/section-263-72 |
 | privacy.yaml | DPDP Act phased commencement | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://egazette.gov.in/WriteReadData/2025/267647.pdf |
 | state.yaml | Maharashtra profession tax schedule | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.mahagst.gov.in/public/uploads/mvatservices/1761635638Schedule%20of%20Rates%20of%20Tax%20on%20Professions%2C%20Trades%2C%20Callings%20and%20Employments.pdf |
-| state.yaml | Karnataka profession tax online applications | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf |
 | state.yaml | Uttar Pradesh profession tax repeal routing | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://niveshmitra.up.nic.in/eodbp.aspx |
 | state.yaml | Rajasthan profession tax notification rescission | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf |
 | state.yaml | Mizoram profession tax evidence routing | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf |
@@ -55,7 +54,6 @@ On 2026-12-02 UTC the cloud proxy returned HTTP 403 at CONNECT for every source 
 | Held rule | Last verified | Official source attempted 2026-12-02 UTC |
 |---|---|---|
 | Maharashtra profession tax schedule | 2026-11-21 | [Source](https://www.mahagst.gov.in/public/uploads/mvatservices/1761635638Schedule%20of%20Rates%20of%20Tax%20on%20Professions%2C%20Trades%2C%20Callings%20and%20Employments.pdf) |
-| Karnataka profession tax online applications | 2026-11-22 | [Source](https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf) |
 | Uttar Pradesh profession tax repeal routing | 2026-11-22 | [Source](https://niveshmitra.up.nic.in/eodbp.aspx) |
 | Rajasthan profession tax notification rescission | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf) |
 | Mizoram profession tax evidence routing | 2026-11-22 | [Source](https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf) |
@@ -94,3 +92,5 @@ Manipur’s evidence-screening hold was released on 2026-12-04 UTC after reading
 Puducherry’s local-body screening hold was released on 2026-12-05 UTC after reading the [municipal amendment](https://lad.py.gov.in/sites/default/files/profession-tax-municipalities-act-no.5.pdf#page=2) and [department guidance](https://lad.py.gov.in/sites/default/files/ladprofessionaltaxrules.pdf#page=1). The original 2026-12-01 review was missed. The next check is 2026-12-12 to keep seven-day windows containing it within five reviews. The actual local-body assessment remains for Tax to verify.
 
 Haryana’s screening hold was released on 2026-12-05 UTC after reading the [department statement citing the Excise and Taxation memo](https://www.skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf#page=1) and checking for later changes. The [State Finance Commission report](https://haryanadp.gov.in/wp-content/uploads/2025/01/6th-State-Finance-Commission-Report.pdf#page=61) was checked on 2026-12-02. The original review was due 2026-12-01. The next check is 2026-12-09 to keep seven-day windows containing it within five reviews. Other workplace jurisdictions require separate verification.
+
+Karnataka’s online-application hold was released on 2026-12-05 UTC after reading the [Finance Department proceedings](https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf#page=2). The original review was due 2026-12-01. The next check is 2026-12-09 to keep seven-day windows containing it within five reviews. Current amounts and filing dates remain separate Tax checks.

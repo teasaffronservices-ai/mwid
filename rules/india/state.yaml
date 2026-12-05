@@ -87,10 +87,15 @@
   quote_checked: '2026-11-28'
 - rule: Karnataka profession tax online applications
   applies_to: Karnataka registration and enrolment applications
-  value: Government order FD 7 CSL 2025 dated 2025-02-04 requires online processing without physical applications. Keep registration and enrolment evidence separately; use current department amendments for amounts and dates.
+  value: The Karnataka Finance Department proceedings direct profession tax registration and enrolment applications to e-Prerana. Keep employer registration and individual enrolment evidence separately. Refer amounts and filing dates to Tax for current verification.
   source: https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  checked: '2026-12-05'
+  next_check: '2026-12-09'
+  confirmed: Read the official proceedings on e-Prerana applications. The review covers the application channel and evidence only. Verify any later portal directions, current rates and case-specific deadlines separately.
+  confirmed_by: builder-read
+  quote: "Physical applications are not accepted."
+  locator: "Karnataka Finance Department proceedings, PDF page 2, PT On-line Applications"
+  quote_checked: '2026-12-05'
 - rule: Chennai profession tax slabs
   applies_to: Chennai local body; do not apply throughout Tamil Nadu
   value: 'Published half-year income bands from second half FY 2024-25: up to INR 21000 nil; INR 21001-30000 tax INR 180; INR 30001-45000 tax INR 425; INR 45001-60000 tax INR 930; INR 60001-75000 tax INR 1025; above INR 75000 tax INR 1250. Verify current assessment and exemptions; this is half-year income, not monthly salary.'
