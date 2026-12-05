@@ -765,7 +765,9 @@
   setup: Open the latest Trade Marks Journal and select the downloads for the founder's classes.
     Search the approved mark and close spellings. Record the journal number, publication date,
     class, page and application number for each possible match. Route it to qualified counsel.
-    Use IP India's existing-mark search in scouts/SOURCES.md for a separate registry check.
+    Verify the application stage using IP India's filing workflow and the registry record.
+    Preserve the issue and any later correction for counsel. Use the existing-mark search
+    in scouts/SOURCES.md for a separate registry check.
     Record a verification gap if access or an applicable class is unresolved.
   limitation: Manual check. A missing match in the selected issue does not clear the mark.
 - id: scout-37
