@@ -683,6 +683,8 @@
   setup: Open the India Post Parcel Retail tariff and record the effective date and rate for
     the shipment's weight slab and destination category. Compare the same lane and parcel
     against the founder's courier quote, checking volumetric weight, GST, COD and return fees.
+    Use the India Post calculator in scouts/SOURCES.md for a route-specific check.
+    Retain the selected service, origin, destination, weight and quote date with the result.
   limitation: Manual retail baseline. Contracted courier pricing requires a current quote.
 - id: scout-32
   scout: Government schemes, grants, subsidies

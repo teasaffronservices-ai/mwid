@@ -441,3 +441,7 @@ Scout-47 uses the [MoSPI Advance Release Calendar](https://www.mospi.gov.in/uplo
 ### Hiring pay context checked 2026-12-05 UTC
 
 Scout-44 uses the [National Career Service job listing](https://ncs.gov.in/job-listing) for role-level evidence and the [MoSPI Periodic Labour Force Survey annual report](https://mospi.gov.in/uploads/publications_reports/publications_reports1780040415321_0624fb13-fb47-40bc-b470-7c7e9635c3ef_PLFS_2025_F_REV_29052026.pdf#page=52) for broader context. The indexed survey describes average earnings of regular wage and salaried workers and identifies its state and union territory tables. Record the geography, period and worker category before using it. If comparable postings omit pay, leave the role range open. Direct survey download returned proxy CONNECT HTTP 403, leaving automated retrieval open.
+
+### Route-specific postage checked 2026-12-05 UTC
+
+Scout-31 pairs the [India Post Parcel Retail tariff](https://www.indiapost.gov.in/mailproducts/domesticservices/indiapostparcel) with the [official postage calculator](https://www.indiapost.gov.in/calculate-postage). The indexed calculator exposes article type, origin, destination and weight fields. For a manual comparison, record the selected parcel service, PIN codes, weight, quoted amount and observation date, then reconcile any difference with the tariff and the courier's written terms. Direct calculator retrieval returned proxy CONNECT HTTP 403. Live calculator results and automated retrieval remain open.
