@@ -445,3 +445,7 @@ Scout-44 uses the [National Career Service job listing](https://ncs.gov.in/job-l
 ### Route-specific postage checked 2026-12-05 UTC
 
 Scout-31 pairs the [India Post Parcel Retail tariff](https://www.indiapost.gov.in/mailproducts/domesticservices/indiapostparcel) with the [official postage calculator](https://www.indiapost.gov.in/calculate-postage). The indexed calculator exposes article type, origin, destination and weight fields. For a manual comparison, record the selected parcel service, PIN codes, weight, quoted amount and observation date, then reconcile any difference with the tariff and the courier's written terms. Direct calculator retrieval returned proxy CONNECT HTTP 403. Live calculator results and automated retrieval remain open.
+
+### Loan cost disclosures checked 2026-12-05 UTC
+
+Scout-41 uses the [RBI Key Facts Statement circular](https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12663) alongside the [SBI product reference](https://sbi.bank.in/web/business/sme/sme-loans/asset-backed-loan). Indexed RBI text confirms that its harmonised instructions cover retail and MSME term loans from regulated entities. For an applicable offer, compare the written Key Facts Statement, APR, fees, repayment schedule and quote expiry against offers for the same amount and tenure. Hold the comparison if the lender's statement is missing or the product scope is unclear. Direct RBI retrieval returned proxy CONNECT HTTP 403. Automated retrieval and borrower-specific terms remain open.

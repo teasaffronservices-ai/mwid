@@ -851,6 +851,8 @@
   setup: Review SBI asset-backed SME loan terms when relevant. Compare written lender quotes
     for the same amount and tenure, recording total charges, collateral, repayment and expiry.
     Use founder-approved quotes already on file and request approval before sharing documents.
+    Where RBI's Key Facts Statement instructions apply, use the statement to compare APR
+    and the repayment schedule. Keep the comparison open if the statement or offer is missing.
   limitation: Manual product reference. Current borrower pricing and coverage across lenders
     require separate evidence.
 - id: scout-42
