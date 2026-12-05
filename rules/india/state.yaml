@@ -128,12 +128,17 @@
   value: Official state memo confirms no profession tax levy or employer registration for this tax. Check later changes before payroll; another-state workplace can create separate liability. This says nothing about other employment taxes.
   non_levying_states:
   - Haryana
-  source: https://skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf
+  source: https://www.skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf
   corroborating_source: https://haryanadp.gov.in/wp-content/uploads/2025/01/6th-State-Finance-Commission-Report.pdf#page=61
   corroborating_checked: '2026-12-02'
   corroborating_note: The Haryana State Finance Commission reports that local bodies did not levy profession tax and industrial and commercial employers were not required to register for it. This is historical corroboration. Current applicability still requires renewal.
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  checked: '2026-12-05'
+  next_check: '2026-12-09'
+  confirmed: Read the published Haryana department statement citing the Excise and Taxation memo. The State Finance Commission independently records historical non-levy. The official sources checked yielded no later levy. Verify later changes and other workplace jurisdictions separately.
+  confirmed_by: builder-read
+  quote: "The State of Haryana does not levy Professional Tax"
+  locator: "Haryana department professional tax statement, PDF page 1, text below the memo reference"
+  quote_checked: '2026-12-05'
 - rule: Odisha profession tax repeal
   applies_to: Odisha periods from 2026-04-01, with ordinance continuity verification
   value: Repeal Act gazetted 2026-10-23, notification 14298, section 1(2) deemed effective 2026-04-01. Section 2 replaces Ordinance 02 of 2026 and preserves actions under it, without prejudice to section 5 of the Odisha General Clauses Act 1937. Skip the current-period employer certificate question for periods from 2026-04-01. Preserve pre-repeal arrears, assessments and proceedings; route these to Tax separately. No current-period deduction or payment is authorised by this screening result.
