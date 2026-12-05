@@ -453,3 +453,7 @@ Scout-41 uses the [RBI Key Facts Statement circular](https://www.rbi.org.in/scri
 ### Email suite pricing comparison checked 2026-12-05 UTC
 
 Scout-43 pairs [Zoho Workplace pricing](https://www.zoho.com/workplace/pricing.html) with the [Google Workspace India pricing page](https://workspace.google.com/pricing?hl=en_in). The indexed Workspace page presents multiple plans and a limited introductory offer. Compare like-for-like seats and features using the actual invoice and written quotes. Record the introductory and renewal costs separately with currency, taxes, billing term and migration costs. Keep projected savings open if renewal pricing or required features are unclear. Direct Workspace retrieval returned proxy CONNECT HTTP 403, so automated retrieval remains open.
+
+### Export trade events checked 2026-12-05 UTC
+
+Scout-33 uses the [DGFT Trade Connect exporter guide](https://content.trade.gov.in/Manual/UserGuide4Exporters_1.pdf#page=3) alongside [ITPO listings](https://www.itpo.gov.in/itpo-event). The indexed guide shows a Trade Events section and an upcoming events view. Use it to discover export fairs, then verify the event date, venue, exhibitor eligibility, deadline and any fees with the organiser. Keep findings open when the organiser's current notice is unavailable. Direct guide retrieval returned proxy CONNECT HTTP 403. Live Trade Connect listings and automated retrieval remain unverified.

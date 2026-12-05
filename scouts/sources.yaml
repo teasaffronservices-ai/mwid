@@ -714,6 +714,8 @@
     error: 'Cloud proxy CONNECT returned HTTP 403'
   setup: Select relevant listings and confirm current venue, dates and application status with
     the organiser. Record them before proposing an application.
+    For export fairs, use the DGFT Trade Connect guide in scouts/SOURCES.md.
+    Confirm exhibitor eligibility and application status on the organiser's own listing.
   limitation: Manual check. ITPO covers its own events. Select the relevant official organiser
     or venue listing for a local fair outside that scope.
 - id: scout-34
