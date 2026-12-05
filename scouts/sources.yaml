@@ -699,6 +699,8 @@
     result: blocked
     error: 'Cloud proxy CONNECT returned HTTP 403'
   setup: Search by the founder's state and business category. Verify eligibility and application status in the administering department's current scheme document.
+    For a PMEGP lead, use the dated sources in scouts/SOURCES.md and confirm the current
+    scheme cycle and application window with the implementing agency before screening eligibility.
   limitation: Manual check. A matching catalog entry does not establish eligibility.
 - id: scout-33
   scout: Events, fairs, exhibitions near the founder
