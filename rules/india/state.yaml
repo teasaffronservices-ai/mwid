@@ -379,13 +379,20 @@
   checked: '2026-11-22'
   next_check: "2026-12-01"
 - rule: Puducherry profession tax local-body screening
-  applies_to: Puducherry employer onboarding
-  value: The Municipalities Amendment Act 2017 and the Local Administration Department taxation register support municipal evidence collection. Identify the workplace municipality or commune and confirm its law and assessment before advising on withholding.
+  applies_to: Puducherry employer onboarding evidence screening only
+  value: The published Municipalities Amendment Act provides for assessment on a scale determined by the Municipal Council. Identify the workplace municipality or commune and collect its existing assessment or employer evidence. Verify the applicable local law and current assessment with Tax before advising on withholding.
   local_body_states: [Puducherry]
   source: https://lad.py.gov.in/sites/default/files/profession-tax-municipalities-act-no.5.pdf
-  corroborating_source: https://lad.py.gov.in/taxation
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  corroborating_source: https://lad.py.gov.in/sites/default/files/ladprofessionaltaxrules.pdf#page=1
+  corroborating_checked: '2026-12-05'
+  corroborating_note: The Local Administration Department guidance identifies profession tax as municipal and explains the assessment basis.
+  checked: '2026-12-05'
+  next_check: '2026-12-12'
+  confirmed: Read the Gazette amendment and Local Administration Department guidance. The review supports municipal evidence collection. The current municipal resolution, commune rules and individual liability require separate verification.
+  confirmed_by: builder-read
+  quote: "Persons shall be assessed by the Commissioner to Profession tax under the following classes on a scale to be determined by the Municipal Council from time to time."
+  locator: "Puducherry Municipalities Amendment Act 2017, PDF page 2, replacement Schedule IV under section 144(1)(b)"
+  quote_checked: '2026-12-05'
 - rule: Chhattisgarh state profession tax exemption
   applies_to: Chhattisgarh current state employer onboarding
   value: Notification F-10/22/2011/CT/V(22) exempts operation of the Vritti Kar Adhiniyam from 2011-04-01. Skip the state certificate question after that date. Check historical periods and any separate local levy independently.
