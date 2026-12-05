@@ -900,6 +900,8 @@
   setup: Search domestic listings for the founder's role and city. Compare scope, experience
     and employment type. Save the public listing URL and checked date, and retain the
     advertised currency and pay period. Record listings without pay as missing evidence.
+    Use the official labour survey in scouts/SOURCES.md for geographic context.
+    Base role-specific comparisons on comparable advertised or documented compensation.
   limitation: Manual sample of advertised pay. Accepted salaries and automated retrieval
     remain unverified.
 - id: scout-45
