@@ -887,6 +887,8 @@
   setup: Compare the founder's current email and collaboration invoice with Zoho Workplace
     using the same paid seats, required features, country and billing period. Record taxes,
     renewal and migration costs separately. Test the required workflows before recommending a switch.
+    Check the Google Workspace India reference in scouts/SOURCES.md when relevant.
+    Compare introductory terms and renewal costs separately using the founder's written quote.
   limitation: Manual benchmark for email and collaboration suites. Other subscriptions
     need their own vendor quotes. Automated pricing retrieval remains open.
 - id: scout-44

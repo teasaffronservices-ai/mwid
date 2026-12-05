@@ -449,3 +449,7 @@ Scout-31 pairs the [India Post Parcel Retail tariff](https://www.indiapost.gov.i
 ### Loan cost disclosures checked 2026-12-05 UTC
 
 Scout-41 uses the [RBI Key Facts Statement circular](https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12663) alongside the [SBI product reference](https://sbi.bank.in/web/business/sme/sme-loans/asset-backed-loan). Indexed RBI text confirms that its harmonised instructions cover retail and MSME term loans from regulated entities. For an applicable offer, compare the written Key Facts Statement, APR, fees, repayment schedule and quote expiry against offers for the same amount and tenure. Hold the comparison if the lender's statement is missing or the product scope is unclear. Direct RBI retrieval returned proxy CONNECT HTTP 403. Automated retrieval and borrower-specific terms remain open.
+
+### Email suite pricing comparison checked 2026-12-05 UTC
+
+Scout-43 pairs [Zoho Workplace pricing](https://www.zoho.com/workplace/pricing.html) with the [Google Workspace India pricing page](https://workspace.google.com/pricing?hl=en_in). The indexed Workspace page presents multiple plans and a limited introductory offer. Compare like-for-like seats and features using the actual invoice and written quotes. Record the introductory and renewal costs separately with currency, taxes, billing term and migration costs. Keep projected savings open if renewal pricing or required features are unclear. Direct Workspace retrieval returned proxy CONNECT HTTP 403, so automated retrieval remains open.
