@@ -750,6 +750,8 @@
   verification: *id001
   setup: Use authorised owned comments, support messages and review exports; redact personal data and
     distinguish unique customers from repeated posts.
+    For an authorised YouTube sample, record the video scope and date range. Check
+    reply coverage using the YouTube reference in scouts/SOURCES.md before counting themes.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-36

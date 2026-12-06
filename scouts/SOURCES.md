@@ -469,3 +469,7 @@ Scout-36 uses the [IP India filing workflow](https://ipindia.gov.in/application-
 ### Influencer disclosure checks verified 2026-12-06 UTC
 
 Scout-34 uses the [ASCI Code Guidelines](https://www.ascionline.in/the-asci-code-guidelines/) to review disclosure examples on public creator posts. The indexed influencer advertising guidance says to disclose material connections, including gifts or discounts, and make the disclosure upfront and prominent. Record the post URL, observation date, any publicly documented connection, and the visible disclosure and its placement. If the relationship is unclear, record it as unverified and seek founder review before any outreach or agreement. The direct request returned proxy CONNECT HTTP 403. Candidate-specific evidence and automated retrieval remain open.
+
+### YouTube comment coverage checked 2026-12-06 UTC
+
+Scout-35 uses the [YouTube Data API comment implementation guide](https://developers.google.com/youtube/data/guides/implementation/comments?hl=en) for authorised samples from the founder's own videos. The indexed guide says a comment thread can contain a subset of replies and points to [comments.list](https://developers.google.com/youtube/data/reference/rest/v3/comments/list) for replies to a particular comment. Record the video scope, date range and reply coverage before counting themes. Flag gaps for disabled comments or incomplete reply retrieval, and retain only redacted examples and counts. Direct guide retrieval returned proxy CONNECT HTTP 403. An authorised sample and automated retrieval remain open.
