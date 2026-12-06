@@ -735,6 +735,8 @@
   setup: Search YouTube using the founder's niche, target city or region and audience language.
     Use the Channel result type, then check recent public posts for audience fit and disclosure
     history. Record public channel URLs and supporting examples for founder review.
+    Use the ASCI guidance in scouts/SOURCES.md to check disclosure placement on known
+    sponsored or gifted posts. Record ambiguous compensation as unverified.
   limitation: Manual discovery. Candidate relevance and automated retrieval remain unverified.
 - id: scout-35
   scout: Customer comment themes (what people ask for)

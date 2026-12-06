@@ -465,3 +465,7 @@ Scout-32 uses [myScheme](https://search.myscheme.gov.in/) to discover leads and 
 ### Trade mark journal publication checks verified 2026-12-05 UTC
 
 Scout-36 uses the [IP India filing workflow](https://ipindia.gov.in/application-workflow/trademark-filing-process) to identify journal publication as the publication and opposition stage. The [Trade Marks Rules](https://ipindia.gov.in/tm-rules-2017) describe journal corrections and readvertisement. Preserve the issue and page for each possible match, check the registry for its current stage, and link any later correction to the original entry. Send the evidence to counsel for status and deadline verification before proposing action. Indexed official text was available. Direct workflow retrieval returned proxy CONNECT HTTP 403, so live issue and automated retrieval remain open.
+
+### Influencer disclosure checks verified 2026-12-06 UTC
+
+Scout-34 uses the [ASCI Code Guidelines](https://www.ascionline.in/the-asci-code-guidelines/) to review disclosure examples on public creator posts. The indexed influencer advertising guidance says to disclose material connections, including gifts or discounts, and make the disclosure upfront and prominent. Record the post URL, observation date, any publicly documented connection, and the visible disclosure and its placement. If the relationship is unclear, record it as unverified and seek founder review before any outreach or agreement. The direct request returned proxy CONNECT HTTP 403. Candidate-specific evidence and automated retrieval remain open.
