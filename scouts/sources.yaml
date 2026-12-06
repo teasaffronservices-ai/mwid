@@ -793,6 +793,8 @@
     title: Lens
   setup: Use founder-owned product or content images in approved search; preserve match URLs and original
     evidence. Similarity alone does not prove infringement.
+    Use the Lens guide in scouts/SOURCES.md to check matches on their source pages.
+    Record which elements match and route the evidence to Legal and Risk for review.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-38
