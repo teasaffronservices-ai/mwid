@@ -1027,6 +1027,8 @@
   verification: *id001
   setup: Combine authorised owned reviews and social exports using stable coding themes and comparable
     periods; preserve contradictory feedback and sample limitations.
+    For authorised Google Business Profile data, log verified location scope and
+    pagination coverage using the review reference in scouts/SOURCES.md.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-51
