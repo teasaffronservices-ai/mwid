@@ -990,6 +990,8 @@
   verification: *id003
   setup: Select comparable category SKUs on founder-approved competitor sites; normalise quantity, taxes,
     shipping, channel and offer date before calculating a benchmark.
+    For covered food staples, consult the Price Monitoring Division reference
+    in scouts/SOURCES.md and record commodity, unit, reporting area, date and retail or wholesale basis.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-49

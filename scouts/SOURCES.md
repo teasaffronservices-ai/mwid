@@ -477,3 +477,7 @@ Scout-35 uses the [YouTube Data API comment implementation guide](https://develo
 ### Image match verification checked 2026-12-06 UTC
 
 Scout-37 uses [Google Search Help for Lens](https://support.google.com/websearch/answer/1325808?co=GENIE.Platform%3DAndroid&facet1=crm&hl=en). The indexed guide says results can include similar images and websites displaying them. Search with an approved public image. Open each candidate source page and record the URL, observation date, matching elements and relevant differences. Preserve the founder's original evidence in the approved workspace. Mark inaccessible candidate pages as unverified and send the evidence to Legal and Risk before recommending any external action. Direct guide retrieval returned proxy CONNECT HTTP 403. Founder evidence and live retrieval remain open.
+
+### Food price benchmark coverage checked 2026-12-06 UTC
+
+Scout-48 uses the [Department of Consumer Affairs Price Monitoring Division](https://consumeraffairs.gov.in/pages/price-monitoring-division) as context for covered essential food items. The indexed department page describes daily retail and wholesale reporting from price-reporting centres and separate all-India averages. Record the commodity, unit, area, observation date and price basis. Compare equivalent observations and use matched listings for packaged or branded SKUs. Hold any benchmark where the unit, grade or local coverage is unclear. Direct retrieval returned proxy CONNECT HTTP 403. Live observations and automated retrieval remain open.
