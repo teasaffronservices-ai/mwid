@@ -468,6 +468,8 @@
     content_type: application/json; charset=utf-8
   setup: Filter candidate repositories for founder tasks; inspect licence and run a saved desk comparison
     before replacement. Search rank is not quality.
+    Review the candidate revision and its dependency manifests and lockfiles using
+    the GitHub reference in scouts/SOURCES.md. Record unresolved coverage before adoption.
   limitation: Public response changes are discovery signals, not verified business events. Inspect content
     and applicability before acting.
 - id: scout-23
