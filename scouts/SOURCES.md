@@ -481,3 +481,7 @@ Scout-37 uses [Google Search Help for Lens](https://support.google.com/websearch
 ### Food price benchmark coverage checked 2026-12-06 UTC
 
 Scout-48 uses the [Department of Consumer Affairs Price Monitoring Division](https://consumeraffairs.gov.in/pages/price-monitoring-division) as context for covered essential food items. The indexed department page describes daily retail and wholesale reporting from price-reporting centres and separate all-India averages. Record the commodity, unit, area, observation date and price basis. Compare equivalent observations and use matched listings for packaged or branded SKUs. Hold any benchmark where the unit, grade or local coverage is unclear. Direct retrieval returned proxy CONNECT HTTP 403. Live observations and automated retrieval remain open.
+
+### Government dataset metadata checked 2026-12-06 UTC
+
+Scout-39 uses the [Open Government Data Platform India FAQ](https://data.gov.in/faqs) for catalog and resource metadata. The indexed FAQ defines frequency as the publication interval and identifies the access method and reference URL fields. Record the resource URL, publisher, jurisdiction, reference period and publication interval. Read the latest source file for the observation dates before comparing regions or periods. If definitions or coverage differ, hold the comparison and record the gap. Use the observations to frame a product hypothesis for founder review. Direct FAQ retrieval returned proxy CONNECT HTTP 403. Live data retrieval and evidence of demand remain open.

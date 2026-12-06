@@ -828,6 +828,8 @@
     result: blocked
     error: 'Cloud proxy CONNECT returned HTTP 403'
   setup: Filter by sector and geography and check the original dataset publisher, reference period and coverage.
+    Use the Open Government Data metadata guide in scouts/SOURCES.md to separate
+    publication frequency from the period covered by the underlying observations.
   limitation: Manual check. The catalog lists datasets and does not establish demand for a product.
 - id: scout-40
   scout: New sales channels (marketplaces, quick commerce, export)
