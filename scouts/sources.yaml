@@ -1010,6 +1010,8 @@
   verification: *id004
   setup: Audit local playbooks/ and rules/ source dates against dated scout evidence; re-fetch each applicable
     primary reference. Public repo is provenance only.
+    Use the Git history procedure in scouts/SOURCES.md to trace the applicable passage
+    and record its source verification date separately from its edit date.
   limitation: 'Disabled: fetch blocked; authorised manual check or working official replacement required.'
   local_inputs:
   - playbooks/
