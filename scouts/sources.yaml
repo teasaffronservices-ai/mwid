@@ -446,6 +446,8 @@
     title: ai-agents \xb7 GitHub Topics \xb7 GitHub
   setup: Discover tools and skills; inspect licence, maintenance and untrusted code in isolation before
     recommending any installation.
+    For an Agent Skills candidate, use the specification in scouts/SOURCES.md to inspect
+    its SKILL.md, executable resources and declared tools before proposing a desk trial.
   limitation: Public response changes are discovery signals, not verified business events. Inspect content
     and applicability before acting.
 - id: scout-22
