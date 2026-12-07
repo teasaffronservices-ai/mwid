@@ -1052,6 +1052,8 @@
     title: Home | Open Government Data (OGD) Platform India
   setup: Combine permission-scoped local financial reports, customer cohorts, strategy decisions and scout
     evidence with relevant government datasets. External data cannot substitute for unit economics.
+    For an applicable unincorporated business, use the MoSPI survey reference in scouts/SOURCES.md
+    to verify sector, geography and reference period before comparing external estimates.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
   local_inputs:
