@@ -812,8 +812,9 @@
     result: blocked
     error: 'HTTP Error 404: Not Found'
   setup: Use permission-scoped governance/ledger/ and task records locally; compare assignments, completion
-    and dependencies. Public repo is provenance, never an own-ledger substitute.
-  limitation: 'Disabled: fetch blocked; authorised manual check or working official replacement required.'
+    and dependencies. Use the chart for ownership and the task record for assignment and handoff.
+    Flag missing ledger coverage and route possible duplication to the Chief of Staff.
+  limitation: Requires authorised local task and ledger records for the review period.
   local_inputs:
   - governance/ledger/
   - org/chart.yaml
