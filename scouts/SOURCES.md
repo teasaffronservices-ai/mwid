@@ -517,3 +517,13 @@ Scout-21 uses the [upstream Agent Skills specification](https://raw.githubuserco
 ### Gemini API compatibility checked 2026-12-07 UTC
 
 Scout-19 uses the [Google Gen AI SDK API Selection reference](https://raw.githubusercontent.com/googleapis/python-genai/main/README.md), fetched directly. The reference documents separate API backends and configurable API versions. For a Gemini release lead, record the exact model ID, backend and API version used by the founder's configured adapter. Verify the advertised model on that combination before proposing a desk trial. Keep SDK releases, model availability and account pricing as separate evidence. Hold recommendations if compatibility, pricing or the saved desk test remains unresolved.
+
+### Storefront availability probe checked 2026-12-07 UTC
+
+Scout-04 uses the [curl write-out reference](https://raw.githubusercontent.com/curl/curl/master/docs/cmdline-opts/write-out.md), fetched directly. It documents distinct fields for the proxy CONNECT response, final response status and effective URL. Set `STOREFRONT_URL` to the founder-approved public storefront without credentials or tokens, then run:
+
+```sh
+curl --silent --show-error --location --max-time 15 --output /dev/null --write-out 'connect=%{http_connect} response=%{response_code} url=%{url_effective}\n' -- "$STOREFRONT_URL"
+```
+
+Record the observation date, exit status, response and effective URL. Check whether the redirect ends on the expected storefront and whether the page renders. If the local proxy refuses the request or the origin cannot be reached, record the result as unverified and check from an authorised independent connection before declaring an outage. Keep checkout marked unverified until a permissioned test reaches the expected checkout step without submitting or paying for an order. Founder URL and live checkout verification remain open.

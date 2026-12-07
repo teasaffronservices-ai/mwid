@@ -82,6 +82,7 @@
     title: HTTP response status codes - HTTP | MDN
   setup: Configure the owned public storefront URL separately; use a permissioned synthetic checkout without
     placing or paying for orders. A homepage response cannot prove checkout works.
+    Use the read-only storefront probe in scouts/SOURCES.md and record checkout separately.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-05
