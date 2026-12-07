@@ -387,6 +387,8 @@
     title: Release notes - Gemini API | Google AI Studio
   setup: Track Gemini release notes; also inspect provider pricing references in model-price scout. Announcement
     does not prove desk quality or free availability.
+    For Gemini, record the configured API version alongside the model ID using
+    the compatibility reference in scouts/SOURCES.md.
   limitation: Public response changes are discovery signals, not verified business events. Inspect content
     and applicability before acting.
   supporting_sources:
