@@ -491,6 +491,8 @@
     title: Gemini Developer API pricing - Gemini API | Google AI Studio
   setup: Compare actual founder region and account eligibility with https://console.groq.com/docs/rate-limits
     and https://openrouter.ai/models ; saved desk tests must pass before switching. Free limits can change.
+    Compare the same desk cases with separate report directories for the current model
+    and the candidate. Use the evidence procedure in scouts/SOURCES.md.
   limitation: Public response changes are discovery signals, not verified business events. Inspect content
     and applicability before acting.
   supporting_sources:
