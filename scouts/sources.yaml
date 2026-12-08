@@ -125,6 +125,8 @@
     title: Shiprocket API
   setup: Connect the owned courier account and reconcile tracking events against order IDs; redact addresses
     and phone numbers.
+    For an authorised Amazon Shipping export, compare the latest status with the event
+    history before routing an exception. See scouts/SOURCES.md.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-07
