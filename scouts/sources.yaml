@@ -302,6 +302,8 @@
     title: Amazon
   setup: Use the selected marketplace seller portal notices and fee schedules; preserve category and effective
     date. Login-only changes require an authorised export.
+    For Amazon India, compare SKU estimates with the store fee schedule and settlement
+    evidence using scouts/SOURCES.md.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-16
