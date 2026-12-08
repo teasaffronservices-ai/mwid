@@ -541,6 +541,7 @@
   setup: Select a relevant technique or template. Check the vendor release notes against the
     installed editor version and edition, then test on a project copy. Retain licence
     evidence for each template or media asset.
+    Inspect a local test export using the FFprobe reference in scouts/SOURCES.md.
   limitation: Public response changes are discovery signals. Verify compatibility and asset
     rights before using a technique or template in production.
   supporting_sources:

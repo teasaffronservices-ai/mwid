@@ -527,3 +527,7 @@ curl --silent --show-error --location --max-time 15 --output /dev/null --write-o
 ```
 
 Record the observation date, exit status, response and effective URL. Check whether the redirect ends on the expected storefront and whether the page renders. If the local proxy refuses the request or the origin cannot be reached, record the result as unverified and check from an authorised independent connection before declaring an outage. Keep checkout marked unverified until a permissioned test reaches the expected checkout step without submitting or paying for an order. Founder URL and live checkout verification remain open.
+
+### Video export verification checked 2026-12-08 UTC
+
+Scout-24 uses the [FFprobe manual](https://raw.githubusercontent.com/FFmpeg/FFmpeg/master/doc/ffprobe.texi), fetched directly. It describes inspecting multimedia streams and printing JSON. On the project copy, inspect an authorised local test export with `ffprobe -v error -show_format -show_streams -of json "$LOCAL_TEST_EXPORT"`. Compare container, video dimensions, codec and expected audio streams against the approved delivery brief. Play the export to verify captions, timing and audio. Keep the trial pending if the probe fails, the export differs from the brief or asset licence evidence is missing. Candidate compatibility and licences remain open.
