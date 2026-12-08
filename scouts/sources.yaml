@@ -593,6 +593,7 @@
   setup: Open Audio Library in the authorised YouTube Studio account. For each candidate,
     save the track name, artist, source, licence version, attribution text and destination.
     For Creative Commons music paired with video, check adaptation and commercial-use terms.
+    For a track labelled CC BY 4.0, verify attribution and edit disclosures using scouts/SOURCES.md.
     Hold any track whose rights for the proposed channel or campaign remain unclear.
   limitation: Manual track review. Off-platform and campaign rights need track-specific evidence.
   supporting_sources:
