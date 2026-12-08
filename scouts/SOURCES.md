@@ -531,3 +531,7 @@ Record the observation date, exit status, response and effective URL. Check whet
 ### Video export verification checked 2026-12-08 UTC
 
 Scout-24 uses the [FFprobe manual](https://raw.githubusercontent.com/FFmpeg/FFmpeg/master/doc/ffprobe.texi), fetched directly. It describes inspecting multimedia streams and printing JSON. On the project copy, inspect an authorised local test export with `ffprobe -v error -show_format -show_streams -of json "$LOCAL_TEST_EXPORT"`. Compare container, video dimensions, codec and expected audio streams against the approved delivery brief. Play the export to verify captions, timing and audio. Keep the trial pending if the probe fails, the export differs from the brief or asset licence evidence is missing. Candidate compatibility and licences remain open.
+
+### Pinterest trend comparison checked 2026-12-08 UTC
+
+Scout-25 uses the [official Pinterest API description](https://raw.githubusercontent.com/pinterest/api-description/main/v5/openapi.yaml), fetched directly. Its trends endpoint takes region and trend type, and the specification distinguishes search growth, sustained search volume and seasonal patterns. Record the region shown, trend type, observation date and public example URL before comparing examples. Compare observations using the same region and metric. If the source does not establish relevant India coverage, keep the observation as design inspiration and leave the local trend claim open. Use original creative in any proposed test. Live India-specific coverage remains unverified.

@@ -569,6 +569,8 @@
     title: Pinterest Trends
   setup: Choose region and category and compare with founder taste; save dated examples. No copying protected
     designs or assuming global trends apply in India.
+    Record the trend type and observation date using the Pinterest reference in
+    scouts/SOURCES.md. Hold India-specific conclusions if market coverage is unclear.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-26
