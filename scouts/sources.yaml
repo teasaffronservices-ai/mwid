@@ -232,6 +232,7 @@
     title: 'Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in'
   setup: Select exact founder-approved competitor public product URLs and SKUs; record pack size, shipping,
     tax and observation date. This marketplace home is discovery only.
+    Compare visible offer terms with available structured data using scouts/SOURCES.md.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-12
