@@ -104,6 +104,8 @@
     title: About Webhooks - Razorpay
   setup: Use signature-verified gateway events and owned dashboard reconciliation; this documentation
     is not a payment-failure feed.
+    For Razorpay, reconcile each reported failure by payment and order using the
+    read-only checks in scouts/SOURCES.md.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-06

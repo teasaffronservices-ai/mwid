@@ -547,3 +547,7 @@ Scout-15 uses the [Amazon Selling Partner Product Fees API model](https://raw.gi
 ### Shipment event history checked 2026-12-08 UTC
 
 Scout-06 uses the [Amazon Shipping API model](https://raw.githubusercontent.com/amzn/selling-partner-api-models/main/models/shipping-api-model/shippingV2.json), fetched directly. Its tracking response contains an event history. For an authorised shipment export, match the carrier tracking identifier to the internal order and compare the latest status with timestamped events. Preserve the source and observation time. If events are missing, stale or inconsistent, send the discrepancy to Operations and keep the delivery outcome unverified. Remove customer addresses and phone numbers from shared evidence. Live shipment evidence remains open.
+
+### Razorpay payment reconciliation checked 2026-12-09 UTC
+
+Scout-05 uses the [Razorpay payment SDK reference](https://raw.githubusercontent.com/razorpay/razorpay-node/master/documents/payment.md), fetched directly. It documents fetching a payment by payment ID and listing payments for an order. For a signature-verified failure event, use authorised read-only records to match the payment and order IDs. Record the event observation time, current payment status and any available failure reason. Check the order's other attempts before counting a failed payment as a failed order. Escalate missing or conflicting records to Finance and keep the outcome pending. Share aggregate counts and redact customer data. Authorised live gateway evidence remains open.
