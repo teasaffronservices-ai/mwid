@@ -61,6 +61,7 @@
     title: Introduction to the Google Ads API &nbsp;|&nbsp; Google for Developers
   setup: Read the owned ad account spend and disapproval reports; compare currency, account timezone and
     approved campaign budgets.
+    For Google Ads, distinguish review status from approval status using scouts/SOURCES.md.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-04
