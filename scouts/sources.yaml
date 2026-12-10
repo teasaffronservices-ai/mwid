@@ -650,6 +650,7 @@
   setup: Open the official ranking incident and record its permalink and rollout status.
     For a completed rollout, compare owned Search Console data for comparable periods and
     segment by page, country and device before drawing conclusions.
+    Check omitted dates and incomplete recent data using scouts/SOURCES.md.
   limitation: Manual check. A rollout and a site traffic change can coincide without
     establishing causation. Automated dashboard retrieval remains open.
 - id: scout-29
