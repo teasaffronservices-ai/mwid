@@ -18,6 +18,7 @@
     title: Instagram Platform | Meta for Developers
   setup: Connect the owned Instagram professional account through its authorised API; collect mentions
     and tags, never scrape private accounts.
+    Record tagged-media and mention coverage separately using scouts/SOURCES.md.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-02
