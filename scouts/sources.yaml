@@ -40,6 +40,7 @@
       Google for Developers'
   setup: Use authorised Business Profile review exports and seller complaint exports; establish a founder-approved
     baseline before calling anything a spike.
+    Use the complaint sampling procedure in scouts/SOURCES.md for deduplication and coverage.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-03
