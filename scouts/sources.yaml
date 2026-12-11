@@ -403,8 +403,20 @@
     title: eProcurement System Government of India
   setup: Filter tenders by product, region and eligibility; verify closing time and corrigenda in the
     actual tender. No bidding, deposit or submission without approval.
+    Log closing, enquiry and opening times separately and retain links to any corrigenda.
+    See scouts/SOURCES.md for the tender review procedure.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
+  supporting_sources:
+  - url: https://raw.githubusercontent.com/open-contracting/standard/1.1/schema/release-schema.json
+    checked: '2026-12-11'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://raw.githubusercontent.com/open-contracting/standard/1.1/schema/release-schema.json
+      bytes: 88592
+      sha256: bf18280598c08c9889051a61e1cd39af8e1aebbfb9c260c31be155604026a149
+      content_type: text/plain; charset=utf-8
 - id: scout-18
   scout: Phishing and scams targeting small businesses
   desk: Digital and Tech
