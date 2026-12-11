@@ -491,6 +491,8 @@
     result: blocked
     error: 'Cloud proxy CONNECT returned HTTP 403'
   setup: Read the dated monetary policy statement. Use the RBI archive and FBIL references in scouts/SOURCES.md for exchange rates.
+    Match the currency pair direction and quote side before comparing observations.
+    See scouts/SOURCES.md for the bank quote evidence to retain.
   limitation: Manual check. The statement listing covers monetary policy. A reference rate does not establish the bank conversion quote.
 - id: scout-21
   scout: New AI tools and agent skills for each desk
