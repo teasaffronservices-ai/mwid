@@ -326,7 +326,9 @@
     content_type: text/html
     title: Agmarknet 2.0
   setup: Select relevant commodity, variety, market and unit; compare dated mandi observations with actual
-    supplier quotes. Missing data is not a price of zero.
+    supplier quotes. Record the reported unit and grade before comparing mandi observations.
+    Route buying decisions through a separate landed-cost comparison in scouts/SOURCES.md.
+    Missing data is not a price of zero.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-15
