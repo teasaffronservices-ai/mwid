@@ -216,8 +216,20 @@
     title: Trending Now - Google Trends
   setup: Choose founder niche, region and language in Google Trends; preserve query and observation window.
     Trends are relative interest, not sales.
+    Use regional YouTube search to collect dated niche examples and log search filters.
+    See scouts/SOURCES.md for comparison guidance.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
+  supporting_sources:
+  - url: https://raw.githubusercontent.com/googleapis/discovery-artifact-manager/master/discoveries/youtube.v3.json
+    checked: '2026-12-11'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://raw.githubusercontent.com/googleapis/discovery-artifact-manager/master/discoveries/youtube.v3.json
+      bytes: 645185
+      sha256: 329babef82b2c27c07b76e59cce9ea510f8e37e27e01d4e6d99a4411b4cbb99e
+      content_type: text/plain; charset=utf-8
 - id: scout-11
   scout: Competitor price and offer changes
   desk: Strategy
