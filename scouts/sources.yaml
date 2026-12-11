@@ -268,8 +268,20 @@
     with India and the review period selected. Check Meta Ad Library and the competitors' public
     profile posts separately. Record platform, advertiser or profile, public permalink, visible
     dates and observation date. Compare with the last review before reporting newly observed material.
+    For public YouTube competitor channels, use the uploads playlist and compare video publication
+    timestamps. See scouts/SOURCES.md for evidence and date handling.
   limitation: Manual review. Report platform coverage gaps and ambiguous advertiser identities.
     Public creative does not establish spend, performance or a complete campaign history.
+  supporting_sources:
+  - url: https://raw.githubusercontent.com/googleapis/discovery-artifact-manager/master/discoveries/youtube.v3.json
+    checked: '2026-12-11'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://raw.githubusercontent.com/googleapis/discovery-artifact-manager/master/discoveries/youtube.v3.json
+      bytes: 645185
+      sha256: 329babef82b2c27c07b76e59cce9ea510f8e37e27e01d4e6d99a4411b4cbb99e
+      content_type: text/plain; charset=utf-8
 - id: scout-13
   scout: Industry news
   desk: Strategy
