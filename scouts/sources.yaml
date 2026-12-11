@@ -283,7 +283,19 @@
     result: blocked
     error: 'Cloud proxy CONNECT returned HTTP 403'
   setup: Select the relevant ministries and read the dated releases. Confirm the scope in the linked authority before advising action.
+    For industry articles, compare first publication and update dates before reporting news as new.
+    See scouts/SOURCES.md for the review procedure.
   limitation: Manual check. PIB covers government releases, with separate sources needed for industry coverage.
+  supporting_sources:
+  - url: https://raw.githubusercontent.com/schemaorg/schemaorg/main/data/schema.ttl
+    checked: '2026-12-11'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://raw.githubusercontent.com/schemaorg/schemaorg/main/data/schema.ttl
+      bytes: 755646
+      sha256: fda63213a34e21edca02bfff5bf17313a9058837dd0ad7f488b15d186eccb2c4
+      content_type: text/plain; charset=utf-8
 - id: scout-14
   scout: Raw material and input price moves
   desk: Operations
