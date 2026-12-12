@@ -746,6 +746,8 @@
     URLs for suppliers who appear to meet the same specification and quantity. Compare
     written quotes on landed cost, lead time and minimum order quantity. Verify supplier
     identity, GST details and samples before proposing a purchase.
+    Match the requested order quantity to the applicable price and freight tiers and check quote expiry.
+    See scouts/SOURCES.md for the comparison procedure.
   limitation: Manual supplier discovery. Listings require independent supplier and quote
     verification. Automated retrieval remains open.
 - id: scout-31
