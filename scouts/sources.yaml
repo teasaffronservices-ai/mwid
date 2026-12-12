@@ -687,6 +687,8 @@
     before changing founder marketing.
     For Indian campaign examples, review the dated Think with Google India reference
     in scouts/SOURCES.md and check whether its audience, channel and measurement fit the founder.
+    For search case studies, record the reported metric and comparison window before proposing
+    a founder experiment. See scouts/SOURCES.md for the evidence to retain.
   limitation: Public response changes are discovery signals, not verified business events. Inspect content
     and applicability before acting.
 - id: scout-28
