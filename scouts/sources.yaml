@@ -728,6 +728,7 @@
     title: Reddit
   setup: Read public niche conversations within platform rules; label anecdotes and compare with redacted
     owned sales objections. Never fabricate results or contact users automatically.
+    Preserve the evidence category of each owned objection and count distinct leads before proposing a script test.
   limitation: 'Disabled: requires founder-specific inputs or authorised manual/local workflow; do not
     poll this reference as a live business signal.'
 - id: scout-30
