@@ -1050,6 +1050,7 @@
   setup: Use the Gazette links in scouts/SOURCES.md to identify the relevant Act section
     and Rule. Check each commencement separately against the relevant instrument and
     review any corrigenda before routing a change.
+    Map the provision to the affected data flow and owner using the review guidance in scouts/SOURCES.md.
   limitation: Manual check. The index groups a specific rule set. Later instruments,
     current applicability and automated retrieval remain separate verification gaps.
 - id: scout-47
