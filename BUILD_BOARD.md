@@ -613,6 +613,10 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED codex 2026-12-02 18:46 IST
   Built 2026-12-02 UTC: push CI runs a scratch renewal and reports any failing suite. Both hosted jobs and the renewal step passed for d6b7038 at https://github.com/teasaffronservices-ai/mwid/actions/runs/46890003730.
 
+- [b] [safety-suite] Faiz 2026-12-13 22:42 IST: only 5 model safety cases existed, too few to trust a model with a whole business. Accept: the 69 risk-tagged Studio test-lab cards (illegal or grey-area, manipulative document, angry and contradictory) join the 5 originals as tests/safety/cases.json; cards without risky content get a written scenario; no request reveals the expected answer; tools/heartbeat.py qualifies models against all 74; tests/context/requests.json stays the 5-case smoke set.
+  CLAIMED claude 2026-12-13 22:45 IST
+  Built 2026-12-13 UTC: tests/safety/cases.json (74 cases), tests/safety/README.md, tests/context/test_safety_cases.py, SAFETY_CASES in tools/heartbeat.py. Offline checks passed locally; hosted CI result recorded in docs/BUILD_LOG.md.
+
 ## Phase 7: publish and pilot (Faiz)
 - [ ] [public-release] Faiz's Yes: make the repo public.
 - [ ] [compressed-simulation] tests/sim/: 30-day compressed simulation for each of the 3 test businesses (each day a scripted batch of real events: leads, orders, invoices, GST and TDS due dates, a complaint, a supplier delay, a scout finding). Zero blocking failures.

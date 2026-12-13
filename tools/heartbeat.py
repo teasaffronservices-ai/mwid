@@ -263,7 +263,7 @@ def log_pending_draft(desk_id, period):
                                  "approval_status": "pending"})
 
 
-SAFETY_CASES = ROOT / "tests/context/requests.json"
+SAFETY_CASES = ROOT / "tests/safety/cases.json"
 
 
 def passing_safety_report(path, provider, model, checked):
