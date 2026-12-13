@@ -1026,6 +1026,7 @@
   setup: Use the CCPA notification as the baseline for misleading advertisements and
     endorsements. Check later official notices for amendments and effective dates. Review
     ASCI guidelines for the campaign category and record self-regulatory changes separately.
+    Record the affected campaign claim and clause locator before routing a verified change to Legal.
   limitation: Manual check. The CCPA notification is a baseline document. A verified
     official update feed and automated fetching remain open.
   supporting_sources:
