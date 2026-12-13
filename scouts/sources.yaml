@@ -164,6 +164,7 @@
     error: 'Cloud proxy CONNECT returned HTTP 403'
   setup: Open the relevant FSSAI notification and check the current listing for later issuances.
     Use the applicable state labour and licensing references in scouts/SOURCES.md.
+    Match the establishment location, activity and licence type to the operative provision.
   limitation: Manual check. This FSSAI URL is a paginated discovery page and cannot establish full coverage.
 - id: scout-09
   scout: Trending audio and formats on Reels / Shorts

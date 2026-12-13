@@ -226,6 +226,7 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   REOPENED 2026-11-23 reviewer: Usable 6, Complete 6, Correct 5, India-first 8, Safe 9, Better than default 5, Clean 9. Failing: Usable, Complete, Correct, Better. Ran scouts/check.py twice seconds apart on a fresh state dir: 7 of the 17 reachable sources (scout-13, 16, 20, 22, 27, 28, 42) reported a change on the second run. Diffing two fetches of rbi.org.in shows the only differences are a serverDateTime script value and an F5 anti-bot script, so raw-byte hashing is pure noise and every hourly run alerts. It prints hashes, not what changed, and there is no test for check.py. To pass: compare normalised visible text (drop script, style, comments, collapse whitespace) or a per-source selector or regex; store the previous normalised text and emit a bounded added and removed diff; send an identifying User-Agent; add offline fixture tests where a timestamp change is not a change and a new notification link is.
 - [ ] [scout-sources] scouts/sources.yaml: real sources for all 52 scouts.
   CLAIMED codex 2026-12-14 04:49 IST
+  Partial repair 2026-12-13 UTC: added establishment and licence applicability checks. Live notice evidence remains open.
   CLAIMED codex 2026-12-14 01:48 IST
   Partial repair 2026-12-13 UTC: added tax notice applicability and amendment checks. Live notice evidence remains open.
   CLAIMED codex 2026-12-13 22:44 IST
