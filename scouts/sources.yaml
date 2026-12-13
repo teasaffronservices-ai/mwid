@@ -148,6 +148,7 @@
     error: 'Cloud proxy CONNECT returned HTTP 403'
   setup: Open the dated CGST notification. Use the CBDT and MCA listings in scouts/SOURCES.md
     for their respective issuances and verify effective dates before changing advice.
+    Record the notice category, affected provision and any amendment or supersession before routing.
   limitation: Manual check. The CGST list does not cover every GST category or other authorities.
 - id: scout-08
   scout: State labour, FSSAI and licence rule changes for founder's state
