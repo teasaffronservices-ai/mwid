@@ -1161,5 +1161,6 @@
   setup: Use the official Budget guide in scouts/SOURCES.md to identify proposals.
     Compare the relevant clause with the gazetted Finance Act. Record the enacted section
     and the commencement clause, and retrieve the applicable Gazette notification if the Act requires one.
+    Hand off the affected taxpayer group, period and source locator to Tax. See scouts/SOURCES.md.
   limitation: Manual check. This source covers the Finance Act, 2026.
     Refresh the guide and enacted Act for the next Budget. Unverified commencements stay open.
