@@ -457,6 +457,15 @@
   limitation: Public response changes are discovery signals, not verified business events. Inspect content
     and applicability before acting.
   supporting_sources:
+  - url: https://github.com/googleapis/python-genai/releases.atom
+    checked: '2026-12-14'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://github.com/googleapis/python-genai/releases.atom
+      bytes: 28375
+      sha256: 3889194b720f758f2208545f0f440782496bf0700e9cd20184f7fc0a34bc28eb
+      content_type: application/atom+xml; charset=utf-8
   - url: https://openai.com/api/pricing/
     checked: '2026-11-20'
     verification:

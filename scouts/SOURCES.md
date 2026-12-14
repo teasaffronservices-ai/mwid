@@ -698,3 +698,9 @@ Ran [the scout checker](check.py) against [the current registry](sources.yaml) i
 Reused the SQLite state from the fresh polling audit above. The first follow-up retained both baseline digests, stored a pending digest for each source, and emitted no events. The next poll advanced the [scout-21 GitHub topic](https://github.com/topics/ai-agents) baseline and emitted one change event. The [scout-22 GitHub search](https://api.github.com/search/repositories?q=topic%3Aautomation&sort=updated&per_page=10) baseline stayed unchanged with a pending digest. These observations exercise the confirmation path in [the scout checker](check.py). The event identifies a change to the source page for review.
 
 **Live polling verification hole.** The blocked sources listed in the preceding audit remain open, and scout-22 did not emit a confirmed change in these follow-up polls. Manual scout evidence remains open.
+
+### Gemini SDK release evidence checked 2026-12-14 UTC
+
+The [Google Gen AI Python SDK release feed](https://github.com/googleapis/python-genai/releases.atom) was fetched directly for scout-19. Its entries include SDK changes to model identifiers and API version compatibility. When an entry affects the founder's configured model, save the SDK release tag, entry link, model identifier and API version mentioned. Verify availability in the provider's API documentation and confirm pricing with the pricing source before suggesting a model switch.
+
+**Live Gemini API changelog verification hole.** The [Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog) returned proxy CONNECT HTTP 403 in the 2026-12-14 polling audit. The SDK feed supports compatibility review. Provider availability and pricing remain open.
