@@ -711,6 +711,16 @@
     a founder experiment. See scouts/SOURCES.md for the evidence to retain.
   limitation: Public response changes are discovery signals, not verified business events. Inspect content
     and applicability before acting.
+  supporting_sources:
+  - url: https://github.com/GoogleChrome/lighthouse/releases.atom
+    checked: '2026-12-14'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://github.com/GoogleChrome/lighthouse/releases.atom
+      bytes: 165176
+      sha256: 4c170b3d3d8542dc6fe26c67b9b4a1d56f6538fc213de333ec46fc9028f63ac2
+      content_type: application/atom+xml; charset=utf-8
 - id: scout-28
   scout: SEO ranking changes and algorithm updates
   desk: Marketing and Growth
