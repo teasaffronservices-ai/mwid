@@ -692,3 +692,9 @@ Ran [the scout checker](check.py) against [the current registry](sources.yaml) i
 | scout-27 | [Configured source](https://developers.google.com/search/case-studies) | Proxy CONNECT HTTP 403 |
 
 **Live polling verification hole.** The blocked polls still need usable topic responses. The two seeded baselines establish initial fetch and parsing for those sources. This run did not observe a subsequent change or exercise the manual checklist.
+
+### Live change confirmation checked 2026-12-14 UTC
+
+Reused the SQLite state from the fresh polling audit above. The first follow-up retained both baseline digests, stored a pending digest for each source, and emitted no events. The next poll advanced the [scout-21 GitHub topic](https://github.com/topics/ai-agents) baseline and emitted one change event. The [scout-22 GitHub search](https://api.github.com/search/repositories?q=topic%3Aautomation&sort=updated&per_page=10) baseline stayed unchanged with a pending digest. These observations exercise the confirmation path in [the scout checker](check.py). The event identifies a change to the source page for review.
+
+**Live polling verification hole.** The blocked sources listed in the preceding audit remain open, and scout-22 did not emit a confirmed change in these follow-up polls. Manual scout evidence remains open.
