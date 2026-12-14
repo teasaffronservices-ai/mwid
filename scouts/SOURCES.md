@@ -677,3 +677,18 @@ Scout-07 uses the [MWID India rule schema](../schemas/rule.md), checked at commi
 Scout-08 uses the applicability and source evidence fields in the [MWID India rule schema](../schemas/rule.md), checked at commit e49520e. Record the issuing authority, jurisdiction, establishment location, business activity, licence type, and official clause and locator for each candidate change. When a founder has establishments in multiple states, check each location against its applicable authority and keep separate evidence rows. Record the publication date and verified effective date separately. If the provision or geographical scope is unclear, route the evidence to Tax and Compliance and keep any licence or renewal recommendation pending.
 
 **Live state licence verification hole.** The cloud proxy returned CONNECT HTTP 403 for the [FSSAI Gazette listing](https://fssai.gov.in/notifications.php?pages=11) on 2026-12-13 UTC. Current operative notices matched to the founder's establishment and licence remain unverified.
+
+### Configured polling verification checked 2026-12-14 UTC
+
+Ran [the scout checker](check.py) against [the current registry](sources.yaml) in a fresh state directory. Two of the six configured polls seeded SQLite baselines. The other four returned proxy CONNECT HTTP 403. The checker emitted no change events on this first observation.
+
+| Scout | Source checked | Result |
+| --- | --- | --- |
+| scout-19 | [Configured source](https://ai.google.dev/gemini-api/docs/changelog) | Proxy CONNECT HTTP 403 |
+| scout-21 | [Configured source](https://github.com/topics/ai-agents) | Baseline seeded |
+| scout-22 | [Configured source](https://api.github.com/search/repositories?q=topic%3Aautomation&sort=updated&per_page=10) | Baseline seeded |
+| scout-23 | [Configured source](https://ai.google.dev/gemini-api/docs/pricing) | Proxy CONNECT HTTP 403 |
+| scout-24 | [Configured source](https://www.blackmagicdesign.com/products/davinciresolve/training) | Proxy CONNECT HTTP 403 |
+| scout-27 | [Configured source](https://developers.google.com/search/case-studies) | Proxy CONNECT HTTP 403 |
+
+**Live polling verification hole.** The blocked polls still need usable topic responses. The two seeded baselines establish initial fetch and parsing for those sources. This run did not observe a subsequent change or exercise the manual checklist.
