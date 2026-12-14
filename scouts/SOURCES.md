@@ -704,3 +704,9 @@ Reused the SQLite state from the fresh polling audit above. The first follow-up 
 The [Google Gen AI Python SDK release feed](https://github.com/googleapis/python-genai/releases.atom) was fetched directly for scout-19. Its entries include SDK changes to model identifiers and API version compatibility. When an entry affects the founder's configured model, save the SDK release tag, entry link, model identifier and API version mentioned. Verify availability in the provider's API documentation and confirm pricing with the pricing source before suggesting a model switch.
 
 **Live Gemini API changelog verification hole.** The [Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog) returned proxy CONNECT HTTP 403 in the 2026-12-14 polling audit. The SDK feed supports compatibility review. Provider availability and pricing remain open.
+
+### Shotcut export compatibility checked 2026-12-14 UTC
+
+The [official Shotcut release feed](https://github.com/mltframework/shotcut/releases.atom) was fetched for scout-24. Its entries include fixes for export presets and subtitle burn-in. For a founder project using Shotcut, record the installed version, relevant release entry, export preset and subtitle mode. Reproduce the export on a project copy and inspect the rendered captions around blank lines if that issue applies. For Indian-language captions, use a representative approved sample and check the rendered script before recommending the preset for production.
+
+**Live video training verification hole.** The [DaVinci Resolve training page](https://www.blackmagicdesign.com/products/davinciresolve/training) returned proxy CONNECT HTTP 403 in the 2026-12-14 polling audit. Shotcut evidence applies to Shotcut projects. Resolve training retrieval and founder project verification remain open.

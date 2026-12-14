@@ -620,6 +620,15 @@
   limitation: Public response changes are discovery signals. Verify compatibility and asset
     rights before using a technique or template in production.
   supporting_sources:
+  - url: https://github.com/mltframework/shotcut/releases.atom
+    checked: '2026-12-14'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://github.com/mltframework/shotcut/releases.atom
+      bytes: 70842
+      sha256: ba46d0f9d02e76a3d4869fdb50cdc31e66b5d388ee5d15aff3cb14ec9141fae0
+      content_type: application/atom+xml; charset=utf-8
   - url: https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
     checked: '2026-12-02'
     verification:
