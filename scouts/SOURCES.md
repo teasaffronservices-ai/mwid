@@ -722,3 +722,9 @@ The [official Lighthouse release feed](https://github.com/GoogleChrome/lighthous
 For scout-23, the Google Gen AI SDK defines prompt, cached-content and generated-candidate token counts. The prompt count includes cached tokens. For the same saved desk cases, retain each model identifier and the reported usage fields with the outcome, including retries. Keep missing counters unknown. If a verified pricing schedule charges cached tokens separately, apply the uncached rate only to the prompt count minus the cached count. Compare the cost of passing results using the founder's actual billing currency and account tier. [Google Gen AI SDK usage metadata](https://raw.githubusercontent.com/googleapis/python-genai/main/google/genai/types.py).
 
 **Live Gemini pricing verification hole.** The cloud proxy returned CONNECT HTTP 403 on 2026-12-18 UTC. Current rates and founder account eligibility remain unverified. [Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing).
+
+### Landing page field measurements checked 2026-12-18 UTC
+
+For scout-27 experiments with approved real-user telemetry, retain the metric name, metric ID, library version, experiment variant and device category. Use the metric ID to group repeated callbacks for the same metric, and count a back/forward cache restore as a separate visit when the library assigns a new ID. Compare the matching localized mobile variants and report coverage before interpreting differences. Keep performance evidence separate from search and conversion outcomes. [Chrome Web Vitals library documentation](https://raw.githubusercontent.com/GoogleChrome/web-vitals/main/README.md).
+
+**Founder field measurement verification hole.** No approved founder telemetry was available for this check. The case study retrieval hole above remains open.

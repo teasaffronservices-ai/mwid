@@ -730,6 +730,15 @@
       bytes: 165176
       sha256: 4c170b3d3d8542dc6fe26c67b9b4a1d56f6538fc213de333ec46fc9028f63ac2
       content_type: application/atom+xml; charset=utf-8
+  - url: https://raw.githubusercontent.com/GoogleChrome/web-vitals/main/README.md
+    checked: '2026-12-18'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://raw.githubusercontent.com/GoogleChrome/web-vitals/main/README.md
+      bytes: 58423
+      sha256: b2d8889df1ddb4b4b2cbd53de47c76697be4971452dd62a2ce0e3c1f1be68cba
+      content_type: text/plain; charset=utf-8
 - id: scout-28
   scout: SEO ranking changes and algorithm updates
   desk: Marketing and Growth
