@@ -740,3 +740,9 @@ For scout-27, use an approved Search Console export to compare search visibility
 For scout-27, Google's Vodafone case study describes sending paid traffic to visually and functionally identical landing pages that differed in performance optimization. Use this design when proposing a founder-approved test for an India-facing campaign. Hold offer, copy and layout constant, retain the channel mix with the results, and record both field performance and completed conversions. Label the reported result as a selected case study. A founder's expected uplift remains unknown until measured. [Google's Vodafone case study source](https://raw.githubusercontent.com/GoogleChrome/web.dev/main/src/site/content/en/blog/vodafone/index.md).
 
 **Search Central listing verification hole.** The cloud proxy returned CONNECT HTTP 403 on 2026-12-18 UTC. The Vodafone report covers paid campaign traffic. Current Search Central cases and founder experiment outcomes remain open. [Google Search Central case studies](https://developers.google.com/search/case-studies).
+
+### India booking funnel case study checked 2026-12-18 UTC
+
+For scout-27, Google's redBus case study describes an Indian booking site investigating slow fare-date changes. For a comparable founder funnel, select a user action that precedes conversion and record the localized mobile flow and network conditions. Measure Interaction to Next Paint and separately time any API wait before results arrive. Use browser traces to locate client-side blocking and compare completed conversions after testing the change on an approved page. Treat the reported outcome as specific to redBus. [Google's redBus case study source](https://raw.githubusercontent.com/GoogleChrome/web.dev/main/src/site/content/en/blog/redbus-inp/index.md).
+
+**Founder booking funnel verification hole.** No approved founder trace or conversion export was available. The Search Central listing verification hole remains open.
