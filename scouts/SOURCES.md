@@ -746,3 +746,9 @@ For scout-27, Google's Vodafone case study describes sending paid traffic to vis
 For scout-27, Google's redBus case study describes an Indian booking site investigating slow fare-date changes. For a comparable founder funnel, select a user action that precedes conversion and record the localized mobile flow and network conditions. Measure Interaction to Next Paint and separately time any API wait before results arrive. Use browser traces to locate client-side blocking and compare completed conversions after testing the change on an approved page. Treat the reported outcome as specific to redBus. [Google's redBus case study source](https://raw.githubusercontent.com/GoogleChrome/web.dev/main/src/site/content/en/blog/redbus-inp/index.md).
 
 **Founder booking funnel verification hole.** No approved founder trace or conversion export was available. The Search Central listing verification hole remains open.
+
+### Indian mobile commerce case study checked 2026-12-18 UTC
+
+For scout-27, Google's Flipkart Lite case study describes offline browsing and visits from a home-screen icon. For a comparable founder storefront, test whether a repeat visitor on a weak connection can reopen previously viewed products. Check a first visit separately, since it has no prior browsing data. Verify price and availability after reconnecting before displaying an order confirmation. Compare completed orders for matching traffic groups and record home-screen visits separately from other visits. The published figures describe Flipkart's historical audience. [Google's Flipkart Lite case study](https://raw.githubusercontent.com/GoogleChrome/web.dev/main/src/site/content/en/blog/flipkart/index.md).
+
+**Founder storefront verification hole.** An approved storefront and matching order data were unavailable. Search Central access remains open.

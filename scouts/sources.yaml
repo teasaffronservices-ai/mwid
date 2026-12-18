@@ -766,6 +766,15 @@
       bytes: 11407
       sha256: dc5136e706f0bddc7d463c25954d2f52ba8ebc4581523ea59aafe34890ef110c
       content_type: text/plain; charset=utf-8
+  - url: https://raw.githubusercontent.com/GoogleChrome/web.dev/main/src/site/content/en/blog/flipkart/index.md
+    checked: '2026-12-18'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://raw.githubusercontent.com/GoogleChrome/web.dev/main/src/site/content/en/blog/flipkart/index.md
+      bytes: 4847
+      sha256: 14224349601f933db59bc4787b8d368376dbcd38f365ec7de5d4c1e7b96ab6bb
+      content_type: text/plain; charset=utf-8
 - id: scout-28
   scout: SEO ranking changes and algorithm updates
   desk: Marketing and Growth
