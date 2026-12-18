@@ -748,6 +748,15 @@
       bytes: 61076
       sha256: 404068fe68c631c531eacf9b1aec9be230bb0f237a696be3252c44b08322902f
       content_type: text/plain; charset=utf-8
+  - url: https://raw.githubusercontent.com/GoogleChrome/web.dev/main/src/site/content/en/blog/vodafone/index.md
+    checked: '2026-12-18'
+    verification:
+      result: fetched
+      status: 200
+      final_url: https://raw.githubusercontent.com/GoogleChrome/web.dev/main/src/site/content/en/blog/vodafone/index.md
+      bytes: 6334
+      sha256: 5c9d1d74a44d8af4f4e4234fec7fe2c72e2655c29793efa937a2630703c9a4d1
+      content_type: text/plain; charset=utf-8
 - id: scout-28
   scout: SEO ranking changes and algorithm updates
   desk: Marketing and Growth
