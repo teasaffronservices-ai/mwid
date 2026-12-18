@@ -728,3 +728,9 @@ For scout-23, the Google Gen AI SDK defines prompt, cached-content and generated
 For scout-27 experiments with approved real-user telemetry, retain the metric name, metric ID, library version, experiment variant and device category. Use the metric ID to group repeated callbacks for the same metric, and count a back/forward cache restore as a separate visit when the library assigns a new ID. Compare the matching localized mobile variants and report coverage before interpreting differences. Keep performance evidence separate from search and conversion outcomes. [Chrome Web Vitals library documentation](https://raw.githubusercontent.com/GoogleChrome/web-vitals/main/README.md).
 
 **Founder field measurement verification hole.** No approved founder telemetry was available for this check. The case study retrieval hole above remains open.
+
+### Search visibility coverage checked 2026-12-18 UTC
+
+For scout-27, use an approved Search Console export to compare search visibility for the localized landing page. Retain the property, page filter, country, device and comparison dates with the export. For an India-facing mobile campaign, compare matching India and mobile segments. Run a broader query grouped by date to check coverage before comparing the windows. Search Analytics omits dates without data when grouped by date. Flag omitted dates as gaps and keep the comparison pending if coverage differs materially. [Google Search Console API discovery document](https://raw.githubusercontent.com/googleapis/google-api-go-client/main/searchconsole/v1/searchconsole-api.json).
+
+**Live SEO case study verification hole.** The cloud proxy returned CONNECT HTTP 403 on 2026-12-18 UTC. Founder Search Console exports were unavailable for this check. [Google Search Central case studies](https://developers.google.com/search/case-studies).
