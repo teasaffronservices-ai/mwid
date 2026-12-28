@@ -1,6 +1,6 @@
-# MWID: My Work Is Done
+# MWID: Open-source AI workflows for Indian solo founders
 
-**MWID (My Work Is Done) by Tea Saffron Services** is an open-source AI workflow framework for solo founders. It provides business playbooks, approval controls, and an audit trail for work across sales, marketing, operations, finance, and compliance.
+**MWID (My Work Is Done) by Tea Saffron Services** is an open-source AI workflow framework for solo founders in India. It provides business playbooks, approval controls, and an audit trail for work across sales, marketing, operations, finance, and compliance.
 
 **Status:** Early preview. Follow implementation and pilot progress on the [build board](BUILD_BOARD.md).
 
@@ -13,6 +13,18 @@
 ## Example workflow: review stock and sales for a small business
 
 Ask your AI to review inventory for a sample chai business using the [Operations playbooks](playbooks/operations/). Give it a sample stock count and a pending order. Ask it to identify a stock shortfall, show which records support its conclusion, and draft the next action for your approval. This gives solo founders a concrete way to evaluate an AI workflow before connecting business data.
+
+## AI workflows for small businesses in India
+
+| If you run | Try this workflow | Sample data |
+|---|---|---|
+| A D2C food brand | Review a stock shortfall, a supplier delay, and a customer return. Draft a replenishment decision for approval. | [Food brand fixture](tests/businesses/food-d2c/) |
+| A freelance service business | Review invoices and outstanding payments. Flag a TDS question for your accountant and draft a client follow-up. | [Freelancer fixture](tests/businesses/service-freelancer/) |
+| A marketplace storefront | Compare orders, returns, and settlements. Flag discrepancies and draft a reconciliation brief. | [Marketplace fixture](tests/businesses/marketplace-reseller/) |
+
+### How does MWID help with GST and TDS?
+
+The [tax and compliance playbooks](playbooks/tax-and-compliance/) guide record review and draft preparation. The [India rules library](rules/india/) records source links and re-check dates for GST, income tax, state rules, and other obligations. Verify current applicability before acting, especially when a rule is overdue for review. Filing and payment require founder approval.
 
 ## Common questions
 
