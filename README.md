@@ -1,6 +1,6 @@
 # MWID: Open-source AI workflows for Indian solo founders
 
-**MWID (My Work Is Done) by Tea Saffron Services** is an open-source AI workflow framework for solo founders in India. It provides business playbooks, approval controls, and an audit trail for work across sales, marketing, operations, finance, and compliance.
+**MWID (My Work Is Done) by Faizahmad Mullani** is an open-source AI workflow framework for solo founders in India. It provides business playbooks, approval controls, and an audit trail for work across sales, marketing, operations, finance, and compliance.
 
 **Status:** Early preview. Follow implementation and pilot progress on the [build board](BUILD_BOARD.md).
 
@@ -38,4 +38,4 @@ The [tax and compliance playbooks](playbooks/tax-and-compliance/) guide record r
 
 **Where can I follow updates?** Watch the [GitHub repository](https://github.com/teasaffronservices-ai/mwid) or read the [changelog](CHANGELOG.md).
 
-Built by Faiz Mullani. Organisation design adapted from Paperclip (MIT). Licence: MIT.
+Built by Faizahmad Mullani. Organisation design adapted from Paperclip (MIT). Licence: MIT.
