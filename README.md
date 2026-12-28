@@ -10,6 +10,10 @@
 - **Chat assistants:** Run `python tools/bundle.py` from the extracted repository, then attach the generated `dist/MWID_CORE.md` to your chat. The GitHub source ZIP ships the bundle generator.
 - **Explore without setup:** Browse the [organisation chart](org/chart.yaml), [playbooks](playbooks/), and [approval rules](governance/permissions.yaml).
 
+## Example workflow: review stock and sales for a small business
+
+Ask your AI to review inventory for a sample chai business using the [Operations playbooks](playbooks/operations/). Give it a sample stock count and a pending order. Ask it to identify a stock shortfall, show which records support its conclusion, and draft the next action for your approval. This gives solo founders a concrete way to evaluate an AI workflow before connecting business data.
+
 ## Common questions
 
 **Who is MWID for?** Solo founders who want an AI assistant to follow repeatable business workflows and surface decisions for approval.
