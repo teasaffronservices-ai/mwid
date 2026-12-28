@@ -2,6 +2,8 @@
 
 **MWID (My Work Is Done) by Faizahmad Mullani** is an open-source AI workflow framework for solo founders in India. It provides business playbooks, approval controls, and an audit trail for work across sales, marketing, operations, finance, and compliance.
 
+[MWID project website](https://mwid-india.briskhill131072.chatgpt.site/)
+
 **Status:** Early preview. Follow implementation and pilot progress on the [build board](BUILD_BOARD.md).
 
 ## Try MWID
