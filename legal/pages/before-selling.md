@@ -190,7 +190,7 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Open the State's own page first: some States ask every shop to register, others only above a number of workers, and small shops may send a short intimation instead. Count all workers, note the days allowed from opening, apply online, and note when it must be renewed or changed.
 - Papers: shops registration or intimation; address proof; list of workers on the opening day
 - Check: the address and number of workers match reality
-- Law: made by each State. State labour department. Open [state-shops.md](state-shops.md) and use only the founder's own State. Pages read there: Andhra Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Maharashtra, Meghalaya, Nagaland, Odisha, Puducherry, Punjab, Rajasthan, Sikkim, Telangana, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
+- Law: made by each State. State labour department. Open [state-shops.md](state-shops.md) and use only the founder's own State. Pages read there: Andaman and Nicobar Islands, Andhra Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Manipur, Meghalaya, Nagaland, Odisha, Puducherry, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Get the local trade licence
 
@@ -198,7 +198,7 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Look up this activity in the schedule of the city or town's own law. If it is listed, get the licence for this address before work starts. If it is not listed, keep the municipality or panchayat's written answer. Note the yearly end date.
 - Papers: trade licence, or the written answer that none is needed
 - Check: the licence names this activity and this address
-- Law: made by each State. Municipality or panchayat. Open [state-trade-licence.md](state-trade-licence.md) and use only the founder's own State. Pages read there: Arunachal Pradesh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Manipur, Puducherry, Punjab, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
+- Law: made by each State. Municipality or panchayat. Open [state-trade-licence.md](state-trade-licence.md) and use only the founder's own State. Pages read there: Andaman and Nicobar Islands, Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Ladakh, Madhya Pradesh, Maharashtra, Manipur, Meghalaya, Mizoram, Odisha, Puducherry, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Prove the right to use the place
 
@@ -225,7 +225,7 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Confirm that the land use allows this business. Get written permission before any building work, extra floor or change of use begins, then the completion and occupancy papers before anyone moves in.
 - Papers: land use proof; approved plan; occupancy certificate
 - Check: the approved use covers this business; no work started before the written permission
-- Law: made by each State. Municipality or development authority. Open [state-building.md](state-building.md) and use only the founder's own State. Pages read there: Arunachal Pradesh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Manipur, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Uttar Pradesh, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
+- Law: made by each State. Municipality or development authority. Open [state-building.md](state-building.md) and use only the founder's own State. Pages read there: Andaman and Nicobar Islands, Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Ladakh, Lakshadweep, Madhya Pradesh, Maharashtra, Manipur, Meghalaya, Mizoram, Nagaland, Odisha, Puducherry, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Get pollution control consent
 

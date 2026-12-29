@@ -70,7 +70,7 @@ def at_home(data, duty):
     here["example"] = {k: duty[k] for k in ("law", "source", "quote")}
     here["unread_states"] = unread
     if own:
-        here.update(law=own[0]["law"], source=own[0]["source"], quote=own[0]["quote"], also=own[1:])
+        here.update({k: own[0][k] for k in ("law", "source", "quote", "page") if k in own[0]}, also=own[1:])
     if own and not unread:
         here["seen"] = duty["seen"]
     return here
@@ -79,6 +79,20 @@ def at_home(data, duty):
 def human_link(source):
     """India Code serves its text at an address for code. People need the page itself."""
     return re.sub(r"/server/api/core/items/", "/items/", source)
+
+
+# A trade that has no order of its own in a State still falls under that State's trade licence law.
+GENERAL = ("eating_house", "spa_rules")
+
+
+def general_law(data, key, place):
+    """Where no separate order was found: the law to start from. It never settles the duty by itself."""
+    return data["state_pages"]["trade_licence"].get(place) if key in GENERAL and place not in data["state_pages"][key] else None
+
+
+def scan(page):
+    """A scanned file has no text. Name its page, so code reads the picture of that page."""
+    return f"PDF page {page}, image transcription" if page else ""
 
 
 def blank():
@@ -165,6 +179,13 @@ def facts_for(data, state):
     return facts
 
 
+def open_all(addresses, fetch):
+    """Open each (source, scanned page) once."""
+    each = list(dict.fromkeys(addresses))
+    with ThreadPoolExecutor(8) as pool:
+        return dict(zip(each, pool.map(lambda a: refresh_rules.read_page({"source": a[0], "locator": a[1]}, fetch), each)))
+
+
 def refresh(data, state, today=None, fetch=refresh_rules.fetch_text):
     """Open the official page behind every duty of this business that has recorded words."""
     today = today or india_today()
@@ -173,10 +194,8 @@ def refresh(data, state, today=None, fetch=refresh_rules.fetch_text):
     for row in rows:
         known = state["duties"].get(row["id"], {}).get("confirmed") or row
         if known.get("quote"):
-            work.append((row["id"], known["source"], known["quote"]))
-    urls = list(dict.fromkeys(source for _, source, _ in work))
-    with ThreadPoolExecutor(8) as pool:
-        pages = dict(zip(urls, pool.map(lambda u: refresh_rules.read_page({"source": u}, fetch), urls)))
+            work.append((row["id"], (known["source"], scan(known.get("page"))), known["quote"]))
+    pages = open_all([address for _, address, _ in work], fetch)
     state["pages"] = {key: {"page": refresh_rules.judge({"quote": quote, "value": ""}, *pages[source])[0], "date": today.isoformat()}
                       for key, source, quote in work}
     return state["pages"]
@@ -393,11 +412,16 @@ def show_law(law, source, quote, seen_in=False, day=None):
         print(f"  Words seen {'in a search copy of that page' if seen_in else 'there'}{f' on {day}' if day else ''}: \"{quote}\"")
 
 
-def show_duty(row, record):
+def show_duty(data, row, record):
     print(f"{row['title']}\n  Do: {row['do']}\n  Authority: {row['authority']}")
     if row.get("states") == "all" and not row.get("quote"):
         place = ", ".join(row["unread_states"]) or "the founder's State (not named yet)"
         print(f"  NOT READ YET for {place}. State law decides this. Find that State's page, read it and quote it before relying on this.")
+        for state in row["unread_states"]:
+            if general := general_law(data, row["id"], state):
+                print(f"  No separate order of {state} was found. Its trade licence law still covers the place. "
+                      "Ask the municipality and the police in writing which rule they use, then record their answer.")
+                show_law(general["law"], general["source"], general["quote"])
         print("  An example from another State, to know what to look for. It does not settle this duty:")
         show_law(row["example"]["law"], row["example"]["source"], row["example"]["quote"])
     else:
@@ -418,13 +442,13 @@ def show_duty(row, record):
 
 
 def readings(data, day=None):
-    """Every (name, source, quote) recorded. State pages are large, so 1 in 7 is opened each day unless all are asked for."""
+    """Every (name, (source, scanned page), quote) recorded. State pages are large, so 1 in 7 is opened each day unless all are asked for."""
     rows = []
     for duty in data["duties"]:
         if duty.get("quote"):
-            rows.append((duty["id"], duty["source"], duty["quote"]))
-        rows += [(f"{duty['id']} (also)", more["source"], more["quote"]) for more in duty.get("also", [])]
-    states = [(f"{key} in {place}", page["source"], page["quote"])
+            rows.append((duty["id"], (duty["source"], scan(duty.get("page"))), duty["quote"]))
+        rows += [(f"{duty['id']} (also)", (more["source"], ""), more["quote"]) for more in duty.get("also", [])]
+    states = [(f"{key} in {place}", (page["source"], scan(page.get("page"))), page["quote"])
               for key, pages in data["state_pages"].items() for place, page in pages.items()]
     return rows + [row for n, row in enumerate(states) if day is None or n % 7 == day.toordinal() % 7]
 
@@ -432,10 +456,8 @@ def readings(data, day=None):
 def recheck(data, today=None, fetch=refresh_rules.fetch_text):
     """Open the quoted sources again and say what code saw. It changes nothing."""
     rows = readings(data, today)
-    urls = list(dict.fromkeys(source for _, source, _ in rows))
-    with ThreadPoolExecutor(8) as pool:
-        pages = dict(zip(urls, pool.map(lambda u: refresh_rules.read_page({"source": u}, fetch), urls)))
-    return [(name, *refresh_rules.judge({"quote": quote, "value": ""}, *pages[source])) for name, source, quote in rows]
+    pages = open_all([address for _, address, _ in rows], fetch)
+    return [(name, *refresh_rules.judge({"quote": quote, "value": ""}, *pages[address])) for name, address, quote in rows]
 
 
 def public_section(results):
@@ -512,7 +534,7 @@ def main(argv=None):
             print("Then: python3 mwid.py legal facts NAME=yes NAME=no staff=NUMBER ...")
             return 0
         elif args.command == "show":
-            show_duty(at_home(data, find(data, args.duty)), state["duties"].get(args.duty, {}))
+            show_duty(data, at_home(data, find(data, args.duty)), state["duties"].get(args.duty, {}))
             return 0
         elif args.command == "confirm":
             if not confirm(data, state, args.duty, args.quote, args.source, args.note)["code_checked"]:

@@ -15,7 +15,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: made by each State. State fire department. Open [state-fire.md](state-fire.md) and use only the founder's own State. Pages read there: Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Karnataka, Kerala, Ladakh, Maharashtra, Meghalaya, Mizoram, Nagaland, Punjab, Rajasthan, Sikkim, Telangana, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
+- Law: made by each State. State fire department. Open [state-fire.md](state-fire.md) and use only the founder's own State. Pages read there: Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Ladakh, Lakshadweep, Madhya Pradesh, Maharashtra, Manipur, Meghalaya, Mizoram, Nagaland, Odisha, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Check coaching centre registration
 

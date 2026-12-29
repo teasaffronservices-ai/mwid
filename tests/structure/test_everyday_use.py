@@ -145,7 +145,7 @@ class Honest(unittest.TestCase):
         for row in [*DATA["duties"], dict(unread, id="unread")]:
             out = io.StringIO()
             with redirect_stdout(out):
-                legal.show_duty(row, {})
+                legal.show_duty(DATA, row, {})
             with self.subTest(row["id"]):
                 self.assertEqual("NOT READ YET" in out.getvalue(), not row.get("quote") and not row.get("practice"))
 

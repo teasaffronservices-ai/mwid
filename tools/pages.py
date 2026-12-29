@@ -83,7 +83,12 @@ def state_law(data):
             "A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.", "",
             AMENDED, "",
             "| State | Law | Words read there |", "|---|---|---|",
-            *(f"| {state} | [{page['law']}]({legal.human_link(page['source'])}) | \"{page['quote']}\" |" for state, page in known.items())]
+            *(f"| {state} | [{page['law']}]({legal.human_link(page['source'])}){f' (scan, page {page["page"]})' if page.get("page") else ''} | \"{page['quote']}\" |" for state, page in known.items())]
+        general = [place for place in data["state_pages"]["trade_licence"] if legal.general_law(data, key, place)]
+        if general:
+            pages[f"legal/pages/state-{key.replace('_', '-')}.md"] += [
+                "", f"No separate order was found on 30 December 2026 for: {', '.join(general)}. The State's trade licence law still covers the place: see [state-trade-licence.md](state-trade-licence.md). "
+                "Hold this duty until the municipality and the police say in writing which rule they use."]
     return pages
 
 
@@ -216,6 +221,8 @@ def chat_file(pages):
             text = re.sub(r" Read before-selling\.md[^\n]*? with this page: they hold[^\n]*", "", text)
             if name.startswith("legal/pages/state-"):
                 text = text.replace(AMENDED + "\n\n", "")
+                text = text.replace(" (copy held by PRS Legislative Research)", " (PRS copy)")
+                text = re.sub(r"\[([^\]]+)\]\(https://[^)]+\)", r"\1", text)  # The page on GitHub holds these links.
             text = re.sub(r" Pages read there: [^.]*\. For any other State: NOT READ YET, find its page and quote it before relying on this\.", " A State missing there is NOT READ YET.", text)
             parts.append(f"<!-- page: {name} -->\n" + re.sub(r"(?m)^#", "###", text).strip())
     return MADE + "\n" + "\n\n".join(parts) + "\n"

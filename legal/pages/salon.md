@@ -15,7 +15,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: If massage or spa service is offered, get the local licence first. City orders can set hours, open doors, customer registers, cameras, staff checks and therapist qualifications. Read the order of this exact city and build its list into the opening checks.
 - Papers: permission or written answer; staff verification; therapist certificates
 - Check: private rooms, hours and registers follow the local order
-- Law: made by each State. Municipality and police. Open [state-spa-rules.md](state-spa-rules.md) and use only the founder's own State. Pages read there: Delhi, Tamil Nadu. For any other State: NOT READ YET, find its page and quote it before relying on this.
+- Law: made by each State. Municipality and police. Open [state-spa-rules.md](state-spa-rules.md) and use only the founder's own State. Pages read there: Delhi, Goa, Maharashtra, Tamil Nadu. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ## 5. Before the first sale (settle before selling or advertising)
 

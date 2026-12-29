@@ -2720,32 +2720,41 @@ Use only the row of the founder's own State, never another State's. A State that
 
 | State | Law | Words read there |
 |---|---|---|
-| Andaman and Nicobar Islands | [Andaman and Nicobar Islands Excise Regulation, 2012](https://indiacode.gov.in/server/api/core/bitstreams/ac1198f6-4818-4a74-ae69-5820c2dc4c15/content) | "No person shall construct or establish any manufactory or warehouse or" |
-| Andhra Pradesh | [Andhra Pradesh Excise Act, 1968, section 15](https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content) | "shall sell or buy any intoxicant except under the authority and in accordance with the terms and conditions of a license" |
-| Assam | [Assam Excise Act, 2000](https://indiacode.gov.in/server/api/core/bitstreams/50e4607a-2b32-428b-8d1a-5d3349746f8c/content) | "No intoxicant shall be sold except under the" |
-| Bihar | [Bihar Prohibition and Excise Act, 2016: sale and drinking are BANNED, no licence for a new outlet](https://indiacode.gov.in/server/api/core/bitstreams/bb1b0d0a-9d10-4063-8843-5275ff0dde4b/content) | "possess, purchase, sell or consume any intoxicant or liquor" |
-| Chandigarh | [Punjab Excise Act, 1914 as it applies in Chandigarh, section 26](https://indiacode.gov.in/server/api/core/bitstreams/e5c57fcf-fccf-42cd-b3cc-94c7ee262cf6/content) | "shall be sold, except under the authority" |
-| Chhattisgarh | [Chhattisgarh Excise Act, 1915](https://indiacode.gov.in/server/api/core/bitstreams/7b3b6499-dcf3-4ca7-986a-64e60196a784/content) | "No intoxicant shall be sold except under" |
-| Delhi | [Delhi Excise Act, 2009, section 11 (section 23: no sale below age 25)](https://indiacode.gov.in/server/api/core/bitstreams/b73b7d61-d311-4d02-aefa-521ade41a5da/content) | "Prohibition of import, export, transport, manufacture, possession, sale, etc. of intoxicant" |
-| Goa | [Goa Excise Duty Act, 1964, section 9](https://indiacode.gov.in/server/api/core/bitstreams/73657da9-e99a-47d6-87b3-5f4a4cbf91be/content) | "shall be sold except under the authority of a licence issued under this Act" |
-| Gujarat | [Gujarat Prohibition Act, 1949, sections 12 and 13: sale is BANNED except under a permit or licence the Act names](https://indiacode.gov.in/server/api/core/bitstreams/d38f987d-d246-4f60-8dcb-1d5e56202a0d/content) | "bottle any liquor for sale" |
-| Haryana | [Punjab Excise Act, 1914 as it applies in Haryana](https://indiacode.gov.in/server/api/core/bitstreams/d5c32afb-8b9a-46d1-bd4a-dcfe23d24bb9/content) | "shall be sold, except under the authority and subject to the terms" |
-| Himachal Pradesh | [Himachal Pradesh Excise Act, 2011](https://indiacode.gov.in/server/api/core/bitstreams/de031dcc-426b-4a21-b3ba-36bb653dc517/content) | "No liquor shall be sold except under the authority and subject to the terms and conditions of a license granted" |
-| Jammu and Kashmir | [Jammu and Kashmir Excise Act, 1958 Samvat, section 14](https://indiacode.gov.in/server/api/core/bitstreams/e7519c61-8fac-4b37-b898-ea47266ea2fb/content) | "No liquor or intoxicating drug shall be sold without a licence from the Commissioner" |
-| Karnataka | [Karnataka Excise Act, 1965](https://indiacode.gov.in/server/api/core/bitstreams/1f2a2842-32d2-425a-b923-980eed819b7b/content) | "No intoxicant shall be sold except under the authority and subject to the terms and conditions of a licence granted" |
-| Ladakh | [Jammu and Kashmir Excise Act as it applies in Ladakh, section 14](https://indiacode.gov.in/server/api/core/bitstreams/681ff365-4f06-4eab-8ed3-15b5802b42e4/content) | "No liquor or intoxicating drug shall be sold without a licence from the" |
-| Maharashtra | [Maharashtra Prohibition Act, sections 12 and 13: sale only under a licence, permit or pass](https://indiacode.gov.in/server/api/core/bitstreams/76abf6d6-fb37-4842-b6d2-76776d9f585e/content) | "sell or buy liquor" |
-| Mizoram | [Mizoram Liquor (Prohibition and Control) Act, 2014: check first, prohibition has been changed more than once](https://indiacode.gov.in/server/api/core/bitstreams/a2c0ce51-a6f7-4a84-b2f7-8801d028b9fa/content) | "No person, without licence, permit or pass under the Act, shall" |
-| Nagaland | [Nagaland Liquor Total Prohibition Act, 1989: sale is BANNED](https://indiacode.gov.in/server/api/core/bitstreams/426df300-1dd0-4fa6-8fe1-fa1b7a9db4b0/content) | "transport, import or posses liquor" |
-| Odisha | [Odisha Excise Act, 2008](https://indiacode.gov.in/server/api/core/bitstreams/840f588b-1305-4c9c-842a-28093991a93e/content) | "No intoxicant shall be sold except under the authority and without a licence" |
-| Puducherry | [Puducherry Excise Act, 1970](https://indiacode.gov.in/server/api/core/bitstreams/049ad2b4-90c9-4a67-9164-b0c2c73d41a8/content) | "No intoxicant shall be sold except under the authority and subject to the terms and conditions of a licence granted" |
-| Punjab | [Punjab Excise Act, 1914, section 26](https://indiacode.gov.in/server/api/core/bitstreams/b5f4fd75-e8dc-4cca-9869-9a908fcfd998/content) | "shall be sold except under the authority and subject to the terms and conditions of a license granted" |
-| Rajasthan | [Rajasthan Excise Act, 1950, section 20](https://indiacode.gov.in/server/api/core/bitstreams/73b58778-05ec-4841-b860-2e460d4b708c/content) | "shall be sold without a Licence from the Excise Commissioner" |
-| Telangana | [Telangana Excise Act, 1968, section 15](https://indiacode.gov.in/server/api/core/bitstreams/28d41eb8-bcb5-4744-93a7-e56b8f9afcd1/content) | "No person shall sell or buy any intoxicant except" |
-| Tripura | [Tripura Excise Act, 1987](https://indiacode.gov.in/server/api/core/bitstreams/07c991ad-5a8a-495f-ac2a-b3357402742f/content) | "shall be sold except under the authority and subject to the terms and conditions of a license granted in that behalf" |
-| Uttar Pradesh | [United Provinces Excise Act, 1910, section 21](https://indiacode.gov.in/server/api/core/bitstreams/075fd31c-f3f4-4a47-ba39-b57456689bad/content) | "shall be sold without a license from the Collector" |
-| Uttarakhand | [United Provinces Excise Act, 1910 as it applies in Uttarakhand, section 21](https://indiacode.gov.in/server/api/core/bitstreams/7de41413-9fe6-463f-8d18-1f95c3afa348/content) | "shall be sold without a licence from the Collector" |
-| West Bengal | [Bengal Excise Act, 1909 (copy held by PRS Legislative Research)](https://prsindia.org/files/bills_acts/acts_states/west-bengal/1909/1909WB5.pdf) | "shall be sold except under the authority and" |
+| Andaman and Nicobar Islands | Andaman and Nicobar Islands Excise Regulation, 2012 | "No person shall construct or establish any manufactory or warehouse or" |
+| Andhra Pradesh | Andhra Pradesh Excise Act, 1968, section 15 | "shall sell or buy any intoxicant except under the authority and in accordance with the terms and conditions of a license" |
+| Arunachal Pradesh | Arunachal Pradesh Excise Act, 1993 | "shall be sold except under the authority and subject to the terms and conditions of a license granted by the Excise Commissioner" |
+| Assam | Assam Excise Act, 2000 | "No intoxicant shall be sold except under the" |
+| Bihar | Bihar Prohibition and Excise Act, 2016: sale and drinking are BANNED, no licence for a new outlet | "possess, purchase, sell or consume any intoxicant or liquor" |
+| Chandigarh | Punjab Excise Act, 1914 as it applies in Chandigarh, section 26 | "shall be sold, except under the authority" |
+| Chhattisgarh | Chhattisgarh Excise Act, 1915 | "No intoxicant shall be sold except under" |
+| Dadra and Nagar Haveli and Daman and Diu | Goa Excise Duty Act, 1964 as it applies there | "shall be sold except under the authority of a licence issued under this Act" |
+| Delhi | Delhi Excise Act, 2009, section 11 (section 23: no sale below age 25) | "Prohibition of import, export, transport, manufacture, possession, sale, etc. of intoxicant" |
+| Goa | Goa Excise Duty Act, 1964, section 9 | "shall be sold except under the authority of a licence issued under this Act" |
+| Gujarat | Gujarat Prohibition Act, 1949, sections 12 and 13: sale is BANNED except under a permit or licence the Act names | "bottle any liquor for sale" |
+| Haryana | Punjab Excise Act, 1914 as it applies in Haryana | "shall be sold, except under the authority and subject to the terms" |
+| Himachal Pradesh | Himachal Pradesh Excise Act, 2011 | "No liquor shall be sold except under the authority and subject to the terms and conditions of a license granted" |
+| Jammu and Kashmir | Jammu and Kashmir Excise Act, 1958 Samvat, section 14 | "No liquor or intoxicating drug shall be sold without a licence from the Commissioner" |
+| Jharkhand | Bihar and Jharkhand Excise Act, 1915 | "except under the authority and subject to the terms and conditions of a licence granted in that behalf by the Collector" |
+| Karnataka | Karnataka Excise Act, 1965 | "No intoxicant shall be sold except under the authority and subject to the terms and conditions of a licence granted" |
+| Kerala | Abkari Act, 1077, section 15, as set out in the audit manual of the Accountant General, Kerala | "No sale of liquor can be conducted except under licence issued by competent authority" |
+| Ladakh | Jammu and Kashmir Excise Act as it applies in Ladakh, section 14 | "No liquor or intoxicating drug shall be sold without a licence from the" |
+| Lakshadweep | Lakshadweep Excise Regulation, 2026, section 10 (it replaced the 1979 ban) | "No person shall construct or establish any manufactory or warehouse" |
+| Madhya Pradesh | Madhya Pradesh Excise Act, 1915, section 17 | "be sold except under the authority and subject to the terms and conditions of licence granted in that behalf" |
+| Maharashtra | Maharashtra Prohibition Act, sections 12 and 13: sale only under a licence, permit or pass | "sell or buy liquor" |
+| Meghalaya | Meghalaya Excise Rules | "Licence for the sale of foreign liquor in a" |
+| Mizoram | Mizoram Liquor (Prohibition) Act, 2019 (changed since: ask what is allowed now) (PRS copy) | "No person, without licence or permit issued under the provisions of this Act or Rules made thereunder, shall" |
+| Nagaland | Nagaland Liquor Total Prohibition Act, 1989: sale is BANNED | "transport, import or posses liquor" |
+| Odisha | Odisha Excise Act, 2008 | "No intoxicant shall be sold except under the authority and without a licence" |
+| Puducherry | Puducherry Excise Act, 1970 | "No intoxicant shall be sold except under the authority and subject to the terms and conditions of a licence granted" |
+| Punjab | Punjab Excise Act, 1914, section 26 | "shall be sold except under the authority and subject to the terms and conditions of a license granted" |
+| Rajasthan | Rajasthan Excise Act, 1950, section 20 | "shall be sold without a Licence from the Excise Commissioner" |
+| Sikkim | Sikkim Excise Act, 1992, section 10 (PRS copy) | "The Excise Commissioner may grant a licence for" |
+| Tamil Nadu | Tamil Nadu Prohibition Act, 1937, section 17-C (the State's own corporation runs retail shops: ask before planning any outlet) (PRS copy) | "Exclusive privileges of manufacture, etc., may be granted" |
+| Telangana | Telangana Excise Act, 1968, section 15 | "No person shall sell or buy any intoxicant except" |
+| Tripura | Tripura Excise Act, 1987 | "shall be sold except under the authority and subject to the terms and conditions of a license granted in that behalf" |
+| Uttar Pradesh | United Provinces Excise Act, 1910, section 21 | "shall be sold without a license from the Collector" |
+| Uttarakhand | United Provinces Excise Act, 1910 as it applies in Uttarakhand, section 21 | "shall be sold without a licence from the Collector" |
+| West Bengal | Bengal Excise Act, 1909 (PRS copy) | "shall be sold except under the authority and" |
 
 <!-- page: legal/pages/state-building.md -->
 ### Get building and land use approval: the law of each State
@@ -2754,27 +2763,42 @@ Use only the row of the founder's own State, never another State's. A State that
 
 | State | Law | Words read there |
 |---|---|---|
-| Arunachal Pradesh | [Arunachal Pradesh Municipal Corporation Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/1aa90a14-4bc6-4dc2-9d06-55ecea5ea8e7/content) | "No person shall erect or commence to erect any building or execute any of the works specified in section 244 except with the previous sanction" |
-| Chhattisgarh | [Chhattisgarh Municipalities Act, 1961](https://indiacode.gov.in/server/api/core/bitstreams/8147f360-4eb6-436c-b8d5-d4664c6589cd/content) | "or construct or build any building without the sanction of the Council" |
-| Dadra and Nagar Haveli and Daman and Diu | [Goa Municipalities Act, 1968 as it applies there](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "Before beginning to construct any building, the person intending so to construct shall give to the Chief Officer notice" |
-| Delhi | [Delhi Municipal Corporation Act, 1957, section 332](https://indiacode.gov.in/items/6ff30e4e-94b7-4cd9-ae07-3f1125d6038c) | "No person shall erect or commence to erect any building, or execute any of the works specified in section 334 except with the previous sanction of the Commissioner" |
-| Goa | [Goa Municipalities Act, 1968](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "Before beginning to construct any building, the person intending so to construct shall give to the Chief Officer notice" |
-| Gujarat | [Gujarat Municipalities Act, 1963, section 155](https://indiacode.gov.in/server/api/core/bitstreams/447ab9d1-c532-4995-b5af-7c84cd5971ae/content) | "Before beginning to construct any building or to alter externally or add to any" |
-| Haryana | [Haryana Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/d0f2ee69-b3a3-40ae-aa1e-f409aeec7967/content) | "No person shall erect or commence to erect any building or execute" |
-| Himachal Pradesh | [Himachal Pradesh Municipal Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/c23a8d03-913b-4b89-986d-ba80f3203312/content) | "No person shall erect or re-erect or commence to erect or re-erect any building without the sanction of the municipality" |
-| Jammu and Kashmir | [Jammu and Kashmir Municipal Act, 2000](https://indiacode.gov.in/server/api/core/bitstreams/585c1a37-ec4f-4303-8c53-cb451e573b8f/content) | "No person shall erect or re-erect or commence to erect or re-erect any building without the sanction of the municipality" |
-| Karnataka | [Karnataka Municipalities Act, 1964](https://indiacode.gov.in/server/api/core/bitstreams/88bb70b5-5d45-4f45-a86b-16069f7f5bd2/content) | "no person shall construct or reconstruct any portion of any building, within the regular line of the public street without the permission" |
-| Kerala | [Kerala Municipality Act, 1994 (copy held by PRS Legislative Research)](https://prsindia.org/files/bills_acts/acts_states/kerala/1994/1994KERALA20.pdf) | "shall file an application to the Secretary, for approval of the building site and for permission to execute the work" |
-| Madhya Pradesh | [Madhya Pradesh Municipalities Act, 1961](https://indiacode.gov.in/server/api/core/bitstreams/db800603-87f8-418e-9763-da549da2e4ad/content) | "or construct or build any building without the sanction of the Council" |
-| Maharashtra | [Maharashtra Regional and Town Planning Act, 1966, section 44](https://indiacode.gov.in/items/6ae3cff8-30f6-4d6a-ad99-949245af89a7) | "intending to carry out any development on any land shall make an application in writing to the Planning Authority for permission" |
-| Manipur | [Manipur Municipalities Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/2092e4ae-70ba-4a3a-be74-7a9b5e7b0fef/content) | "No person shall erect, materially alter or re-erect or commence to erect, materially alter or re-erect any building without the sanction" |
-| Punjab | [Punjab Municipal Corporation Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content) | "execute any of the works specified in section 260 except with the previous sanction of the Commissioner" |
-| Rajasthan | [Rajasthan Municipalities Act, 2009](https://indiacode.gov.in/server/api/core/bitstreams/c4df815c-54f1-41dd-902b-3290f329e2e5/content) | "No person shall commence any type of construction without written permission of the Municipality" |
-| Sikkim | [Gangtok Municipal Corporation Act, 1975](https://indiacode.gov.in/server/api/core/bitstreams/f0870afb-b9de-4e2e-abbc-f7cab808f16c/content) | "Every person who intends to erect a building shall first submit an" |
-| Tamil Nadu | [Tamil Nadu Combined Development and Building Rules, 2019, application papers listed in the State gazette](https://www.stationeryprinting.tn.gov.in/extraordinary/2021/48_Ex_III_1a.pdf) | "Application for permission for building in Form-B as per" |
-| Telangana | [Greater Hyderabad Municipal Corporation Act, 1955 (Hyderabad; other towns follow the 2019 Act)](https://indiacode.gov.in/server/api/core/bitstreams/38c8b6c3-0f36-4ab8-9031-b982a69e4ec4/content) | "Every person who intends to erect a building shall" |
-| Uttar Pradesh | [Uttar Pradesh Urban Planning and Development Act, 1973, section 14](https://indiacode.gov.in/items/90be471b-926d-4844-bfda-a428fd9fc4d5) | "unless permission for such development has been obtained in writing from the" |
-| West Bengal | [West Bengal Municipal Corporation Act, 2006](https://indiacode.gov.in/server/api/core/bitstreams/ab65ef4f-6a89-49dc-bfd3-d03286e9ac8e/content) | "except with the previous sanction of the Commissioner and in accordance with the provisions" |
+| Andaman and Nicobar Islands | Port Blair Municipal Council Building Bye-Laws | "who intends to construct, reconstruct, alter or add to a building or demolish any building shall give notice" |
+| Andhra Pradesh | Andhra Pradesh Metropolitan Region and Urban Development Authorities Act, 2016 | "obtaining a Development Permission Order from the Metropolitan Commissioner" |
+| Arunachal Pradesh | Arunachal Pradesh Municipal Corporation Act, 2019 | "No person shall erect or commence to erect any building or execute any of the works specified in section 244 except with the previous sanction" |
+| Assam | Gauhati Municipal Corporation Act, 1969 (Guwahati) | "re-erect a building shall submit to the Corporation" |
+| Bihar | Bihar Urban Planning and Development Act, 2012 (PRS copy) | "no development or change of use of any land shall be undertaken or carried out in that area" |
+| Chandigarh | Capital of Punjab (Development and Regulation) Act, 1952 | "No person shall erect or occupy any building at Chandigarh in contravention of any building rules" |
+| Chhattisgarh | Chhattisgarh Municipalities Act, 1961 | "or construct or build any building without the sanction of the Council" |
+| Dadra and Nagar Haveli and Daman and Diu | Goa Municipalities Act, 1968 as it applies there | "Before beginning to construct any building, the person intending so to construct shall give to the Chief Officer notice" |
+| Delhi | Delhi Municipal Corporation Act, 1957, section 332 | "No person shall erect or commence to erect any building, or execute any of the works specified in section 334 except with the previous sanction of the Commissioner" |
+| Goa | Goa Municipalities Act, 1968 | "Before beginning to construct any building, the person intending so to construct shall give to the Chief Officer notice" |
+| Gujarat | Gujarat Municipalities Act, 1963, section 155 | "Before beginning to construct any building or to alter externally or add to any" |
+| Haryana | Haryana Municipal Corporation Act, 1994 | "No person shall erect or commence to erect any building or execute" |
+| Himachal Pradesh | Himachal Pradesh Municipal Act, 1994 | "No person shall erect or re-erect or commence to erect or re-erect any building without the sanction of the municipality" |
+| Jammu and Kashmir | Jammu and Kashmir Municipal Act, 2000 | "No person shall erect or re-erect or commence to erect or re-erect any building without the sanction of the municipality" |
+| Jharkhand | Jharkhand Municipal Act, 2011 | "No person shall construct, or commence to construct any building or any structure of a permanent nature" |
+| Karnataka | Karnataka Municipalities Act, 1964 | "no person shall construct or reconstruct any portion of any building, within the regular line of the public street without the permission" |
+| Kerala | Kerala Municipality Act, 1994 (PRS copy) | "shall file an application to the Secretary, for approval of the building site and for permission to execute the work" |
+| Ladakh | Jammu and Kashmir Control of Building Operations Act, 1988 as it applies in Ladakh, section 4 | "No person shall undertake or carry out the development of any site in any Municipal Area" |
+| Lakshadweep | Lakshadweep Town and Country Planning and Development Regulation, 2026 (this page starts it; read the Regulation for the permission) | "Lakshadweep Town and Country Planning and Development Regulation, 2026" |
+| Madhya Pradesh | Madhya Pradesh Municipalities Act, 1961 | "or construct or build any building without the sanction of the Council" |
+| Maharashtra | Maharashtra Regional and Town Planning Act, 1966, section 44 | "intending to carry out any development on any land shall make an application in writing to the Planning Authority for permission" |
+| Manipur | Manipur Municipalities Act, 1994 | "No person shall erect, materially alter or re-erect or commence to erect, materially alter or re-erect any building without the sanction" |
+| Meghalaya | Meghalaya Municipal Act, 1957 (PRS copy) | "re-erect any building without sanction of the Board" |
+| Mizoram | Mizoram Municipalities Act, 2007 (PRS copy) | "any person intends to construct or reconstruct a building he shall sent to the Executive Council" |
+| Nagaland | Nagaland Town and Country Planning Act, 1966 | "except with the permission of the Authority on a written application submitted for that purpose" |
+| Odisha | Odisha Municipal Act, 1950 | "any person intends to construct or re-construct a building he shall send to the Executive Officer" |
+| Puducherry | Puducherry Municipalities Act, 1973 | "construct or reconstruct a building other than a hut, he shall send to the Commissioner" |
+| Punjab | Punjab Municipal Corporation Act, 1976 | "execute any of the works specified in section 260 except with the previous sanction of the Commissioner" |
+| Rajasthan | Rajasthan Municipalities Act, 2009 | "No person shall commence any type of construction without written permission of the Municipality" |
+| Sikkim | Gangtok Municipal Corporation Act, 1975 | "Every person who intends to erect a building shall first submit an" |
+| Tamil Nadu | Tamil Nadu Combined Development and Building Rules, 2019, application papers listed in the State gazette | "Application for permission for building in Form-B as per" |
+| Telangana | Greater Hyderabad Municipal Corporation Act, 1955 (Hyderabad; other towns follow the 2019 Act) | "Every person who intends to erect a building shall" |
+| Tripura | Tripura Building Rules, 2017 | "No person shall erect a new building, or re-erect or make addition and / or alteration to any building" |
+| Uttar Pradesh | Uttar Pradesh Urban Planning and Development Act, 1973, section 14 | "unless permission for such development has been obtained in writing from the" |
+| Uttarakhand | Uttarakhand Urban and Country Planning and Development Act, 1973 | "carried out or continued in that area unless" |
+| West Bengal | West Bengal Municipal Corporation Act, 2006 | "except with the previous sanction of the Commissioner and in accordance with the provisions" |
 
 <!-- page: legal/pages/state-eating-house.md -->
 ### Check police eating house and local health permission: the law of each State
@@ -2783,16 +2807,34 @@ Use only the row of the founder's own State, never another State's. A State that
 
 | State | Law | Words read there |
 |---|---|---|
-| Arunachal Pradesh | [Arunachal Pradesh Municipal Corporation Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/1aa90a14-4bc6-4dc2-9d06-55ecea5ea8e7/content) | "keep any eating house, lodging house, hotel, boarding houses" |
-| Dadra and Nagar Haveli and Daman and Diu | [Goa Municipalities Act, 1968 as it applies there](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "restaurant, dining-saloon, refreshment room or for a like purpose" |
-| Delhi | [Delhi Municipal Corporation Act, 1957](https://indiacode.gov.in/server/api/core/bitstreams/ea6bbfc6-604c-490c-9395-d5c1c502725a/content) | "keep any eating house, lodging house, hotel, boarding house" |
-| Goa | [Goa Municipalities Act, 1968](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "restaurant, dining-saloon, refreshment room or for a like purpose" |
-| Himachal Pradesh | [Himachal Pradesh Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/5a3337d3-27f8-4bf2-ba73-cf1ae0fe00c2/content) | "keep any eating house, lodging house, hotel, boarding houses" |
-| Jammu and Kashmir | [Jammu and Kashmir Municipal Corporation Act, 2000](https://indiacode.gov.in/server/api/core/bitstreams/74731f72-68ad-4fcd-b94c-56ef85dc0db4/content) | "keep any eating house, lodging house, hotel, boarding house" |
-| Jharkhand | [Jharkhand Municipal Act, 2011](https://indiacode.gov.in/server/api/core/bitstreams/25f56509-8560-4182-80dd-6bbf64c31eea/content) | "restaurant, dining saloon, refreshment room or for a like purpose" |
-| Karnataka | [Karnataka Municipal Corporations Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/7c409b3e-be77-4431-a3b4-4d0b0e85b749/content) | "shop, coffee-house, cafe, restaurant, refreshment room, or any place, where the public are admitted" |
-| Maharashtra | [Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965 (the Police Act adds its own section 131-A)](https://indiacode.gov.in/server/api/core/bitstreams/3b395335-cd21-44aa-ae4c-8b444577229b/content) | "restaurant, dining saloon, refreshment room or for a like purpose" |
-| Punjab | [Punjab Municipal Corporation Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content) | "ing house, hotel, boarding house" |
+| Arunachal Pradesh | Arunachal Pradesh Municipal Corporation Act, 2019 | "keep any eating house, lodging house, hotel, boarding houses" |
+| Assam | Assam Municipal Corporation Act, 2022 (PRS copy) | "houses, hotels, theatres, cinema-houses and places of public amusement" |
+| Bihar | Bihar Municipal Act, 2007 (copy held by IELRC) | "goods transport depots, eating-houses, lodging" |
+| Chhattisgarh | Chhattisgarh Municipalities Act, 1961 | "establishing and running eating houses such as refreshment rooms" |
+| Dadra and Nagar Haveli and Daman and Diu | Goa Municipalities Act, 1968 as it applies there | "restaurant, dining-saloon, refreshment room or for a like purpose" |
+| Delhi | Delhi Municipal Corporation Act, 1957 | "keep any eating house, lodging house, hotel, boarding house" |
+| Goa | Goa Municipalities Act, 1968 | "restaurant, dining-saloon, refreshment room or for a like purpose" |
+| Gujarat | Gujarat Police Act, 1951 (registration with the police) | "certificate of registration in respect of eating house" |
+| Haryana | Haryana Municipal Corporation Act, 1994, section 335 | "Eating houses etc. not to be used without license from Commissioner" |
+| Himachal Pradesh | Himachal Pradesh Municipal Corporation Act, 1994 | "keep any eating house, lodging house, hotel, boarding houses" |
+| Jammu and Kashmir | Jammu and Kashmir Municipal Corporation Act, 2000 | "keep any eating house, lodging house, hotel, boarding house" |
+| Jharkhand | Jharkhand Municipal Act, 2011 | "restaurant, dining saloon, refreshment room or for a like purpose" |
+| Karnataka | Karnataka Municipal Corporations Act, 1976 | "shop, coffee-house, cafe, restaurant, refreshment room, or any place, where the public are admitted" |
+| Kerala | Kerala Places of Public Resort Act, 1963 | "to be used for public resort or entertainment without a licence" |
+| Madhya Pradesh | Madhya Pradesh Municipalities Act, 1961 | "establishing and running eating houses such as refreshment rooms" |
+| Maharashtra | Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965 (the Police Act adds its own section 131-A) | "restaurant, dining saloon, refreshment room or for a like purpose" |
+| Manipur | Manipur Municipalities Act, 1994, section 168 | "hotel or eating house" |
+| Meghalaya | Meghalaya Municipal Act, 1957 (PRS copy) | "hotel or eating house" |
+| Odisha | Odisha Urban Police Act, 2003 (registration with the police in cities under it) | "registration of eating houses including granting a certificate of registration in each case" |
+| Puducherry | Puducherry Municipalities Act, 1973, section 355 | "licence is for keeping hotels, restaurants, eating-houses" |
+| Punjab | Punjab Municipal Corporation Act, 1976 | "ing house, hotel, boarding house" |
+| Rajasthan | Rajasthan Municipalities Act, 2009 | "eating-houses, lodging-houses, hotels, theatres, cinema-houses and places of public amusement" |
+| Sikkim | Sikkim Municipalities Act, 2007 (PRS copy) | "hotels, theatres, cinema-houses, and places of public amusement" |
+| Tamil Nadu | Chennai City Police Act, 1888 (PRS copy) | "without obtaining a no objection certificate from the Commissioner" |
+| Telangana | Greater Hyderabad Municipal Corporation Act, 1955 (Hyderabad) | "Keeping of eating-houses" |
+| West Bengal | West Bengal Municipal Corporation Act, 2006, section 304 | "not to be kept without licence" |
+
+No separate order was found on 30 December 2026 for: Andaman and Nicobar Islands, Andhra Pradesh, Chandigarh, Ladakh, Mizoram, Tripura, Uttar Pradesh, Uttarakhand. The State's trade licence law still covers the place: see state-trade-licence.md. Hold this duty until the municipality and the police say in writing which rule they use.
 
 <!-- page: legal/pages/state-fire.md -->
 ### Get fire safety clearance: the law of each State
@@ -2801,32 +2843,40 @@ Use only the row of the founder's own State, never another State's. A State that
 
 | State | Law | Words read there |
 |---|---|---|
-| Andhra Pradesh | [Andhra Pradesh Fire Service Act, 1999, section 19](https://indiacode.gov.in/server/api/core/bitstreams/473d8822-8f41-41fb-84a9-5149d6c10eea/content) | "shall provide fire safety measures in it and maintain them in good repair and efficient condition at all times" |
-| Arunachal Pradesh | [Arunachal Pradesh Fire and Emergency Services Act, 1991, section 11](https://indiacode.gov.in/server/api/core/bitstreams/4397dc3d-3502-4f50-a72d-1801d8918cb4/content) | "owners or occupiers of premises in any area or of any class of premises" |
-| Assam | [Assam Fire Service Act, 1985, section 13 (warehouse or workshop licence)](https://indiacode.gov.in/server/api/core/bitstreams/08966eec-5f88-4180-8b01-7d17029bd956/content) | "No building or place shall be used as a" |
-| Bihar | [Bihar Fire Service Act, 2014](https://indiacode.gov.in/server/api/core/bitstreams/6571394f-6a1a-49a1-89fd-0315ad98bad2/content) | "the owners and occupiers of certain premises and buildings as specified in this behalf to ensure fire prevention and fire safety measures" |
-| Chandigarh | [Haryana Fire and Emergency Services Act, 2022 as it applies in Chandigarh](https://indiacode.gov.in/server/api/core/bitstreams/0292dd59-caa9-4706-adc4-b3d2ca644000/content) | "fire prevention and fire safety measures in accordance with the parameters laid down by the National" |
-| Chhattisgarh | [Chhattisgarh Fire and Emergency Service Act, 2018](https://indiacode.gov.in/server/api/core/bitstreams/57465059-1515-4cab-a407-985f9d8263dc/content) | "to take such fire prevention and fire safety measures as may be" |
-| Delhi | [Delhi Fire Service Act, 2007, section 25](https://indiacode.gov.in/server/api/core/bitstreams/37288bc4-94f9-4d73-8902-ddc7228c820c/content) | "to take such fire prevention and fire safety measures as may be prescribed" |
-| Goa | [Goa Fire Force Act, 1986, section 13](https://indiacode.gov.in/server/api/core/bitstreams/47bee12d-5821-4832-b055-2b6e11c8ad3c/content) | "require owners or occupiers of premises in any area or of any class of premises" |
-| Gujarat | [Gujarat Fire Prevention and Life Safety Measures Act, 2013](https://indiacode.gov.in/server/api/core/bitstreams/8511846b-945a-45e1-970f-8c65c6302570/content) | "shall appoint a fire safety officer, having such qualifications as may be" |
-| Haryana | [Haryana Fire and Emergency Services Act, 2022](https://indiacode.gov.in/server/api/core/bitstreams/1f88e1ec-93d4-4159-9161-740b1075b296/content) | "to provide fire prevention and fire safety measures in accordance with the parameters laid down by the National" |
-| Himachal Pradesh | [Himachal Pradesh Fire Fighting Services Act, 1984, section 9](https://indiacode.gov.in/server/api/core/bitstreams/36eea2e1-18e8-4ff1-8ab9-6eaf1b133b1a/content) | "owners or occupiers of premises in any area or of any class of premises" |
-| Jammu and Kashmir | [Jammu and Kashmir Fire Force Act, 1967, section 13](https://indiacode.gov.in/server/api/core/bitstreams/0aeefa23-c9d8-42b7-834f-0236878aaa68/content) | "owners or occupiers of premises in any area or of any class of premises" |
-| Karnataka | [Karnataka Fire Force Act, 1964, section 13](https://indiacode.gov.in/server/api/core/bitstreams/6e2b1a28-aa0e-434b-bd15-7d0d3a868656/content) | "requiring owners or occupiers of premises in any area or any class of" |
-| Kerala | [Kerala Fire Force Act, 1962, section 13](https://indiacode.gov.in/server/api/core/bitstreams/ed06ceef-171d-40f4-a686-1f492daaf116/content) | "owners or occupiers of premises in any area or of any class of premises" |
-| Ladakh | [Jammu and Kashmir Fire Force Act, 1967 as it applies in Ladakh, section 13](https://indiacode.gov.in/server/api/core/bitstreams/4c281b18-e18b-477a-a640-1b6e3cb858ba/content) | "owners or occupiers of premises in any area or of any class of premises" |
-| Maharashtra | [Maharashtra Fire Prevention and Life Safety Measures Act, 2006, section 3](https://indiacode.gov.in/server/api/core/bitstreams/4081d7a7-4a33-4ee7-bf88-ab7661f8c568/content) | "Owners or occupiers’ liability to provide for fire prevention and life safety measures" |
-| Meghalaya | [Meghalaya Fire and Emergency Services Act, 2012](https://indiacode.gov.in/server/api/core/bitstreams/07f5f1e4-f04b-4774-8d8a-55a91696b79c/content) | "or occupier thereof shall have previously obtained a license" |
-| Mizoram | [Mizoram Fire Service Act, 2013, section 13](https://indiacode.gov.in/server/api/core/bitstreams/8cc19307-d56e-4bf5-87ad-d054804129fb/content) | "require owners or occupiers of premises in any area or of any class of premises" |
-| Nagaland | [Nagaland Fire and Emergency Service Act, 2021, section 24](https://indiacode.gov.in/server/api/core/bitstreams/f32f93f3-aaef-40a2-9eed-45c788cafb6b/content) | "Owner or Occupiers liability to provide Fire Prevention and Life Safety Measures" |
-| Punjab | [Punjab Fire and Emergency Service Act, 2024](https://indiacode.gov.in/server/api/core/bitstreams/84c1cf26-199e-41dd-97b2-c75824d2ec8b/content) | "shall procure a Provisional Fire Safety Certificate and a Final Fire Safety Certificate from a Nominated Authority" |
-| Rajasthan | [Rajasthan Municipalities Act, 2009, section 255](https://indiacode.gov.in/items/93322bcb-21b1-43c8-b3a7-0422bc2e1786) | "require the owner or the occupier to obtain a no objection certificate in this behalf" |
-| Sikkim | [Sikkim Fire Service Act, 1981, section 20 (warehouse or workshop licence)](https://indiacode.gov.in/server/api/core/bitstreams/260610e9-454f-48c8-a607-6180eec122dc/content) | "No building or place shall be used as a warehouse or workshop unless" |
-| Telangana | [Telangana Fire Service Act, 1999, section 19](https://indiacode.gov.in/server/api/core/bitstreams/c87df5d1-6a72-4053-975d-cea286d2ad89/content) | "Owner’s or occupier’s liability to provide for fire prevention and fire safety measures" |
-| Uttar Pradesh | [Uttar Pradesh Fire and Emergency Services Act, 2022, section 26](https://indiacode.gov.in/server/api/core/bitstreams/108dd4d0-2ada-4adc-a7d3-5416aa95c56b/content) | "the fire safety certificate, issued under section 26 of this Act, shall be cancelled" |
-| Uttarakhand | [Uttarakhand Fire and Emergency Service, Fire Prevention and Fire Safety Act, 2016](https://indiacode.gov.in/server/api/core/bitstreams/48ae5f14-0a3b-4980-a54f-a2a43a60d2de/content) | "appoint a fire-safety officer, who shall ensure the compliance" |
-| West Bengal | [West Bengal Fire Services Act, 1950, section 12 (warehouse licence)](https://indiacode.gov.in/server/api/core/bitstreams/fbaade01-6143-4713-bf91-a04d948d36f2/content) | "unless the owner or occupier thereof shall have previously" |
+| Andhra Pradesh | Andhra Pradesh Fire Service Act, 1999, section 19 | "shall provide fire safety measures in it and maintain them in good repair and efficient condition at all times" |
+| Arunachal Pradesh | Arunachal Pradesh Fire and Emergency Services Act, 2026 (new: ask whether each part has started) (PRS copy) | "Owners or Occupiers liability to provide Fire prevention and Life Safety Measures" |
+| Assam | Assam Fire and Emergency Services Act, 2025 (replaces the 1985 Act) (PRS copy) (scan, page 14) | "Assam Fire and Emergency Services for grant of Fire Safety Certificate" |
+| Bihar | Bihar Fire Service Act, 2014 | "the owners and occupiers of certain premises and buildings as specified in this behalf to ensure fire prevention and fire safety measures" |
+| Chandigarh | Haryana Fire and Emergency Services Act, 2022 as it applies in Chandigarh | "fire prevention and fire safety measures in accordance with the parameters laid down by the National" |
+| Chhattisgarh | Chhattisgarh Fire and Emergency Service Act, 2018 | "to take such fire prevention and fire safety measures as may be" |
+| Dadra and Nagar Haveli and Daman and Diu | Goa, Daman and Diu Fire Force Act, 1986, section 13 | "owners or occupiers of premises in any area or of any class of premises" |
+| Delhi | Delhi Fire Service Act, 2007, section 25 | "to take such fire prevention and fire safety measures as may be prescribed" |
+| Goa | Goa Fire Force Act, 1986, section 13 | "require owners or occupiers of premises in any area or of any class of premises" |
+| Gujarat | Gujarat Fire Prevention and Life Safety Measures Act, 2013 | "shall appoint a fire safety officer, having such qualifications as may be" |
+| Haryana | Haryana Fire and Emergency Services Act, 2022 | "to provide fire prevention and fire safety measures in accordance with the parameters laid down by the National" |
+| Himachal Pradesh | Himachal Pradesh Fire Fighting Services Act, 1984, section 9 | "owners or occupiers of premises in any area or of any class of premises" |
+| Jammu and Kashmir | Jammu and Kashmir Fire Force Act, 1967, section 13 | "owners or occupiers of premises in any area or of any class of premises" |
+| Jharkhand | Jharkhand Fire Services Act, 2024 (new: ask whether each part has started) (PRS copy) | "of premises or buildings or erectors of pandals notified under" |
+| Karnataka | Karnataka Fire Force Act, 1964, section 13 | "requiring owners or occupiers of premises in any area or any class of" |
+| Kerala | Kerala Fire Force Act, 1962, section 13 | "owners or occupiers of premises in any area or of any class of premises" |
+| Ladakh | Jammu and Kashmir Fire Force Act, 1967 as it applies in Ladakh, section 13 | "owners or occupiers of premises in any area or of any class of premises" |
+| Lakshadweep | Lakshadweep Fire and Emergency Service Regulation, 2026 (new: ask whether each part has started) | "shall provide fire prevention and life safety measures as may be" |
+| Madhya Pradesh | Madhya Pradesh Fire and Emergency Services Act, 2026 (new: ask whether each part has started) (PRS copy) (scan, page 22) | "for issuance of fire plan approval or fire safety certificate" |
+| Maharashtra | Maharashtra Fire Prevention and Life Safety Measures Act, 2006, section 3 | "Owners or occupiers’ liability to provide for fire prevention and life safety measures" |
+| Manipur | Manipur Fire and Emergency Service Act, 2026 (new: ask whether each part has started) (PRS copy) | "of any such building shall provide fire prevention and life" |
+| Meghalaya | Meghalaya Fire and Emergency Services Act, 2012 | "or occupier thereof shall have previously obtained a license" |
+| Mizoram | Mizoram Fire Service Act, 2013, section 13 | "require owners or occupiers of premises in any area or of any class of premises" |
+| Nagaland | Nagaland Fire and Emergency Service Act, 2021, section 24 | "Owner or Occupiers liability to provide Fire Prevention and Life Safety Measures" |
+| Odisha | Odisha Fire Service Act, 1993 (PRS copy) | "shall obtained fire safety recommendations and fire safety certificate" |
+| Punjab | Punjab Fire and Emergency Service Act, 2024 | "shall procure a Provisional Fire Safety Certificate and a Final Fire Safety Certificate from a Nominated Authority" |
+| Rajasthan | Rajasthan Municipalities Act, 2009, section 255 | "require the owner or the occupier to obtain a no objection certificate in this behalf" |
+| Sikkim | Sikkim Fire and Emergency Services Act, 2023 (PRS copy) | "shall provide fire prevention and life safety measures therein" |
+| Tamil Nadu | Tamil Nadu Fire and Rescue Services Act, 2025, section 24 (PRS copy) | "obtain a fire licence for Category A buildings or a fire safety certificate for Category B buildings" |
+| Telangana | Telangana Fire Service Act, 1999, section 19 | "Owner’s or occupier’s liability to provide for fire prevention and fire safety measures" |
+| Tripura | Tripura Fire and Emergency Services Act, 2022 (PRS copy) (scan, page 13) | "premises shall obtain Fire Safety Certificate otherwise known as Fire No-Objection Certificate" |
+| Uttar Pradesh | Uttar Pradesh Fire and Emergency Services Act, 2022, section 26 | "the fire safety certificate, issued under section 26 of this Act, shall be cancelled" |
+| Uttarakhand | Uttarakhand Fire and Emergency Service, Fire Prevention and Fire Safety Act, 2016 | "appoint a fire-safety officer, who shall ensure the compliance" |
+| West Bengal | West Bengal Fire Services Act, 1950, section 12 (warehouse licence) | "unless the owner or occupier thereof shall have previously" |
 
 <!-- page: legal/pages/state-outdoor-ads.md -->
 ### Get permission for advertisements on vehicles, walls or public places: the law of each State
@@ -2835,22 +2885,39 @@ Use only the row of the founder's own State, never another State's. A State that
 
 | State | Law | Words read there |
 |---|---|---|
-| Arunachal Pradesh | [Arunachal Pradesh Municipal Corporation Act, 2019, section 132](https://indiacode.gov.in/server/api/core/bitstreams/1aa90a14-4bc6-4dc2-9d06-55ecea5ea8e7/content) | "No advertisement shall be erected, exhibited, fixed or retained upon or over any land, building, wall" |
-| Delhi | [Delhi Municipal Corporation Act, 1957, section 143](https://indiacode.gov.in/items/16ea4074-15ce-4d2e-aab7-ca9541338440) | "No advertisement shall be erected, exhibited, fixed or retained upon or over any land, building, wall, hoarding, frame, post or structure" |
-| Haryana | [Haryana Municipal Act, 1973](https://indiacode.gov.in/server/api/core/bitstreams/c20fd460-9b4e-4813-bf31-783295e4ff4c/content) | "other paper or means of advertisement against or upon any" |
-| Himachal Pradesh | [Himachal Pradesh Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/5a3337d3-27f8-4bf2-ba73-cf1ae0fe00c2/content) | "No advertisement shall be erected, exhibited, fixed or" |
-| Jammu and Kashmir | [Jammu and Kashmir Municipal Corporation Act, 2000, section 116](https://indiacode.gov.in/server/api/core/bitstreams/74731f72-68ad-4fcd-b94c-56ef85dc0db4/content) | "No advertisement shall be erected, exhibited, fixed or" |
-| Jharkhand | [Jharkhand Municipal Act, 2011, section 171](https://indiacode.gov.in/server/api/core/bitstreams/25f56509-8560-4182-80dd-6bbf64c31eea/content) | "No person shall erect, exhibit, fix or retain upon or over any land, building, wall, hoarding, frame post, kiosk" |
-| Karnataka | [Karnataka Municipal Corporations Act, 1976, section 135](https://indiacode.gov.in/server/api/core/bitstreams/7c409b3e-be77-4431-a3b4-4d0b0e85b749/content) | "Prohibition of advertisements without written permission of Commissioner" |
-| Maharashtra | [Mumbai Municipal Corporation Act, section 328 (Mumbai; other cities have their own corporation law)](https://indiacode.gov.in/server/api/core/bitstreams/3fd176ba-4ea7-4cdf-be0d-5d8c101f4fbd/content) | "without the written permission of the Commissioner, erect, fix or retain any sky-sign" |
-| Puducherry | [Puducherry Municipalities Act, 1973, section 153](https://indiacode.gov.in/server/api/core/bitstreams/103bb32a-c1d0-41c5-be3e-a87a63c85266/content) | "Prohibition of advertisements without written permission" |
-| Punjab | [Punjab Municipal Corporation Act, 1976, section 123](https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content) | "No advertisement shall be erected, exhibited, fixed or retained upon or over any land, building, wall" |
-| Tamil Nadu | [Tamil Nadu Urban Local Bodies Rules, 2023](https://tnurbantree.tn.gov.in/sivagangai/wp-content/uploads/sites/38/2023/07/2023-Service-Rules-404-pages.pdf) | "The licence to erect hoardings granted under" |
-| Telangana | [Greater Hyderabad Municipal Corporation Act, 1955 (Hyderabad; other towns follow the 2019 Act)](https://indiacode.gov.in/server/api/core/bitstreams/38c8b6c3-0f36-4ab8-9031-b982a69e4ec4/content) | "erect, exhibit, fix or retain any" |
-| Tripura | [Tripura Municipal Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/70c19afd-9a6e-4cbb-b00d-153f599ff906/content) | "without obtaining licence from the municipality" |
-| Uttar Pradesh | [Uttar Pradesh Municipal Corporation Act, 1959, section 193](https://indiacode.gov.in/items/6158ec3d-1a93-4447-b69f-0cf2e7dfe1a6) | "erected, exhibited, fixed or retained upon or over any land, building, wall, hoarding or structure within the City" |
-| Uttarakhand | [Uttar Pradesh Municipal Corporation Act, 1959 as it applies in Uttarakhand, section 193](https://indiacode.gov.in/server/api/core/bitstreams/064752d2-7b39-41db-957f-ac0d50c0e464/content) | "No advertisement shall, after the levy of the tax under section 192 has" |
-| West Bengal | [West Bengal Municipal Corporation Act, 2006, sections 143 and 144](https://indiacode.gov.in/server/api/core/bitstreams/ab65ef4f-6a89-49dc-bfd3-d03286e9ac8e/content) | "Licence for use of site for the purpose of advertisement" |
+| Andaman and Nicobar Islands | Andaman and Nicobar Islands (Municipal) Regulation, 1994 | "or means of advertisement against" |
+| Andhra Pradesh | Andhra Pradesh Panchayat Raj Act, 1994, section 63 (cities follow the Hyderabad Municipal Corporations Act, 1955) | "without written permission of executive authority" |
+| Arunachal Pradesh | Arunachal Pradesh Municipal Corporation Act, 2019, section 132 | "No advertisement shall be erected, exhibited, fixed or retained upon or over any land, building, wall" |
+| Assam | Assam Municipal Corporation Act, 2022, section 135 (PRS copy) | "No person shall erect, exhibit, fix or retain upon or over any land, building, wall, hoarding" |
+| Bihar | Bihar Municipal Act, 2007, section 145 (copy held by IELRC) | "No person shall erect, exhibit, fix or retain upon or over any land, building, wall, hoarding" |
+| Chandigarh | Capital of Punjab (Development and Regulation) Act, 1952 | "the sites on which such advertisements may be displayed" |
+| Chhattisgarh | Chhattisgarh Municipal Corporation Act, 1956 | "means of advertisement against or upon any street, building, wall" |
+| Dadra and Nagar Haveli and Daman and Diu | Dadra and Nagar Haveli Municipal Council (Tax on Advertisement) Rules, 2018 | "shall have to take written permission of the Chief Officer" |
+| Delhi | Delhi Municipal Corporation Act, 1957, section 143 | "No advertisement shall be erected, exhibited, fixed or retained upon or over any land, building, wall, hoarding, frame, post or structure" |
+| Goa | Goa Prevention of Defacement of Property Act, 1988 (the municipality or panchayat gives the permission for a board) | "defaces any property in public view by defacing" |
+| Gujarat | Gujarat Municipalities Act, 1963 (city corporations follow the 1949 Act: ask the city) | "placard or other paper or means of advertisement against or upon any building" |
+| Haryana | Haryana Municipal Act, 1973 | "other paper or means of advertisement against or upon any" |
+| Himachal Pradesh | Himachal Pradesh Municipal Corporation Act, 1994 | "No advertisement shall be erected, exhibited, fixed or" |
+| Jammu and Kashmir | Jammu and Kashmir Municipal Corporation Act, 2000, section 116 | "No advertisement shall be erected, exhibited, fixed or" |
+| Jharkhand | Jharkhand Municipal Act, 2011, section 171 | "No person shall erect, exhibit, fix or retain upon or over any land, building, wall, hoarding, frame post, kiosk" |
+| Karnataka | Karnataka Municipal Corporations Act, 1976, section 135 | "Prohibition of advertisements without written permission of Commissioner" |
+| Ladakh | Jammu and Kashmir Municipal Act, 2000 as it applies in Ladakh, section 192 | "notice placard or other paper or means of advertisement against" |
+| Madhya Pradesh | Madhya Pradesh Municipalities Act, 1961 | "or any other paper or means of advertisement against or upon any building" |
+| Maharashtra | Mumbai Municipal Corporation Act, section 328 (Mumbai; other cities have their own corporation law) | "without the written permission of the Commissioner, erect, fix or retain any sky-sign" |
+| Manipur | Manipur Properties and Open Places (Prevention of Defacement and Disfigurement) Act, 2023, section 3 (PRS copy) (scan, page 4) | "advertisement without the written permission of the Competent Authority" |
+| Mizoram | Mizoram Municipalities Act, 2007 (PRS copy) | "Prohibition of advertisement without written permission of Chairman" |
+| Nagaland | Nagaland Prevention of Defacement of Property Act, 1985 (the municipality or town council gives the permission for a board) | "whoever defaces any property in public view by writing or marking" |
+| Odisha | Odisha Municipal Act, 1950 (the municipality's own bye-laws set the permission) | "for the prohibition and regulation of advertisements in public roads or parks" |
+| Puducherry | Puducherry Municipalities Act, 1973, section 153 | "Prohibition of advertisements without written permission" |
+| Punjab | Punjab Municipal Corporation Act, 1976, section 123 | "No advertisement shall be erected, exhibited, fixed or retained upon or over any land, building, wall" |
+| Rajasthan | Rajasthan Municipalities Act, 2009 | "used for erecting hoardings or any other structures for advertisement" |
+| Sikkim | Sikkim Municipalities Act, 2007 (PRS copy) | "No person shall erect, exhibit, fix, or retain upon or over any land, building" |
+| Tamil Nadu | Tamil Nadu Urban Local Bodies Rules, 2023 | "The licence to erect hoardings granted under" |
+| Telangana | Greater Hyderabad Municipal Corporation Act, 1955 (Hyderabad; other towns follow the 2019 Act) | "erect, exhibit, fix or retain any" |
+| Tripura | Tripura Municipal Act, 1994 | "without obtaining licence from the municipality" |
+| Uttar Pradesh | Uttar Pradesh Municipal Corporation Act, 1959, section 193 | "erected, exhibited, fixed or retained upon or over any land, building, wall, hoarding or structure within the City" |
+| Uttarakhand | Uttar Pradesh Municipal Corporation Act, 1959 as it applies in Uttarakhand, section 193 | "No advertisement shall, after the levy of the tax under section 192 has" |
+| West Bengal | West Bengal Municipal Corporation Act, 2006, sections 143 and 144 | "Licence for use of site for the purpose of advertisement" |
 
 <!-- page: legal/pages/state-shops.md -->
 ### Register the shop or office: the law of each State
@@ -2859,33 +2926,38 @@ Use only the row of the founder's own State, never another State's. A State that
 
 | State | Law | Words read there |
 |---|---|---|
-| Andhra Pradesh | [Andhra Pradesh Shops and Establishments Act, 1988](https://indiacode.gov.in/server/api/core/bitstreams/9e5453b8-7064-4e7b-8c30-d63ac9875bfa/content) | "On receipt of such statement, the Inspector shall register the establishment in the register of establishments" |
-| Assam | [Assam Shops and Establishment Act, 2022 (5 or more workers)](https://indiacode.gov.in/server/api/core/bitstreams/de45a95c-9135-4e01-a958-a644c6a57169/content) | "establishment employing five or more workers shall" |
-| Bihar | [Bihar Shops and Establishments Act, 1953, section 6 (the State rules carry the form)](https://indiacode.gov.in/server/api/core/bitstreams/85de6d84-55df-4fdb-9c9f-056e40366636/content) | "may make rules requiring the registration of establishment or any class of establishments" |
-| Chandigarh | [Punjab Shops and Commercial Establishments Act, 1958 as it applies in Chandigarh](https://indiacode.gov.in/server/api/core/bitstreams/9f31b638-b36e-442d-95d9-19158b950662/content) | "prescribed authority concerned a statement in the prescribed form containing" |
-| Chhattisgarh | [Chhattisgarh Shops and Establishments Act (10 or more workers)](https://indiacode.gov.in/server/api/core/bitstreams/ba082721-bf7c-451f-95c7-2dd391efcc4b/content) | "employing ten or more workers, shall make an application for registration" |
-| Dadra and Nagar Haveli and Daman and Diu | [Goa, Daman and Diu Shops and Establishments Act, 1973, section 3](https://indiacode.gov.in/server/api/core/bitstreams/4d6bbae4-a265-4dac-b9a3-38b433a703db/content) | "shall send to the Inspector concerned, a statement in the prescribed form together with such fees as may be prescribed" |
-| Delhi | [Delhi Shops and Establishments Act, 1954, section 5](https://indiacode.gov.in/server/api/core/bitstreams/956ac45e-8b35-4a9e-8934-28ceb1f8ae8e/content) | "the occupier of every establishment shall send to the Chief Inspector a statement in a prescribed form" |
-| Goa | [Goa Shops and Establishments Act (20 or more workers)](https://indiacode.gov.in/server/api/core/bitstreams/06f925ab-f9ec-4f7f-a17b-ca51af9a361d/content) | "the employer of every establishment employing twenty or more workers shall submit application online in a prescribed form for registration" |
-| Gujarat | [Gujarat Shops and Establishments Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/c78e3a90-bc51-4ab5-8feb-029d4a891e44/content) | "the employer of every shop and establishment shall submit an application in a prescribed form for registration to the concerned Inspector" |
-| Haryana | [Punjab Shops and Commercial Establishments Act, 1958 as it applies in Haryana, section 13](https://indiacode.gov.in/server/api/core/bitstreams/d99d9d5a-17a2-465f-bf6d-7a776ad8b144/content) | "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed" |
-| Himachal Pradesh | [Himachal Pradesh Shops and Commercial Establishments Act, 1969, section 13](https://indiacode.gov.in/server/api/core/bitstreams/9ac5be96-10dd-4e72-9b95-e603bd07f4cb/content) | "the employer of every establishment shall send to the prescribed authority a statement in the prescribed form" |
-| Jammu and Kashmir | [Jammu and Kashmir Shops and Establishments (Licensing, Regulation and Registration) Act, 2025](https://indiacode.gov.in/server/api/core/bitstreams/c79908bc-04a9-47aa-b4d2-b592b170f90f/content) | "within a period of sixty days from the date of its commencement of trade or business" |
-| Jharkhand | [Jharkhand Shops and Establishments Act, 1953, section 6 (the State rules carry the form)](https://indiacode.gov.in/server/api/core/bitstreams/55c7d0fe-c17c-46a8-805a-a93c845cc0ab/content) | "may make rules requiring the registration of establishment or any class of establishments" |
-| Karnataka | [Karnataka Shops and Commercial Establishments Act, 1961, section 4](https://indiacode.gov.in/server/api/core/bitstreams/81bcd49c-81d1-483f-9cb3-5476653fc368/content) | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form" |
-| Kerala | [Kerala Shops and Commercial Establishments Act, 1960, section 5A](https://indiacode.gov.in/server/api/core/bitstreams/fc5e4124-550b-45f4-9029-415796985be3/content) | "The employer of every establishment shall make an application to" |
-| Maharashtra | [Maharashtra Shops and Establishments Act, 2017, section 6 (10 or more workers; fewer send an intimation under section 7)](https://indiacode.gov.in/items/74d64248-5a97-4004-a3d5-36ae4b1fd610) | "the employer of every establishment employing ten or more workers shall submit application online in a prescribed form for registration to the Facilitator" |
-| Meghalaya | [Meghalaya Shops and Establishments Act, section 3](https://indiacode.gov.in/items/750e71c6-a6e5-43ff-80d4-30b62942d2b4) | "Every establishment shall be registered under this Act" |
-| Nagaland | [Nagaland Shops and Establishment Act, 1985, section 36 (renewed every 12 months)](https://indiacode.gov.in/server/api/core/bitstreams/33087b7f-9dfe-4802-aeca-c5e97ed873b9/content) | "Every employer shall have his establishment registered under this Act" |
-| Odisha | [Odisha Shops and Commercial Establishments Act, 1956, section 4](https://indiacode.gov.in/server/api/core/bitstreams/18de6c5e-9553-49e4-bff2-06740ddd17fc/content) | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form" |
-| Puducherry | [Puducherry Shops and Establishments Act, 1964, section 7](https://indiacode.gov.in/server/api/core/bitstreams/833b0013-1cc7-4c35-b4ef-9d3c8fc63eab/content) | "every employer shall send to the Inspector a statement in such form" |
-| Punjab | [Punjab Shops and Commercial Establishments Act, 1958, section 13](https://indiacode.gov.in/server/api/core/bitstreams/8f4d558c-ae91-4a1e-bba8-682360db4806/content) | "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed form" |
-| Rajasthan | [Rajasthan Shops and Commercial Establishments Act, 1958, section 4](https://indiacode.gov.in/server/api/core/bitstreams/dfca6482-b787-4e70-9708-063b911bdbc4/content) | "the employer of every establishment shall send to the Inspector of the area concerned a statement in the prescribed form" |
-| Sikkim | [Sikkim Shops and Commercial Establishments Act, 1983](https://indiacode.gov.in/server/api/core/bitstreams/f4ef1df3-8b13-460b-8b3c-3b72b685171a/content) | "the employer shall send to the Chief Inspector, a statement in a prescribed form" |
-| Telangana | [Telangana Shops and Establishments Act, 1988](https://indiacode.gov.in/server/api/core/bitstreams/80b6116c-88cf-4f5f-bae5-bef1e039a6f7/content) | "send to the Inspector concerned a statement containing such particulars, together with such fees" |
-| Uttar Pradesh | [UP Dookan Aur Vanijya Adhishthan Adhiniyam, 1962, section 4-B (20 or more employees)](https://indiacode.gov.in/server/api/core/bitstreams/235062bb-032b-42c0-83c1-9b722dfce9d7/content) | "Every owner of a shop or commercial establishment, where twenty or more employees are working" |
-| Uttarakhand | [Uttarakhand Shops and Establishments Act (10 or more employees)](https://indiacode.gov.in/server/api/core/bitstreams/387e5e76-6a2b-42d8-a852-f3b22bf76d21/content) | "shall apply for registration in such form and procedure as may be prescribed" |
-| West Bengal | [West Bengal Shops and Establishments Act, 1963](https://indiacode.gov.in/server/api/core/bitstreams/fe882c7c-964b-4ef2-aa63-1a462d86665d/content) | "issue a fresh certificate of registration, if necessary" |
+| Andaman and Nicobar Islands | Andaman and Nicobar Islands Shops and Establishment Regulation, 2004 as changed in 2025 | "Officer for registration of the establishment in the prescribed form" |
+| Andhra Pradesh | Andhra Pradesh Shops and Establishments Act, 1988 | "On receipt of such statement, the Inspector shall register the establishment in the register of establishments" |
+| Assam | Assam Shops and Establishment Act, 2022 (5 or more workers) | "establishment employing five or more workers shall" |
+| Bihar | Bihar repealed its 2025 shops Act in 2026: ask the Labour Department which registration remains (PRS copy) | "it has become necessary to repeal the Bihar Shops and Establishments" |
+| Chandigarh | Punjab Shops and Commercial Establishments Act, 1958 as it applies in Chandigarh (since 2025: 20 or more workers register, fewer send a notice within 6 months) | "prescribed authority concerned a statement in the prescribed form containing" |
+| Chhattisgarh | Chhattisgarh Shops and Establishments Act (10 or more workers) | "employing ten or more workers, shall make an application for registration" |
+| Dadra and Nagar Haveli and Daman and Diu | Goa, Daman and Diu Shops and Establishments Act, 1973, section 3 | "shall send to the Inspector concerned, a statement in the prescribed form together with such fees as may be prescribed" |
+| Delhi | Delhi Shops and Establishments Act, 1954, section 5 | "the occupier of every establishment shall send to the Chief Inspector a statement in a prescribed form" |
+| Goa | Goa Shops and Establishments Act (20 or more workers) | "the employer of every establishment employing twenty or more workers shall submit application online in a prescribed form for registration" |
+| Gujarat | Gujarat Shops and Establishments Act, 2019 | "the employer of every shop and establishment shall submit an application in a prescribed form for registration to the concerned Inspector" |
+| Haryana | Punjab Shops and Commercial Establishments Act, 1958 as it applies in Haryana, section 13 | "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed" |
+| Himachal Pradesh | Himachal Pradesh Shops and Commercial Establishments Act, 1969, section 13 | "the employer of every establishment shall send to the prescribed authority a statement in the prescribed form" |
+| Jammu and Kashmir | Jammu and Kashmir Shops and Establishments (Licensing, Regulation and Registration) Act, 2025 | "within a period of sixty days from the date of its commencement of trade or business" |
+| Jharkhand | Jharkhand Shops and Establishments Act, 1953, section 6 (the State rules carry the form) | "may make rules requiring the registration of establishment or any class of establishments" |
+| Karnataka | Karnataka Shops and Commercial Establishments Act, 1961, section 4 | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form" |
+| Kerala | Kerala Shops and Commercial Establishments Act, 1960, section 5A | "The employer of every establishment shall make an application to" |
+| Madhya Pradesh | Madhya Pradesh Shops and Establishments Act, 1958, section 6 (changed in 2014 and 2025: ask for the current limit of workers) (PRS copy) (scan, page 8) | "its employer shall send to the Inspector of the area concerned a statement" |
+| Maharashtra | Maharashtra Shops and Establishments Act, 2017, section 6 (10 or more workers; fewer send an intimation under section 7) | "the employer of every establishment employing ten or more workers shall submit application online in a prescribed form for registration to the Facilitator" |
+| Manipur | Manipur Shops and Establishment Act, 2023 (10 or more workers) (PRS copy) (scan, page 6) | "employing ten or more workers, shall make an application for" |
+| Meghalaya | Meghalaya Shops and Establishments Act, section 3 | "Every establishment shall be registered under this Act" |
+| Nagaland | Nagaland Shops and Establishment Act, 1985, section 36 (renewed every 12 months) | "Every employer shall have his establishment registered under this Act" |
+| Odisha | Odisha Shops and Commercial Establishments Act, 1956, section 4 | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form" |
+| Puducherry | Puducherry Shops and Establishments Act, 1964, section 7 | "every employer shall send to the Inspector a statement in such form" |
+| Punjab | Punjab Shops and Commercial Establishments Act, 1958, section 13 (since 2025: 20 or more workers register, fewer send a notice within 6 months) | "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed form" |
+| Rajasthan | Rajasthan Shops and Commercial Establishments Act, 1958, section 4 | "the employer of every establishment shall send to the Inspector of the area concerned a statement in the prescribed form" |
+| Sikkim | Sikkim Shops and Commercial Establishments Act, 1983 | "the employer shall send to the Chief Inspector, a statement in a prescribed form" |
+| Tamil Nadu | Tamil Nadu Shops and Establishments Act, 1947: registration steps of the Labour Department | "Step by Step Procedure for filling the application" |
+| Telangana | Telangana Shops and Establishments Act, 1988 | "send to the Inspector concerned a statement containing such particulars, together with such fees" |
+| Tripura | Tripura Shops and Establishments Act, 1970 (its registration section 16 is omitted; the duty to keep records stays) | "In every shop or establishment the shop-keeper or employer concerned shall" |
+| Uttar Pradesh | UP Dookan Aur Vanijya Adhishthan Adhiniyam, 1962, section 4-B (20 or more employees) | "Every owner of a shop or commercial establishment, where twenty or more employees are working" |
+| Uttarakhand | Uttarakhand Shops and Establishments Act (10 or more employees) | "shall apply for registration in such form and procedure as may be prescribed" |
+| West Bengal | West Bengal Shops and Establishments Act, 1963 | "issue a fresh certificate of registration, if necessary" |
 
 <!-- page: legal/pages/state-spa-rules.md -->
 ### Check spa and massage permission: the law of each State
@@ -2894,8 +2966,12 @@ Use only the row of the founder's own State, never another State's. A State that
 
 | State | Law | Words read there |
 |---|---|---|
-| Delhi | [Delhi Home Department guidelines of 2021 for spa and massage centres](https://home.delhi.gov.in/sites/default/files/home/circulars-orders/guidelines_spa.pdf) | "Guidelines are, hereby, prescribed for issue of Health Trade Licence and operation of Spa/Massage centres in Delhi" |
-| Tamil Nadu | [Greater Chennai Corporation notification of 27 February 2019 on beauty parlours, spas and massage parlours](https://www.stationeryprinting.tn.gov.in/gazette/2019/9_III_2.pdf) | "Separate license for conducting massage / spa shall be granted by the Corporation / District authority" |
+| Delhi | Delhi Home Department guidelines of 2021 for spa and massage centres | "Guidelines are, hereby, prescribed for issue of Health Trade Licence and operation of Spa/Massage centres in Delhi" |
+| Goa | Goa Public Health Act, 1985, sections 29 to 29B, with rules 15A and 15B of the 1987 Rules | "massage parlour/spa is being run and also the registers that are required to be maintained" |
+| Maharashtra | Maharashtra Government Resolution of 2 December 2026 on spa and massage centres | "Licence Certificate of the Spa/Massage Centre shall be prominently displayed at the main entrance" |
+| Tamil Nadu | Greater Chennai Corporation notification of 27 February 2019 on beauty parlours, spas and massage parlours | "Separate license for conducting massage / spa shall be granted by the Corporation / District authority" |
+
+No separate order was found on 30 December 2026 for: Andaman and Nicobar Islands, Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Ladakh, Madhya Pradesh, Manipur, Meghalaya, Mizoram, Odisha, Puducherry, Punjab, Rajasthan, Sikkim, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. The State's trade licence law still covers the place: see state-trade-licence.md. Hold this duty until the municipality and the police say in writing which rule they use.
 
 <!-- page: legal/pages/state-trade-licence.md -->
 ### Get the local trade licence: the law of each State
@@ -2904,26 +2980,40 @@ Use only the row of the founder's own State, never another State's. A State that
 
 | State | Law | Words read there |
 |---|---|---|
-| Arunachal Pradesh | [Arunachal Pradesh Municipal Corporation Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/1aa90a14-4bc6-4dc2-9d06-55ecea5ea8e7/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
-| Dadra and Nagar Haveli and Daman and Diu | [Goa Municipalities Act, 1968 as it applies there](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "except under and in accordance with the conditions of a licence granted under the provisions of the bye-laws" |
-| Delhi | [New Delhi Municipal Council Act, 1994 (the city corporation has its own like section 417)](https://indiacode.gov.in/server/api/core/bitstreams/6cf3cc7a-27ec-4ab6-aff7-9729393be945/content) | "with the terms of a licence granted by the Chairperson in this behalf" |
-| Goa | [Goa Municipalities Act, 1968](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "except under and in accordance with the conditions of a licence granted under the provisions of the bye-laws" |
-| Haryana | [Haryana Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/d0f2ee69-b3a3-40ae-aa1e-f409aeec7967/content) | "following purposes without or otherwise than in conformity with the terms of a" |
-| Himachal Pradesh | [Himachal Pradesh Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/5a3337d3-27f8-4bf2-ba73-cf1ae0fe00c2/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
-| Jammu and Kashmir | [Jammu and Kashmir Municipal Corporation Act, 2000](https://indiacode.gov.in/server/api/core/bitstreams/74731f72-68ad-4fcd-b94c-56ef85dc0db4/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
-| Jharkhand | [Jharkhand Municipal Act, 2011](https://indiacode.gov.in/server/api/core/bitstreams/25f56509-8560-4182-80dd-6bbf64c31eea/content) | "purposes mentioned in the Schedule without or otherwise than in conformity with the terms of a license granted by the Municipal Commissioner" |
-| Karnataka | [Karnataka Municipal Corporations Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/7c409b3e-be77-4431-a3b4-4d0b0e85b749/content) | "without a licence obtained from the Commissioner and except in accordance" |
-| Kerala | [Kerala Panchayat Raj Act, 1994, section 232 (copy held by PRS Legislative Research; towns follow section 447 of the Municipality Act)](https://prsindia.org/files/bills_acts/acts_states/kerala/1994/1994KERALA13.pdf) | "Purpose for which places may not be used without a license" |
-| Madhya Pradesh | [Madhya Pradesh Municipal Corporation Act, 1956](https://indiacode.gov.in/server/api/core/bitstreams/e13cb633-ab82-4ce4-a65e-bece32c1b051/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
-| Maharashtra | [Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965](https://indiacode.gov.in/server/api/core/bitstreams/3b395335-cd21-44aa-ae4c-8b444577229b/content) | "No person shall use any premises in the municipal area for any of the purposes specified in Schedule VII except under" |
-| Manipur | [Manipur Municipalities Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/2092e4ae-70ba-4a3a-be74-7a9b5e7b0fef/content) | "no place shall be used without a licence" |
-| Puducherry | [Puducherry Municipalities Act, 1973, Schedule III](https://indiacode.gov.in/server/api/core/bitstreams/103bb32a-c1d0-41c5-be3e-a87a63c85266/content) | "shall be used for any one or more of the purposes specified in Schedule III without the licence of the Commissioner" |
-| Punjab | [Punjab Municipal Corporation Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content) | "poses without or otherwise than in conformity with the terms of a licence granted by the Commissioner in this behalf" |
-| Tamil Nadu | [Tamil Nadu Urban Local Bodies Rules, 2023, rule 289](https://tnurbantree.tn.gov.in/sivagangai/wp-content/uploads/sites/38/2023/07/2023-Service-Rules-404-pages.pdf) | "No person shall carry on any trade or business mentioned in Schedules I, II or III" |
-| Telangana | [Telangana Municipalities Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/0981f9f8-6e27-437b-80fb-fff2017f60c1/content) | "no place within the limits of the town shall be used for anyone or more of the purposes specified in the rules" |
-| Tripura | [Tripura Municipal Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/70c19afd-9a6e-4cbb-b00d-153f599ff906/content) | "No person shall use or allow to be used any premises for any" |
-| Uttar Pradesh | [Uttar Pradesh Municipal Corporation Act, 1959, section 438](https://indiacode.gov.in/items/cf861ef3-8c1d-42c2-a07c-b7bcf43e8082) | "Except under and in conformity with the terms and conditions of a licence granted by the" |
-| West Bengal | [West Bengal Municipal Corporation Act, 2006, Schedule IV](https://indiacode.gov.in/server/api/core/bitstreams/ab65ef4f-6a89-49dc-bfd3-d03286e9ac8e/content) | "No person shall use, or shall permit to be used, any premises for any of" |
+| Andaman and Nicobar Islands | Andaman and Nicobar Islands (Municipal) Regulation, 1994 | "by the Municipality which shall be renewable" |
+| Andhra Pradesh | Andhra Pradesh Panchayat Raj Act, 1994, section 119 (towns follow section 263 of the 1965 Municipalities Act) | "Purposes for which places may not be used without licence" |
+| Arunachal Pradesh | Arunachal Pradesh Municipal Corporation Act, 2019 | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Assam | Gauhati Municipal Corporation Act, 1969 (Guwahati) | "No person shall use or permit to be used" |
+| Bihar | Bihar Municipal Act, 2007, section 342 (copy held by IELRC) | "residential purposes mentioned in the Schedule without or otherwise than in conformity with the terms of a licence" |
+| Chandigarh | Punjab Municipal Corporation Act, 1976, extended to Chandigarh by the 1994 Act | "is hereby extended to, and shall be in force in, the Union territory of Chandigarh" |
+| Chhattisgarh | Chhattisgarh Municipal Corporation Act, 1956 | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Dadra and Nagar Haveli and Daman and Diu | Goa Municipalities Act, 1968 as it applies there | "except under and in accordance with the conditions of a licence granted under the provisions of the bye-laws" |
+| Delhi | New Delhi Municipal Council Act, 1994 (the city corporation has its own like section 417) | "with the terms of a licence granted by the Chairperson in this behalf" |
+| Goa | Goa Municipalities Act, 1968 | "except under and in accordance with the conditions of a licence granted under the provisions of the bye-laws" |
+| Gujarat | Gujarat Municipalities Act, 1963, section 221 (city corporations follow the 1949 Act: ask the city) | "any building or place used or intended by any person to be used" |
+| Haryana | Haryana Municipal Corporation Act, 1994 | "following purposes without or otherwise than in conformity with the terms of a" |
+| Himachal Pradesh | Himachal Pradesh Municipal Corporation Act, 1994 | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Jammu and Kashmir | Jammu and Kashmir Municipal Corporation Act, 2000 | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Jharkhand | Jharkhand Municipal Act, 2011 | "purposes mentioned in the Schedule without or otherwise than in conformity with the terms of a license granted by the Municipal Commissioner" |
+| Karnataka | Karnataka Municipal Corporations Act, 1976 | "without a licence obtained from the Commissioner and except in accordance" |
+| Kerala | Kerala Panchayat Raj Act, 1994, section 232 (copy held by PRS Legislative Research; towns follow section 447 of the Municipality Act) | "Purpose for which places may not be used without a license" |
+| Ladakh | Jammu and Kashmir Municipal Act, 2000 as it applies in Ladakh (listed trades) | "except under a licence, obtained by the owner or occupier from the municipality which shall be renewable annually" |
+| Madhya Pradesh | Madhya Pradesh Municipal Corporation Act, 1956 | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Maharashtra | Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965 | "No person shall use any premises in the municipal area for any of the purposes specified in Schedule VII except under" |
+| Manipur | Manipur Municipalities Act, 1994 | "no place shall be used without a licence" |
+| Meghalaya | Meghalaya Municipal Act, 1957 (district councils also license trade by non-tribal persons) (PRS copy) | "which shall be renewable annually, for any of the following purposes" |
+| Mizoram | Mizoram Municipalities Act, 2007, section 181 (PRS copy) | "Purposes for which places may not be used without licence" |
+| Odisha | Odisha Municipal Act, 1950 | "places may not be used without licence" |
+| Puducherry | Puducherry Municipalities Act, 1973, Schedule III | "shall be used for any one or more of the purposes specified in Schedule III without the licence of the Commissioner" |
+| Punjab | Punjab Municipal Corporation Act, 1976 | "poses without or otherwise than in conformity with the terms of a licence granted by the Commissioner in this behalf" |
+| Rajasthan | Rajasthan Municipalities Act, 2009 | "under and in accordance with the conditions of a licence from the Municipality" |
+| Sikkim | Sikkim Municipalities Act, 2007 (PRS copy) | "premises for any of the non-residential purposes mentioned in the Schedule without or otherwise than in conformity" |
+| Tamil Nadu | Tamil Nadu Urban Local Bodies Rules, 2023, rule 289 | "No person shall carry on any trade or business mentioned in Schedules I, II or III" |
+| Telangana | Telangana Municipalities Act, 2019 | "no place within the limits of the town shall be used for anyone or more of the purposes specified in the rules" |
+| Tripura | Tripura Municipal Act, 1994 | "No person shall use or allow to be used any premises for any" |
+| Uttar Pradesh | Uttar Pradesh Municipal Corporation Act, 1959, section 438 | "Except under and in conformity with the terms and conditions of a licence granted by the" |
+| Uttarakhand | Uttar Pradesh Municipal Corporation Act, 1959 as it applies in Uttarakhand, section 438 | "which may at one time be kept in or upon the same premises without a licence" |
+| West Bengal | West Bengal Municipal Corporation Act, 2006, Schedule IV | "No person shall use, or shall permit to be used, any premises for any of" |
 
 <!-- page: legal/pages/stationery_books.md -->
 ### Books, printing or stationery

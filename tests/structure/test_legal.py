@@ -285,7 +285,7 @@ class StateLaw(unittest.TestCase):
     def shown(self, data, key="shops"):
         out = io.StringIO()
         with redirect_stdout(out):
-            legal.show_duty(legal.at_home(data, legal.find(data, key)), {})
+            legal.show_duty(data, legal.at_home(data, legal.find(data, key)), {})
         return out.getvalue()
 
     def test_every_duty_has_words_from_a_page_or_is_marked_practice(self):
@@ -324,7 +324,30 @@ class StateLaw(unittest.TestCase):
                 with self.subTest(duty=key, place=place):
                     self.assertTrue(row["law"] and len(row["quote"].split()) >= 3)
                     host = urlsplit(row["source"]).hostname
-                    self.assertTrue(host.endswith(".gov.in") or host == "prsindia.org" and "copy held by PRS" in row["law"], host)
+                    copies = {"prsindia.org": "copy held by PRS", "www.ielrc.org": "copy held by IELRC"}
+                    # The Maharashtra health department puts its orders on the site of its own AYUSH mission.
+                    self.assertTrue(host.endswith(".gov.in") or host == "www.mahaayush.in" or copies.get(host, "no copy") in row["law"], host)
+
+    def test_no_separate_order_names_the_general_law_but_still_holds(self):
+        data = self.at("Mizoram")
+        self.assertEqual(legal.general_law(data, "eating_house", "Mizoram"), DATA["state_pages"]["trade_licence"]["Mizoram"])
+        said = self.shown(data, "eating_house")
+        self.assertIn("No separate order of Mizoram was found", said)
+        self.assertIn(DATA["state_pages"]["trade_licence"]["Mizoram"]["law"], said)
+        self.assertNotIn("quote", legal.at_home(data, legal.find(data, "eating_house")))
+        self.assertIsNone(legal.general_law(data, "eating_house", "Kerala"))
+        self.assertIsNone(legal.general_law(data, "shops", "Mizoram"))
+
+    def test_a_scanned_law_is_read_from_the_picture_of_its_page(self):
+        asked = []
+
+        def fetch(source, page=None, force_ocr=False):
+            asked.append((page, force_ocr))
+            return 200, DATA["state_pages"]["shops"]["Manipur"]["quote"] + " and more words of the law. " * 20, ""
+
+        data = dict(DATA, duties=[], state_pages={"shops": {"Manipur": DATA["state_pages"]["shops"]["Manipur"]}})
+        self.assertEqual(legal.recheck(data, None, fetch)[0][1], "reread")
+        self.assertEqual(asked, [(DATA["state_pages"]["shops"]["Manipur"]["page"], True)])
 
     def test_every_state_page_is_opened_again_within_7_days(self):
         week = [name for n in range(7) for name, _, _ in legal.readings(DATA, TODAY + timedelta(days=n))]
