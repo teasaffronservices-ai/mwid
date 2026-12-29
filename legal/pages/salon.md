@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Salon, spa or beauty service
 
-Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, salon, premises.
 
@@ -12,11 +12,10 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ### Check spa and massage permission
 
 - Applies to: salon
-- Do: If massage or spa service is offered, check local permission, staff verification, therapist proof, register and camera rules.
+- Do: If massage or spa service is offered, get the local licence first. City orders can set hours, open doors, customer registers, cameras, staff checks and therapist qualifications. Read the order of this exact city and build its list into the opening checks.
 - Papers: permission or written answer; staff verification; therapist certificates
 - Check: private rooms, hours and registers follow the local order
-- Law: State and city spa guidelines. Municipality and police. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. Municipality and police. Open [state-spa-rules.md](state-spa-rules.md) and use only the founder's own State. Pages read there: Delhi, Tamil Nadu. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ## 5. Before the first sale (settle before selling or advertising)
 
@@ -26,5 +25,5 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Do patch tests, clean tools, use licensed products and check local licence for massage or tattoo.
 - Papers: consent and patch test record; cleaning record
 - Check: single-use items are not reused; medical procedures are done only by a doctor
-- Law: Local licence rules; Consumer Protection Act 2019. Municipality and State health department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Consumer Protection Act 2019 section 85; local licence rules. Municipality and State health department. [Official page](https://indiacode.gov.in/items/6221bb36-7551-46ef-9b13-fda3a82c734b) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/6221bb36-7551-46ef-9b13-fda3a82c734b))
+- Page read 2026-12-30: "faulty or imperfect or deficient or inadequate in quality, nature or manner of performance"

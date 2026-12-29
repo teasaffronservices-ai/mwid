@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Cleaning products, chemicals or paints
 
-Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, chemical, packs.
 
@@ -15,5 +15,6 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 - Do: Check whether the item is a drug, insecticide or hazardous chemical. Print safety warnings.
 - Papers: classification note; safety data sheet; label proof
 - Check: storage, warning and disposal steps are written
-- Law: Drugs, insecticide and hazardous chemical rules. State authority for the class found. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Insecticides Act 1968 section 13; Environment (Protection) Act 1986 section 8; Hazardous and Other Wastes Rules 2016. State authority for the class found. [Official page](https://indiacode.gov.in/items/3cd4ec9d-6e5e-416c-8b10-2d06b4d45521) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/3cd4ec9d-6e5e-416c-8b10-2d06b4d45521))
+- Page read 2026-12-30: "No person shall handle or cause to be handled any hazardous substance except in accordance with such procedure"
+- Also: Insecticides Act 1968 section 13. [Official page](https://indiacode.gov.in/items/90fb1117-cca6-4885-b30f-30b554f75ca6) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/90fb1117-cca6-4885-b30f-30b554f75ca6)): "may make an application to the licensing officer for the grant of a licence"

@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Fuel, gas, fireworks or explosives
 
-Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, dangerous goods, premises.
 
@@ -12,11 +12,10 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open [state-fire.md](state-fire.md) and use only the founder's own State. Pages read there: Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Karnataka, Kerala, Ladakh, Maharashtra, Meghalaya, Mizoram, Nagaland, Punjab, Rajasthan, Sikkim, Telangana, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Get the explosives, petroleum or gas licence
 
@@ -24,5 +23,6 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Get the licence before storing any quantity above the exempt limit.
 - Papers: licence; site plan; safety training record
 - Check: the quantity stored is within the licence
-- Law: Explosives Act 1884; Petroleum Act 1934. PESO and district authority. [Official page](https://peso.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Petroleum Act 1934 section 3; Explosives Act 1884 section 5; Gas Cylinders Rules 2016. PESO and district authority. [Official page](https://indiacode.gov.in/items/b95d3597-5818-4e87-ac24-309b9b0700b4) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/b95d3597-5818-4e87-ac24-309b9b0700b4))
+- Page read 2026-12-30: "No one shall import, transport or store any petroleum save in accordance with the rules made under section 4"
+- Also: Explosives Act 1884 section 5. [Official page](https://indiacode.gov.in/items/1aa32237-7f69-4960-bd35-61a018f8eb1d) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/1aa32237-7f69-4960-bd35-61a018f8eb1d)): "except under and in accordance with the conditions of a licence granted as provided by those rules"

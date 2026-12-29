@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Pharmacy or medicine sales
 
-Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, medicine, premises.
 
@@ -26,8 +26,9 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Confirm the current legal position for online sale and home delivery of medicine.
 - Papers: written legal advice
 - Check: prescription check and pharmacist sign-off work before dispatch
-- Law: Drugs and Cosmetics Act 1940. CDSCO. [Official page](https://cdsco.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Drugs and Cosmetics Act 1940. CDSCO. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1946709)
+- Page read 2026-12-30: "CDSCO) has issued show- cause notices to various firms engaged in online/internet sale of Drugs"
+- Also: Drugs Rules 1945 as explained by the Health Ministry. [Official page](https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=137446&reg=3&lang=2): "only by or under the personal supervision of a registered pharmacist from a licensed premises"
 
 ## 6. On every sale
 
@@ -37,5 +38,5 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Keep purchase and sale records, the special registers for listed medicines, prescriptions and cold storage logs.
 - Papers: purchase and sale records; special registers; temperature log; licence display
 - Check: every restricted sale has a prescription and a pharmacist
-- Law: Drugs Rules 1945 rule 65. State drugs control department. [Official page](https://cdsco.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Drugs Rules 1945 rule 65; Drugs and Cosmetics Act 1940 section 18. State drugs control department. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/82292d45-cace-443e-9e74-68b7b807db98/content)
+- Page read 2026-12-30: "in a prescription register specially maintained for the purpose"

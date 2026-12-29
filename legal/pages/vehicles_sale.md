@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Sells vehicles or auto parts
 
-Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, vehicles sale.
 
@@ -26,8 +26,8 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Record every vehicle taken in, test drive, handover and transfer, and file the online intimation.
 - Papers: vehicle register; trip register; handover intimation
 - Check: no vehicle is used except for allowed trips
-- Law: Central Motor Vehicles Rules 1989, used vehicle dealer rules. State transport department. [Official page](https://parivahan.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Central Motor Vehicles Rules 1989, used vehicle dealer rules. State transport department. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1886986&reg=48&lang=2)
+- Page read 2026-12-30: "maintenance of an electronic vehicle trip register has been mandated"
 
 ### Follow the used vehicle transfer rules from 1 January 2027
 

@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Cleaning, housekeeping, laundry or pest control
 
-Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, cleaning.
 
@@ -15,5 +15,6 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Pest control needs a licence and trained staff. Check waste water rules for laundry.
 - Papers: pest control licence, if used; safety gear record
 - Check: no person enters a sewer or septic tank by hand
-- Law: Insecticides Act 1968; Manual Scavengers Act 2013. State agriculture and labour departments. [Official page](https://labour.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Insecticides Act 1968 section 13; Prohibition of Employment as Manual Scavengers Act 2013 section 7. State agriculture and labour departments. [Official page](https://indiacode.gov.in/items/90fb1117-cca6-4885-b30f-30b554f75ca6) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/90fb1117-cca6-4885-b30f-30b554f75ca6))
+- Page read 2026-12-30: "to undertake commercial pest control operations with the use of any insecticide"
+- Also: Prohibition of Employment as Manual Scavengers Act 2013 section 7. [Official page](https://indiacode.gov.in/items/a600e8d5-abda-4b73-ba8a-0f59c80427b8) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/a600e8d5-abda-4b73-ba8a-0f59c80427b8)): "engage or employ, either directly or indirectly, any person for hazardous"

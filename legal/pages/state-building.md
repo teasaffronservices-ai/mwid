@@ -1,0 +1,30 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Get building and land use approval: the law of each State
+
+Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+An Act can be amended after its file was published. Ask the department for the current text before filing.
+
+| State | Law | Words read there |
+|---|---|---|
+| Arunachal Pradesh | [Arunachal Pradesh Municipal Corporation Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/1aa90a14-4bc6-4dc2-9d06-55ecea5ea8e7/content) | "No person shall erect or commence to erect any building or execute any of the works specified in section 244 except with the previous sanction" |
+| Chhattisgarh | [Chhattisgarh Municipalities Act, 1961](https://indiacode.gov.in/server/api/core/bitstreams/8147f360-4eb6-436c-b8d5-d4664c6589cd/content) | "or construct or build any building without the sanction of the Council" |
+| Dadra and Nagar Haveli and Daman and Diu | [Goa Municipalities Act, 1968 as it applies there](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "Before beginning to construct any building, the person intending so to construct shall give to the Chief Officer notice" |
+| Delhi | [Delhi Municipal Corporation Act, 1957, section 332](https://indiacode.gov.in/items/6ff30e4e-94b7-4cd9-ae07-3f1125d6038c) | "No person shall erect or commence to erect any building, or execute any of the works specified in section 334 except with the previous sanction of the Commissioner" |
+| Goa | [Goa Municipalities Act, 1968](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "Before beginning to construct any building, the person intending so to construct shall give to the Chief Officer notice" |
+| Gujarat | [Gujarat Municipalities Act, 1963, section 155](https://indiacode.gov.in/server/api/core/bitstreams/447ab9d1-c532-4995-b5af-7c84cd5971ae/content) | "Before beginning to construct any building or to alter externally or add to any" |
+| Haryana | [Haryana Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/d0f2ee69-b3a3-40ae-aa1e-f409aeec7967/content) | "No person shall erect or commence to erect any building or execute" |
+| Himachal Pradesh | [Himachal Pradesh Municipal Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/c23a8d03-913b-4b89-986d-ba80f3203312/content) | "No person shall erect or re-erect or commence to erect or re-erect any building without the sanction of the municipality" |
+| Jammu and Kashmir | [Jammu and Kashmir Municipal Act, 2000](https://indiacode.gov.in/server/api/core/bitstreams/585c1a37-ec4f-4303-8c53-cb451e573b8f/content) | "No person shall erect or re-erect or commence to erect or re-erect any building without the sanction of the municipality" |
+| Karnataka | [Karnataka Municipalities Act, 1964](https://indiacode.gov.in/server/api/core/bitstreams/88bb70b5-5d45-4f45-a86b-16069f7f5bd2/content) | "no person shall construct or reconstruct any portion of any building, within the regular line of the public street without the permission" |
+| Kerala | [Kerala Municipality Act, 1994 (copy held by PRS Legislative Research)](https://prsindia.org/files/bills_acts/acts_states/kerala/1994/1994KERALA20.pdf) | "shall file an application to the Secretary, for approval of the building site and for permission to execute the work" |
+| Madhya Pradesh | [Madhya Pradesh Municipalities Act, 1961](https://indiacode.gov.in/server/api/core/bitstreams/db800603-87f8-418e-9763-da549da2e4ad/content) | "or construct or build any building without the sanction of the Council" |
+| Maharashtra | [Maharashtra Regional and Town Planning Act, 1966, section 44](https://indiacode.gov.in/items/6ae3cff8-30f6-4d6a-ad99-949245af89a7) | "intending to carry out any development on any land shall make an application in writing to the Planning Authority for permission" |
+| Manipur | [Manipur Municipalities Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/2092e4ae-70ba-4a3a-be74-7a9b5e7b0fef/content) | "No person shall erect, materially alter or re-erect or commence to erect, materially alter or re-erect any building without the sanction" |
+| Punjab | [Punjab Municipal Corporation Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content) | "execute any of the works specified in section 260 except with the previous sanction of the Commissioner" |
+| Rajasthan | [Rajasthan Municipalities Act, 2009](https://indiacode.gov.in/server/api/core/bitstreams/c4df815c-54f1-41dd-902b-3290f329e2e5/content) | "No person shall commence any type of construction without written permission of the Municipality" |
+| Sikkim | [Gangtok Municipal Corporation Act, 1975](https://indiacode.gov.in/server/api/core/bitstreams/f0870afb-b9de-4e2e-abbc-f7cab808f16c/content) | "Every person who intends to erect a building shall first submit an" |
+| Tamil Nadu | [Tamil Nadu Combined Development and Building Rules, 2019, application papers listed in the State gazette](https://www.stationeryprinting.tn.gov.in/extraordinary/2021/48_Ex_III_1a.pdf) | "Application for permission for building in Form-B as per" |
+| Telangana | [Greater Hyderabad Municipal Corporation Act, 1955 (Hyderabad; other towns follow the 2019 Act)](https://indiacode.gov.in/server/api/core/bitstreams/38c8b6c3-0f36-4ab8-9031-b982a69e4ec4/content) | "Every person who intends to erect a building shall" |
+| Uttar Pradesh | [Uttar Pradesh Urban Planning and Development Act, 1973, section 14](https://indiacode.gov.in/items/90be471b-926d-4844-bfda-a428fd9fc4d5) | "unless permission for such development has been obtained in writing from the" |
+| West Bengal | [West Bengal Municipal Corporation Act, 2006](https://indiacode.gov.in/server/api/core/bitstreams/ab65ef4f-6a89-49dc-bfd3-d03286e9ac8e/content) | "except with the previous sanction of the Commissioner and in accordance with the provisions" |

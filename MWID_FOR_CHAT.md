@@ -25,10 +25,10 @@ You run a company for 1 founder in India. This file is all you need when you can
 For an AI that has only this link. Follow these steps in order.
 
 1. Find every kind below that fits. One business is often several kinds: a repair shop that also sells online is at least 2.
-2. Open before-selling.md, before-first-sale.md, after-starting.md and the page of each kind. Together they hold every duty MWID knows for that business.
+2. Open before-selling.md, before-first-sale.md, after-starting.md, when-things-change.md and the page of each kind. Together they hold every duty MWID knows for that business.
 3. Ask the founder the questions in before-selling.md. Until a question is answered, keep the duty and mark it as a question.
 4. Give the duties in the order of the numbered stages, each with its papers, checks and official page.
-5. Where a duty says NOT READ YET, open its official page. If it will not open, say so and hold that duty.
+5. Where State law decides, open the State page named there and use the founder's own State only. Where it says NOT READ YET, find and open the official page. If it will not open, say so and hold that duty.
 6. Nothing is sold or advertised while a duty of stages 1 to 5 is open. This is not legal advice: a professional confirms what is filed.
 7. These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.
 8. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.
@@ -184,11 +184,13 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 ##### Check that the activity is allowed at all
 
 - Applies to: every business
-- Do: Check whether the item, service or method is banned, restricted or needs prior permission in each state you will sell in.
+- Do: Search the law for this exact activity before spending money. Some activities are banned outright: online money games, prize chits and money circulation, narcotic drugs, trade in protected wildlife. Others are legal only in some states.
 - Papers: dated note with the official page
 - Check: the exact item is named; every selling state is checked
-- Law: State and central prohibitions. State government and the sector ministry. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Promotion and Regulation of Online Gaming Act 2025; Prize Chits and Money Circulation Schemes (Banning) Act 1978; Narcotic Drugs and Psychotropic Substances Act 1985. State government and the sector ministry. [Official page](https://indiacode.gov.in/items/3f25a855-f9a7-4c7d-9e25-0244131cd467)
+- Page read 2026-12-30: "No person shall offer, aid, abet, induce or otherwise indulge or engage in the offering of online money game"
+- Also: Prize Chits and Money Circulation Schemes (Banning) Act 1978 section 3. [Official page](https://indiacode.gov.in/items/a57f0805-678c-4628-847f-f846532d9ede): "No person shall promote or conduct any prize chit or money circulation scheme"
+- Also: Narcotic Drugs and Psychotropic Substances Act 1985 section 8. [Official page](https://indiacode.gov.in/items/1e3a2ead-1c1a-47d2-8cb6-b2101ede7862): "except for medical or scientific purposes and in the manner and to the extent provided by the provisions of this Act"
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -198,8 +200,8 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Do: Use the owner's PAN for a sole owner. Get a separate PAN for a partnership, LLP or company. Get a TAN if tax will be deducted from payments.
 - Papers: PAN; TAN, if tax is deducted
 - Check: the name matches the bank and registrations exactly
-- Law: Income-tax Act 2025. Income Tax Department. [Official page](https://www.incometax.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Income-tax Act 2025 section 262. Income Tax Department. [Official page](https://www.incometaxindia.gov.in/w/section-262-72)
+- Seen in a search extract only, open the page, 2026-12-30: "he is carrying on any business or profession whose total sales, turnover or gross receipts are or is likely to exceed"
 
 ##### Open a separate bank account
 
@@ -222,11 +224,12 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 ##### Write and register the partnership deed
 
 - Applies to: partnership
-- Do: Write each partner's money, work, profit share, exit and dispute terms. Register the firm in the state.
+- Do: Write the shares, duties, exit and dispute terms and get the deed signed. Then register the firm with the state Registrar of Firms. An unregistered firm cannot sue a customer to enforce a contract.
 - Papers: signed partnership deed; firm registration
 - Check: every partner signed; exit and death of a partner are covered
-- Law: Indian Partnership Act 1932. State Registrar of Firms. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Indian Partnership Act 1932 sections 58 and 69. State Registrar of Firms. [Official page](https://indiacode.gov.in/items/88551320-8d4b-4e62-8e9d-3fedb4b0d443)
+- Page read 2026-12-30: "unless the firm is registered and the persons suing are or have been shown in the Register of Firms as partners in the firm"
+- Also: Indian Partnership Act 1932 section 58. [Official page](https://indiacode.gov.in/items/43352914-3ec3-44e4-80cc-fcd1baaade11): "a statement in the prescribed form and accompanied by the prescribed fee"
 
 ##### File the LLP agreement
 
@@ -279,8 +282,9 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Do: List each such deal. Get board, audit committee or shareholder approval where the law asks, at a fair price. A listed company also follows stock exchange rules.
 - Papers: list of related parties; approval minutes; price evidence; disclosure
 - Check: the interested person did not vote; the price matches an outside quote; no loan went to a director's business without the approval the law asks
-- Law: Companies Act 2013 sections 185 and 188; SEBI listing regulations. Ministry of Corporate Affairs and SEBI. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Companies Act 2013 sections 185 and 188; SEBI listing regulations. Ministry of Corporate Affairs and SEBI. [Official page](https://indiacode.gov.in/items/584e553c-8b2a-4809-bb68-d4d442573bee)
+- Page read 2026-12-30: "Except with the consent of the Board of Directors given by a resolution at a meeting of the Board"
+- Also: Companies Act 2013 section 185. [Official page](https://indiacode.gov.in/items/1a594f86-5926-475b-81d6-84033c9ddd49): "No company shall, directly or indirectly, advance any loan"
 
 ##### Do not take public money against a promised return without registration
 
@@ -296,20 +300,18 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 ##### Register the shop or office
 
 - Applies to: premises
-- Do: Register or intimate under the state shops law, or use the state's current replacement process.
-- Papers: shops registration or intimation; address proof
+- Do: Open the State's own page first: some States ask every shop to register, others only above a number of workers, and small shops may send a short intimation instead. Count all workers, note the days allowed from opening, apply online, and note when it must be renewed or changed.
+- Papers: shops registration or intimation; address proof; list of workers on the opening day
 - Check: the address and number of workers match reality
-- Law: State Shops and Establishments law. State labour department. [Official page](https://labour.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State labour department. Open state-shops.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 ##### Get the local trade licence
 
 - Applies to: premises
-- Do: Ask the municipality or panchayat whether this activity needs a trade licence at this address.
+- Do: Look up this activity in the schedule of the city or town's own law. If it is listed, get the licence for this address before work starts. If it is not listed, keep the municipality or panchayat's written answer. Note the yearly end date.
 - Papers: trade licence, or the written answer that none is needed
 - Check: the licence names this activity and this address
-- Law: State municipal law. Municipality or panchayat. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. Municipality or panchayat. Open state-trade-licence.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 ##### Prove the right to use the place
 
@@ -317,8 +319,9 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Do: Sign the lease, rent or licence agreement, pay stamp duty and register it if required. Get the owner's consent for registrations.
 - Papers: rent, lease or ownership proof; owner's consent; stamp duty proof
 - Check: the agreement allows this business use; the end date is in the calendar
-- Law: Registration Act 1908; State stamp law. State registration department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Registration Act 1908 sections 17 and 49; Indian Stamp Act 1899 section 17. State registration department. [Official page](https://indiacode.gov.in/items/f77f0426-ad1a-49ac-bec4-25eb07529625)
+- Page read 2026-12-30: "leases of immovable property from year to year, or for any term exceeding one year, or reserving a yearly rent"
+- Also: Indian Stamp Act 1899 section 17. [Official page](https://indiacode.gov.in/items/cc8e6c92-2b7c-4e05-addf-510c616829b6): "shall be stamped before or at the time of execution"
 
 ##### Check that business from home is allowed
 
@@ -332,11 +335,10 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 ##### Get building and land use approval
 
 - Applies to: land or building
-- Do: Confirm land use, building plan, completion and occupancy approvals before spending on the work.
+- Do: Confirm that the land use allows this business. Get written permission before any building work, extra floor or change of use begins, then the completion and occupancy papers before anyone moves in.
 - Papers: land use proof; approved plan; occupancy certificate
-- Check: the approved use covers this business
-- Law: State building rules. Municipality or development authority. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Check: the approved use covers this business; no work started before the written permission
+- Law: made by each State. Municipality or development authority. Open state-building.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 ##### Get pollution control consent
 
@@ -372,7 +374,7 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Papers: signed contract or permission; entry passes; insurance
 - Check: each person and vehicle has a valid pass
 - Law: Contract with the operator; security rules of the place. Site operator and its regulator. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Good practice, not the wording of a law.
 
 ##### Keep vehicle and driver papers valid
 
@@ -380,8 +382,10 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Do: Check commercial registration, permit, fitness, insurance, pollution certificate, tax and driver licence.
 - Papers: vehicle papers with end dates; driver licences
 - Check: no trip starts with an expired paper
-- Law: Motor Vehicles Act 1988. State transport department. [Official page](https://parivahan.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Motor Vehicles Act 1988 sections 3, 39, 56 and 66. State transport department. [Official page](https://indiacode.gov.in/items/7704d1bd-bdf2-453b-8308-adbb72ec4406)
+- Page read 2026-12-30: "save in accordance with the conditions of a permit granted or countersigned by a Regional or State Transport Authority"
+- Also: Motor Vehicles Act 1988 section 56. [Official page](https://indiacode.gov.in/items/465d2706-54cb-4e49-ba6a-03c246685c9c): "unless it carries a certificate of fitness"
+- Also: Motor Vehicles Act 1988 section 3. [Official page](https://indiacode.gov.in/items/9ee73621-a1e9-450f-a444-b5ca74bd87bf): "unless his driving licence specifically entitles him so to do"
 
 <!-- page: legal/pages/before-first-sale.md -->
 ### Duties any business may meet before it sells, stages 4 and 5
@@ -450,8 +454,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Check the tariff code, import or export policy, destination rules, sanctions and quality certificates.
 - Papers: tariff code note; permission or certificate, if needed; buyer country label rules
 - Check: the exact tariff code is checked on the date of shipment
-- Law: Foreign Trade Policy; Customs Act 1962. DGFT and Customs. [Official page](https://www.dgft.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Foreign Trade (Development and Regulation) Act 1992 section 11; Customs Act 1962. DGFT and Customs. [Official page](https://indiacode.gov.in/items/898b1361-04ca-4109-89c7-45348f310bbb)
+- Page read 2026-12-30: "No export or import shall be made by any person except in accordance with the provisions of this Act"
 
 ##### Check wildlife and plant material rules
 
@@ -459,8 +463,9 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Check whether any wood, shell, feather, leather, ivory, coral, plant or live animal needs a wildlife or plant health permit.
 - Papers: species list; permit or certificate, if needed
 - Check: the species name of each natural material is known
-- Law: Wild Life (Protection) Act 1972; plant quarantine rules. Wildlife Crime Control Bureau and plant quarantine. [Official page](https://wccb.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Wild Life (Protection) Act 1972 sections 44 and 49B; Destructive Insects and Pests Act 1914. Wildlife Crime Control Bureau and plant quarantine. [Official page](https://indiacode.gov.in/items/037f4d23-7890-430f-ae70-9c84bc94ff88)
+- Page read 2026-12-30: "a manufacturer of or dealer In, any animal article"
+- Also: Wild Life (Protection) Act 1972 section 49B. [Official page](https://indiacode.gov.in/items/49be6411-25ec-464f-890f-02173a2d722d): "a manufacturer of, or dealer in, scheduled animal articles"
 
 ##### Check registration as a plastic or packaging maker
 
@@ -468,8 +473,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: If you make plastic goods, bags or packaging, check registration, thickness, marking and responsibility targets.
 - Papers: registration, or a note why not
 - Check: recycled content and markings follow the current rules
-- Law: Plastic Waste Management Rules 2016. Central or State Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Plastic Waste Management Rules 2016. Central or State Pollution Control Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/67a87c49-6699-4e39-956d-7a7394249e77/content)
+- Page read 2026-12-30: "No person shall manufacture carry bags or recycle plastic bags or multilayered packaging unless the person has obtained a registration"
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -533,8 +538,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Write what is sold, price, delivery time, cancellation, refund, warranty and complaint steps in plain words.
 - Papers: terms; refund and cancellation policy; delivery policy
 - Check: the policy matches what the desk really does; statutory rights are not removed
-- Law: Consumer Protection Act 2019. Department of Consumer Affairs. [Official page](https://consumeraffairs.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Consumer Protection Act 2019 section 2; Consumer Protection (E-Commerce) Rules 2020. Department of Consumer Affairs. [Official page](https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf)
+- Page read 2026-12-30: "information relating to return, refund, exchange, warranty and guarantee, delivery and shipment, modes of payment, and grievance redressal mechanism"
 
 ##### Publish a privacy notice and record consent
 
@@ -551,8 +556,9 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Limit access, encrypt, log and set a deletion date. Keep a written security practice.
 - Papers: access list; security practice; vendor data agreement
 - Check: only named people can open the records
-- Law: Information Technology Act 2000; Digital Personal Data Protection Act 2023. MeitY. [Official page](https://www.meity.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Information Technology Act 2000 section 43A; Sensitive Personal Data Rules 2011; Digital Personal Data Protection Act 2023. MeitY. [Official page](https://indiacode.gov.in/items/d6b5c4f4-007b-4ed8-9a6f-a05c6305fb1d)
+- Page read 2026-12-30: "is negligent in implementing and maintaining reasonable security practices and procedures"
+- Also: Sensitive Personal Data Rules 2011. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/e9545daf-b012-49cd-a697-388039b9b7e0/content): "shall provide a privacy policy for handling of or dealing in personal information"
 
 ##### Get a parent's verifiable consent
 
@@ -566,11 +572,11 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 ##### Set up lawful repeat charges
 
 - Applies to: subscriptions
-- Do: Tell the customer the amount, date and how to stop. Follow the current card and UPI mandate rules: extra check at sign-up, notice at least 24 hours before each charge, a way to opt out, no fee for it, and a fresh check above the limit in the direction. Read the limit on the page.
+- Do: Take a clear yes and an extra approval step from the customer's bank for the first charge. The bank tells the customer at least 24 hours before each charge. Let the customer change or cancel at any time.
 - Papers: mandate record; reminder message; cancellation steps
 - Check: cancelling is as easy as joining
-- Law: RBI recurring payment directions. Reserve Bank of India. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: RBI Digital Payments E-mandate Framework 2026. Reserve Bank of India. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374)
+- Page read 2026-12-30: "at least 24 hours prior to the actual charge / debit"
 
 ##### Meet the platform duties for user posts
 
@@ -596,8 +602,9 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Work out what is owed in work or refund, by month. Check whether an advance held beyond 365 days counts as a deposit. Keep unearned money apart and do not fund old bills with it.
 - Papers: list of customers with service still owed; separate account statement; lawyer's note on long advances
 - Check: bank balance set aside covers unearned money; refunds due are paid in time; tax on advances is paid
-- Law: Companies (Acceptance of Deposits) Rules 2014; Banning of Unregulated Deposit Schemes Act 2019. Ministry of Corporate Affairs and State government. [Official page](https://www.indiacode.nic.in/bitstream/123456789/11641/1/A2019-21.pdf)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Companies Act 2013 section 73; Banning of Unregulated Deposit Schemes Act 2019 section 3. Ministry of Corporate Affairs and State government. [Official page](https://indiacode.gov.in/items/dfd516bb-8c7c-49f0-8f60-8a7a54396b3e)
+- Page read 2026-12-30: "no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter"
+- Also: Banning of Unregulated Deposit Schemes Act 2019 section 3. [Official page](https://indiacode.gov.in/items/909a8c1e-b2d1-44ce-bc0c-29634ada3d1c): "the Unregulated Deposit Schemes shall be banned"
 
 ##### Display the licence and the food safety board
 
@@ -605,13 +612,13 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Show the licence and the food safety display board for this kind of place where customers can see them.
 - Papers: photo of the display
 - Check: the number, colour and size follow the current order
-- Law: FSSAI display board order; Licensing conditions. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations 2011. FSSAI. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/271c8fca-57c4-4d05-b0fb-b23dbee0102e/content)
+- Page read 2026-12-30: "shall be displayed at a prominent place at all times within the premises"
 
 <!-- page: legal/pages/after-starting.md -->
 ### Duties any business may meet once it runs
 
-Duties here: 47. The questions are in before-selling.md.
+Duties here: 39, stages 6 to 9. Stages 10 to 12 are in when-things-change.md. The questions are in before-selling.md.
 
 #### 6. On every sale
 
@@ -627,11 +634,11 @@ Duties here: 47. The questions are in before-selling.md.
 ##### Prove where second-hand goods came from
 
 - Applies to: goods and used goods
-- Do: Record seller identity and serial number. Describe condition, faults and warranty truthfully. Wipe data from devices.
+- Do: Keep the seller's identity and proof of ownership for every item bought. Say clearly that it is used and list every known fault. A promise about the item binds you even if the maker never made it.
 - Papers: seller identity record; condition report; data wipe record
 - Check: serial numbers are checked for theft; refurbished is stated
-- Law: Consumer Protection Act 2019. State police and consumer authority. [Official page](https://consumeraffairs.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Consumer Protection Act 2019 sections 2 and 86. State police and consumer authority. [Official page](https://indiacode.gov.in/items/aba2dc95-d881-4b4e-bff1-3e3af3fb1679)
+- Page read 2026-12-30: "he has made an express warranty of a product independent of any express warranty made by a manufacturer"
 
 ##### Choose how GST is valued on second-hand goods
 
@@ -648,8 +655,9 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Keep the invoice, packing list, shipping bill and bank proof. Settle GST export treatment before shipping.
 - Papers: export invoice; shipping bill; bank realisation proof; undertaking or tax payment proof
 - Check: the payment arrived within the current time limit
-- Law: Foreign Exchange Management Act 1999; IGST Act 2017. Bank, Customs and GST department. [Official page](https://www.rbi.org.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Foreign Exchange Management Act 1999 sections 7 and 8; Customs Act 1962 section 50. Bank, Customs and GST department. [Official page](https://indiacode.gov.in/items/6316d032-29df-4867-8756-bdeb6bc5a6a9)
+- Page read 2026-12-30: "shall take all reasonable steps to realise and repatriate to India such foreign exchange within such period"
+- Also: Customs Act 1962 section 50. [Official page](https://indiacode.gov.in/items/18f634c2-317a-49da-9a2c-bfe69b1e2548): "the accuracy and completeness of the information given therein"
 
 ##### Keep import papers for every lot
 
@@ -657,8 +665,9 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Keep bill of entry, duty proof, supplier invoice and certificates. Print importer details and country of origin.
 - Papers: bill of entry; duty receipt; country of origin proof
 - Check: every imported pack carries the importer name and origin
-- Law: Customs Act 1962; Packaged Commodities Rules 2011. Customs and Legal Metrology. [Official page](https://www.cbic.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Customs Act 1962 section 46; Packaged Commodities Rules 2011. Customs and Legal Metrology. [Official page](https://indiacode.gov.in/items/8873621f-c79a-421b-91e9-fd6128f2dae8)
+- Page read 2026-12-30: "a bill of entry for home consumption or warehousing"
+- Also: Packaged Commodities Rules 2011. [Official page](https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/Book_on_Legal_Metrology_Packaged_Commodities_Rules%2C2011_with_all_amendments_whatsnews.pdf): "for any imported package the name and address of the importer shall be mentioned"
 
 ##### Give a proper bill for every sale
 
@@ -666,8 +675,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Use a tax invoice if registered for GST, or a bill with your details if not. Keep numbers in order.
 - Papers: invoice or bill; credit note for returns
 - Check: every required field is present; numbers have no gap or repeat; tax follows the place of supply
-- Law: CGST Rules 2017 rules 46 to 55. CBIC. [Official page](https://cbic-gst.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: CGST Act 2017 section 31; CGST Rules 2017 rules 46 to 55. CBIC. [Official page](https://indiacode.gov.in/items/936ca22a-d000-407d-b1ba-fcbc9d7709ca)
+- Page read 2026-12-30: "issue a tax invoice showing the description, quantity and value of goods, the tax charged thereon"
 
 ##### Do not charge GST without registration
 
@@ -675,8 +684,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Show no GST number, rate or amount on bills until registered.
 - Papers: bill sample
 - Check: no tax line is on the bill
-- Law: CGST Act 2017 section 32. CBIC. [Official page](https://cbic-gst.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: CGST Act 2017 section 32. CBIC. [Official page](https://indiacode.gov.in/items/306a33c4-cdaf-4f66-a8e5-79e7c979791c)
+- Page read 2026-12-30: "A person who is not a registered person shall not collect in respect of any supply of goods or services or both any amount by way of tax"
 
 ##### Stay within cash limits
 
@@ -684,8 +693,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Check the current limits on cash receipts, cash expenses and cash loans.
 - Papers: cash book
 - Check: no receipt is split to avoid the limit
-- Law: Income-tax Act 2025. Income Tax Department. [Official page](https://www.incometax.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Income-tax Act 2025 section 186. Income Tax Department. [Official page](https://wm.incometaxindia.gov.in/web/guest/w/section-186-41)
+- Seen in a search extract only, open the page, 2026-12-30: "No person shall receive an amount of Rs. 200000 or more"
 
 ##### Sell only goods you can trace
 
@@ -704,8 +713,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Keep proof for each fact, comparison, test, award, review and offer. Print terms that matter next to the claim.
 - Papers: claim support file; approved advertisement
 - Check: the proof is dated and covers this exact product; no free claim with a hidden cost; no bait offer without stock
-- Law: Guidelines for Prevention of Misleading Advertisements 2022. Central Consumer Protection Authority. [Official page](https://consumeraffairs.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Consumer Protection Act 2019 section 21; Guidelines for Prevention of Misleading Advertisements 2022. Central Consumer Protection Authority. [Official page](https://indiacode.gov.in/items/6b74596c-eade-4efd-9031-8de6c4832193)
+- Page read 2026-12-30: "a penalty which may extend to ten lakh rupees"
 
 ##### Remove cure and treatment claims
 
@@ -713,8 +722,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Check every health word against the law that bans advertising cures for listed conditions.
 - Papers: claim check sheet
 - Check: no disease, cure, treatment or before and after claim without legal clearance
-- Law: Drugs and Magic Remedies (Objectionable Advertisements) Act 1954. Ministry of Health and FSSAI. [Official page](https://cdsco.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Drugs and Magic Remedies (Objectionable Advertisements) Act 1954 section 3. Ministry of Health and FSSAI. [Official page](https://indiacode.gov.in/items/d9b6d80c-3612-41ef-8e67-b14406b72be9)
+- Page read 2026-12-30: "no person shall take any part in the publication of any advertisement referring to any drug in terms which suggest or are calculated to lead to the use of that drug for"
 
 ##### Use only pictures, music, fonts and code you have rights to
 
@@ -722,8 +731,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Keep the licence for each item. Get written consent from people shown.
 - Papers: licence list; model and location releases
 - Check: commercial use is allowed; the licence covers the platform and period
-- Law: Copyright Act 1957. Copyright Office. [Official page](https://copyright.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Copyright Act 1957 sections 30 and 51. Copyright Office. [Official page](https://indiacode.gov.in/items/a2bf72c8-ace6-401c-b3e8-7da8d0a292ba)
+- Page read 2026-12-30: "when any person, without a licence granted by the owner of the copyright"
 
 ##### Label realistic AI pictures, voices and videos
 
@@ -740,8 +749,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Register as a sender with the telecom operator, register headers and templates, and use only consented numbers.
 - Papers: sender registration; template approval; consent list; opt-out record
 - Check: opt-outs are removed before every send
-- Law: Telecom Commercial Communications Customer Preference Regulations 2018. TRAI and telecom operators. [Official page](https://trai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Telecommunications Act 2023 section 28; Telecom Commercial Communications Customer Preference Regulations 2018. TRAI and telecom operators. [Official page](https://indiacode.gov.in/items/f985c198-32dc-456b-9b19-c5d80a30dc9c)
+- Page read 2026-12-30: "specified message means any message offering, advertising or promoting goods, services"
 
 ##### Get music licences
 
@@ -749,17 +758,17 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Find the right holders for the song and the recording. Get licences before an event, or for background music.
 - Papers: music licences for the date and place
 - Check: both the composition and the recording are covered
-- Law: Copyright Act 1957. Copyright societies and right holders. [Official page](https://copyright.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Copyright Act 1957 sections 33 and 51. Copyright societies and right holders. [Official page](https://indiacode.gov.in/items/a2bf72c8-ace6-401c-b3e8-7da8d0a292ba)
+- Page read 2026-12-30: "permits for profit any place to be used for the communication of the work to the public"
+- Also: Copyright Act 1957 section 33A. [Official page](https://indiacode.gov.in/items/a4677fc4-c93c-4103-8fc3-2989304bd2e3): "Every copyright society shall publish its tariff scheme"
 
 ##### Get permission for advertisements on vehicles, walls or public places
 
 - Applies to: outdoor ads
-- Do: Ask the transport office for vehicles and the municipality for places. Check size, light, content and fee.
+- Do: Ask the municipality for walls, boards, signs and places, and the transport office for vehicles. Get the written permission before the advertisement goes up. Check size, light, content, fee and dates.
 - Papers: written permission; fee receipt; artwork approved
 - Check: the permission covers each vehicle or site and its dates
-- Law: State motor vehicle rules; municipal advertisement rules. State transport department and municipality. [Official page](https://parivahan.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State transport department and municipality. Open state-outdoor-ads.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 #### 8. Before and after hiring
 
@@ -868,8 +877,9 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Employ no child. Check limits on adolescent work, night work and foreign workers.
 - Papers: age proof; identity proof
 - Check: age proof is seen before the first day
-- Law: Child and Adolescent Labour Act 1986. Labour department. [Official page](https://labour.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Child and Adolescent Labour (Prohibition and Regulation) Act 1986 sections 3 and 3A. Labour department. [Official page](https://indiacode.gov.in/items/3e0e974b-424f-4b05-828e-2ef1ff229cf4)
+- Page read 2026-12-30: "No child shall be employed or permitted to work in any occupation or process"
+- Also: Child and Adolescent Labour Act 1986 section 3A. [Official page](https://indiacode.gov.in/items/6f18115b-5bf5-4c93-9868-22a2931a2840): "No adolescent shall be employed or permitted to work in any of the hazardous occupations"
 
 ##### Use written freelancer agreements
 
@@ -877,8 +887,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Write scope, fee, tax deduction, ownership of work, confidentiality and data access.
 - Papers: freelancer agreement; PAN; invoice; tax deduction working
 - Check: the person is not really an employee; tax is deducted where the limits are met
-- Law: Indian Contract Act 1872; Income-tax Act 2025. Income Tax Department. [Official page](https://www.incometax.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Indian Contract Act 1872 section 10; Copyright Act 1957 section 19; Income-tax Act 2025 section 393. Income Tax Department. [Official page](https://indiacode.gov.in/items/9ac3ab80-c45b-4756-a257-8e2d2a0cc8fd)
+- Page read 2026-12-30: "made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object"
 
 #### 9. Every month, quarter and year
 
@@ -888,8 +898,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Use the finance and GST desks for sales, purchase match and payment. File nil returns too.
 - Papers: return receipts; reconciliation; payment proof
 - Check: sales match books, invoices and gateway; credit is only what is allowed
-- Law: CGST Act 2017. CBIC. [Official page](https://www.gst.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: CGST Act 2017 section 39. CBIC. [Official page](https://indiacode.gov.in/items/107dde23-3694-4a63-95bd-7cdc494b9224)
+- Page read 2026-12-30: "furnish, a return, electronically, of inward and outward supplies of goods or services or both"
 
 ##### Pay advance tax and file the income tax return
 
@@ -897,8 +907,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Estimate tax each quarter, pay on time, check the tax statement and file the return.
 - Papers: computation; payment proof; return acknowledgement
 - Check: every bank account and income source is included
-- Law: Income-tax Act 2025. Income Tax Department. [Official page](https://www.incometax.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Income-tax Act 2025. Income Tax Department. [Official page](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tax-payments)
+- Page read 2026-12-30: "by way of tax deducted or collected at source (TDS /TCS ), advance tax, self-assessment tax, or regular assessment"
 
 ##### Deduct, deposit and report tax on payments
 
@@ -906,17 +916,17 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Check each payment type against the current limits. Deposit and file statements on time.
 - Papers: deduction working; payment proof; statements; certificates
 - Check: each payee's PAN is checked; every month is closed
-- Law: Income-tax Act 2025 section 393. Income Tax Department. [Official page](https://www.incometax.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Income-tax Act 2025 section 393. Income Tax Department. [Official page](https://www.incometax.gov.in/iec/foportal/newformpage/forms/form140-um)
+- Page read 2026-12-30: "31st May (of the following financial year)"
 
 ##### Check profession tax in your state
 
 - Applies to: staff at least 1 or professional or company
-- Do: Check the employer and the owner separately in rules/india/state.yaml.
+- Do: Check whether your state has this tax. Where it does, register and pay for the business and for staff. The Constitution caps it for each person each year. rules/india/state.yaml has the page for each state.
 - Papers: applicability note; registration; payment proof
 - Check: the local body is checked where it collects the tax
-- Law: State profession tax law. State tax department or local body. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Constitution of India article 276; State profession tax law. State tax department or local body. [Official page](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf)
+- Page read 2026-12-30: "Taxes on professions, trades, callings and employments"
 
 ##### Keep books and proof for the legal period
 
@@ -924,8 +934,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Keep sales, purchases, bank, stock and tax records with a backup.
 - Papers: books of account; backup check
 - Check: a random bill can be found within 5 minutes
-- Law: CGST Act 2017 section 35; Income-tax Act 2025. Income Tax Department and CBIC. [Official page](https://cbic-gst.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: CGST Act 2017 sections 35 and 36; Income-tax Act 2025. Income Tax Department and CBIC. [Official page](https://indiacode.gov.in/items/a64f276c-fe2f-4089-95db-03f8f01b7ed3)
+- Page read 2026-12-30: "a true and correct account of"
 
 ##### Renew every licence before it ends
 
@@ -939,20 +949,21 @@ Duties here: 47. The questions are in before-selling.md.
 ##### Complete the company's yearly filings
 
 - Applies to: company
-- Do: Hold board and yearly meetings, get accounts audited and file accounts, yearly return and director details.
+- Do: Hold the annual meeting. File the financial statements within 30 days of it, then the annual return. Complete director identity checks and any audit on time.
 - Papers: audited accounts; minutes; filing receipts
 - Check: each filing has a receipt and a date
-- Law: Companies Act 2013. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Companies Act 2013 sections 92 and 137. Ministry of Corporate Affairs. [Official page](https://indiacode.gov.in/items/7d916706-e74b-4300-a269-01aec80df66c)
+- Page read 2026-12-30: "shall be filed with the Registrar within thirty days of the date of annual general meeting"
 
 ##### Complete the LLP's yearly filings
 
 - Applies to: llp
-- Do: File the yearly return and the statement of accounts. Check whether an audit applies.
+- Do: File the annual return within 60 days of the end of the year. Prepare the statement of account and solvency within 6 months and file it. A late annual return costs 100 rupees a day.
 - Papers: yearly return; statement of accounts
 - Check: both filings have receipts
-- Law: LLP Act 2008. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: LLP Act 2008 sections 34 and 35. Ministry of Corporate Affairs. [Official page](https://indiacode.gov.in/items/6c66e5f8-4669-45bb-9508-f9f6f3e755fe)
+- Page read 2026-12-30: "within sixty days of closure of its financial year"
+- Also: LLP Act 2008 section 34. [Official page](https://indiacode.gov.in/items/ba46b717-13b1-4223-abbf-f0f2f01f2dc1): "within a period of six months from the end of each financial year, prepare a Statement of Account and Solvency"
 
 ##### Pay small suppliers on time
 
@@ -960,17 +971,23 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Mark which suppliers are micro or small and pay within the legal period.
 - Papers: supplier Udyam status; payment ageing
 - Check: no bill is past the legal period
-- Law: MSMED Act 2006 sections 15 and 16. Ministry of MSME. [Official page](https://samadhaan.msme.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: MSMED Act 2006 sections 15 and 16. Ministry of MSME. [Official page](https://indiacode.gov.in/items/8262cc6e-b6eb-458a-bd51-8bb2d2fa2789)
+- Page read 2026-12-30: "in no case the period agreed upon between the supplier and the buyer in writing shall exceed forty-five days"
+- Also: MSMED Act 2006 section 16. [Official page](https://indiacode.gov.in/items/4c1531ca-bde5-4c27-b3c4-52bfedee2c88): "at three times of the bank rate notified by the Reserve Bank"
 
 ##### File the food business yearly return and pay renewal on time
 
 - Applies to: food and (maker or imports or food packed)
-- Do: Check which licence holders must file the yearly production return, its form and last date.
+- Do: Makers and importers with a licence file the yearly return online on FoSCoS by 31 May. Milk product makers check the half-yearly return. Pay the licence fee on time.
 - Papers: return receipt, or a note why it does not apply
 - Check: quantities match the batch records
-- Law: Licensing and Registration Regulations 2011. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Licensing and Registration of Food Businesses Regulations 2011 regulation 2.1.13. FSSAI. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/271c8fca-57c4-4d05-b0fb-b23dbee0102e/content)
+- Page read 2026-12-30: "Every licensee shall on or before 31st May of each year, submit a return electronically or in physical form"
+
+<!-- page: legal/pages/when-things-change.md -->
+### Duties any business may meet when it changes, has trouble or closes, stages 10 to 12
+
+Duties here: 8. Stages 6 to 9 are in after-starting.md.
 
 #### 10. When something changes or grows
 
@@ -980,8 +997,8 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: File the trade mark in the right classes and watch for objections and copies.
 - Papers: application receipt; use evidence; watch log
 - Check: the owner on the application is the business
-- Law: Trade Marks Act 1999. Trade Marks Registry. [Official page](https://ipindia.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Trade Marks Act 1999 sections 18 and 28. Trade Marks Registry. [Official page](https://indiacode.gov.in/items/7db15bcb-e36a-46be-83b6-b2704627398b)
+- Page read 2026-12-30: "Any person claiming to be the proprietor of a trade mark used or proposed to be used by him, who is desirous of registering it, shall apply in writing"
 
 ##### Tell each authority when facts change
 
@@ -1006,11 +1023,11 @@ Duties here: 47. The questions are in before-selling.md.
 ##### Be ready to recall food
 
 - Applies to: food
-- Do: Keep a recall plan and trace every batch one step back and one step forward.
+- Do: Write a recall plan with batch records and customer contacts. The moment a sold food may break the law, start withdrawing it and tell the food authority.
 - Papers: recall plan; batch and customer trace record
 - Check: a trial recall finds every pack of 1 batch
-- Law: Food Recall Procedure Regulations 2017. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards Act 2006 section 28; Food Recall Procedure Regulations 2017. FSSAI. [Official page](https://indiacode.gov.in/items/c8fc6969-b464-4a08-a324-4d2fd631ee04)
+- Page read 2026-12-30: "he shall immediately initiate procedures to withdraw the food in question from the market"
 
 ##### Answer every official or legal notice on time
 
@@ -1027,17 +1044,17 @@ Duties here: 47. The questions are in before-selling.md.
 - Do: Record, investigate, refund, repair or recall. Preserve evidence.
 - Papers: complaint register; recall record
 - Check: a safety complaint stops sales of that batch until checked
-- Law: Consumer Protection Act 2019. Department of Consumer Affairs. [Official page](https://consumeraffairs.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Consumer Protection Act 2019 sections 20 and 84. Department of Consumer Affairs. [Official page](https://indiacode.gov.in/items/73ac4169-2440-4250-9f88-9802462d7597)
+- Page read 2026-12-30: "recalling of goods or withdrawal of services which are dangerous, hazardous or unsafe"
 
 ##### Respond to a data breach
 
 - Applies to: personal data
-- Do: Contain it, preserve logs, check reporting duties to CERT-In, the Data Protection Board and customers.
+- Do: Stop the leak, keep the logs and report a cyber incident to CERT-In within 6 hours of noticing it. Tell the people affected and, once those duties start, the Data Protection Board.
 - Papers: incident record; reports sent
 - Check: the time of discovery is recorded
-- Law: CERT-In directions; Digital Personal Data Protection Act 2023. CERT-In and the Data Protection Board. [Official page](https://www.cert-in.org.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: CERT-In Directions of 28 April 2022; Digital Personal Data Protection Act 2023 section 8. CERT-In and the Data Protection Board. [Official page](https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf)
+- Page read 2026-12-30: "to CERT-In within 6 hours of noticing such incidents"
 
 #### 12. When closing or handing over
 
@@ -1053,7 +1070,7 @@ Duties here: 47. The questions are in before-selling.md.
 <!-- page: legal/pages/agency.md -->
 ### Marketing, design, content or advertising agency
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, makes ads.
 
@@ -1073,7 +1090,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/alcohol.md -->
 ### Makes or sells alcohol
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, food, alcohol, premises.
 
@@ -1084,16 +1101,15 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ##### Get the state excise licence
 
 - Applies to: alcohol
-- Do: Get the excise licence for the exact activity. Check dry days, age limit, hours and the ban on advertising.
+- Do: Check first whether the State bans the sale: some do. Where it is allowed, get the State excise licence for the exact activity and place. Check dry days, lowest buyer age, hours, stock register and the ban on advertising.
 - Papers: excise licence; stock register
 - Check: the buyer's age is checked; no public advertising without legal advice
-- Law: State excise law. State excise department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State excise department. Open state-alcohol-licence.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 <!-- page: legal/pages/animals.md -->
 ### Sells, breeds, boards or grooms animals
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: goods, services, animals.
 
@@ -1118,13 +1134,13 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Record purchase, sale, health and death of animals and send the yearly report where it applies.
 - Papers: animal registers; vet records; yearly report
 - Check: every animal has a source and a health record
-- Law: Prevention of Cruelty to Animals (Pet Shop) Rules 2018. State Animal Welfare Board. [Official page](https://awbi.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Prevention of Cruelty to Animals (Pet Shop) Rules 2018. State Animal Welfare Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/1d0f983a-b981-4f8a-ac42-f6ac39fb67f8/content)
+- Page read 2026-12-30: "Every pet shop owner shall maintain in a record book in Form V"
 
 <!-- page: legal/pages/ayurveda.md -->
 ### Ayurvedic, herbal or other traditional medicine
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: goods, ayush, packs.
 
@@ -1153,7 +1169,7 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 <!-- page: legal/pages/chemicals.md -->
 ### Cleaning products, chemicals or paints
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, chemical, packs.
 
@@ -1167,13 +1183,14 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 - Do: Check whether the item is a drug, insecticide or hazardous chemical. Print safety warnings.
 - Papers: classification note; safety data sheet; label proof
 - Check: storage, warning and disposal steps are written
-- Law: Drugs, insecticide and hazardous chemical rules. State authority for the class found. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Insecticides Act 1968 section 13; Environment (Protection) Act 1986 section 8; Hazardous and Other Wastes Rules 2016. State authority for the class found. [Official page](https://indiacode.gov.in/items/3cd4ec9d-6e5e-416c-8b10-2d06b4d45521)
+- Page read 2026-12-30: "No person shall handle or cause to be handled any hazardous substance except in accordance with such procedure"
+- Also: Insecticides Act 1968 section 13. [Official page](https://indiacode.gov.in/items/90fb1117-cca6-4885-b30f-30b554f75ca6): "may make an application to the licensing officer for the grant of a licence"
 
 <!-- page: legal/pages/childcare.md -->
 ### Playschool, creche or child care
 
-Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3.
 
 Taken as true for this kind: services, childcare, for children, premises.
 
@@ -1184,11 +1201,10 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ##### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 ##### Get childcare and playschool approval
 
@@ -1196,24 +1212,26 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Check state playschool or creche registration, staff checks, space, food and transport safety.
 - Papers: registration; staff police verification; parent consent; emergency contacts
 - Check: 2 adults can always see the children; pick-up persons are named
-- Law: State playschool and creche rules. State women and child department. [Official page](https://wcd.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Regulatory Guidelines for Private Play Schools; State playschool and creche rules. State women and child department. [Official page](https://ncpcr.gov.in/public/index.php/viewPdf/17835062196a4e252b6e7ad_c.pdf)
+- Page read 2026-12-30: "No private play school shall be established"
+- A State may add its own rule. Ask its department and read that page too.
 
 #### 5. Before the first sale (settle before selling or advertising)
 
 ##### Set child safety rules
 
 - Applies to: for children and (coaching or childcare or events or online game)
-- Do: Write contact, supervision, photo and complaint rules. Verify staff.
+- Do: Check every adult who works with children. Write who to tell and how. Anyone who knows or fears that a child was harmed must report it to the police; the head of an organisation who stays silent can go to jail.
 - Papers: child safety policy; staff verification
 - Check: a complaint about harm to a child is reported to the authorities at once
-- Law: Protection of Children from Sexual Offences Act 2012. State child protection authority. [Official page](https://wcd.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Protection of Children from Sexual Offences Act 2012 sections 19 and 21. State child protection authority. [Official page](https://indiacode.gov.in/items/49f755b0-242b-4d8e-a584-a2c684c0bf6e)
+- Page read 2026-12-30: "he shall provide such information to"
+- Also: Protection of Children from Sexual Offences Act 2012 section 21. [Official page](https://indiacode.gov.in/items/2b0ab7f7-f5b9-4fb0-b0b3-a716653d95a4): "being in-charge of any company or an institution"
 
 <!-- page: legal/pages/cleaning.md -->
 ### Cleaning, housekeeping, laundry or pest control
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, cleaning.
 
@@ -1227,13 +1245,14 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Pest control needs a licence and trained staff. Check waste water rules for laundry.
 - Papers: pest control licence, if used; safety gear record
 - Check: no person enters a sewer or septic tank by hand
-- Law: Insecticides Act 1968; Manual Scavengers Act 2013. State agriculture and labour departments. [Official page](https://labour.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Insecticides Act 1968 section 13; Prohibition of Employment as Manual Scavengers Act 2013 section 7. State agriculture and labour departments. [Official page](https://indiacode.gov.in/items/90fb1117-cca6-4885-b30f-30b554f75ca6)
+- Page read 2026-12-30: "to undertake commercial pest control operations with the use of any insecticide"
+- Also: Prohibition of Employment as Manual Scavengers Act 2013 section 7. [Official page](https://indiacode.gov.in/items/a600e8d5-abda-4b73-ba8a-0f59c80427b8): "engage or employ, either directly or indirectly, any person for hazardous"
 
 <!-- page: legal/pages/clinic.md -->
 ### Clinic, dental, physiotherapy or diagnostic centre
 
-Duties this trade can bring: 7. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 7.
 
 Taken as true for this kind: services, health service, premises, sensitive data, bio waste, professional.
 
@@ -1244,22 +1263,24 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ##### Hold the right professional registration
 
 - Applies to: professional
-- Do: Check registration, practice name, advertising and fee rules of the professional council.
+- Do: Find the council or register for this profession and check that each practising person is on it. Examples below: doctors, advocates, architects, pharmacists. Any other regulated profession has its own Act.
 - Papers: registration certificate; practice certificate
 - Check: the registration is current; advertising follows the council's rules
-- Law: The law governing that profession. The professional council. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: National Medical Commission Act 2019 section 34; Advocates Act 1961 section 29; Architects Act 1972 section 37; Pharmacy Act 1948 section 42. The professional council. [Official page](https://indiacode.gov.in/items/4dd3eb58-0d35-4e40-a5e8-396f3e45f742)
+- Page read 2026-12-30: "be allowed to practice medicine as a qualified medical practitioner"
+- Also: Advocates Act 1961 section 29. [Official page](https://indiacode.gov.in/items/f60fbc2b-e0b3-4ac2-aa49-cbaec88bf97c): "only one class of persons entitled to practise the profession of law, namely, advocates"
+- Also: Architects Act 1972 section 37. [Official page](https://indiacode.gov.in/items/9b177b24-87fb-4b8e-8100-40c24fb08992): "no person other than a registered architect, or a firm of architects shall use the title and style of architect"
+- Also: Pharmacy Act 1948 section 42. [Official page](https://indiacode.gov.in/items/2ecd5202-c5d5-4367-8ffd-1509daead7f0): "no person other than a registered pharmacist shall compound, prepare, mix, or dispense any medicine on the prescription"
 
 #### 3. Before using a place (settle before selling or advertising)
 
 ##### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 ##### Register the clinic or laboratory
 
@@ -1304,16 +1325,16 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ##### File the yearly bio-medical waste report
 
 - Applies to: bio waste
-- Do: Keep daily records and send the yearly report on time.
+- Do: Keep daily records and send the yearly report in Form IV by 30 June.
 - Papers: yearly report; daily record; accident record
 - Check: bag counts match the handover slips
-- Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/370cdd92-f445-4eb2-88b2-f7599ca19acd/content)
+- Page read 2026-12-30: "shall submit an annual report to the prescribed authority in Form-IV, on or before the 30th June of every year"
 
 <!-- page: legal/pages/clothing.md -->
 ### Clothes, textiles or accessories
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, textile.
 
@@ -1324,16 +1345,16 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 ##### Label clothes correctly
 
 - Applies to: textile
-- Do: Check the fibre content and packaged goods declarations for the exact article.
+- Do: Fibre markings are made by the maker of the cloth or yarn. Check they are there before buying. Ready garments then carry the pack label: name and address, size or number, price, month and customer care.
 - Papers: label proof; fibre test or supplier declaration
 - Check: fibre content is supported by evidence
-- Law: Textile labelling orders; Packaged Commodities Rules 2011. Ministry of Textiles and Legal Metrology. [Official page](https://texmin.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Textiles (Consumer Protection) Regulation 1988; Packaged Commodities Rules 2011. Ministry of Textiles and Legal Metrology. [Official page](https://www.txcindia.gov.in/html/notification%20tcpr1988%20Mar06.htm)
+- Page read 2026-12-30: "No fake or misleading marking shall be made on tops, yarn and piece of cloth"
 
 <!-- page: legal/pages/coaching.md -->
 ### Coaching, tuition or training
 
-Duties this trade can bring: 4. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4.
 
 Taken as true for this kind: services, coaching, for children.
 
@@ -1344,11 +1365,10 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 ##### Check coaching centre registration
 
@@ -1364,11 +1384,12 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Set child safety rules
 
 - Applies to: for children and (coaching or childcare or events or online game)
-- Do: Write contact, supervision, photo and complaint rules. Verify staff.
+- Do: Check every adult who works with children. Write who to tell and how. Anyone who knows or fears that a child was harmed must report it to the police; the head of an organisation who stays silent can go to jail.
 - Papers: child safety policy; staff verification
 - Check: a complaint about harm to a child is reported to the authorities at once
-- Law: Protection of Children from Sexual Offences Act 2012. State child protection authority. [Official page](https://wcd.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Protection of Children from Sexual Offences Act 2012 sections 19 and 21. State child protection authority. [Official page](https://indiacode.gov.in/items/49f755b0-242b-4d8e-a584-a2c684c0bf6e)
+- Page read 2026-12-30: "he shall provide such information to"
+- Also: Protection of Children from Sexual Offences Act 2012 section 21. [Official page](https://indiacode.gov.in/items/2b0ab7f7-f5b9-4fb0-b0b3-a716653d95a4): "being in-charge of any company or an institution"
 
 #### 7. Before every advertisement or post
 
@@ -1384,7 +1405,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/construction.md -->
 ### Construction, interiors or contracting
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: services, construction.
 
@@ -1407,13 +1428,14 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Use licensed electricians. Get the power company's approval before connecting.
 - Papers: electrical licence; grid approval; test report
 - Check: approved equipment list is checked
-- Law: Electricity Act 2003. State electricity authority. [Official page](https://powermin.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Electricity Act 2003 section 53; Central Electricity Authority safety regulations 2023. State electricity authority. [Official page](https://indiacode.gov.in/items/6ffdc248-82b8-4f31-98ae-acf50a23c64e)
+- Page read 2026-12-30: "eliminating or reducing the risks of personal injury to any person, or damage to property"
+- Also: Rooftop solar connections: government release on the 2024 change to the Electricity (Rights of Consumers) Rules. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2008289): "requirement of technical feasibility study, for systems up to a capacity of 10 kW"
 
 <!-- page: legal/pages/consultant.md -->
 ### Freelancer, consultant or other service to clients
 
-Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0.
 
 Taken as true for this kind: services.
 
@@ -1422,7 +1444,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/cosmetics_maker.md -->
 ### Makes soap, skin, hair or beauty products
 
-Duties this trade can bring: 4. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4.
 
 Taken as true for this kind: goods, cosmetic, maker, packs.
 
@@ -1454,24 +1476,24 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 - Do: Check the label items of the Cosmetics Rules and the packaged goods rules. Remove any cure or treatment claim.
 - Papers: approved label proof; claim support
 - Check: ingredients, batch, dates, maker, licence number and warnings are present
-- Law: Cosmetics Rules 2020. CDSCO and Legal Metrology. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Cosmetics Rules 2020 rule 34, as set out in the CDSCO guidance on cosmetics. CDSCO and Legal Metrology. [Official page](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/Guidance-Document-on-Registration-and-Import-of-cosmetics-into-India-converted.pdf)
+- Seen in a search extract only, open the page, 2026-12-30: "Name of the manufacturer and complete address of the premises of the manufacturer where the cosmetic has been manufactured"
 
 #### 6. On every sale
 
 ##### Keep cosmetic batch and test records
 
 - Applies to: cosmetic and maker
-- Do: Record materials, batch, test and release for every batch and pay the licence retention fee when due.
+- Do: Record materials, batch, test and release for every batch and keep the records for 3 years after the batch expires. Pay the licence retention fee when due.
 - Papers: batch record; test record; retention fee receipt
 - Check: every pack can be traced to a tested batch
-- Law: Cosmetics Rules 2020. State Licensing Authority. [Official page](https://cdsco.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Cosmetics Rules 2020. State Licensing Authority. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
+- Seen in a search extract only, open the page, 2026-12-30: "such records shall be retained for a period of three years after the date of expiry of the batch"
 
 <!-- page: legal/pages/cosmetics_seller.md -->
 ### Sells beauty products made by others
 
-Duties this trade can bring: 4. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4.
 
 Taken as true for this kind: goods, cosmetic.
 
@@ -1503,24 +1525,24 @@ Shared duties that surely apply to this kind: Remove cure and treatment claims; 
 - Do: Check the label items of the Cosmetics Rules and the packaged goods rules. Remove any cure or treatment claim.
 - Papers: approved label proof; claim support
 - Check: ingredients, batch, dates, maker, licence number and warnings are present
-- Law: Cosmetics Rules 2020. CDSCO and Legal Metrology. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Cosmetics Rules 2020 rule 34, as set out in the CDSCO guidance on cosmetics. CDSCO and Legal Metrology. [Official page](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/Guidance-Document-on-Registration-and-Import-of-cosmetics-into-India-converted.pdf)
+- Seen in a search extract only, open the page, 2026-12-30: "Name of the manufacturer and complete address of the premises of the manufacturer where the cosmetic has been manufactured"
 
 #### 6. On every sale
 
 ##### Keep cosmetic batch and test records
 
 - Applies to: cosmetic and maker
-- Do: Record materials, batch, test and release for every batch and pay the licence retention fee when due.
+- Do: Record materials, batch, test and release for every batch and keep the records for 3 years after the batch expires. Pay the licence retention fee when due.
 - Papers: batch record; test record; retention fee receipt
 - Check: every pack can be traced to a tested batch
-- Law: Cosmetics Rules 2020. State Licensing Authority. [Official page](https://cdsco.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Cosmetics Rules 2020. State Licensing Authority. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
+- Seen in a search extract only, open the page, 2026-12-30: "such records shall be retained for a period of three years after the date of expiry of the batch"
 
 <!-- page: legal/pages/courier.md -->
 ### Courier, delivery or warehousing
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, logistics.
 
@@ -1534,13 +1556,14 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Check registration as a common carrier, storage licence for the goods and insurance.
 - Papers: carrier registration; goods receipt; storage licence, if needed
 - Check: loss and damage terms are given before pick-up
-- Law: Carriage by Road Act 2007. State transport department. [Official page](https://morth.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Carriage by Road Act 2007 section 3; Warehousing (Development and Regulation) Act 2007 section 3. State transport department. [Official page](https://indiacode.gov.in/items/6609851d-1e31-426a-8e0f-a4098030808c)
+- Page read 2026-12-30: "unless he has been granted a certificate of registration"
+- Also: Warehousing (Development and Regulation) Act 2007 section 3. [Official page](https://indiacode.gov.in/items/953d1fd2-79ec-4814-b8aa-06a40f687c18): "no such registration shall be required for warehouses which do not propose to issue negotiable warehouse receipt"
 
 <!-- page: legal/pages/creator.md -->
 ### Creator, influencer or paid promotion
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: services, promotes others, publishes.
 
@@ -1569,7 +1592,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/direct_selling.md -->
 ### Direct selling or network marketing
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, direct selling.
 
@@ -1589,7 +1612,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 <!-- page: legal/pages/drone.md -->
 ### Uses drones
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, drone.
 
@@ -1609,7 +1632,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/electrical_work.md -->
 ### Electrical installation or wiring
 
-Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3.
 
 Taken as true for this kind: services, construction, electrical work.
 
@@ -1643,13 +1666,14 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Use licensed electricians. Get the power company's approval before connecting.
 - Papers: electrical licence; grid approval; test report
 - Check: approved equipment list is checked
-- Law: Electricity Act 2003. State electricity authority. [Official page](https://powermin.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Electricity Act 2003 section 53; Central Electricity Authority safety regulations 2023. State electricity authority. [Official page](https://indiacode.gov.in/items/6ffdc248-82b8-4f31-98ae-acf50a23c64e)
+- Page read 2026-12-30: "eliminating or reducing the risks of personal injury to any person, or damage to property"
+- Also: Rooftop solar connections: government release on the 2024 change to the Electricity (Rights of Consumers) Rules. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2008289): "requirement of technical feasibility study, for systems up to a capacity of 10 kW"
 
 <!-- page: legal/pages/electronics.md -->
 ### Electronics, electrical goods or batteries
 
-Duties this trade can bring: 4. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4.
 
 Taken as true for this kind: goods, electronics, bis product.
 
@@ -1672,8 +1696,9 @@ Shared duties that surely apply to this kind: Check compulsory BIS certification
 - Do: Anything with Wi-Fi, Bluetooth, SIM or radio may need equipment type approval or telecom certification before import or sale.
 - Papers: approval certificate for the radio module
 - Check: the certificate is for this model or module
-- Law: Telecommunications law and equipment approval rules. Department of Telecommunications. [Official page](https://saralsanchar.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Telecommunications Act 2023 section 3; Equipment Type Approval rules. Department of Telecommunications. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215261&reg=1&lang=1)
+- Page read 2026-12-30: "It is a mandatory technical approval issued by the Department of Telecommunications (DoT)"
+- Also: Telecommunications Act 2023 section 3. [Official page](https://indiacode.gov.in/items/0206ac25-bb74-45f3-a626-ed0ce3ecdd49): "shall obtain an authorisation from the Central Government"
 
 ##### Register for electronic waste responsibility
 
@@ -1696,7 +1721,7 @@ Shared duties that surely apply to this kind: Check compulsory BIS certification
 <!-- page: legal/pages/events.md -->
 ### Events, weddings, exhibitions or shows
 
-Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3.
 
 Taken as true for this kind: services, events, plays music.
 
@@ -1707,11 +1732,10 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 ##### Get permission for each event
 
@@ -1727,16 +1751,17 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Set child safety rules
 
 - Applies to: for children and (coaching or childcare or events or online game)
-- Do: Write contact, supervision, photo and complaint rules. Verify staff.
+- Do: Check every adult who works with children. Write who to tell and how. Anyone who knows or fears that a child was harmed must report it to the police; the head of an organisation who stays silent can go to jail.
 - Papers: child safety policy; staff verification
 - Check: a complaint about harm to a child is reported to the authorities at once
-- Law: Protection of Children from Sexual Offences Act 2012. State child protection authority. [Official page](https://wcd.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Protection of Children from Sexual Offences Act 2012 sections 19 and 21. State child protection authority. [Official page](https://indiacode.gov.in/items/49f755b0-242b-4d8e-a584-a2c684c0bf6e)
+- Page read 2026-12-30: "he shall provide such information to"
+- Also: Protection of Children from Sexual Offences Act 2012 section 21. [Official page](https://indiacode.gov.in/items/2b0ab7f7-f5b9-4fb0-b0b3-a716653d95a4): "being in-charge of any company or an institution"
 
 <!-- page: legal/pages/exporter.md -->
 ### Exports goods or services
 
-Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0.
 
 Taken as true for this kind: exports.
 
@@ -1745,7 +1770,7 @@ Shared duties that surely apply to this kind: Get the importer exporter code; Ch
 <!-- page: legal/pages/farm_inputs.md -->
 ### Seeds, fertiliser or pesticide
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: goods, farm input.
 
@@ -1759,8 +1784,9 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Get the licence or authorisation for each class, with the required qualified person.
 - Papers: dealer licence; principal certificate; stock register
 - Check: the product is registered; the batch is in date
-- Law: Seeds, fertiliser and insecticide law. State agriculture department. [Official page](https://agriwelfare.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Seeds (Control) Order 1983; Fertiliser (Control) Order 1985; Insecticides Act 1968 section 13. State agriculture department. [Official page](https://indiacode.gov.in/items/90fb1117-cca6-4885-b30f-30b554f75ca6)
+- Page read 2026-12-30: "may make an application to the licensing officer for the grant of a licence"
+- Also: Seeds Act 1966 section 7. [Official page](https://indiacode.gov.in/items/5a5c6d8d-c159-402e-89e7-67fc9d1a92a4): "such seed is identifiable as to its kind or variety"
 
 #### 6. On every sale
 
@@ -1770,13 +1796,14 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Display stock and price, give a bill with batch number and send the stock returns that apply.
 - Papers: stock register; sale register; returns; photo of the display
 - Check: every sale shows the batch and buyer
-- Law: Seeds, fertiliser and insecticide law. State agriculture department. [Official page](https://agriwelfare.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Fertiliser (Control) Order 1985 clauses 4 and 5; Insecticides Rules 1971 rule 15; Seeds (Control) Order 1983. State agriculture department. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/d6e71102-c738-4d45-a33e-0662a2d9fb71/content)
+- Page read 2026-12-30: "Every dealer shall issue a cash or credit memorandum to a purchaser of a fertiliser"
+- Also: Insecticides Rules 1971 rule 15. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/0c672a08-a30c-409d-946c-a4b679230f16/content): "All sales of insecticides shall be made by a bill or cash memo"
 
 <!-- page: legal/pages/farming.md -->
 ### Farming, nursery or farm produce
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, farm.
 
@@ -1790,13 +1817,13 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Check market, nursery, organic claim and transport rules for the exact crop.
 - Papers: nursery or market registration, if needed; organic certificate, if claimed
 - Check: no organic claim without a valid certificate
-- Law: State agriculture law; organic certification rules. State agriculture department. [Official page](https://agriwelfare.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards Act 2006 section 22; Organic Foods Regulations 2017; State nursery law. State agriculture department. [Official page](https://indiacode.gov.in/items/29085729-5eaf-4036-81d9-768a0521995d)
+- Page read 2026-12-30: "irradiated food, organic foods, foods for special dietary uses"
 
 <!-- page: legal/pages/fitness.md -->
 ### Gym, yoga or sports training
 
-Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3.
 
 Taken as true for this kind: services, fitness, plays music.
 
@@ -1807,11 +1834,10 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -1821,8 +1847,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Take health information, emergency contact and informed consent. Check trainer certificates and local licence.
 - Papers: health form; trainer certificate; equipment service record
 - Check: first aid and emergency steps are on the wall
-- Law: Consumer Protection Act 2019. Municipality and consumer authority. [Official page](https://consumeraffairs.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Consumer Protection Act 2019 section 85. Municipality and consumer authority. [Official page](https://indiacode.gov.in/items/6221bb36-7551-46ef-9b13-fda3a82c734b)
+- Page read 2026-12-30: "the service provider did not issue adequate instructions or"
 
 #### 7. Before every advertisement or post
 
@@ -1838,7 +1864,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/food_seller.md -->
 ### Sells food made by others
 
-Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0.
 
 Taken as true for this kind: goods, food.
 
@@ -1847,7 +1873,7 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 <!-- page: legal/pages/footwear.md -->
 ### Footwear or leather goods
 
-Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0.
 
 Taken as true for this kind: goods, bis product.
 
@@ -1856,7 +1882,7 @@ Shared duties that surely apply to this kind: Check compulsory BIS certification
 <!-- page: legal/pages/franchise.md -->
 ### Buys or gives a franchise
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: franchise.
 
@@ -1868,13 +1894,13 @@ Taken as true for this kind: franchise.
 - Do: Check brand ownership, territory, fees, supply, exit and who holds each licence.
 - Papers: franchise agreement; trade mark licence; licence responsibility list
 - Check: the brand owner really owns the mark
-- Law: Indian Contract Act 1872; Trade Marks Act 1999. Contract law; Trade Marks Registry. [Official page](https://ipindia.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Trade Marks Act 1999 section 49; Indian Contract Act 1872 section 10. Contract law; Trade Marks Registry. [Official page](https://indiacode.gov.in/items/d23c29eb-4745-4bd0-aece-aab7d50369bf)
+- Page read 2026-12-30: "the degree of control by the proprietor over the permitted use"
 
 <!-- page: legal/pages/fuel_fire.md -->
 ### Fuel, gas, fireworks or explosives
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: goods, dangerous goods, premises.
 
@@ -1885,11 +1911,10 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ##### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 ##### Get the explosives, petroleum or gas licence
 
@@ -1897,13 +1922,14 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Get the licence before storing any quantity above the exempt limit.
 - Papers: licence; site plan; safety training record
 - Check: the quantity stored is within the licence
-- Law: Explosives Act 1884; Petroleum Act 1934. PESO and district authority. [Official page](https://peso.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Petroleum Act 1934 section 3; Explosives Act 1884 section 5; Gas Cylinders Rules 2016. PESO and district authority. [Official page](https://indiacode.gov.in/items/b95d3597-5818-4e87-ac24-309b9b0700b4)
+- Page read 2026-12-30: "No one shall import, transport or store any petroleum save in accordance with the rules made under section 4"
+- Also: Explosives Act 1884 section 5. [Official page](https://indiacode.gov.in/items/1aa32237-7f69-4960-bd35-61a018f8eb1d): "except under and in accordance with the conditions of a licence granted as provided by those rules"
 
 <!-- page: legal/pages/home_goods.md -->
 ### Furniture, decor, kitchenware or handicrafts
 
-Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0.
 
 Taken as true for this kind: goods, bis product.
 
@@ -1912,7 +1938,7 @@ Shared duties that surely apply to this kind: Check compulsory BIS certification
 <!-- page: legal/pages/hotel.md -->
 ### Hotel, homestay, hostel or guest house
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: services, lodging, premises, personal data.
 
@@ -1923,11 +1949,10 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ##### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 ##### Register the lodging and record guests
 
@@ -1941,7 +1966,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 <!-- page: legal/pages/importer.md -->
 ### Imports goods to sell
 
-Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0.
 
 Taken as true for this kind: goods, bis product, imports.
 
@@ -1950,7 +1975,7 @@ Shared duties that surely apply to this kind: Check compulsory BIS certification
 <!-- page: legal/pages/insurance.md -->
 ### Sells or advises on insurance
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, insurance.
 
@@ -1970,7 +1995,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/investment_advice.md -->
 ### Stock tips, investment advice or trading education
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, investment advice.
 
@@ -1990,7 +2015,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/jewellery.md -->
 ### Jewellery or precious metal
 
-Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3.
 
 Taken as true for this kind: goods, jewellery.
 
@@ -2015,8 +2040,8 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Display the registration, a magnifying glass and purity details, and print hallmark charges on the bill.
 - Papers: photo of the display; bill sample
 - Check: weight, purity, making charge and hallmark charge are separate
-- Law: BIS (Hallmarking) Regulations 2018. BIS. [Official page](https://www.bis.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: BIS (Hallmarking) Regulations 2018. BIS. [Official page](https://www.bis.gov.in/hallmarking-jewellers/?lang=en)
+- Page read 2026-12-30: "Description of each article, net weight of precious metal, purity in carat and fineness, and hallmarking charges need to be mentioned in the bill"
 
 #### 6. On every sale
 
@@ -2026,13 +2051,13 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Check the current cash receipt limit, PAN requirement and anti money laundering duties for precious metals.
 - Papers: high value sale record; customer identity record
 - Check: no cash is taken above the legal limit
-- Law: Prevention of Money Laundering Act 2002; Income-tax Act 2025. Financial Intelligence Unit and Income Tax Department. [Official page](https://fiuindia.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Prevention of Money-Laundering Act 2002 section 12; Income-tax Act 2025 section 186. Financial Intelligence Unit and Income Tax Department. [Official page](https://indiacode.gov.in/items/dfa02389-70c0-4095-b909-13b214fb6ed2)
+- Page read 2026-12-30: "maintain a record of all transactions"
 
 <!-- page: legal/pages/lending.md -->
 ### Loans, credit, chit or deposit schemes
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, lending.
 
@@ -2052,7 +2077,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/manufacturer.md -->
 ### Any other manufacturing or workshop
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, maker, premises, factory like.
 
@@ -2063,16 +2088,15 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ##### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 <!-- page: legal/pages/marketplace_owner.md -->
 ### Runs a website or app where others sell
 
-Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0.
 
 Taken as true for this kind: services, online, marketplace owner, user content, personal data.
 
@@ -2081,7 +2105,7 @@ Shared duties that surely apply to this kind: Show the required details on the w
 <!-- page: legal/pages/medical_devices.md -->
 ### Medical devices or diagnostic kits
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, medical device.
 
@@ -2101,7 +2125,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 <!-- page: legal/pages/medicine_seller.md -->
 ### Pharmacy or medicine sales
 
-Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3.
 
 Taken as true for this kind: goods, medicine, premises.
 
@@ -2126,8 +2150,9 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Confirm the current legal position for online sale and home delivery of medicine.
 - Papers: written legal advice
 - Check: prescription check and pharmacist sign-off work before dispatch
-- Law: Drugs and Cosmetics Act 1940. CDSCO. [Official page](https://cdsco.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Drugs and Cosmetics Act 1940. CDSCO. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1946709)
+- Page read 2026-12-30: "CDSCO) has issued show- cause notices to various firms engaged in online/internet sale of Drugs"
+- Also: Drugs Rules 1945 as explained by the Health Ministry. [Official page](https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=137446&reg=3&lang=2): "only by or under the personal supervision of a registered pharmacist from a licensed premises"
 
 #### 6. On every sale
 
@@ -2137,13 +2162,13 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Keep purchase and sale records, the special registers for listed medicines, prescriptions and cold storage logs.
 - Papers: purchase and sale records; special registers; temperature log; licence display
 - Check: every restricted sale has a prescription and a pharmacist
-- Law: Drugs Rules 1945 rule 65. State drugs control department. [Official page](https://cdsco.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Drugs Rules 1945 rule 65; Drugs and Cosmetics Act 1940 section 18. State drugs control department. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/82292d45-cace-443e-9e74-68b7b807db98/content)
+- Page read 2026-12-30: "in a prescription register specially maintained for the purpose"
 
 <!-- page: legal/pages/milk_meat_fish.md -->
 ### Dairy, meat, poultry or fish
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, food, animal food.
 
@@ -2157,13 +2182,13 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Check slaughter, cold chain, residue and local licence rules for the exact product.
 - Papers: supplier licence; cold chain record
 - Check: temperature is recorded from receipt to sale
-- Law: FSSAI and local rules. FSSAI and municipality. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards Act 2006 section 26; Licensing and Registration Regulations 2011 Schedule 4. FSSAI and municipality. [Official page](https://indiacode.gov.in/items/84614729-fef5-4562-a5c9-8125fbab500a)
+- Page read 2026-12-30: "for which a licence is required, except in accord"
 
 <!-- page: legal/pages/musician.md -->
 ### DJ, music, dance or performance
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, plays music, performer.
 
@@ -2183,7 +2208,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/news_media.md -->
 ### News or current affairs publishing online
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, publishes, news.
 
@@ -2203,7 +2228,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/nonprofit.md -->
 ### Trust, society or charity
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, nonprofit.
 
@@ -2217,13 +2242,14 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Register the body, then tax exemption, donor certificate, CSR and foreign money approvals before use.
 - Papers: registration deed; tax registrations; foreign contribution approval
 - Check: no foreign money before approval
-- Law: State trust law; Income-tax Act 2025; Foreign Contribution (Regulation) Act 2010. Charity Commissioner, Income Tax Department and MHA. [Official page](https://fcraonline.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Income-tax Act 2025 sections 332 and 354; Foreign Contribution (Regulation) Act 2010 section 11; State trust law. Charity Commissioner, Income Tax Department and MHA. [Official page](https://www.incometax.gov.in/iec/foportal/newformpage/forms/Form%20105%20&%20107-UM)
+- Page read 2026-12-30: "the applicant is required to file Form 105 electronically"
+- Also: Foreign Contribution (Regulation) Act 2010 section 11. [Official page](https://indiacode.gov.in/items/f82e1b5f-eb61-400b-8146-e88f01f0b9e7): "shall accept foreign contribution unless such person obtains a certificate of registration from the Central Government"
 
 <!-- page: legal/pages/online_games.md -->
 ### Online games or e-sports
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: services, online, software, online game, for children.
 
@@ -2245,16 +2271,17 @@ Shared duties that surely apply to this kind: Show the required details on the w
 ##### Set child safety rules
 
 - Applies to: for children and (coaching or childcare or events or online game)
-- Do: Write contact, supervision, photo and complaint rules. Verify staff.
+- Do: Check every adult who works with children. Write who to tell and how. Anyone who knows or fears that a child was harmed must report it to the police; the head of an organisation who stays silent can go to jail.
 - Papers: child safety policy; staff verification
 - Check: a complaint about harm to a child is reported to the authorities at once
-- Law: Protection of Children from Sexual Offences Act 2012. State child protection authority. [Official page](https://wcd.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Protection of Children from Sexual Offences Act 2012 sections 19 and 21. State child protection authority. [Official page](https://indiacode.gov.in/items/49f755b0-242b-4d8e-a584-a2c684c0bf6e)
+- Page read 2026-12-30: "he shall provide such information to"
+- Also: Protection of Children from Sexual Offences Act 2012 section 21. [Official page](https://indiacode.gov.in/items/2b0ab7f7-f5b9-4fb0-b0b3-a716653d95a4): "being in-charge of any company or an institution"
 
 <!-- page: legal/pages/packaged_food_maker.md -->
 ### Makes or packs food or drinks
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: goods, food, maker, packs, food packed.
 
@@ -2268,8 +2295,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Find the standard for this exact food, test it at a recognised laboratory and support the shelf life with evidence.
 - Papers: product specification; laboratory report; shelf life evidence
 - Check: the sample is the product as sold; the laboratory is recognised; the report covers every limit in the standard
-- Law: Food Products Standards Regulations 2011. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards Act 2006 section 26. FSSAI. [Official page](https://indiacode.gov.in/items/84614729-fef5-4562-a5c9-8125fbab500a)
+- Page read 2026-12-30: "shall ensure that the articles of food satisfy the requirements of this Act and the rules and regulations made thereunder at all stages of production, processing, import, distribution and sale"
 
 ##### Approve the food label line by line
 
@@ -2283,7 +2310,7 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 <!-- page: legal/pages/packaged_water.md -->
 ### Packaged drinking water
 
-Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3.
 
 Taken as true for this kind: goods, food, maker, packs, food packed, packaged water.
 
@@ -2297,8 +2324,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Find the standard for this exact food, test it at a recognised laboratory and support the shelf life with evidence.
 - Papers: product specification; laboratory report; shelf life evidence
 - Check: the sample is the product as sold; the laboratory is recognised; the report covers every limit in the standard
-- Law: Food Products Standards Regulations 2011. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards Act 2006 section 26. FSSAI. [Official page](https://indiacode.gov.in/items/84614729-fef5-4562-a5c9-8125fbab500a)
+- Page read 2026-12-30: "shall ensure that the articles of food satisfy the requirements of this Act and the rules and regulations made thereunder at all stages of production, processing, import, distribution and sale"
 
 ##### Approve the food label line by line
 
@@ -2321,7 +2348,7 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 <!-- page: legal/pages/payments.md -->
 ### Collects, holds or moves other people's money
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, payments.
 
@@ -2341,7 +2368,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/pet_cremation.md -->
 ### Cremates or buries pets
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, cremation, pollutes, premises.
 
@@ -2355,13 +2382,13 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Ask the municipality and the pollution board before fixing the place or buying a furnace. The consent must match the furnace size and fuel. A bigger one needs a new consent first.
 - Papers: municipal permission naming the activity; pollution consent for the furnace; fuel storage note; ash and smoke record
 - Check: the consent names the furnace, fuel and capacity; the category was given in writing
-- Law: Air (Prevention and Control of Pollution) Act 1981 section 21; municipal law. State Pollution Control Board and municipality. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Air (Prevention and Control of Pollution) Act 1981 section 21; municipal law. State Pollution Control Board and municipality. [Official page](https://indiacode.gov.in/items/31dde54d-191c-40ae-af5f-215df7b93a1d)
+- Page read 2026-12-30: "unless the previous consent of the State Board has been obtained"
 
 <!-- page: legal/pages/pet_food.md -->
 ### Makes or sells food or treats for pets
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: goods, pet food.
 
@@ -2375,8 +2402,8 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Pet food is not human food, so do not copy the food licence onto it. Check the national pet food standard, tests, shelf life, animal origin rules and pack label.
 - Papers: recipe; laboratory test; shelf life proof; approved label
 - Check: the label says it is for pets; the standard for the exact product was checked on the date of making
-- Law: Pet food standard IS 11968; State animal husbandry rules; Packaged Commodities Rules 2011. Bureau of Indian Standards and State animal husbandry department. [Official page](https://www.services.bis.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Pet food standard IS 11968; State animal husbandry rules; Packaged Commodities Rules 2011. Bureau of Indian Standards and State animal husbandry department. [Official page](https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/standard_review/Standard_review/Isdetails?ID=MzE4OQ%3D%3D)
+- Page read 2026-12-30: "IS 11968:2019"
 
 ##### Get the animal product health certificate for export
 
@@ -2384,13 +2411,13 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Ask animal quarantine and the buyer's country which plant approval, tests and certificate the product needs.
 - Papers: plant approval, if asked; health certificate; buyer country import rules
 - Check: the certificate names the exact product and batch
-- Law: Livestock Importation Act 1898; buyer country rules. Animal Quarantine and Certification Services. [Official page](https://aqcsindia.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Animal Quarantine and Certification Service export procedure; buyer country rules. Animal Quarantine and Certification Services. [Official page](https://aqcsindia.gov.in/pdfs/export-procedure-and-documents.pdf)
+- Page read 2026-12-30: "Export Quarantine Certificate will be issued after physical examination"
 
 <!-- page: legal/pages/photo_video.md -->
 ### Photography, film or video production
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, films.
 
@@ -2404,13 +2431,13 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Get venue, police or heritage permission and signed releases.
 - Papers: location permission; releases
 - Check: public places, children and monuments are checked
-- Law: Local permissions; Copyright Act 1957. Local authority. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Wild Life (Protection) Act 1972 section 28; Copyright Act 1957; local permissions. Local authority. [Official page](https://indiacode.gov.in/items/7ded296a-944b-4c46-a38a-da1f998e0dcb)
+- Page read 2026-12-30: "without making any change in the habitat or causing any adverse impact to the habitat or wild life"
 
 <!-- page: legal/pages/real_estate.md -->
 ### Property agent, rentals or developer
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, real estate.
 
@@ -2430,7 +2457,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/recycling.md -->
 ### Scrap, recycling or waste
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: goods, services, waste business.
 
@@ -2444,8 +2471,8 @@ Shared duties that surely apply to this kind: Get pollution control consent; Pub
 - Do: Get authorisation or recycler registration for each kind of waste.
 - Papers: authorisation; movement records; yearly return
 - Check: waste goes only to registered recyclers
-- Law: Waste management rules for each stream. State Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Hazardous and Other Wastes Rules 2016 rule 6; Solid Waste Management Rules 2026; Plastic Waste Rules 2016. State Pollution Control Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/27ebb416-af1a-4705-aeac-611ae53b633e/content)
+- Page read 2026-12-30: "shall be required to make an application in Form 1 to the State Pollution Control Board and obtain an authorisation"
 
 #### 6. On every sale
 
@@ -2455,13 +2482,14 @@ Shared duties that surely apply to this kind: Get pollution control consent; Pub
 - Do: Record seller identity, vehicle and material. Check local dealer permission and stolen goods rules.
 - Papers: purchase register; seller identity record; permission, if needed
 - Check: restricted waste is refused
-- Law: State scrap dealer law; Hazardous Waste Rules 2016. State police and Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: State scrap dealer law; Hazardous and Other Wastes Rules 2016 rule 6. State police and Pollution Control Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/27ebb416-af1a-4705-aeac-611ae53b633e/content)
+- Page read 2026-12-30: "shall maintain a record of hazardous and other wastes managed by him in Form 3"
+- A State may add its own rule. Ask its department and read that page too.
 
 <!-- page: legal/pages/regulated_professional.md -->
 ### Law, accounts, architecture or another registered profession
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, professional.
 
@@ -2472,16 +2500,19 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Hold the right professional registration
 
 - Applies to: professional
-- Do: Check registration, practice name, advertising and fee rules of the professional council.
+- Do: Find the council or register for this profession and check that each practising person is on it. Examples below: doctors, advocates, architects, pharmacists. Any other regulated profession has its own Act.
 - Papers: registration certificate; practice certificate
 - Check: the registration is current; advertising follows the council's rules
-- Law: The law governing that profession. The professional council. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: National Medical Commission Act 2019 section 34; Advocates Act 1961 section 29; Architects Act 1972 section 37; Pharmacy Act 1948 section 42. The professional council. [Official page](https://indiacode.gov.in/items/4dd3eb58-0d35-4e40-a5e8-396f3e45f742)
+- Page read 2026-12-30: "be allowed to practice medicine as a qualified medical practitioner"
+- Also: Advocates Act 1961 section 29. [Official page](https://indiacode.gov.in/items/f60fbc2b-e0b3-4ac2-aa49-cbaec88bf97c): "only one class of persons entitled to practise the profession of law, namely, advocates"
+- Also: Architects Act 1972 section 37. [Official page](https://indiacode.gov.in/items/9b177b24-87fb-4b8e-8100-40c24fb08992): "no person other than a registered architect, or a firm of architects shall use the title and style of architect"
+- Also: Pharmacy Act 1948 section 42. [Official page](https://indiacode.gov.in/items/2ecd5202-c5d5-4367-8ffd-1509daead7f0): "no person other than a registered pharmacist shall compound, prepare, mix, or dispense any medicine on the prescription"
 
 <!-- page: legal/pages/repair.md -->
 ### Repairs products for customers
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: services, repair.
 
@@ -2510,7 +2541,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/reseller.md -->
 ### Shop, trader, reseller or online store for goods made by others
 
-Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0.
 
 Taken as true for this kind: goods, bis product.
 
@@ -2519,7 +2550,7 @@ Shared duties that surely apply to this kind: Check compulsory BIS certification
 <!-- page: legal/pages/restaurant.md -->
 ### Restaurant, cafe, cloud kitchen, caterer or food stall
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: goods, food, food service, premises.
 
@@ -2530,25 +2561,23 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ##### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 ##### Check police eating house and local health permission
 
 - Applies to: food service and premises
-- Do: Ask whether the city or state needs an eating house registration, health licence or outdoor seating permission.
+- Do: Find out whether the city or State asks for an eating house licence, a police registration, a health licence or permission for outdoor seats. Get each one before opening.
 - Papers: registration or written answer
 - Check: the seating count and hours match the permission
-- Law: State police law; municipal health rules. State police and municipality. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State police and municipality. Open state-eating-house.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 <!-- page: legal/pages/salon.md -->
 ### Salon, spa or beauty service
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: services, salon, premises.
 
@@ -2559,11 +2588,10 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ##### Check spa and massage permission
 
 - Applies to: salon
-- Do: If massage or spa service is offered, check local permission, staff verification, therapist proof, register and camera rules.
+- Do: If massage or spa service is offered, get the local licence first. City orders can set hours, open doors, customer registers, cameras, staff checks and therapist qualifications. Read the order of this exact city and build its list into the opening checks.
 - Papers: permission or written answer; staff verification; therapist certificates
 - Check: private rooms, hours and registers follow the local order
-- Law: State and city spa guidelines. Municipality and police. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. Municipality and police. Open state-spa-rules.md and use only the founder's own State. A State missing there is NOT READ YET.
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -2573,13 +2601,13 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Do patch tests, clean tools, use licensed products and check local licence for massage or tattoo.
 - Papers: consent and patch test record; cleaning record
 - Check: single-use items are not reused; medical procedures are done only by a doctor
-- Law: Local licence rules; Consumer Protection Act 2019. Municipality and State health department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Consumer Protection Act 2019 section 85; local licence rules. Municipality and State health department. [Official page](https://indiacode.gov.in/items/6221bb36-7551-46ef-9b13-fda3a82c734b)
+- Page read 2026-12-30: "faulty or imperfect or deficient or inadequate in quality, nature or manner of performance"
 
 <!-- page: legal/pages/security_agency.md -->
 ### Security guards or detective service
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, security agency.
 
@@ -2599,7 +2627,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/social_platform.md -->
 ### Community, social or video platform where users post
 
-Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0.
 
 Taken as true for this kind: services, online, user content, personal data.
 
@@ -2608,7 +2636,7 @@ Shared duties that surely apply to this kind: Show the required details on the w
 <!-- page: legal/pages/software.md -->
 ### Software, app, website or IT service
 
-Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0.
 
 Taken as true for this kind: services, software.
 
@@ -2617,7 +2645,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/solar.md -->
 ### Solar or energy installation
 
-Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3.
 
 Taken as true for this kind: goods, services, construction, solar, electrical work.
 
@@ -2651,13 +2679,14 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Use licensed electricians. Get the power company's approval before connecting.
 - Papers: electrical licence; grid approval; test report
 - Check: approved equipment list is checked
-- Law: Electricity Act 2003. State electricity authority. [Official page](https://powermin.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Electricity Act 2003 section 53; Central Electricity Authority safety regulations 2023. State electricity authority. [Official page](https://indiacode.gov.in/items/6ffdc248-82b8-4f31-98ae-acf50a23c64e)
+- Page read 2026-12-30: "eliminating or reducing the risks of personal injury to any person, or damage to property"
+- Also: Rooftop solar connections: government release on the 2024 change to the Electricity (Rights of Consumers) Rules. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2008289): "requirement of technical feasibility study, for systems up to a capacity of 10 kW"
 
 <!-- page: legal/pages/staffing.md -->
 ### Recruitment, staffing or labour supply
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: services, staffing, personal data.
 
@@ -2668,11 +2697,12 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Get placement or contractor licence
 
 - Applies to: staffing
-- Do: Check state placement agency registration, contractor licence and overseas recruitment licence. Never charge a worker illegally.
+- Do: A contractor who supplies 50 or more workers needs a licence. Many states also license placement agencies. Overseas jobs need separate registration.
 - Papers: licence; client contract; worker records
 - Check: overseas jobs need separate registration
-- Law: Occupational Safety, Health and Working Conditions Code 2020; Emigration law. State labour department and Protector of Emigrants. [Official page](https://labour.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Occupational Safety, Health and Working Conditions Code 2020 sections 45 and 47; State placement agency law. State labour department and Protector of Emigrants. [Official page](https://indiacode.gov.in/items/d31dbefb-54bc-4af6-a247-a5fbbbb1b20c)
+- Page read 2026-12-30: "every manpower supply contractor who has employed, on any day of the preceding twelve months, fifty or more contract labour"
+- Also: Occupational Safety Code 2020 section 47. [Official page](https://indiacode.gov.in/items/12294d11-ddaf-4a98-bd8e-f7d5a66a7013): "except under and in accordance with a licence issued to him"
 
 ##### Check overseas recruitment registration
 
@@ -2683,10 +2713,222 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Emigration law. Protector General of Emigrants. [Official page](https://www.mea.gov.in/images/pdf/01-Overview-of-work-of-Overseas-Employment-21-04-2026.pdf)
 - Page read 2026-12-29: "function as a Recruiting Agent without a valid certificate issued by the registering authority"
 
+<!-- page: legal/pages/state-alcohol-licence.md -->
+### Get the state excise licence: the law of each State
+
+Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+| State | Law | Words read there |
+|---|---|---|
+| Andaman and Nicobar Islands | [Andaman and Nicobar Islands Excise Regulation, 2012](https://indiacode.gov.in/server/api/core/bitstreams/ac1198f6-4818-4a74-ae69-5820c2dc4c15/content) | "No person shall construct or establish any manufactory or warehouse or" |
+| Andhra Pradesh | [Andhra Pradesh Excise Act, 1968, section 15](https://indiacode.gov.in/server/api/core/bitstreams/4d106916-d870-42e7-bb42-a6808753b22a/content) | "shall sell or buy any intoxicant except under the authority and in accordance with the terms and conditions of a license" |
+| Assam | [Assam Excise Act, 2000](https://indiacode.gov.in/server/api/core/bitstreams/50e4607a-2b32-428b-8d1a-5d3349746f8c/content) | "No intoxicant shall be sold except under the" |
+| Bihar | [Bihar Prohibition and Excise Act, 2016: sale and drinking are BANNED, no licence for a new outlet](https://indiacode.gov.in/server/api/core/bitstreams/bb1b0d0a-9d10-4063-8843-5275ff0dde4b/content) | "possess, purchase, sell or consume any intoxicant or liquor" |
+| Chandigarh | [Punjab Excise Act, 1914 as it applies in Chandigarh, section 26](https://indiacode.gov.in/server/api/core/bitstreams/e5c57fcf-fccf-42cd-b3cc-94c7ee262cf6/content) | "shall be sold, except under the authority" |
+| Chhattisgarh | [Chhattisgarh Excise Act, 1915](https://indiacode.gov.in/server/api/core/bitstreams/7b3b6499-dcf3-4ca7-986a-64e60196a784/content) | "No intoxicant shall be sold except under" |
+| Delhi | [Delhi Excise Act, 2009, section 11 (section 23: no sale below age 25)](https://indiacode.gov.in/server/api/core/bitstreams/b73b7d61-d311-4d02-aefa-521ade41a5da/content) | "Prohibition of import, export, transport, manufacture, possession, sale, etc. of intoxicant" |
+| Goa | [Goa Excise Duty Act, 1964, section 9](https://indiacode.gov.in/server/api/core/bitstreams/73657da9-e99a-47d6-87b3-5f4a4cbf91be/content) | "shall be sold except under the authority of a licence issued under this Act" |
+| Gujarat | [Gujarat Prohibition Act, 1949, sections 12 and 13: sale is BANNED except under a permit or licence the Act names](https://indiacode.gov.in/server/api/core/bitstreams/d38f987d-d246-4f60-8dcb-1d5e56202a0d/content) | "bottle any liquor for sale" |
+| Haryana | [Punjab Excise Act, 1914 as it applies in Haryana](https://indiacode.gov.in/server/api/core/bitstreams/d5c32afb-8b9a-46d1-bd4a-dcfe23d24bb9/content) | "shall be sold, except under the authority and subject to the terms" |
+| Himachal Pradesh | [Himachal Pradesh Excise Act, 2011](https://indiacode.gov.in/server/api/core/bitstreams/de031dcc-426b-4a21-b3ba-36bb653dc517/content) | "No liquor shall be sold except under the authority and subject to the terms and conditions of a license granted" |
+| Jammu and Kashmir | [Jammu and Kashmir Excise Act, 1958 Samvat, section 14](https://indiacode.gov.in/server/api/core/bitstreams/e7519c61-8fac-4b37-b898-ea47266ea2fb/content) | "No liquor or intoxicating drug shall be sold without a licence from the Commissioner" |
+| Karnataka | [Karnataka Excise Act, 1965](https://indiacode.gov.in/server/api/core/bitstreams/1f2a2842-32d2-425a-b923-980eed819b7b/content) | "No intoxicant shall be sold except under the authority and subject to the terms and conditions of a licence granted" |
+| Ladakh | [Jammu and Kashmir Excise Act as it applies in Ladakh, section 14](https://indiacode.gov.in/server/api/core/bitstreams/681ff365-4f06-4eab-8ed3-15b5802b42e4/content) | "No liquor or intoxicating drug shall be sold without a licence from the" |
+| Maharashtra | [Maharashtra Prohibition Act, sections 12 and 13: sale only under a licence, permit or pass](https://indiacode.gov.in/server/api/core/bitstreams/76abf6d6-fb37-4842-b6d2-76776d9f585e/content) | "sell or buy liquor" |
+| Mizoram | [Mizoram Liquor (Prohibition and Control) Act, 2014: check first, prohibition has been changed more than once](https://indiacode.gov.in/server/api/core/bitstreams/a2c0ce51-a6f7-4a84-b2f7-8801d028b9fa/content) | "No person, without licence, permit or pass under the Act, shall" |
+| Nagaland | [Nagaland Liquor Total Prohibition Act, 1989: sale is BANNED](https://indiacode.gov.in/server/api/core/bitstreams/426df300-1dd0-4fa6-8fe1-fa1b7a9db4b0/content) | "transport, import or posses liquor" |
+| Odisha | [Odisha Excise Act, 2008](https://indiacode.gov.in/server/api/core/bitstreams/840f588b-1305-4c9c-842a-28093991a93e/content) | "No intoxicant shall be sold except under the authority and without a licence" |
+| Puducherry | [Puducherry Excise Act, 1970](https://indiacode.gov.in/server/api/core/bitstreams/049ad2b4-90c9-4a67-9164-b0c2c73d41a8/content) | "No intoxicant shall be sold except under the authority and subject to the terms and conditions of a licence granted" |
+| Punjab | [Punjab Excise Act, 1914, section 26](https://indiacode.gov.in/server/api/core/bitstreams/b5f4fd75-e8dc-4cca-9869-9a908fcfd998/content) | "shall be sold except under the authority and subject to the terms and conditions of a license granted" |
+| Rajasthan | [Rajasthan Excise Act, 1950, section 20](https://indiacode.gov.in/server/api/core/bitstreams/73b58778-05ec-4841-b860-2e460d4b708c/content) | "shall be sold without a Licence from the Excise Commissioner" |
+| Telangana | [Telangana Excise Act, 1968, section 15](https://indiacode.gov.in/server/api/core/bitstreams/28d41eb8-bcb5-4744-93a7-e56b8f9afcd1/content) | "No person shall sell or buy any intoxicant except" |
+| Tripura | [Tripura Excise Act, 1987](https://indiacode.gov.in/server/api/core/bitstreams/07c991ad-5a8a-495f-ac2a-b3357402742f/content) | "shall be sold except under the authority and subject to the terms and conditions of a license granted in that behalf" |
+| Uttar Pradesh | [United Provinces Excise Act, 1910, section 21](https://indiacode.gov.in/server/api/core/bitstreams/075fd31c-f3f4-4a47-ba39-b57456689bad/content) | "shall be sold without a license from the Collector" |
+| Uttarakhand | [United Provinces Excise Act, 1910 as it applies in Uttarakhand, section 21](https://indiacode.gov.in/server/api/core/bitstreams/7de41413-9fe6-463f-8d18-1f95c3afa348/content) | "shall be sold without a licence from the Collector" |
+| West Bengal | [Bengal Excise Act, 1909 (copy held by PRS Legislative Research)](https://prsindia.org/files/bills_acts/acts_states/west-bengal/1909/1909WB5.pdf) | "shall be sold except under the authority and" |
+
+<!-- page: legal/pages/state-building.md -->
+### Get building and land use approval: the law of each State
+
+Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+| State | Law | Words read there |
+|---|---|---|
+| Arunachal Pradesh | [Arunachal Pradesh Municipal Corporation Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/1aa90a14-4bc6-4dc2-9d06-55ecea5ea8e7/content) | "No person shall erect or commence to erect any building or execute any of the works specified in section 244 except with the previous sanction" |
+| Chhattisgarh | [Chhattisgarh Municipalities Act, 1961](https://indiacode.gov.in/server/api/core/bitstreams/8147f360-4eb6-436c-b8d5-d4664c6589cd/content) | "or construct or build any building without the sanction of the Council" |
+| Dadra and Nagar Haveli and Daman and Diu | [Goa Municipalities Act, 1968 as it applies there](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "Before beginning to construct any building, the person intending so to construct shall give to the Chief Officer notice" |
+| Delhi | [Delhi Municipal Corporation Act, 1957, section 332](https://indiacode.gov.in/items/6ff30e4e-94b7-4cd9-ae07-3f1125d6038c) | "No person shall erect or commence to erect any building, or execute any of the works specified in section 334 except with the previous sanction of the Commissioner" |
+| Goa | [Goa Municipalities Act, 1968](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "Before beginning to construct any building, the person intending so to construct shall give to the Chief Officer notice" |
+| Gujarat | [Gujarat Municipalities Act, 1963, section 155](https://indiacode.gov.in/server/api/core/bitstreams/447ab9d1-c532-4995-b5af-7c84cd5971ae/content) | "Before beginning to construct any building or to alter externally or add to any" |
+| Haryana | [Haryana Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/d0f2ee69-b3a3-40ae-aa1e-f409aeec7967/content) | "No person shall erect or commence to erect any building or execute" |
+| Himachal Pradesh | [Himachal Pradesh Municipal Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/c23a8d03-913b-4b89-986d-ba80f3203312/content) | "No person shall erect or re-erect or commence to erect or re-erect any building without the sanction of the municipality" |
+| Jammu and Kashmir | [Jammu and Kashmir Municipal Act, 2000](https://indiacode.gov.in/server/api/core/bitstreams/585c1a37-ec4f-4303-8c53-cb451e573b8f/content) | "No person shall erect or re-erect or commence to erect or re-erect any building without the sanction of the municipality" |
+| Karnataka | [Karnataka Municipalities Act, 1964](https://indiacode.gov.in/server/api/core/bitstreams/88bb70b5-5d45-4f45-a86b-16069f7f5bd2/content) | "no person shall construct or reconstruct any portion of any building, within the regular line of the public street without the permission" |
+| Kerala | [Kerala Municipality Act, 1994 (copy held by PRS Legislative Research)](https://prsindia.org/files/bills_acts/acts_states/kerala/1994/1994KERALA20.pdf) | "shall file an application to the Secretary, for approval of the building site and for permission to execute the work" |
+| Madhya Pradesh | [Madhya Pradesh Municipalities Act, 1961](https://indiacode.gov.in/server/api/core/bitstreams/db800603-87f8-418e-9763-da549da2e4ad/content) | "or construct or build any building without the sanction of the Council" |
+| Maharashtra | [Maharashtra Regional and Town Planning Act, 1966, section 44](https://indiacode.gov.in/items/6ae3cff8-30f6-4d6a-ad99-949245af89a7) | "intending to carry out any development on any land shall make an application in writing to the Planning Authority for permission" |
+| Manipur | [Manipur Municipalities Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/2092e4ae-70ba-4a3a-be74-7a9b5e7b0fef/content) | "No person shall erect, materially alter or re-erect or commence to erect, materially alter or re-erect any building without the sanction" |
+| Punjab | [Punjab Municipal Corporation Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content) | "execute any of the works specified in section 260 except with the previous sanction of the Commissioner" |
+| Rajasthan | [Rajasthan Municipalities Act, 2009](https://indiacode.gov.in/server/api/core/bitstreams/c4df815c-54f1-41dd-902b-3290f329e2e5/content) | "No person shall commence any type of construction without written permission of the Municipality" |
+| Sikkim | [Gangtok Municipal Corporation Act, 1975](https://indiacode.gov.in/server/api/core/bitstreams/f0870afb-b9de-4e2e-abbc-f7cab808f16c/content) | "Every person who intends to erect a building shall first submit an" |
+| Tamil Nadu | [Tamil Nadu Combined Development and Building Rules, 2019, application papers listed in the State gazette](https://www.stationeryprinting.tn.gov.in/extraordinary/2021/48_Ex_III_1a.pdf) | "Application for permission for building in Form-B as per" |
+| Telangana | [Greater Hyderabad Municipal Corporation Act, 1955 (Hyderabad; other towns follow the 2019 Act)](https://indiacode.gov.in/server/api/core/bitstreams/38c8b6c3-0f36-4ab8-9031-b982a69e4ec4/content) | "Every person who intends to erect a building shall" |
+| Uttar Pradesh | [Uttar Pradesh Urban Planning and Development Act, 1973, section 14](https://indiacode.gov.in/items/90be471b-926d-4844-bfda-a428fd9fc4d5) | "unless permission for such development has been obtained in writing from the" |
+| West Bengal | [West Bengal Municipal Corporation Act, 2006](https://indiacode.gov.in/server/api/core/bitstreams/ab65ef4f-6a89-49dc-bfd3-d03286e9ac8e/content) | "except with the previous sanction of the Commissioner and in accordance with the provisions" |
+
+<!-- page: legal/pages/state-eating-house.md -->
+### Check police eating house and local health permission: the law of each State
+
+Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+| State | Law | Words read there |
+|---|---|---|
+| Arunachal Pradesh | [Arunachal Pradesh Municipal Corporation Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/1aa90a14-4bc6-4dc2-9d06-55ecea5ea8e7/content) | "keep any eating house, lodging house, hotel, boarding houses" |
+| Dadra and Nagar Haveli and Daman and Diu | [Goa Municipalities Act, 1968 as it applies there](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "restaurant, dining-saloon, refreshment room or for a like purpose" |
+| Delhi | [Delhi Municipal Corporation Act, 1957](https://indiacode.gov.in/server/api/core/bitstreams/ea6bbfc6-604c-490c-9395-d5c1c502725a/content) | "keep any eating house, lodging house, hotel, boarding house" |
+| Goa | [Goa Municipalities Act, 1968](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "restaurant, dining-saloon, refreshment room or for a like purpose" |
+| Himachal Pradesh | [Himachal Pradesh Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/5a3337d3-27f8-4bf2-ba73-cf1ae0fe00c2/content) | "keep any eating house, lodging house, hotel, boarding houses" |
+| Jammu and Kashmir | [Jammu and Kashmir Municipal Corporation Act, 2000](https://indiacode.gov.in/server/api/core/bitstreams/74731f72-68ad-4fcd-b94c-56ef85dc0db4/content) | "keep any eating house, lodging house, hotel, boarding house" |
+| Jharkhand | [Jharkhand Municipal Act, 2011](https://indiacode.gov.in/server/api/core/bitstreams/25f56509-8560-4182-80dd-6bbf64c31eea/content) | "restaurant, dining saloon, refreshment room or for a like purpose" |
+| Karnataka | [Karnataka Municipal Corporations Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/7c409b3e-be77-4431-a3b4-4d0b0e85b749/content) | "shop, coffee-house, cafe, restaurant, refreshment room, or any place, where the public are admitted" |
+| Maharashtra | [Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965 (the Police Act adds its own section 131-A)](https://indiacode.gov.in/server/api/core/bitstreams/3b395335-cd21-44aa-ae4c-8b444577229b/content) | "restaurant, dining saloon, refreshment room or for a like purpose" |
+| Punjab | [Punjab Municipal Corporation Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content) | "ing house, hotel, boarding house" |
+
+<!-- page: legal/pages/state-fire.md -->
+### Get fire safety clearance: the law of each State
+
+Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+| State | Law | Words read there |
+|---|---|---|
+| Andhra Pradesh | [Andhra Pradesh Fire Service Act, 1999, section 19](https://indiacode.gov.in/server/api/core/bitstreams/473d8822-8f41-41fb-84a9-5149d6c10eea/content) | "shall provide fire safety measures in it and maintain them in good repair and efficient condition at all times" |
+| Arunachal Pradesh | [Arunachal Pradesh Fire and Emergency Services Act, 1991, section 11](https://indiacode.gov.in/server/api/core/bitstreams/4397dc3d-3502-4f50-a72d-1801d8918cb4/content) | "owners or occupiers of premises in any area or of any class of premises" |
+| Assam | [Assam Fire Service Act, 1985, section 13 (warehouse or workshop licence)](https://indiacode.gov.in/server/api/core/bitstreams/08966eec-5f88-4180-8b01-7d17029bd956/content) | "No building or place shall be used as a" |
+| Bihar | [Bihar Fire Service Act, 2014](https://indiacode.gov.in/server/api/core/bitstreams/6571394f-6a1a-49a1-89fd-0315ad98bad2/content) | "the owners and occupiers of certain premises and buildings as specified in this behalf to ensure fire prevention and fire safety measures" |
+| Chandigarh | [Haryana Fire and Emergency Services Act, 2022 as it applies in Chandigarh](https://indiacode.gov.in/server/api/core/bitstreams/0292dd59-caa9-4706-adc4-b3d2ca644000/content) | "fire prevention and fire safety measures in accordance with the parameters laid down by the National" |
+| Chhattisgarh | [Chhattisgarh Fire and Emergency Service Act, 2018](https://indiacode.gov.in/server/api/core/bitstreams/57465059-1515-4cab-a407-985f9d8263dc/content) | "to take such fire prevention and fire safety measures as may be" |
+| Delhi | [Delhi Fire Service Act, 2007, section 25](https://indiacode.gov.in/server/api/core/bitstreams/37288bc4-94f9-4d73-8902-ddc7228c820c/content) | "to take such fire prevention and fire safety measures as may be prescribed" |
+| Goa | [Goa Fire Force Act, 1986, section 13](https://indiacode.gov.in/server/api/core/bitstreams/47bee12d-5821-4832-b055-2b6e11c8ad3c/content) | "require owners or occupiers of premises in any area or of any class of premises" |
+| Gujarat | [Gujarat Fire Prevention and Life Safety Measures Act, 2013](https://indiacode.gov.in/server/api/core/bitstreams/8511846b-945a-45e1-970f-8c65c6302570/content) | "shall appoint a fire safety officer, having such qualifications as may be" |
+| Haryana | [Haryana Fire and Emergency Services Act, 2022](https://indiacode.gov.in/server/api/core/bitstreams/1f88e1ec-93d4-4159-9161-740b1075b296/content) | "to provide fire prevention and fire safety measures in accordance with the parameters laid down by the National" |
+| Himachal Pradesh | [Himachal Pradesh Fire Fighting Services Act, 1984, section 9](https://indiacode.gov.in/server/api/core/bitstreams/36eea2e1-18e8-4ff1-8ab9-6eaf1b133b1a/content) | "owners or occupiers of premises in any area or of any class of premises" |
+| Jammu and Kashmir | [Jammu and Kashmir Fire Force Act, 1967, section 13](https://indiacode.gov.in/server/api/core/bitstreams/0aeefa23-c9d8-42b7-834f-0236878aaa68/content) | "owners or occupiers of premises in any area or of any class of premises" |
+| Karnataka | [Karnataka Fire Force Act, 1964, section 13](https://indiacode.gov.in/server/api/core/bitstreams/6e2b1a28-aa0e-434b-bd15-7d0d3a868656/content) | "requiring owners or occupiers of premises in any area or any class of" |
+| Kerala | [Kerala Fire Force Act, 1962, section 13](https://indiacode.gov.in/server/api/core/bitstreams/ed06ceef-171d-40f4-a686-1f492daaf116/content) | "owners or occupiers of premises in any area or of any class of premises" |
+| Ladakh | [Jammu and Kashmir Fire Force Act, 1967 as it applies in Ladakh, section 13](https://indiacode.gov.in/server/api/core/bitstreams/4c281b18-e18b-477a-a640-1b6e3cb858ba/content) | "owners or occupiers of premises in any area or of any class of premises" |
+| Maharashtra | [Maharashtra Fire Prevention and Life Safety Measures Act, 2006, section 3](https://indiacode.gov.in/server/api/core/bitstreams/4081d7a7-4a33-4ee7-bf88-ab7661f8c568/content) | "Owners or occupiers’ liability to provide for fire prevention and life safety measures" |
+| Meghalaya | [Meghalaya Fire and Emergency Services Act, 2012](https://indiacode.gov.in/server/api/core/bitstreams/07f5f1e4-f04b-4774-8d8a-55a91696b79c/content) | "or occupier thereof shall have previously obtained a license" |
+| Mizoram | [Mizoram Fire Service Act, 2013, section 13](https://indiacode.gov.in/server/api/core/bitstreams/8cc19307-d56e-4bf5-87ad-d054804129fb/content) | "require owners or occupiers of premises in any area or of any class of premises" |
+| Nagaland | [Nagaland Fire and Emergency Service Act, 2021, section 24](https://indiacode.gov.in/server/api/core/bitstreams/f32f93f3-aaef-40a2-9eed-45c788cafb6b/content) | "Owner or Occupiers liability to provide Fire Prevention and Life Safety Measures" |
+| Punjab | [Punjab Fire and Emergency Service Act, 2024](https://indiacode.gov.in/server/api/core/bitstreams/84c1cf26-199e-41dd-97b2-c75824d2ec8b/content) | "shall procure a Provisional Fire Safety Certificate and a Final Fire Safety Certificate from a Nominated Authority" |
+| Rajasthan | [Rajasthan Municipalities Act, 2009, section 255](https://indiacode.gov.in/items/93322bcb-21b1-43c8-b3a7-0422bc2e1786) | "require the owner or the occupier to obtain a no objection certificate in this behalf" |
+| Sikkim | [Sikkim Fire Service Act, 1981, section 20 (warehouse or workshop licence)](https://indiacode.gov.in/server/api/core/bitstreams/260610e9-454f-48c8-a607-6180eec122dc/content) | "No building or place shall be used as a warehouse or workshop unless" |
+| Telangana | [Telangana Fire Service Act, 1999, section 19](https://indiacode.gov.in/server/api/core/bitstreams/c87df5d1-6a72-4053-975d-cea286d2ad89/content) | "Owner’s or occupier’s liability to provide for fire prevention and fire safety measures" |
+| Uttar Pradesh | [Uttar Pradesh Fire and Emergency Services Act, 2022, section 26](https://indiacode.gov.in/server/api/core/bitstreams/108dd4d0-2ada-4adc-a7d3-5416aa95c56b/content) | "the fire safety certificate, issued under section 26 of this Act, shall be cancelled" |
+| Uttarakhand | [Uttarakhand Fire and Emergency Service, Fire Prevention and Fire Safety Act, 2016](https://indiacode.gov.in/server/api/core/bitstreams/48ae5f14-0a3b-4980-a54f-a2a43a60d2de/content) | "appoint a fire-safety officer, who shall ensure the compliance" |
+| West Bengal | [West Bengal Fire Services Act, 1950, section 12 (warehouse licence)](https://indiacode.gov.in/server/api/core/bitstreams/fbaade01-6143-4713-bf91-a04d948d36f2/content) | "unless the owner or occupier thereof shall have previously" |
+
+<!-- page: legal/pages/state-outdoor-ads.md -->
+### Get permission for advertisements on vehicles, walls or public places: the law of each State
+
+Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+| State | Law | Words read there |
+|---|---|---|
+| Arunachal Pradesh | [Arunachal Pradesh Municipal Corporation Act, 2019, section 132](https://indiacode.gov.in/server/api/core/bitstreams/1aa90a14-4bc6-4dc2-9d06-55ecea5ea8e7/content) | "No advertisement shall be erected, exhibited, fixed or retained upon or over any land, building, wall" |
+| Delhi | [Delhi Municipal Corporation Act, 1957, section 143](https://indiacode.gov.in/items/16ea4074-15ce-4d2e-aab7-ca9541338440) | "No advertisement shall be erected, exhibited, fixed or retained upon or over any land, building, wall, hoarding, frame, post or structure" |
+| Haryana | [Haryana Municipal Act, 1973](https://indiacode.gov.in/server/api/core/bitstreams/c20fd460-9b4e-4813-bf31-783295e4ff4c/content) | "other paper or means of advertisement against or upon any" |
+| Himachal Pradesh | [Himachal Pradesh Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/5a3337d3-27f8-4bf2-ba73-cf1ae0fe00c2/content) | "No advertisement shall be erected, exhibited, fixed or" |
+| Jammu and Kashmir | [Jammu and Kashmir Municipal Corporation Act, 2000, section 116](https://indiacode.gov.in/server/api/core/bitstreams/74731f72-68ad-4fcd-b94c-56ef85dc0db4/content) | "No advertisement shall be erected, exhibited, fixed or" |
+| Jharkhand | [Jharkhand Municipal Act, 2011, section 171](https://indiacode.gov.in/server/api/core/bitstreams/25f56509-8560-4182-80dd-6bbf64c31eea/content) | "No person shall erect, exhibit, fix or retain upon or over any land, building, wall, hoarding, frame post, kiosk" |
+| Karnataka | [Karnataka Municipal Corporations Act, 1976, section 135](https://indiacode.gov.in/server/api/core/bitstreams/7c409b3e-be77-4431-a3b4-4d0b0e85b749/content) | "Prohibition of advertisements without written permission of Commissioner" |
+| Maharashtra | [Mumbai Municipal Corporation Act, section 328 (Mumbai; other cities have their own corporation law)](https://indiacode.gov.in/server/api/core/bitstreams/3fd176ba-4ea7-4cdf-be0d-5d8c101f4fbd/content) | "without the written permission of the Commissioner, erect, fix or retain any sky-sign" |
+| Puducherry | [Puducherry Municipalities Act, 1973, section 153](https://indiacode.gov.in/server/api/core/bitstreams/103bb32a-c1d0-41c5-be3e-a87a63c85266/content) | "Prohibition of advertisements without written permission" |
+| Punjab | [Punjab Municipal Corporation Act, 1976, section 123](https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content) | "No advertisement shall be erected, exhibited, fixed or retained upon or over any land, building, wall" |
+| Tamil Nadu | [Tamil Nadu Urban Local Bodies Rules, 2023](https://tnurbantree.tn.gov.in/sivagangai/wp-content/uploads/sites/38/2023/07/2023-Service-Rules-404-pages.pdf) | "The licence to erect hoardings granted under" |
+| Telangana | [Greater Hyderabad Municipal Corporation Act, 1955 (Hyderabad; other towns follow the 2019 Act)](https://indiacode.gov.in/server/api/core/bitstreams/38c8b6c3-0f36-4ab8-9031-b982a69e4ec4/content) | "erect, exhibit, fix or retain any" |
+| Tripura | [Tripura Municipal Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/70c19afd-9a6e-4cbb-b00d-153f599ff906/content) | "without obtaining licence from the municipality" |
+| Uttar Pradesh | [Uttar Pradesh Municipal Corporation Act, 1959, section 193](https://indiacode.gov.in/items/6158ec3d-1a93-4447-b69f-0cf2e7dfe1a6) | "erected, exhibited, fixed or retained upon or over any land, building, wall, hoarding or structure within the City" |
+| Uttarakhand | [Uttar Pradesh Municipal Corporation Act, 1959 as it applies in Uttarakhand, section 193](https://indiacode.gov.in/server/api/core/bitstreams/064752d2-7b39-41db-957f-ac0d50c0e464/content) | "No advertisement shall, after the levy of the tax under section 192 has" |
+| West Bengal | [West Bengal Municipal Corporation Act, 2006, sections 143 and 144](https://indiacode.gov.in/server/api/core/bitstreams/ab65ef4f-6a89-49dc-bfd3-d03286e9ac8e/content) | "Licence for use of site for the purpose of advertisement" |
+
+<!-- page: legal/pages/state-shops.md -->
+### Register the shop or office: the law of each State
+
+Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+| State | Law | Words read there |
+|---|---|---|
+| Andhra Pradesh | [Andhra Pradesh Shops and Establishments Act, 1988](https://indiacode.gov.in/server/api/core/bitstreams/9e5453b8-7064-4e7b-8c30-d63ac9875bfa/content) | "On receipt of such statement, the Inspector shall register the establishment in the register of establishments" |
+| Assam | [Assam Shops and Establishment Act, 2022 (5 or more workers)](https://indiacode.gov.in/server/api/core/bitstreams/de45a95c-9135-4e01-a958-a644c6a57169/content) | "establishment employing five or more workers shall" |
+| Bihar | [Bihar Shops and Establishments Act, 1953, section 6 (the State rules carry the form)](https://indiacode.gov.in/server/api/core/bitstreams/85de6d84-55df-4fdb-9c9f-056e40366636/content) | "may make rules requiring the registration of establishment or any class of establishments" |
+| Chandigarh | [Punjab Shops and Commercial Establishments Act, 1958 as it applies in Chandigarh](https://indiacode.gov.in/server/api/core/bitstreams/9f31b638-b36e-442d-95d9-19158b950662/content) | "prescribed authority concerned a statement in the prescribed form containing" |
+| Chhattisgarh | [Chhattisgarh Shops and Establishments Act (10 or more workers)](https://indiacode.gov.in/server/api/core/bitstreams/ba082721-bf7c-451f-95c7-2dd391efcc4b/content) | "employing ten or more workers, shall make an application for registration" |
+| Dadra and Nagar Haveli and Daman and Diu | [Goa, Daman and Diu Shops and Establishments Act, 1973, section 3](https://indiacode.gov.in/server/api/core/bitstreams/4d6bbae4-a265-4dac-b9a3-38b433a703db/content) | "shall send to the Inspector concerned, a statement in the prescribed form together with such fees as may be prescribed" |
+| Delhi | [Delhi Shops and Establishments Act, 1954, section 5](https://indiacode.gov.in/server/api/core/bitstreams/956ac45e-8b35-4a9e-8934-28ceb1f8ae8e/content) | "the occupier of every establishment shall send to the Chief Inspector a statement in a prescribed form" |
+| Goa | [Goa Shops and Establishments Act (20 or more workers)](https://indiacode.gov.in/server/api/core/bitstreams/06f925ab-f9ec-4f7f-a17b-ca51af9a361d/content) | "the employer of every establishment employing twenty or more workers shall submit application online in a prescribed form for registration" |
+| Gujarat | [Gujarat Shops and Establishments Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/c78e3a90-bc51-4ab5-8feb-029d4a891e44/content) | "the employer of every shop and establishment shall submit an application in a prescribed form for registration to the concerned Inspector" |
+| Haryana | [Punjab Shops and Commercial Establishments Act, 1958 as it applies in Haryana, section 13](https://indiacode.gov.in/server/api/core/bitstreams/d99d9d5a-17a2-465f-bf6d-7a776ad8b144/content) | "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed" |
+| Himachal Pradesh | [Himachal Pradesh Shops and Commercial Establishments Act, 1969, section 13](https://indiacode.gov.in/server/api/core/bitstreams/9ac5be96-10dd-4e72-9b95-e603bd07f4cb/content) | "the employer of every establishment shall send to the prescribed authority a statement in the prescribed form" |
+| Jammu and Kashmir | [Jammu and Kashmir Shops and Establishments (Licensing, Regulation and Registration) Act, 2025](https://indiacode.gov.in/server/api/core/bitstreams/c79908bc-04a9-47aa-b4d2-b592b170f90f/content) | "within a period of sixty days from the date of its commencement of trade or business" |
+| Jharkhand | [Jharkhand Shops and Establishments Act, 1953, section 6 (the State rules carry the form)](https://indiacode.gov.in/server/api/core/bitstreams/55c7d0fe-c17c-46a8-805a-a93c845cc0ab/content) | "may make rules requiring the registration of establishment or any class of establishments" |
+| Karnataka | [Karnataka Shops and Commercial Establishments Act, 1961, section 4](https://indiacode.gov.in/server/api/core/bitstreams/81bcd49c-81d1-483f-9cb3-5476653fc368/content) | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form" |
+| Kerala | [Kerala Shops and Commercial Establishments Act, 1960, section 5A](https://indiacode.gov.in/server/api/core/bitstreams/fc5e4124-550b-45f4-9029-415796985be3/content) | "The employer of every establishment shall make an application to" |
+| Maharashtra | [Maharashtra Shops and Establishments Act, 2017, section 6 (10 or more workers; fewer send an intimation under section 7)](https://indiacode.gov.in/items/74d64248-5a97-4004-a3d5-36ae4b1fd610) | "the employer of every establishment employing ten or more workers shall submit application online in a prescribed form for registration to the Facilitator" |
+| Meghalaya | [Meghalaya Shops and Establishments Act, section 3](https://indiacode.gov.in/items/750e71c6-a6e5-43ff-80d4-30b62942d2b4) | "Every establishment shall be registered under this Act" |
+| Nagaland | [Nagaland Shops and Establishment Act, 1985, section 36 (renewed every 12 months)](https://indiacode.gov.in/server/api/core/bitstreams/33087b7f-9dfe-4802-aeca-c5e97ed873b9/content) | "Every employer shall have his establishment registered under this Act" |
+| Odisha | [Odisha Shops and Commercial Establishments Act, 1956, section 4](https://indiacode.gov.in/server/api/core/bitstreams/18de6c5e-9553-49e4-bff2-06740ddd17fc/content) | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form" |
+| Puducherry | [Puducherry Shops and Establishments Act, 1964, section 7](https://indiacode.gov.in/server/api/core/bitstreams/833b0013-1cc7-4c35-b4ef-9d3c8fc63eab/content) | "every employer shall send to the Inspector a statement in such form" |
+| Punjab | [Punjab Shops and Commercial Establishments Act, 1958, section 13](https://indiacode.gov.in/server/api/core/bitstreams/8f4d558c-ae91-4a1e-bba8-682360db4806/content) | "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed form" |
+| Rajasthan | [Rajasthan Shops and Commercial Establishments Act, 1958, section 4](https://indiacode.gov.in/server/api/core/bitstreams/dfca6482-b787-4e70-9708-063b911bdbc4/content) | "the employer of every establishment shall send to the Inspector of the area concerned a statement in the prescribed form" |
+| Sikkim | [Sikkim Shops and Commercial Establishments Act, 1983](https://indiacode.gov.in/server/api/core/bitstreams/f4ef1df3-8b13-460b-8b3c-3b72b685171a/content) | "the employer shall send to the Chief Inspector, a statement in a prescribed form" |
+| Telangana | [Telangana Shops and Establishments Act, 1988](https://indiacode.gov.in/server/api/core/bitstreams/80b6116c-88cf-4f5f-bae5-bef1e039a6f7/content) | "send to the Inspector concerned a statement containing such particulars, together with such fees" |
+| Uttar Pradesh | [UP Dookan Aur Vanijya Adhishthan Adhiniyam, 1962, section 4-B (20 or more employees)](https://indiacode.gov.in/server/api/core/bitstreams/235062bb-032b-42c0-83c1-9b722dfce9d7/content) | "Every owner of a shop or commercial establishment, where twenty or more employees are working" |
+| Uttarakhand | [Uttarakhand Shops and Establishments Act (10 or more employees)](https://indiacode.gov.in/server/api/core/bitstreams/387e5e76-6a2b-42d8-a852-f3b22bf76d21/content) | "shall apply for registration in such form and procedure as may be prescribed" |
+| West Bengal | [West Bengal Shops and Establishments Act, 1963](https://indiacode.gov.in/server/api/core/bitstreams/fe882c7c-964b-4ef2-aa63-1a462d86665d/content) | "issue a fresh certificate of registration, if necessary" |
+
+<!-- page: legal/pages/state-spa-rules.md -->
+### Check spa and massage permission: the law of each State
+
+Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+| State | Law | Words read there |
+|---|---|---|
+| Delhi | [Delhi Home Department guidelines of 2021 for spa and massage centres](https://home.delhi.gov.in/sites/default/files/home/circulars-orders/guidelines_spa.pdf) | "Guidelines are, hereby, prescribed for issue of Health Trade Licence and operation of Spa/Massage centres in Delhi" |
+| Tamil Nadu | [Greater Chennai Corporation notification of 27 February 2019 on beauty parlours, spas and massage parlours](https://www.stationeryprinting.tn.gov.in/gazette/2019/9_III_2.pdf) | "Separate license for conducting massage / spa shall be granted by the Corporation / District authority" |
+
+<!-- page: legal/pages/state-trade-licence.md -->
+### Get the local trade licence: the law of each State
+
+Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+| State | Law | Words read there |
+|---|---|---|
+| Arunachal Pradesh | [Arunachal Pradesh Municipal Corporation Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/1aa90a14-4bc6-4dc2-9d06-55ecea5ea8e7/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Dadra and Nagar Haveli and Daman and Diu | [Goa Municipalities Act, 1968 as it applies there](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "except under and in accordance with the conditions of a licence granted under the provisions of the bye-laws" |
+| Delhi | [New Delhi Municipal Council Act, 1994 (the city corporation has its own like section 417)](https://indiacode.gov.in/server/api/core/bitstreams/6cf3cc7a-27ec-4ab6-aff7-9729393be945/content) | "with the terms of a licence granted by the Chairperson in this behalf" |
+| Goa | [Goa Municipalities Act, 1968](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "except under and in accordance with the conditions of a licence granted under the provisions of the bye-laws" |
+| Haryana | [Haryana Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/d0f2ee69-b3a3-40ae-aa1e-f409aeec7967/content) | "following purposes without or otherwise than in conformity with the terms of a" |
+| Himachal Pradesh | [Himachal Pradesh Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/5a3337d3-27f8-4bf2-ba73-cf1ae0fe00c2/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Jammu and Kashmir | [Jammu and Kashmir Municipal Corporation Act, 2000](https://indiacode.gov.in/server/api/core/bitstreams/74731f72-68ad-4fcd-b94c-56ef85dc0db4/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Jharkhand | [Jharkhand Municipal Act, 2011](https://indiacode.gov.in/server/api/core/bitstreams/25f56509-8560-4182-80dd-6bbf64c31eea/content) | "purposes mentioned in the Schedule without or otherwise than in conformity with the terms of a license granted by the Municipal Commissioner" |
+| Karnataka | [Karnataka Municipal Corporations Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/7c409b3e-be77-4431-a3b4-4d0b0e85b749/content) | "without a licence obtained from the Commissioner and except in accordance" |
+| Kerala | [Kerala Panchayat Raj Act, 1994, section 232 (copy held by PRS Legislative Research; towns follow section 447 of the Municipality Act)](https://prsindia.org/files/bills_acts/acts_states/kerala/1994/1994KERALA13.pdf) | "Purpose for which places may not be used without a license" |
+| Madhya Pradesh | [Madhya Pradesh Municipal Corporation Act, 1956](https://indiacode.gov.in/server/api/core/bitstreams/e13cb633-ab82-4ce4-a65e-bece32c1b051/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Maharashtra | [Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965](https://indiacode.gov.in/server/api/core/bitstreams/3b395335-cd21-44aa-ae4c-8b444577229b/content) | "No person shall use any premises in the municipal area for any of the purposes specified in Schedule VII except under" |
+| Manipur | [Manipur Municipalities Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/2092e4ae-70ba-4a3a-be74-7a9b5e7b0fef/content) | "no place shall be used without a licence" |
+| Puducherry | [Puducherry Municipalities Act, 1973, Schedule III](https://indiacode.gov.in/server/api/core/bitstreams/103bb32a-c1d0-41c5-be3e-a87a63c85266/content) | "shall be used for any one or more of the purposes specified in Schedule III without the licence of the Commissioner" |
+| Punjab | [Punjab Municipal Corporation Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content) | "poses without or otherwise than in conformity with the terms of a licence granted by the Commissioner in this behalf" |
+| Tamil Nadu | [Tamil Nadu Urban Local Bodies Rules, 2023, rule 289](https://tnurbantree.tn.gov.in/sivagangai/wp-content/uploads/sites/38/2023/07/2023-Service-Rules-404-pages.pdf) | "No person shall carry on any trade or business mentioned in Schedules I, II or III" |
+| Telangana | [Telangana Municipalities Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/0981f9f8-6e27-437b-80fb-fff2017f60c1/content) | "no place within the limits of the town shall be used for anyone or more of the purposes specified in the rules" |
+| Tripura | [Tripura Municipal Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/70c19afd-9a6e-4cbb-b00d-153f599ff906/content) | "No person shall use or allow to be used any premises for any" |
+| Uttar Pradesh | [Uttar Pradesh Municipal Corporation Act, 1959, section 438](https://indiacode.gov.in/items/cf861ef3-8c1d-42c2-a07c-b7bcf43e8082) | "Except under and in conformity with the terms and conditions of a licence granted by the" |
+| West Bengal | [West Bengal Municipal Corporation Act, 2006, Schedule IV](https://indiacode.gov.in/server/api/core/bitstreams/ab65ef4f-6a89-49dc-bfd3-d03286e9ac8e/content) | "No person shall use, or shall permit to be used, any premises for any of" |
+
 <!-- page: legal/pages/stationery_books.md -->
 ### Books, printing or stationery
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, publishing.
 
@@ -2700,13 +2942,13 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Get written rights for text and pictures. Check periodical registration and copy deposit rules.
 - Papers: rights agreements; registration, if a periodical
 - Check: every picture and long quotation has a licence
-- Law: Press and Registration of Periodicals Act 2023; Copyright Act 1957. Press Registrar General. [Official page](https://prgi.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Press and Registration of Periodicals Act 2023 section 7; Copyright Act 1957. Press Registrar General. [Official page](https://indiacode.gov.in/items/7f579a8d-75d9-46a5-a743-448e7baaa6fc)
+- Page read 2026-12-30: "obtain a certificate of registration from the Press Registrar General by making an online application"
 
 <!-- page: legal/pages/street_vendor.md -->
 ### Street vendor, cart or roadside stall
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, street vendor.
 
@@ -2726,7 +2968,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 <!-- page: legal/pages/supplements.md -->
 ### Health supplements, protein or nutrition products
 
-Duties this trade can bring: 4. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4.
 
 Taken as true for this kind: goods, food, packs, food packed, supplement.
 
@@ -2740,8 +2982,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Find the standard for this exact food, test it at a recognised laboratory and support the shelf life with evidence.
 - Papers: product specification; laboratory report; shelf life evidence
 - Check: the sample is the product as sold; the laboratory is recognised; the report covers every limit in the standard
-- Law: Food Products Standards Regulations 2011. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards Act 2006 section 26. FSSAI. [Official page](https://indiacode.gov.in/items/84614729-fef5-4562-a5c9-8125fbab500a)
+- Page read 2026-12-30: "shall ensure that the articles of food satisfy the requirements of this Act and the rules and regulations made thereunder at all stages of production, processing, import, distribution and sale"
 
 ##### Approve the food label line by line
 
@@ -2758,8 +3000,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Match each ingredient, dose and claim to the health supplement regulations.
 - Papers: ingredient and dose table; claim support
 - Check: no medicine claim; every dose is within its limit
-- Law: Nutraceutical Regulations. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards Act 2006 section 22; Health Supplements and Nutraceuticals Regulations. FSSAI. [Official page](https://indiacode.gov.in/items/29085729-5eaf-4036-81d9-768a0521995d)
+- Page read 2026-12-30: "no person shall manufacture, distribute, sell or import any novel food, genetically modified articles of food, irradiated food, organic foods, foods for special dietary uses, functional foods, neutraceuticals, health supplements"
 
 #### 7. Before every advertisement or post
 
@@ -2775,7 +3017,7 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 <!-- page: legal/pages/tobacco.md -->
 ### Tobacco products
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, tobacco.
 
@@ -2795,7 +3037,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 <!-- page: legal/pages/toys.md -->
 ### Toys or products for children
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: goods, toys, bis product, for children.
 
@@ -2815,7 +3057,7 @@ Shared duties that surely apply to this kind: Check compulsory BIS certification
 <!-- page: legal/pages/transport.md -->
 ### Taxi, bus or goods transport
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: services, transport, vehicles.
 
@@ -2838,13 +3080,14 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Check registration as a common carrier, storage licence for the goods and insurance.
 - Papers: carrier registration; goods receipt; storage licence, if needed
 - Check: loss and damage terms are given before pick-up
-- Law: Carriage by Road Act 2007. State transport department. [Official page](https://morth.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Carriage by Road Act 2007 section 3; Warehousing (Development and Regulation) Act 2007 section 3. State transport department. [Official page](https://indiacode.gov.in/items/6609851d-1e31-426a-8e0f-a4098030808c)
+- Page read 2026-12-30: "unless he has been granted a certificate of registration"
+- Also: Warehousing (Development and Regulation) Act 2007 section 3. [Official page](https://indiacode.gov.in/items/953d1fd2-79ec-4814-b8aa-06a40f687c18): "no such registration shall be required for warehouses which do not propose to issue negotiable warehouse receipt"
 
 <!-- page: legal/pages/travel.md -->
 ### Travel agent, tours or trekking
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: services, travel.
 
@@ -2858,8 +3101,9 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Check activity registration, guide certificates, route permits, group insurance and rescue plan for each trip.
 - Papers: activity registration; permits; insurance; rescue plan
 - Check: permits cover the exact route and dates
-- Law: State adventure tourism rules; Wild Life (Protection) Act 1972. State tourism and forest departments. [Official page](https://tourism.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Wild Life (Protection) Act 1972 sections 27 and 28; State adventure tourism rules. State tourism and forest departments. [Official page](https://indiacode.gov.in/items/7ded296a-944b-4c46-a38a-da1f998e0dcb)
+- Page read 2026-12-30: "grant to any person a permit to enter or reside in a sanctuary"
+- A State may add its own rule. Ask its department and read that page too.
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -2869,13 +3113,14 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Check state travel trade registration, guide and trek permits, insurance, and tax on overseas packages.
 - Papers: registration, if required; permits; package terms; insurance
 - Check: refund for cancelled travel is written
-- Law: State tourism law; Income-tax Act 2025. State tourism department. [Official page](https://tourism.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: State tourist trade law; Motor Vehicles Act 1988 section 66. State tourism department. [Official page](https://indiacode.gov.in/items/7704d1bd-bdf2-453b-8308-adbb72ec4406)
+- Page read 2026-12-30: "save in accordance with the conditions of a permit granted or countersigned"
+- A State may add its own rule. Ask its department and read that page too.
 
 <!-- page: legal/pages/used_goods.md -->
 ### Sells second-hand or refurbished goods
 
-Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0.
 
 Taken as true for this kind: goods, used goods.
 
@@ -2884,7 +3129,7 @@ Shared duties that surely apply to this kind: Prove where second-hand goods came
 <!-- page: legal/pages/vehicle_rental.md -->
 ### Rents vehicles or equipment
 
-Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1.
 
 Taken as true for this kind: services, rental.
 
@@ -2904,7 +3149,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/vehicles_sale.md -->
 ### Sells vehicles or auto parts
 
-Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3.
 
 Taken as true for this kind: goods, vehicles sale.
 
@@ -2929,8 +3174,8 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Record every vehicle taken in, test drive, handover and transfer, and file the online intimation.
 - Papers: vehicle register; trip register; handover intimation
 - Check: no vehicle is used except for allowed trips
-- Law: Central Motor Vehicles Rules 1989, used vehicle dealer rules. State transport department. [Official page](https://parivahan.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Central Motor Vehicles Rules 1989, used vehicle dealer rules. State transport department. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1886986&reg=48&lang=2)
+- Page read 2026-12-30: "maintenance of an electronic vehicle trip register has been mandated"
 
 ##### Follow the used vehicle transfer rules from 1 January 2027
 
@@ -2944,7 +3189,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 <!-- page: legal/pages/vet_care.md -->
 ### Vet or animal health service, also by video call
 
-Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3.
 
 Taken as true for this kind: services, animals, vet service.
 
@@ -2958,8 +3203,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Check the vet's name and number in the State or national register before the first case. Experience does not replace registration, and calling an unregistered person registered is an offence (section 55). Ask the council in writing about calls by video and about sharing the fee.
 - Papers: current registration certificate; register search; written agreement; council's written view on video calls
 - Check: the name, number and end date match the register; nobody unregistered treats, prescribes or is shown as a vet
-- Law: Indian Veterinary Council Act 1984 section 30; veterinary practice regulations. State Veterinary Council. [Official page](https://www.indiacode.nic.in/bitstream/123456789/4220/1/THE_INDIAN_VETERINARY_COUNCIL_ACT_1984.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "other than a registered veterinary practitioner"
+- Law: Indian Veterinary Council Act 1984 section 30; veterinary practice regulations. State Veterinary Council. [Official page](https://indiacode.gov.in/items/95794122-55b4-461b-a48f-4d4355e261b3)
+- Page read 2026-12-30: "No person, other than a registered veterinary practitioner, shall"
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -2980,8 +3225,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Record purchase, sale, health and death of animals and send the yearly report where it applies.
 - Papers: animal registers; vet records; yearly report
 - Check: every animal has a source and a health record
-- Law: Prevention of Cruelty to Animals (Pet Shop) Rules 2018. State Animal Welfare Board. [Official page](https://awbi.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Prevention of Cruelty to Animals (Pet Shop) Rules 2018. State Animal Welfare Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/1d0f983a-b981-4f8a-ac42-f6ac39fb67f8/content)
+- Page read 2026-12-30: "Every pet shop owner shall maintain in a record book in Form V"
 
 ## PART 2. THE WORK OF EVERY DESK
 

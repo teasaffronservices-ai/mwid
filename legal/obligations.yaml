@@ -2,6 +2,8 @@
 # quote: words seen on the official page. A duty without one must be confirmed by reading its source first.
 # practice: sound working practice, not wording of a law, so there is nothing to quote.
 # No limit, rate or date is written here unless it was read at the source. seen: the day of that reading.
+# states: all means State law decides, so the words here are an example and legal/state_pages.yaml holds each State's own page.
+# states: some means a central law is quoted and a State may add to it. also: further laws read for the same duty.
 - id: form
   when: '*'
   stage: decide
@@ -35,15 +37,26 @@
   when: '*'
   stage: decide
   title: Check that the activity is allowed at all
-  do: Check whether the item, service or method is banned, restricted or needs prior permission in each state you will sell in.
+  do: 'Search the law for this exact activity before spending money. Some activities are banned outright: online money games, prize chits and money circulation,
+    narcotic drugs, trade in protected wildlife. Others are legal only in some states.'
   documents:
   - dated note with the official page
   checks:
   - the exact item is named
   - every selling state is checked
   authority: State government and the sector ministry
-  law: State and central prohibitions
-  source: https://www.india.gov.in/
+  law: Promotion and Regulation of Online Gaming Act 2025; Prize Chits and Money Circulation Schemes (Banning) Act 1978; Narcotic Drugs and Psychotropic
+    Substances Act 1985
+  source: https://indiacode.gov.in/server/api/core/items/3f25a855-f9a7-4c7d-9e25-0244131cd467
+  quote: No person shall offer, aid, abet, induce or otherwise indulge or engage in the offering of online money game
+  seen: '2026-12-30'
+  also:
+  - law: Prize Chits and Money Circulation Schemes (Banning) Act 1978 section 3
+    source: https://indiacode.gov.in/server/api/core/items/a57f0805-678c-4628-847f-f846532d9ede
+    quote: No person shall promote or conduct any prize chit or money circulation scheme
+  - law: Narcotic Drugs and Psychotropic Substances Act 1985 section 8
+    source: https://indiacode.gov.in/server/api/core/items/1e3a2ead-1c1a-47d2-8cb6-b2101ede7862
+    quote: except for medical or scientific purposes and in the manner and to the extent provided by the provisions of this Act
 - id: pan
   when: '*'
   stage: set_up
@@ -55,8 +68,11 @@
   checks:
   - the name matches the bank and registrations exactly
   authority: Income Tax Department
-  law: Income-tax Act 2025
-  source: https://www.incometax.gov.in/
+  law: Income-tax Act 2025 section 262
+  source: https://www.incometaxindia.gov.in/w/section-262-72
+  quote: he is carrying on any business or profession whose total sales, turnover or gross receipts are or is likely to exceed
+  seen: '2026-12-30'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: bank
   when: '*'
   stage: set_up
@@ -91,7 +107,8 @@
   when: partnership
   stage: set_up
   title: Write and register the partnership deed
-  do: Write each partner's money, work, profit share, exit and dispute terms. Register the firm in the state.
+  do: Write the shares, duties, exit and dispute terms and get the deed signed. Then register the firm with the state Registrar of Firms. An unregistered
+    firm cannot sue a customer to enforce a contract.
   documents:
   - signed partnership deed
   - firm registration
@@ -99,8 +116,14 @@
   - every partner signed
   - exit and death of a partner are covered
   authority: State Registrar of Firms
-  law: Indian Partnership Act 1932
-  source: https://www.mca.gov.in/
+  law: Indian Partnership Act 1932 sections 58 and 69
+  source: https://indiacode.gov.in/server/api/core/items/88551320-8d4b-4e62-8e9d-3fedb4b0d443
+  quote: unless the firm is registered and the persons suing are or have been shown in the Register of Firms as partners in the firm
+  seen: '2026-12-30'
+  also:
+  - law: Indian Partnership Act 1932 section 58
+    source: https://indiacode.gov.in/server/api/core/items/43352914-3ec3-44e4-80cc-fcd1baaade11
+    quote: a statement in the prescribed form and accompanied by the prescribed fee
 - id: llp_agreement
   when: llp
   stage: set_up
@@ -160,27 +183,37 @@
   when: premises
   stage: place
   title: Register the shop or office
-  do: Register or intimate under the state shops law, or use the state's current replacement process.
+  do: 'Open the State''s own page first: some States ask every shop to register, others only above a number of workers, and small shops may send a short
+    intimation instead. Count all workers, note the days allowed from opening, apply online, and note when it must be renewed or changed.'
   documents:
   - shops registration or intimation
   - address proof
+  - list of workers on the opening day
   checks:
   - the address and number of workers match reality
   authority: State labour department
-  law: State Shops and Establishments law
-  source: https://labour.gov.in/
+  law: Maharashtra Shops and Establishments Act, 2017, section 6 (10 or more workers; fewer send an intimation under section 7)
+  source: https://indiacode.gov.in/server/api/core/items/74d64248-5a97-4004-a3d5-36ae4b1fd610
+  quote: the employer of every establishment employing ten or more workers shall submit application online in a prescribed form for registration to the
+    Facilitator
+  seen: '2026-12-30'
+  states: all
 - id: trade_licence
   when: premises
   stage: place
   title: Get the local trade licence
-  do: Ask the municipality or panchayat whether this activity needs a trade licence at this address.
+  do: Look up this activity in the schedule of the city or town's own law. If it is listed, get the licence for this address before work starts. If it is
+    not listed, keep the municipality or panchayat's written answer. Note the yearly end date.
   documents:
   - trade licence, or the written answer that none is needed
   checks:
   - the licence names this activity and this address
   authority: Municipality or panchayat
-  law: State municipal law
-  source: https://www.india.gov.in/
+  law: Uttar Pradesh Municipal Corporation Act, 1959, section 438
+  source: https://indiacode.gov.in/server/api/core/items/cf861ef3-8c1d-42c2-a07c-b7bcf43e8082
+  quote: Except under and in conformity with the terms and conditions of a licence granted by the
+  seen: '2026-12-30'
+  states: all
 - id: premises_right
   when: premises
   stage: place
@@ -194,8 +227,14 @@
   - the agreement allows this business use
   - the end date is in the calendar
   authority: State registration department
-  law: Registration Act 1908; State stamp law
-  source: https://www.india.gov.in/
+  law: Registration Act 1908 sections 17 and 49; Indian Stamp Act 1899 section 17
+  source: https://indiacode.gov.in/server/api/core/items/f77f0426-ad1a-49ac-bec4-25eb07529625
+  quote: leases of immovable property from year to year, or for any term exceeding one year, or reserving a yearly rent
+  seen: '2026-12-30'
+  also:
+  - law: Indian Stamp Act 1899 section 17
+    source: https://indiacode.gov.in/server/api/core/items/cc8e6c92-2b7c-4e05-addf-510c616829b6
+    quote: shall be stamped before or at the time of execution
 - id: home_use
   when: home_work
   stage: place
@@ -213,7 +252,8 @@
   when: food_service | lodging | coaching | childcare | health_service | factory_like | dangerous_goods | events | fitness
   stage: place
   title: Get fire safety clearance
-  do: Ask the fire department which certificate applies to this use, floor area and number of people.
+  do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work
+    it names, get the certificate, and note its end date and the next inspection.
   documents:
   - fire safety certificate or written answer
   - extinguisher service record
@@ -222,22 +262,31 @@
   - extinguishers are in date
   - staff know what to do
   authority: State fire department
-  law: State fire service law; building rules
-  source: https://www.india.gov.in/
+  law: Maharashtra Fire Prevention and Life Safety Measures Act, 2006, section 3
+  source: https://indiacode.gov.in/server/api/core/bitstreams/4081d7a7-4a33-4ee7-bf88-ab7661f8c568/content
+  quote: Owners or occupiers’ liability to provide for fire prevention and life safety measures
+  seen: '2026-12-30'
+  states: all
 - id: building
   when: land_or_building
   stage: place
   title: Get building and land use approval
-  do: Confirm land use, building plan, completion and occupancy approvals before spending on the work.
+  do: Confirm that the land use allows this business. Get written permission before any building work, extra floor or change of use begins, then the completion
+    and occupancy papers before anyone moves in.
   documents:
   - land use proof
   - approved plan
   - occupancy certificate
   checks:
   - the approved use covers this business
+  - no work started before the written permission
   authority: Municipality or development authority
-  law: State building rules
-  source: https://www.india.gov.in/
+  law: Delhi Municipal Corporation Act, 1957, section 332
+  source: https://indiacode.gov.in/server/api/core/items/6ff30e4e-94b7-4cd9-ae07-3f1125d6038c
+  quote: No person shall erect or commence to erect any building, or execute any of the works specified in section 334 except with the previous sanction
+    of the Commissioner
+  seen: '2026-12-30'
+  states: all
 - id: pollution
   when: pollutes | factory_like | waste_business | health_service
   stage: place
@@ -324,8 +373,11 @@
   - the laboratory is recognised
   - the report covers every limit in the standard
   authority: FSSAI
-  law: Food Products Standards Regulations 2011
-  source: https://www.fssai.gov.in/
+  law: Food Safety and Standards Act 2006 section 26
+  source: https://indiacode.gov.in/server/api/core/items/84614729-fef5-4562-a5c9-8125fbab500a
+  quote: shall ensure that the articles of food satisfy the requirements of this Act and the rules and regulations made thereunder at all stages of production,
+    processing, import, distribution and sale
+  seen: '2026-12-30'
 - id: food_label
   when: food_packed
   stage: product
@@ -361,15 +413,17 @@
   when: food
   stage: trouble
   title: Be ready to recall food
-  do: Keep a recall plan and trace every batch one step back and one step forward.
+  do: Write a recall plan with batch records and customer contacts. The moment a sold food may break the law, start withdrawing it and tell the food authority.
   documents:
   - recall plan
   - batch and customer trace record
   checks:
   - a trial recall finds every pack of 1 batch
   authority: FSSAI
-  law: Food Recall Procedure Regulations 2017
-  source: https://www.fssai.gov.in/
+  law: Food Safety and Standards Act 2006 section 28; Food Recall Procedure Regulations 2017
+  source: https://indiacode.gov.in/server/api/core/items/c8fc6969-b464-4a08-a324-4d2fd631ee04
+  quote: he shall immediately initiate procedures to withdraw the food in question from the market
+  seen: '2026-12-30'
 - id: supplement_rules
   when: supplement
   stage: product
@@ -382,8 +436,11 @@
   - no medicine claim
   - every dose is within its limit
   authority: FSSAI
-  law: Nutraceutical Regulations
-  source: https://www.fssai.gov.in/
+  law: Food Safety and Standards Act 2006 section 22; Health Supplements and Nutraceuticals Regulations
+  source: https://indiacode.gov.in/server/api/core/items/29085729-5eaf-4036-81d9-768a0521995d
+  quote: no person shall manufacture, distribute, sell or import any novel food, genetically modified articles of food, irradiated food, organic foods,
+    foods for special dietary uses, functional foods, neutraceuticals, health supplements
+  seen: '2026-12-30'
 - id: animal_food_rules
   when: animal_food
   stage: product
@@ -395,8 +452,10 @@
   checks:
   - temperature is recorded from receipt to sale
   authority: FSSAI and municipality
-  law: FSSAI and local rules
-  source: https://www.fssai.gov.in/
+  law: Food Safety and Standards Act 2006 section 26; Licensing and Registration Regulations 2011 Schedule 4
+  source: https://indiacode.gov.in/server/api/core/items/84614729-fef5-4562-a5c9-8125fbab500a
+  quote: for which a licence is required, except in accord
+  seen: '2026-12-30'
 - id: water_bis
   when: packaged_water
   stage: product
@@ -418,7 +477,8 @@
   when: alcohol
   stage: product
   title: Get the state excise licence
-  do: Get the excise licence for the exact activity. Check dry days, age limit, hours and the ban on advertising.
+  do: 'Check first whether the State bans the sale: some do. Where it is allowed, get the State excise licence for the exact activity and place. Check dry
+    days, lowest buyer age, hours, stock register and the ban on advertising.'
   documents:
   - excise licence
   - stock register
@@ -426,8 +486,11 @@
   - the buyer's age is checked
   - no public advertising without legal advice
   authority: State excise department
-  law: State excise law
-  source: https://www.india.gov.in/
+  law: United Provinces Excise Act, 1910, section 21
+  source: https://indiacode.gov.in/server/api/core/bitstreams/075fd31c-f3f4-4a47-ba39-b57456689bad/content
+  quote: shall be sold without a license from the Collector
+  seen: '2026-12-30'
+  states: all
 - id: tobacco_rules
   when: tobacco
   stage: product
@@ -488,8 +551,11 @@
   checks:
   - ingredients, batch, dates, maker, licence number and warnings are present
   authority: CDSCO and Legal Metrology
-  law: Cosmetics Rules 2020
-  source: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf
+  law: Cosmetics Rules 2020 rule 34, as set out in the CDSCO guidance on cosmetics
+  source: https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/Guidance-Document-on-Registration-and-Import-of-cosmetics-into-India-converted.pdf
+  quote: Name of the manufacturer and complete address of the premises of the manufacturer where the cosmetic has been manufactured
+  seen: '2026-12-30'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: ayush_licence
   when: ayush
   stage: product
@@ -537,7 +603,13 @@
   - prescription check and pharmacist sign-off work before dispatch
   authority: CDSCO
   law: Drugs and Cosmetics Act 1940
-  source: https://cdsco.gov.in/
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1946709
+  quote: CDSCO) has issued show- cause notices to various firms engaged in online/internet sale of Drugs
+  seen: '2026-12-30'
+  also:
+  - law: Drugs Rules 1945 as explained by the Health Ministry
+    source: https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=137446&reg=3&lang=2
+    quote: only by or under the personal supervision of a registered pharmacist from a licensed premises
 - id: device_sale
   when: medical_device
   stage: product
@@ -590,7 +662,8 @@
   when: professional
   stage: set_up
   title: Hold the right professional registration
-  do: Check registration, practice name, advertising and fee rules of the professional council.
+  do: 'Find the council or register for this profession and check that each practising person is on it. Examples below: doctors, advocates, architects,
+    pharmacists. Any other regulated profession has its own Act.'
   documents:
   - registration certificate
   - practice certificate
@@ -598,8 +671,20 @@
   - the registration is current
   - advertising follows the council's rules
   authority: The professional council
-  law: The law governing that profession
-  source: https://www.india.gov.in/
+  law: National Medical Commission Act 2019 section 34; Advocates Act 1961 section 29; Architects Act 1972 section 37; Pharmacy Act 1948 section 42
+  source: https://indiacode.gov.in/server/api/core/items/4dd3eb58-0d35-4e40-a5e8-396f3e45f742
+  quote: be allowed to practice medicine as a qualified medical practitioner
+  seen: '2026-12-30'
+  also:
+  - law: Advocates Act 1961 section 29
+    source: https://indiacode.gov.in/server/api/core/items/f60fbc2b-e0b3-4ac2-aa49-cbaec88bf97c
+    quote: only one class of persons entitled to practise the profession of law, namely, advocates
+  - law: Architects Act 1972 section 37
+    source: https://indiacode.gov.in/server/api/core/items/9b177b24-87fb-4b8e-8100-40c24fb08992
+    quote: no person other than a registered architect, or a firm of architects shall use the title and style of architect
+  - law: Pharmacy Act 1948 section 42
+    source: https://indiacode.gov.in/server/api/core/items/2ecd5202-c5d5-4367-8ffd-1509daead7f0
+    quote: no person other than a registered pharmacist shall compound, prepare, mix, or dispense any medicine on the prescription
 - id: bis
   when: goods & (bis_product | electronics | toys)
   stage: product
@@ -660,8 +745,14 @@
   checks:
   - the certificate is for this model or module
   authority: Department of Telecommunications
-  law: Telecommunications law and equipment approval rules
-  source: https://saralsanchar.gov.in/
+  law: Telecommunications Act 2023 section 3; Equipment Type Approval rules
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215261&reg=1&lang=1
+  quote: It is a mandatory technical approval issued by the Department of Telecommunications (DoT)
+  seen: '2026-12-30'
+  also:
+  - law: Telecommunications Act 2023 section 3
+    source: https://indiacode.gov.in/server/api/core/items/0206ac25-bb74-45f3-a626-ed0ce3ecdd49
+    quote: shall obtain an authorisation from the Central Government
 - id: ewaste
   when: electronics & (maker | imports | brand_owner | repair)
   stage: product
@@ -725,21 +816,26 @@
   checks:
   - no cash is taken above the legal limit
   authority: Financial Intelligence Unit and Income Tax Department
-  law: Prevention of Money Laundering Act 2002; Income-tax Act 2025
-  source: https://fiuindia.gov.in/
+  law: Prevention of Money-Laundering Act 2002 section 12; Income-tax Act 2025 section 186
+  source: https://indiacode.gov.in/server/api/core/items/dfa02389-70c0-4095-b909-13b214fb6ed2
+  quote: maintain a record of all transactions
+  seen: '2026-12-30'
 - id: textile_label
   when: textile
   stage: product
   title: Label clothes correctly
-  do: Check the fibre content and packaged goods declarations for the exact article.
+  do: 'Fibre markings are made by the maker of the cloth or yarn. Check they are there before buying. Ready garments then carry the pack label: name and
+    address, size or number, price, month and customer care.'
   documents:
   - label proof
   - fibre test or supplier declaration
   checks:
   - fibre content is supported by evidence
   authority: Ministry of Textiles and Legal Metrology
-  law: Textile labelling orders; Packaged Commodities Rules 2011
-  source: https://texmin.gov.in/
+  law: Textiles (Consumer Protection) Regulation 1988; Packaged Commodities Rules 2011
+  source: https://www.txcindia.gov.in/html/notification%20tcpr1988%20Mar06.htm
+  quote: No fake or misleading marking shall be made on tops, yarn and piece of cloth
+  seen: '2026-12-30'
 - id: publishing_rules
   when: publishing
   stage: product
@@ -751,8 +847,10 @@
   checks:
   - every picture and long quotation has a licence
   authority: Press Registrar General
-  law: Press and Registration of Periodicals Act 2023; Copyright Act 1957
-  source: https://prgi.gov.in/
+  law: Press and Registration of Periodicals Act 2023 section 7; Copyright Act 1957
+  source: https://indiacode.gov.in/server/api/core/items/7f579a8d-75d9-46a5-a743-448e7baaa6fc
+  quote: obtain a certificate of registration from the Press Registrar General by making an online application
+  seen: '2026-12-30'
 - id: chemical_rules
   when: chemical
   stage: product
@@ -765,8 +863,14 @@
   checks:
   - storage, warning and disposal steps are written
   authority: State authority for the class found
-  law: Drugs, insecticide and hazardous chemical rules
-  source: https://cpcb.nic.in/
+  law: Insecticides Act 1968 section 13; Environment (Protection) Act 1986 section 8; Hazardous and Other Wastes Rules 2016
+  source: https://indiacode.gov.in/server/api/core/items/3cd4ec9d-6e5e-416c-8b10-2d06b4d45521
+  quote: No person shall handle or cause to be handled any hazardous substance except in accordance with such procedure
+  seen: '2026-12-30'
+  also:
+  - law: Insecticides Act 1968 section 13
+    source: https://indiacode.gov.in/server/api/core/items/90fb1117-cca6-4885-b30f-30b554f75ca6
+    quote: may make an application to the licensing officer for the grant of a licence
 - id: farm_licence
   when: farm_input
   stage: product
@@ -780,8 +884,14 @@
   - the product is registered
   - the batch is in date
   authority: State agriculture department
-  law: Seeds, fertiliser and insecticide law
-  source: https://agriwelfare.gov.in/
+  law: Seeds (Control) Order 1983; Fertiliser (Control) Order 1985; Insecticides Act 1968 section 13
+  source: https://indiacode.gov.in/server/api/core/items/90fb1117-cca6-4885-b30f-30b554f75ca6
+  quote: may make an application to the licensing officer for the grant of a licence
+  seen: '2026-12-30'
+  also:
+  - law: Seeds Act 1966 section 7
+    source: https://indiacode.gov.in/server/api/core/items/5a5c6d8d-c159-402e-89e7-67fc9d1a92a4
+    quote: such seed is identifiable as to its kind or variety
 - id: farm_rules
   when: farm
   stage: product
@@ -793,8 +903,10 @@
   checks:
   - no organic claim without a valid certificate
   authority: State agriculture department
-  law: State agriculture law; organic certification rules
-  source: https://agriwelfare.gov.in/
+  law: Food Safety and Standards Act 2006 section 22; Organic Foods Regulations 2017; State nursery law
+  source: https://indiacode.gov.in/server/api/core/items/29085729-5eaf-4036-81d9-768a0521995d
+  quote: irradiated food, organic foods, foods for special dietary uses
+  seen: '2026-12-30'
 - id: animal_rules
   when: animals
   stage: product
@@ -826,10 +938,9 @@
   - nobody unregistered treats, prescribes or is shown as a vet
   authority: State Veterinary Council
   law: Indian Veterinary Council Act 1984 section 30; veterinary practice regulations
-  source: https://www.indiacode.nic.in/bitstream/123456789/4220/1/THE_INDIAN_VETERINARY_COUNCIL_ACT_1984.pdf
-  quote: other than a registered veterinary practitioner
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  source: https://indiacode.gov.in/server/api/core/items/95794122-55b4-461b-a48f-4d4355e261b3
+  quote: No person, other than a registered veterinary practitioner, shall
+  seen: '2026-12-30'
 - id: pet_food_rules
   when: pet_food
   stage: product
@@ -846,7 +957,9 @@
   - the standard for the exact product was checked on the date of making
   authority: Bureau of Indian Standards and State animal husbandry department
   law: Pet food standard IS 11968; State animal husbandry rules; Packaged Commodities Rules 2011
-  source: https://www.services.bis.gov.in/
+  source: https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/standard_review/Standard_review/Isdetails?ID=MzE4OQ%3D%3D
+  quote: IS 11968:2019
+  seen: '2026-12-30'
 - id: animal_export
   when: pet_food & exports
   stage: product
@@ -859,8 +972,10 @@
   checks:
   - the certificate names the exact product and batch
   authority: Animal Quarantine and Certification Services
-  law: Livestock Importation Act 1898; buyer country rules
-  source: https://aqcsindia.gov.in/
+  law: Animal Quarantine and Certification Service export procedure; buyer country rules
+  source: https://aqcsindia.gov.in/pdfs/export-procedure-and-documents.pdf
+  quote: Export Quarantine Certificate will be issued after physical examination
+  seen: '2026-12-30'
 - id: cremation_rules
   when: cremation
   stage: place
@@ -877,12 +992,15 @@
   - the category was given in writing
   authority: State Pollution Control Board and municipality
   law: Air (Prevention and Control of Pollution) Act 1981 section 21; municipal law
-  source: https://cpcb.nic.in/
+  source: https://indiacode.gov.in/server/api/core/items/31dde54d-191c-40ae-af5f-215df7b93a1d
+  quote: unless the previous consent of the State Board has been obtained
+  seen: '2026-12-30'
 - id: used_goods_rules
   when: goods & used_goods
   stage: each_sale
   title: Prove where second-hand goods came from
-  do: Record seller identity and serial number. Describe condition, faults and warranty truthfully. Wipe data from devices.
+  do: Keep the seller's identity and proof of ownership for every item bought. Say clearly that it is used and list every known fault. A promise about the
+    item binds you even if the maker never made it.
   documents:
   - seller identity record
   - condition report
@@ -891,8 +1009,10 @@
   - serial numbers are checked for theft
   - refurbished is stated
   authority: State police and consumer authority
-  law: Consumer Protection Act 2019
-  source: https://consumeraffairs.gov.in/
+  law: Consumer Protection Act 2019 sections 2 and 86
+  source: https://indiacode.gov.in/server/api/core/items/aba2dc95-d881-4b4e-bff1-3e3af3fb1679
+  quote: he has made an express warranty of a product independent of any express warranty made by a manufacturer
+  seen: '2026-12-30'
 - id: used_goods_tax
   when: goods & used_goods
   stage: each_sale
@@ -940,8 +1060,14 @@
   checks:
   - the quantity stored is within the licence
   authority: PESO and district authority
-  law: Explosives Act 1884; Petroleum Act 1934
-  source: https://peso.gov.in/
+  law: Petroleum Act 1934 section 3; Explosives Act 1884 section 5; Gas Cylinders Rules 2016
+  source: https://indiacode.gov.in/server/api/core/items/b95d3597-5818-4e87-ac24-309b9b0700b4
+  quote: No one shall import, transport or store any petroleum save in accordance with the rules made under section 4
+  seen: '2026-12-30'
+  also:
+  - law: Explosives Act 1884 section 5
+    source: https://indiacode.gov.in/server/api/core/items/1aa32237-7f69-4960-bd35-61a018f8eb1d
+    quote: except under and in accordance with the conditions of a licence granted as provided by those rules
 - id: pack_reg
   when: packs | imports
   stage: product
@@ -1029,8 +1155,10 @@
   checks:
   - the exact tariff code is checked on the date of shipment
   authority: DGFT and Customs
-  law: Foreign Trade Policy; Customs Act 1962
-  source: https://www.dgft.gov.in/
+  law: Foreign Trade (Development and Regulation) Act 1992 section 11; Customs Act 1962
+  source: https://indiacode.gov.in/server/api/core/items/898b1361-04ca-4109-89c7-45348f310bbb
+  quote: No export or import shall be made by any person except in accordance with the provisions of this Act
+  seen: '2026-12-30'
 - id: export_docs
   when: exports
   stage: each_sale
@@ -1044,8 +1172,14 @@
   checks:
   - the payment arrived within the current time limit
   authority: Bank, Customs and GST department
-  law: Foreign Exchange Management Act 1999; IGST Act 2017
-  source: https://www.rbi.org.in/
+  law: Foreign Exchange Management Act 1999 sections 7 and 8; Customs Act 1962 section 50
+  source: https://indiacode.gov.in/server/api/core/items/6316d032-29df-4867-8756-bdeb6bc5a6a9
+  quote: shall take all reasonable steps to realise and repatriate to India such foreign exchange within such period
+  seen: '2026-12-30'
+  also:
+  - law: Customs Act 1962 section 50
+    source: https://indiacode.gov.in/server/api/core/items/18f634c2-317a-49da-9a2c-bfe69b1e2548
+    quote: the accuracy and completeness of the information given therein
 - id: import_docs
   when: imports & goods
   stage: each_sale
@@ -1058,8 +1192,14 @@
   checks:
   - every imported pack carries the importer name and origin
   authority: Customs and Legal Metrology
-  law: Customs Act 1962; Packaged Commodities Rules 2011
-  source: https://www.cbic.gov.in/
+  law: Customs Act 1962 section 46; Packaged Commodities Rules 2011
+  source: https://indiacode.gov.in/server/api/core/items/8873621f-c79a-421b-91e9-fd6128f2dae8
+  quote: a bill of entry for home consumption or warehousing
+  seen: '2026-12-30'
+  also:
+  - law: Packaged Commodities Rules 2011
+    source: https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/Book_on_Legal_Metrology_Packaged_Commodities_Rules%2C2011_with_all_amendments_whatsnews.pdf
+    quote: for any imported package the name and address of the importer shall be mentioned
 - id: site_disclosures
   when: online
   stage: first_sale
@@ -1155,8 +1295,10 @@
   - the policy matches what the desk really does
   - statutory rights are not removed
   authority: Department of Consumer Affairs
-  law: Consumer Protection Act 2019
-  source: https://consumeraffairs.gov.in/
+  law: Consumer Protection Act 2019 section 2; Consumer Protection (E-Commerce) Rules 2020
+  source: https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf
+  quote: information relating to return, refund, exchange, warranty and guarantee, delivery and shipment, modes of payment, and grievance redressal mechanism
+  seen: '2026-12-30'
 - id: privacy
   when: personal_data
   stage: first_sale
@@ -1187,8 +1329,14 @@
   checks:
   - only named people can open the records
   authority: MeitY
-  law: Information Technology Act 2000; Digital Personal Data Protection Act 2023
-  source: https://www.meity.gov.in/
+  law: Information Technology Act 2000 section 43A; Sensitive Personal Data Rules 2011; Digital Personal Data Protection Act 2023
+  source: https://indiacode.gov.in/server/api/core/items/d6b5c4f4-007b-4ed8-9a6f-a05c6305fb1d
+  quote: is negligent in implementing and maintaining reasonable security practices and procedures
+  seen: '2026-12-30'
+  also:
+  - law: Sensitive Personal Data Rules 2011
+    source: https://indiacode.gov.in/server/api/core/bitstreams/e9545daf-b012-49cd-a697-388039b9b7e0/content
+    quote: shall provide a privacy policy for handling of or dealing in personal information
 - id: children_data
   when: for_children & personal_data
   stage: first_sale
@@ -1207,8 +1355,8 @@
   when: subscriptions
   stage: first_sale
   title: Set up lawful repeat charges
-  do: 'Tell the customer the amount, date and how to stop. Follow the current card and UPI mandate rules: extra check at sign-up, notice at least 24 hours
-    before each charge, a way to opt out, no fee for it, and a fresh check above the limit in the direction. Read the limit on the page.'
+  do: Take a clear yes and an extra approval step from the customer's bank for the first charge. The bank tells the customer at least 24 hours before each
+    charge. Let the customer change or cancel at any time.
   documents:
   - mandate record
   - reminder message
@@ -1216,8 +1364,10 @@
   checks:
   - cancelling is as easy as joining
   authority: Reserve Bank of India
-  law: RBI recurring payment directions
+  law: RBI Digital Payments E-mandate Framework 2026
   source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374
+  quote: at least 24 hours prior to the actual charge / debit
+  seen: '2026-12-30'
 - id: user_content
   when: user_content
   stage: first_sale
@@ -1247,8 +1397,10 @@
   - numbers have no gap or repeat
   - tax follows the place of supply
   authority: CBIC
-  law: CGST Rules 2017 rules 46 to 55
-  source: https://cbic-gst.gov.in/
+  law: CGST Act 2017 section 31; CGST Rules 2017 rules 46 to 55
+  source: https://indiacode.gov.in/server/api/core/items/936ca22a-d000-407d-b1ba-fcbc9d7709ca
+  quote: issue a tax invoice showing the description, quantity and value of goods, the tax charged thereon
+  seen: '2026-12-30'
 - id: no_gst
   when: '!gst_registered'
   stage: each_sale
@@ -1260,7 +1412,9 @@
   - no tax line is on the bill
   authority: CBIC
   law: CGST Act 2017 section 32
-  source: https://cbic-gst.gov.in/
+  source: https://indiacode.gov.in/server/api/core/items/306a33c4-cdaf-4f66-a8e5-79e7c979791c
+  quote: A person who is not a registered person shall not collect in respect of any supply of goods or services or both any amount by way of tax
+  seen: '2026-12-30'
 - id: cash_limit
   when: '*'
   stage: each_sale
@@ -1271,8 +1425,11 @@
   checks:
   - no receipt is split to avoid the limit
   authority: Income Tax Department
-  law: Income-tax Act 2025
-  source: https://www.incometax.gov.in/
+  law: Income-tax Act 2025 section 186
+  source: https://wm.incometaxindia.gov.in/web/guest/w/section-186-41
+  quote: No person shall receive an amount of Rs. 200000 or more
+  seen: '2026-12-30'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: service_contract
   when: services
   stage: first_sale
@@ -1300,8 +1457,10 @@
   - no free claim with a hidden cost
   - no bait offer without stock
   authority: Central Consumer Protection Authority
-  law: Guidelines for Prevention of Misleading Advertisements 2022
-  source: https://consumeraffairs.gov.in/
+  law: Consumer Protection Act 2019 section 21; Guidelines for Prevention of Misleading Advertisements 2022
+  source: https://indiacode.gov.in/server/api/core/items/6b74596c-eade-4efd-9031-8de6c4832193
+  quote: a penalty which may extend to ten lakh rupees
+  seen: '2026-12-30'
 - id: health_claims
   when: food | cosmetic | ayush | supplement | medicine | health_service | fitness
   stage: advertise
@@ -1312,8 +1471,11 @@
   checks:
   - no disease, cure, treatment or before and after claim without legal clearance
   authority: Ministry of Health and FSSAI
-  law: Drugs and Magic Remedies (Objectionable Advertisements) Act 1954
-  source: https://cdsco.gov.in/
+  law: Drugs and Magic Remedies (Objectionable Advertisements) Act 1954 section 3
+  source: https://indiacode.gov.in/server/api/core/items/d9b6d80c-3612-41ef-8e67-b14406b72be9
+  quote: no person shall take any part in the publication of any advertisement referring to any drug in terms which suggest or are calculated to lead to
+    the use of that drug for
+  seen: '2026-12-30'
 - id: influencer
   when: promotes_others
   stage: advertise
@@ -1371,8 +1533,10 @@
   - commercial use is allowed
   - the licence covers the platform and period
   authority: Copyright Office
-  law: Copyright Act 1957
-  source: https://copyright.gov.in/
+  law: Copyright Act 1957 sections 30 and 51
+  source: https://indiacode.gov.in/server/api/core/items/a2bf72c8-ace6-401c-b3e8-7da8d0a292ba
+  quote: when any person, without a licence granted by the owner of the copyright
+  seen: '2026-12-30'
 - id: ai_label
   when: ai_content
   stage: advertise
@@ -1401,8 +1565,10 @@
   checks:
   - opt-outs are removed before every send
   authority: TRAI and telecom operators
-  law: Telecom Commercial Communications Customer Preference Regulations 2018
-  source: https://trai.gov.in/
+  law: Telecommunications Act 2023 section 28; Telecom Commercial Communications Customer Preference Regulations 2018
+  source: https://indiacode.gov.in/server/api/core/items/f985c198-32dc-456b-9b19-c5d80a30dc9c
+  quote: specified message means any message offering, advertising or promoting goods, services
+  seen: '2026-12-30'
 - id: coaching_ads
   when: coaching
   stage: advertise
@@ -1449,21 +1615,31 @@
   - 2 adults can always see the children
   - pick-up persons are named
   authority: State women and child department
-  law: State playschool and creche rules
-  source: https://wcd.gov.in/
+  law: Regulatory Guidelines for Private Play Schools; State playschool and creche rules
+  source: https://ncpcr.gov.in/public/index.php/viewPdf/17835062196a4e252b6e7ad_c.pdf
+  quote: No private play school shall be established
+  seen: '2026-12-30'
+  states: some
 - id: children_safety
   when: for_children & (coaching | childcare | events | online_game)
   stage: first_sale
   title: Set child safety rules
-  do: Write contact, supervision, photo and complaint rules. Verify staff.
+  do: Check every adult who works with children. Write who to tell and how. Anyone who knows or fears that a child was harmed must report it to the police;
+    the head of an organisation who stays silent can go to jail.
   documents:
   - child safety policy
   - staff verification
   checks:
   - a complaint about harm to a child is reported to the authorities at once
   authority: State child protection authority
-  law: Protection of Children from Sexual Offences Act 2012
-  source: https://wcd.gov.in/
+  law: Protection of Children from Sexual Offences Act 2012 sections 19 and 21
+  source: https://indiacode.gov.in/server/api/core/items/49f755b0-242b-4d8e-a584-a2c684c0bf6e
+  quote: he shall provide such information to
+  seen: '2026-12-30'
+  also:
+  - law: Protection of Children from Sexual Offences Act 2012 section 21
+    source: https://indiacode.gov.in/server/api/core/items/2b0ab7f7-f5b9-4fb0-b0b3-a716653d95a4
+    quote: being in-charge of any company or an institution
 - id: fitness_rules
   when: fitness
   stage: first_sale
@@ -1476,8 +1652,10 @@
   checks:
   - first aid and emergency steps are on the wall
   authority: Municipality and consumer authority
-  law: Consumer Protection Act 2019
-  source: https://consumeraffairs.gov.in/
+  law: Consumer Protection Act 2019 section 85
+  source: https://indiacode.gov.in/server/api/core/items/6221bb36-7551-46ef-9b13-fda3a82c734b
+  quote: the service provider did not issue adequate instructions or
+  seen: '2026-12-30'
 - id: salon_rules
   when: salon
   stage: first_sale
@@ -1490,8 +1668,10 @@
   - single-use items are not reused
   - medical procedures are done only by a doctor
   authority: Municipality and State health department
-  law: Local licence rules; Consumer Protection Act 2019
-  source: https://www.india.gov.in/
+  law: Consumer Protection Act 2019 section 85; local licence rules
+  source: https://indiacode.gov.in/server/api/core/items/6221bb36-7551-46ef-9b13-fda3a82c734b
+  quote: faulty or imperfect or deficient or inadequate in quality, nature or manner of performance
+  seen: '2026-12-30'
 - id: music
   when: plays_music
   stage: advertise
@@ -1502,8 +1682,14 @@
   checks:
   - both the composition and the recording are covered
   authority: Copyright societies and right holders
-  law: Copyright Act 1957
-  source: https://copyright.gov.in/
+  law: Copyright Act 1957 sections 33 and 51
+  source: https://indiacode.gov.in/server/api/core/items/a2bf72c8-ace6-401c-b3e8-7da8d0a292ba
+  quote: permits for profit any place to be used for the communication of the work to the public
+  seen: '2026-12-30'
+  also:
+  - law: Copyright Act 1957 section 33A
+    source: https://indiacode.gov.in/server/api/core/items/a4677fc4-c93c-4103-8fc3-2989304bd2e3
+    quote: Every copyright society shall publish its tariff scheme
 - id: event_perm
   when: events
   stage: place
@@ -1565,8 +1751,10 @@
   checks:
   - public places, children and monuments are checked
   authority: Local authority
-  law: Local permissions; Copyright Act 1957
-  source: https://www.india.gov.in/
+  law: Wild Life (Protection) Act 1972 section 28; Copyright Act 1957; local permissions
+  source: https://indiacode.gov.in/server/api/core/items/7ded296a-944b-4c46-a38a-da1f998e0dcb
+  quote: without making any change in the habitat or causing any adverse impact to the habitat or wild life
+  seen: '2026-12-30'
 - id: news_rules
   when: news
   stage: set_up
@@ -1663,7 +1851,13 @@
   - no loan went to a director's business without the approval the law asks
   authority: Ministry of Corporate Affairs and SEBI
   law: Companies Act 2013 sections 185 and 188; SEBI listing regulations
-  source: https://www.mca.gov.in/
+  source: https://indiacode.gov.in/server/api/core/items/584e553c-8b2a-4809-bb68-d4d442573bee
+  quote: Except with the consent of the Board of Directors given by a resolution at a meeting of the Board
+  seen: '2026-12-30'
+  also:
+  - law: Companies Act 2013 section 185
+    source: https://indiacode.gov.in/server/api/core/items/1a594f86-5926-475b-81d6-84033c9ddd49
+    quote: No company shall, directly or indirectly, advance any loan
 - id: public_return
   when: public_money
   stage: set_up
@@ -1696,8 +1890,14 @@
   - refunds due are paid in time
   - tax on advances is paid
   authority: Ministry of Corporate Affairs and State government
-  law: Companies (Acceptance of Deposits) Rules 2014; Banning of Unregulated Deposit Schemes Act 2019
-  source: https://www.indiacode.nic.in/bitstream/123456789/11641/1/A2019-21.pdf
+  law: Companies Act 2013 section 73; Banning of Unregulated Deposit Schemes Act 2019 section 3
+  source: https://indiacode.gov.in/server/api/core/items/dfd516bb-8c7c-49f0-8f60-8a7a54396b3e
+  quote: no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter
+  seen: '2026-12-30'
+  also:
+  - law: Banning of Unregulated Deposit Schemes Act 2019 section 3
+    source: https://indiacode.gov.in/server/api/core/items/909a8c1e-b2d1-44ce-bc0c-29634ada3d1c
+    quote: the Unregulated Deposit Schemes shall be banned
 - id: ev_charging
   when: ev_charging
   stage: place
@@ -1720,7 +1920,8 @@
   when: outdoor_ads
   stage: advertise
   title: Get permission for advertisements on vehicles, walls or public places
-  do: Ask the transport office for vehicles and the municipality for places. Check size, light, content and fee.
+  do: Ask the municipality for walls, boards, signs and places, and the transport office for vehicles. Get the written permission before the advertisement
+    goes up. Check size, light, content, fee and dates.
   documents:
   - written permission
   - fee receipt
@@ -1728,8 +1929,11 @@
   checks:
   - the permission covers each vehicle or site and its dates
   authority: State transport department and municipality
-  law: State motor vehicle rules; municipal advertisement rules
-  source: https://parivahan.gov.in/
+  law: Delhi Municipal Corporation Act, 1957, section 143
+  source: https://indiacode.gov.in/server/api/core/items/16ea4074-15ce-4d2e-aab7-ca9541338440
+  quote: No advertisement shall be erected, exhibited, fixed or retained upon or over any land, building, wall, hoarding, frame, post or structure
+  seen: '2026-12-30'
+  states: all
 - id: controlled_site
   when: controlled_site
   stage: place
@@ -1744,6 +1948,7 @@
   authority: Site operator and its regulator
   law: Contract with the operator; security rules of the place
   source: https://www.india.gov.in/
+  practice: true
 - id: insure_sell
   when: insurance
   stage: set_up
@@ -1819,8 +2024,14 @@
   checks:
   - approved equipment list is checked
   authority: State electricity authority
-  law: Electricity Act 2003
-  source: https://powermin.gov.in/
+  law: Electricity Act 2003 section 53; Central Electricity Authority safety regulations 2023
+  source: https://indiacode.gov.in/server/api/core/items/6ffdc248-82b8-4f31-98ae-acf50a23c64e
+  quote: eliminating or reducing the risks of personal injury to any person, or damage to property
+  seen: '2026-12-30'
+  also:
+  - law: 'Rooftop solar connections: government release on the 2024 change to the Electricity (Rights of Consumers) Rules'
+    source: https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2008289
+    quote: requirement of technical feasibility study, for systems up to a capacity of 10 kW
 - id: lodge
   when: lodging
   stage: place
@@ -1851,8 +2062,11 @@
   checks:
   - refund for cancelled travel is written
   authority: State tourism department
-  law: State tourism law; Income-tax Act 2025
-  source: https://tourism.gov.in/
+  law: State tourist trade law; Motor Vehicles Act 1988 section 66
+  source: https://indiacode.gov.in/server/api/core/items/7704d1bd-bdf2-453b-8308-adbb72ec4406
+  quote: save in accordance with the conditions of a permit granted or countersigned
+  seen: '2026-12-30'
+  states: some
 - id: transport_rules
   when: transport | vehicles
   stage: place
@@ -1864,8 +2078,17 @@
   checks:
   - no trip starts with an expired paper
   authority: State transport department
-  law: Motor Vehicles Act 1988
-  source: https://parivahan.gov.in/
+  law: Motor Vehicles Act 1988 sections 3, 39, 56 and 66
+  source: https://indiacode.gov.in/server/api/core/items/7704d1bd-bdf2-453b-8308-adbb72ec4406
+  quote: save in accordance with the conditions of a permit granted or countersigned by a Regional or State Transport Authority
+  seen: '2026-12-30'
+  also:
+  - law: Motor Vehicles Act 1988 section 56
+    source: https://indiacode.gov.in/server/api/core/items/465d2706-54cb-4e49-ba6a-03c246685c9c
+    quote: unless it carries a certificate of fitness
+  - law: Motor Vehicles Act 1988 section 3
+    source: https://indiacode.gov.in/server/api/core/items/9ee73621-a1e9-450f-a444-b5ca74bd87bf
+    quote: unless his driving licence specifically entitles him so to do
 - id: aggregator
   when: transport & marketplace_owner
   stage: set_up
@@ -1892,8 +2115,14 @@
   checks:
   - loss and damage terms are given before pick-up
   authority: State transport department
-  law: Carriage by Road Act 2007
-  source: https://morth.nic.in/
+  law: Carriage by Road Act 2007 section 3; Warehousing (Development and Regulation) Act 2007 section 3
+  source: https://indiacode.gov.in/server/api/core/items/6609851d-1e31-426a-8e0f-a4098030808c
+  quote: unless he has been granted a certificate of registration
+  seen: '2026-12-30'
+  also:
+  - law: Warehousing (Development and Regulation) Act 2007 section 3
+    source: https://indiacode.gov.in/server/api/core/items/953d1fd2-79ec-4814-b8aa-06a40f687c18
+    quote: no such registration shall be required for warehouses which do not propose to issue negotiable warehouse receipt
 - id: rental_rules
   when: rental
   stage: first_sale
@@ -1915,7 +2144,7 @@
   when: staffing
   stage: set_up
   title: Get placement or contractor licence
-  do: Check state placement agency registration, contractor licence and overseas recruitment licence. Never charge a worker illegally.
+  do: A contractor who supplies 50 or more workers needs a licence. Many states also license placement agencies. Overseas jobs need separate registration.
   documents:
   - licence
   - client contract
@@ -1923,8 +2152,14 @@
   checks:
   - overseas jobs need separate registration
   authority: State labour department and Protector of Emigrants
-  law: Occupational Safety, Health and Working Conditions Code 2020; Emigration law
-  source: https://labour.gov.in/
+  law: Occupational Safety, Health and Working Conditions Code 2020 sections 45 and 47; State placement agency law
+  source: https://indiacode.gov.in/server/api/core/items/d31dbefb-54bc-4af6-a247-a5fbbbb1b20c
+  quote: every manpower supply contractor who has employed, on any day of the preceding twelve months, fifty or more contract labour
+  seen: '2026-12-30'
+  also:
+  - law: Occupational Safety Code 2020 section 47
+    source: https://indiacode.gov.in/server/api/core/items/12294d11-ddaf-4a98-bd8e-f7d5a66a7013
+    quote: except under and in accordance with a licence issued to him
 - id: psara
   when: security_agency
   stage: set_up
@@ -1952,8 +2187,14 @@
   checks:
   - no person enters a sewer or septic tank by hand
   authority: State agriculture and labour departments
-  law: Insecticides Act 1968; Manual Scavengers Act 2013
-  source: https://labour.gov.in/
+  law: Insecticides Act 1968 section 13; Prohibition of Employment as Manual Scavengers Act 2013 section 7
+  source: https://indiacode.gov.in/server/api/core/items/90fb1117-cca6-4885-b30f-30b554f75ca6
+  quote: to undertake commercial pest control operations with the use of any insecticide
+  seen: '2026-12-30'
+  also:
+  - law: Prohibition of Employment as Manual Scavengers Act 2013 section 7
+    source: https://indiacode.gov.in/server/api/core/items/a600e8d5-abda-4b73-ba8a-0f59c80427b8
+    quote: engage or employ, either directly or indirectly, any person for hazardous
 - id: waste
   when: waste_business
   stage: place
@@ -1966,8 +2207,10 @@
   checks:
   - waste goes only to registered recyclers
   authority: State Pollution Control Board
-  law: Waste management rules for each stream
-  source: https://cpcb.nic.in/
+  law: Hazardous and Other Wastes Rules 2016 rule 6; Solid Waste Management Rules 2026; Plastic Waste Rules 2016
+  source: https://indiacode.gov.in/server/api/core/bitstreams/27ebb416-af1a-4705-aeac-611ae53b633e/content
+  quote: shall be required to make an application in Form 1 to the State Pollution Control Board and obtain an authorisation
+  seen: '2026-12-30'
 - id: direct_rules
   when: direct_selling
   stage: set_up
@@ -1996,8 +2239,10 @@
   checks:
   - the brand owner really owns the mark
   authority: Contract law; Trade Marks Registry
-  law: Indian Contract Act 1872; Trade Marks Act 1999
-  source: https://ipindia.gov.in/
+  law: Trade Marks Act 1999 section 49; Indian Contract Act 1872 section 10
+  source: https://indiacode.gov.in/server/api/core/items/d23c29eb-4745-4bd0-aece-aab7d50369bf
+  quote: the degree of control by the proprietor over the permitted use
+  seen: '2026-12-30'
 - id: nonprofit_rules
   when: nonprofit
   stage: set_up
@@ -2010,8 +2255,14 @@
   checks:
   - no foreign money before approval
   authority: Charity Commissioner, Income Tax Department and MHA
-  law: State trust law; Income-tax Act 2025; Foreign Contribution (Regulation) Act 2010
-  source: https://fcraonline.nic.in/
+  law: Income-tax Act 2025 sections 332 and 354; Foreign Contribution (Regulation) Act 2010 section 11; State trust law
+  source: https://www.incometax.gov.in/iec/foportal/newformpage/forms/Form%20105%20&%20107-UM
+  quote: the applicant is required to file Form 105 electronically
+  seen: '2026-12-30'
+  also:
+  - law: Foreign Contribution (Regulation) Act 2010 section 11
+    source: https://indiacode.gov.in/server/api/core/items/f82e1b5f-eb61-400b-8146-e88f01f0b9e7
+    quote: shall accept foreign contribution unless such person obtains a certificate of registration from the Central Government
 - id: marketplace_goods
   when: goods
   stage: each_sale
@@ -2212,8 +2463,14 @@
   checks:
   - age proof is seen before the first day
   authority: Labour department
-  law: Child and Adolescent Labour Act 1986
-  source: https://labour.gov.in/
+  law: Child and Adolescent Labour (Prohibition and Regulation) Act 1986 sections 3 and 3A
+  source: https://indiacode.gov.in/server/api/core/items/3e0e974b-424f-4b05-828e-2ef1ff229cf4
+  quote: No child shall be employed or permitted to work in any occupation or process
+  seen: '2026-12-30'
+  also:
+  - law: Child and Adolescent Labour Act 1986 section 3A
+    source: https://indiacode.gov.in/server/api/core/items/6f18115b-5bf5-4c93-9868-22a2931a2840
+    quote: No adolescent shall be employed or permitted to work in any of the hazardous occupations
 - id: contractors
   when: freelancers
   stage: hire
@@ -2228,8 +2485,10 @@
   - the person is not really an employee
   - tax is deducted where the limits are met
   authority: Income Tax Department
-  law: Indian Contract Act 1872; Income-tax Act 2025
-  source: https://www.incometax.gov.in/
+  law: Indian Contract Act 1872 section 10; Copyright Act 1957 section 19; Income-tax Act 2025 section 393
+  source: https://indiacode.gov.in/server/api/core/items/9ac3ab80-c45b-4756-a257-8e2d2a0cc8fd
+  quote: made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object
+  seen: '2026-12-30'
 - id: gst_returns
   when: gst_registered
   stage: regular
@@ -2243,8 +2502,10 @@
   - sales match books, invoices and gateway
   - credit is only what is allowed
   authority: CBIC
-  law: CGST Act 2017
-  source: https://www.gst.gov.in/
+  law: CGST Act 2017 section 39
+  source: https://indiacode.gov.in/server/api/core/items/107dde23-3694-4a63-95bd-7cdc494b9224
+  quote: furnish, a return, electronically, of inward and outward supplies of goods or services or both
+  seen: '2026-12-30'
 - id: income_tax
   when: '*'
   stage: regular
@@ -2258,7 +2519,9 @@
   - every bank account and income source is included
   authority: Income Tax Department
   law: Income-tax Act 2025
-  source: https://www.incometax.gov.in/
+  source: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tax-payments
+  quote: by way of tax deducted or collected at source (TDS /TCS ), advance tax, self-assessment tax, or regular assessment
+  seen: '2026-12-30'
 - id: tds
   when: freelancers | staff>=1 | company | premises
   stage: regular
@@ -2274,12 +2537,15 @@
   - every month is closed
   authority: Income Tax Department
   law: Income-tax Act 2025 section 393
-  source: https://www.incometax.gov.in/
+  source: https://www.incometax.gov.in/iec/foportal/newformpage/forms/form140-um
+  quote: 31st May (of the following financial year)
+  seen: '2026-12-30'
 - id: prof_tax
   when: staff>=1 | professional | company
   stage: regular
   title: Check profession tax in your state
-  do: Check the employer and the owner separately in rules/india/state.yaml.
+  do: Check whether your state has this tax. Where it does, register and pay for the business and for staff. The Constitution caps it for each person each
+    year. rules/india/state.yaml has the page for each state.
   documents:
   - applicability note
   - registration
@@ -2287,8 +2553,10 @@
   checks:
   - the local body is checked where it collects the tax
   authority: State tax department or local body
-  law: State profession tax law
-  source: https://www.india.gov.in/
+  law: Constitution of India article 276; State profession tax law
+  source: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf
+  quote: Taxes on professions, trades, callings and employments
+  seen: '2026-12-30'
 - id: books
   when: '*'
   stage: regular
@@ -2300,8 +2568,10 @@
   checks:
   - a random bill can be found within 5 minutes
   authority: Income Tax Department and CBIC
-  law: CGST Act 2017 section 35; Income-tax Act 2025
-  source: https://cbic-gst.gov.in/
+  law: CGST Act 2017 sections 35 and 36; Income-tax Act 2025
+  source: https://indiacode.gov.in/server/api/core/items/a64f276c-fe2f-4089-95db-03f8f01b7ed3
+  quote: a true and correct account of
+  seen: '2026-12-30'
 - id: renewals
   when: '*'
   stage: regular
@@ -2319,7 +2589,8 @@
   when: company
   stage: regular
   title: Complete the company's yearly filings
-  do: Hold board and yearly meetings, get accounts audited and file accounts, yearly return and director details.
+  do: Hold the annual meeting. File the financial statements within 30 days of it, then the annual return. Complete director identity checks and any audit
+    on time.
   documents:
   - audited accounts
   - minutes
@@ -2327,21 +2598,30 @@
   checks:
   - each filing has a receipt and a date
   authority: Ministry of Corporate Affairs
-  law: Companies Act 2013
-  source: https://www.mca.gov.in/
+  law: Companies Act 2013 sections 92 and 137
+  source: https://indiacode.gov.in/server/api/core/items/7d916706-e74b-4300-a269-01aec80df66c
+  quote: shall be filed with the Registrar within thirty days of the date of annual general meeting
+  seen: '2026-12-30'
 - id: llp_year
   when: llp
   stage: regular
   title: Complete the LLP's yearly filings
-  do: File the yearly return and the statement of accounts. Check whether an audit applies.
+  do: File the annual return within 60 days of the end of the year. Prepare the statement of account and solvency within 6 months and file it. A late annual
+    return costs 100 rupees a day.
   documents:
   - yearly return
   - statement of accounts
   checks:
   - both filings have receipts
   authority: Ministry of Corporate Affairs
-  law: LLP Act 2008
-  source: https://www.mca.gov.in/
+  law: LLP Act 2008 sections 34 and 35
+  source: https://indiacode.gov.in/server/api/core/items/6c66e5f8-4669-45bb-9508-f9f6f3e755fe
+  quote: within sixty days of closure of its financial year
+  seen: '2026-12-30'
+  also:
+  - law: LLP Act 2008 section 34
+    source: https://indiacode.gov.in/server/api/core/items/ba46b717-13b1-4223-abbf-f0f2f01f2dc1
+    quote: within a period of six months from the end of each financial year, prepare a Statement of Account and Solvency
 - id: msme_pay
   when: '*'
   stage: regular
@@ -2354,7 +2634,13 @@
   - no bill is past the legal period
   authority: Ministry of MSME
   law: MSMED Act 2006 sections 15 and 16
-  source: https://samadhaan.msme.gov.in/
+  source: https://indiacode.gov.in/server/api/core/items/8262cc6e-b6eb-458a-bd51-8bb2d2fa2789
+  quote: in no case the period agreed upon between the supplier and the buyer in writing shall exceed forty-five days
+  seen: '2026-12-30'
+  also:
+  - law: MSMED Act 2006 section 16
+    source: https://indiacode.gov.in/server/api/core/items/4c1531ca-bde5-4c27-b3c4-52bfedee2c88
+    quote: at three times of the bank rate notified by the Reserve Bank
 - id: trademark
   when: brand_owner | advertises
   stage: change
@@ -2367,8 +2653,11 @@
   checks:
   - the owner on the application is the business
   authority: Trade Marks Registry
-  law: Trade Marks Act 1999
-  source: https://ipindia.gov.in/
+  law: Trade Marks Act 1999 sections 18 and 28
+  source: https://indiacode.gov.in/server/api/core/items/7db15bcb-e36a-46be-83b6-b2704627398b
+  quote: Any person claiming to be the proprietor of a trade mark used or proposed to be used by him, who is desirous of registering it, shall apply in
+    writing
+  seen: '2026-12-30'
 - id: change_notice
   when: '*'
   stage: change
@@ -2422,33 +2711,41 @@
   checks:
   - a safety complaint stops sales of that batch until checked
   authority: Department of Consumer Affairs
-  law: Consumer Protection Act 2019
-  source: https://consumeraffairs.gov.in/
+  law: Consumer Protection Act 2019 sections 20 and 84
+  source: https://indiacode.gov.in/server/api/core/items/73ac4169-2440-4250-9f88-9802462d7597
+  quote: recalling of goods or withdrawal of services which are dangerous, hazardous or unsafe
+  seen: '2026-12-30'
 - id: data_breach
   when: personal_data
   stage: trouble
   title: Respond to a data breach
-  do: Contain it, preserve logs, check reporting duties to CERT-In, the Data Protection Board and customers.
+  do: Stop the leak, keep the logs and report a cyber incident to CERT-In within 6 hours of noticing it. Tell the people affected and, once those duties
+    start, the Data Protection Board.
   documents:
   - incident record
   - reports sent
   checks:
   - the time of discovery is recorded
   authority: CERT-In and the Data Protection Board
-  law: CERT-In directions; Digital Personal Data Protection Act 2023
-  source: https://www.cert-in.org.in/
+  law: CERT-In Directions of 28 April 2022; Digital Personal Data Protection Act 2023 section 8
+  source: https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf
+  quote: to CERT-In within 6 hours of noticing such incidents
+  seen: '2026-12-30'
 - id: food_return
   when: food & (maker | imports | food_packed)
   stage: regular
   title: File the food business yearly return and pay renewal on time
-  do: Check which licence holders must file the yearly production return, its form and last date.
+  do: Makers and importers with a licence file the yearly return online on FoSCoS by 31 May. Milk product makers check the half-yearly return. Pay the licence
+    fee on time.
   documents:
   - return receipt, or a note why it does not apply
   checks:
   - quantities match the batch records
   authority: FSSAI
-  law: Licensing and Registration Regulations 2011
-  source: https://www.fssai.gov.in/
+  law: Licensing and Registration of Food Businesses Regulations 2011 regulation 2.1.13
+  source: https://indiacode.gov.in/server/api/core/bitstreams/271c8fca-57c4-4d05-b0fb-b23dbee0102e/content
+  quote: Every licensee shall on or before 31st May of each year, submit a return electronically or in physical form
+  seen: '2026-12-30'
 - id: food_board
   when: food & (premises | food_service)
   stage: first_sale
@@ -2459,25 +2756,32 @@
   checks:
   - the number, colour and size follow the current order
   authority: FSSAI
-  law: FSSAI display board order; Licensing conditions
-  source: https://www.fssai.gov.in/
+  law: Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations 2011
+  source: https://indiacode.gov.in/server/api/core/bitstreams/271c8fca-57c4-4d05-b0fb-b23dbee0102e/content
+  quote: shall be displayed at a prominent place at all times within the premises
+  seen: '2026-12-30'
 - id: eating_house
   when: food_service & premises
   stage: place
   title: Check police eating house and local health permission
-  do: Ask whether the city or state needs an eating house registration, health licence or outdoor seating permission.
+  do: Find out whether the city or State asks for an eating house licence, a police registration, a health licence or permission for outdoor seats. Get
+    each one before opening.
   documents:
   - registration or written answer
   checks:
   - the seating count and hours match the permission
   authority: State police and municipality
-  law: State police law; municipal health rules
-  source: https://www.india.gov.in/
+  law: Delhi Municipal Corporation Act, 1957
+  source: https://indiacode.gov.in/server/api/core/bitstreams/ea6bbfc6-604c-490c-9395-d5c1c502725a/content
+  quote: keep any eating house, lodging house, hotel, boarding house
+  seen: '2026-12-30'
+  states: all
 - id: cosmetic_records
   when: cosmetic & maker
   stage: each_sale
   title: Keep cosmetic batch and test records
-  do: Record materials, batch, test and release for every batch and pay the licence retention fee when due.
+  do: Record materials, batch, test and release for every batch and keep the records for 3 years after the batch expires. Pay the licence retention fee
+    when due.
   documents:
   - batch record
   - test record
@@ -2486,7 +2790,10 @@
   - every pack can be traced to a tested batch
   authority: State Licensing Authority
   law: Cosmetics Rules 2020
-  source: https://cdsco.gov.in/
+  source: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf
+  quote: such records shall be retained for a period of three years after the date of expiry of the batch
+  seen: '2026-12-30'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: hallmark_show
   when: jewellery
   stage: first_sale
@@ -2499,7 +2806,9 @@
   - weight, purity, making charge and hallmark charge are separate
   authority: BIS
   law: BIS (Hallmarking) Regulations 2018
-  source: https://www.bis.gov.in/
+  source: https://www.bis.gov.in/hallmarking-jewellers/?lang=en
+  quote: Description of each article, net weight of precious metal, purity in carat and fineness, and hallmarking charges need to be mentioned in the bill
+  seen: '2026-12-30'
 - id: wildlife
   when: exports | imports | animals
   stage: product
@@ -2511,8 +2820,14 @@
   checks:
   - the species name of each natural material is known
   authority: Wildlife Crime Control Bureau and plant quarantine
-  law: Wild Life (Protection) Act 1972; plant quarantine rules
-  source: https://wccb.gov.in/
+  law: Wild Life (Protection) Act 1972 sections 44 and 49B; Destructive Insects and Pests Act 1914
+  source: https://indiacode.gov.in/server/api/core/items/037f4d23-7890-430f-ae70-9c84bc94ff88
+  quote: a manufacturer of or dealer In, any animal article
+  seen: '2026-12-30'
+  also:
+  - law: Wild Life (Protection) Act 1972 section 49B
+    source: https://indiacode.gov.in/server/api/core/items/49be6411-25ec-464f-890f-02173a2d722d
+    quote: a manufacturer of, or dealer in, scheduled animal articles
 - id: farm_records
   when: farm_input
   stage: each_sale
@@ -2526,13 +2841,19 @@
   checks:
   - every sale shows the batch and buyer
   authority: State agriculture department
-  law: Seeds, fertiliser and insecticide law
-  source: https://agriwelfare.gov.in/
+  law: Fertiliser (Control) Order 1985 clauses 4 and 5; Insecticides Rules 1971 rule 15; Seeds (Control) Order 1983
+  source: https://indiacode.gov.in/server/api/core/bitstreams/d6e71102-c738-4d45-a33e-0662a2d9fb71/content
+  quote: Every dealer shall issue a cash or credit memorandum to a purchaser of a fertiliser
+  seen: '2026-12-30'
+  also:
+  - law: Insecticides Rules 1971 rule 15
+    source: https://indiacode.gov.in/server/api/core/bitstreams/0c672a08-a30c-409d-946c-a4b679230f16/content
+    quote: All sales of insecticides shall be made by a bill or cash memo
 - id: bio_report
   when: bio_waste
   stage: regular
   title: File the yearly bio-medical waste report
-  do: Keep daily records and send the yearly report on time.
+  do: Keep daily records and send the yearly report in Form IV by 30 June.
   documents:
   - yearly report
   - daily record
@@ -2541,7 +2862,9 @@
   - bag counts match the handover slips
   authority: State Pollution Control Board
   law: Bio-Medical Waste Management Rules 2016
-  source: https://cpcb.nic.in/
+  source: https://indiacode.gov.in/server/api/core/bitstreams/370cdd92-f445-4eb2-88b2-f7599ca19acd/content
+  quote: shall submit an annual report to the prescribed authority in Form-IV, on or before the 30th June of every year
+  seen: '2026-12-30'
 - id: radiation
   when: health_service
   stage: place
@@ -2586,7 +2909,9 @@
   - recycled content and markings follow the current rules
   authority: Central or State Pollution Control Board
   law: Plastic Waste Management Rules 2016
-  source: https://cpcb.nic.in/
+  source: https://indiacode.gov.in/server/api/core/bitstreams/67a87c49-6699-4e39-956d-7a7394249e77/content
+  quote: No person shall manufacture carry bags or recycle plastic bags or multilayered packaging unless the person has obtained a registration
+  seen: '2026-12-30'
 - id: vehicle_records
   when: vehicles_sale & used_goods
   stage: each_sale
@@ -2600,12 +2925,15 @@
   - no vehicle is used except for allowed trips
   authority: State transport department
   law: Central Motor Vehicles Rules 1989, used vehicle dealer rules
-  source: https://parivahan.gov.in/
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1886986&reg=48&lang=2
+  quote: maintenance of an electronic vehicle trip register has been mandated
+  seen: '2026-12-30'
 - id: spa_rules
   when: salon
   stage: place
   title: Check spa and massage permission
-  do: If massage or spa service is offered, check local permission, staff verification, therapist proof, register and camera rules.
+  do: If massage or spa service is offered, get the local licence first. City orders can set hours, open doors, customer registers, cameras, staff checks
+    and therapist qualifications. Read the order of this exact city and build its list into the opening checks.
   documents:
   - permission or written answer
   - staff verification
@@ -2613,8 +2941,11 @@
   checks:
   - private rooms, hours and registers follow the local order
   authority: Municipality and police
-  law: State and city spa guidelines
-  source: https://www.india.gov.in/
+  law: Greater Chennai Corporation notification of 27 February 2019 on beauty parlours, spas and massage parlours
+  source: https://www.stationeryprinting.tn.gov.in/gazette/2019/9_III_2.pdf
+  quote: Separate license for conducting massage / spa shall be granted by the Corporation / District authority
+  seen: '2026-12-30'
+  states: all
 - id: animal_records
   when: animals
   stage: regular
@@ -2628,7 +2959,9 @@
   - every animal has a source and a health record
   authority: State Animal Welfare Board
   law: Prevention of Cruelty to Animals (Pet Shop) Rules 2018
-  source: https://awbi.gov.in/
+  source: https://indiacode.gov.in/server/api/core/bitstreams/1d0f983a-b981-4f8a-ac42-f6ac39fb67f8/content
+  quote: Every pet shop owner shall maintain in a record book in Form V
+  seen: '2026-12-30'
 - id: medicine_records
   when: medicine
   stage: each_sale
@@ -2642,8 +2975,10 @@
   checks:
   - every restricted sale has a prescription and a pharmacist
   authority: State drugs control department
-  law: Drugs Rules 1945 rule 65
-  source: https://cdsco.gov.in/
+  law: Drugs Rules 1945 rule 65; Drugs and Cosmetics Act 1940 section 18
+  source: https://indiacode.gov.in/server/api/core/bitstreams/82292d45-cace-443e-9e74-68b7b807db98/content
+  quote: in a prescription register specially maintained for the purpose
+  seen: '2026-12-30'
 - id: overseas_jobs
   when: staffing
   stage: set_up
@@ -2670,8 +3005,11 @@
   checks:
   - restricted waste is refused
   authority: State police and Pollution Control Board
-  law: State scrap dealer law; Hazardous Waste Rules 2016
-  source: https://cpcb.nic.in/
+  law: State scrap dealer law; Hazardous and Other Wastes Rules 2016 rule 6
+  source: https://indiacode.gov.in/server/api/core/bitstreams/27ebb416-af1a-4705-aeac-611ae53b633e/content
+  quote: shall maintain a record of hazardous and other wastes managed by him in Form 3
+  seen: '2026-12-30'
+  states: some
 - id: trek_rules
   when: travel
   stage: place
@@ -2685,8 +3023,11 @@
   checks:
   - permits cover the exact route and dates
   authority: State tourism and forest departments
-  law: State adventure tourism rules; Wild Life (Protection) Act 1972
-  source: https://tourism.gov.in/
+  law: Wild Life (Protection) Act 1972 sections 27 and 28; State adventure tourism rules
+  source: https://indiacode.gov.in/server/api/core/items/7ded296a-944b-4c46-a38a-da1f998e0dcb
+  quote: grant to any person a permit to enter or reside in a sanctuary
+  seen: '2026-12-30'
+  states: some
 - id: used_vehicle_rules
   when: vehicles_sale
   stage: each_sale

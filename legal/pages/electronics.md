@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Electronics, electrical goods or batteries
 
-Duties this trade can bring: 4. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, electronics, bis product.
 
@@ -24,8 +24,9 @@ Shared duties that surely apply to this kind: Check compulsory BIS certification
 - Do: Anything with Wi-Fi, Bluetooth, SIM or radio may need equipment type approval or telecom certification before import or sale.
 - Papers: approval certificate for the radio module
 - Check: the certificate is for this model or module
-- Law: Telecommunications law and equipment approval rules. Department of Telecommunications. [Official page](https://saralsanchar.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Telecommunications Act 2023 section 3; Equipment Type Approval rules. Department of Telecommunications. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215261&reg=1&lang=1)
+- Page read 2026-12-30: "It is a mandatory technical approval issued by the Department of Telecommunications (DoT)"
+- Also: Telecommunications Act 2023 section 3. [Official page](https://indiacode.gov.in/items/0206ac25-bb74-45f3-a626-ed0ce3ecdd49) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/0206ac25-bb74-45f3-a626-ed0ce3ecdd49)): "shall obtain an authorisation from the Central Government"
 
 ### Register for electronic waste responsibility
 

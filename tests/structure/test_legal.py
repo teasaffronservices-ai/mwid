@@ -5,10 +5,13 @@ import io
 import json
 from contextlib import redirect_stdout
 from pathlib import Path
+import re
 import sys
 from tempfile import TemporaryDirectory
 import unittest
 from urllib.parse import urlsplit
+
+import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -117,6 +120,9 @@ class Coverage(unittest.TestCase):
 class Gates(unittest.TestCase):
     def setUp(self):
         self.state = state("packaged_food_maker", staff=0)
+        food_test = legal.find(DATA, "food_test")  # Stands for a duty whose page nobody has read yet.
+        held = {k: food_test.pop(k) for k in ("quote", "seen", "seen_in") if k in food_test}
+        self.addCleanup(food_test.update, held)
 
     def confirm(self, key, quote="shall start this trade without a licence", source=OFFICIAL, fetch=page()):
         return legal.confirm(DATA, self.state, key, quote, source, today=TODAY, fetch=fetch)
@@ -266,6 +272,65 @@ class DeskTasks(unittest.TestCase):
         self.assertIn("- b: page did not open", text)
 
 
+class StateLaw(unittest.TestCase):
+    """Another State's words must never settle a duty that State law decides."""
+
+    def at(self, *places):
+        return dict(DATA, places=list(places))
+
+    def status(self, data, key="shops"):
+        current = state("packaged_food_maker", premises=True)
+        return next(r for r in legal.assess(data, current, TODAY)[0] if r["id"] == key)
+
+    def shown(self, data, key="shops"):
+        out = io.StringIO()
+        with redirect_stdout(out):
+            legal.show_duty(legal.at_home(data, legal.find(data, key)), {})
+        return out.getvalue()
+
+    def test_every_duty_has_words_from_a_page_or_is_marked_practice(self):
+        self.assertEqual([d["id"] for d in DATA["duties"] if not d.get("quote") and not d.get("practice")], [])
+
+    def test_the_founders_own_state_is_used(self):
+        row = self.status(self.at("Kerala"))
+        self.assertEqual(row["status"], "open")
+        self.assertIn("Kerala", row["law"])
+        self.assertIn("Kerala", self.shown(self.at("Kerala")))
+        self.assertNotIn("NOT READ YET", self.shown(self.at("Kerala")))
+
+    def test_a_state_without_a_page_is_held_and_named(self):
+        for places, words in ((["Lakshadweep"], "Lakshadweep"), ([], "name the State"), (["Kerala", "Lakshadweep"], "Lakshadweep")):
+            with self.subTest(places):
+                row = self.status(self.at(*places))
+                self.assertEqual(row["status"], "confirm")
+                self.assertIn(words, row["why"])
+                self.assertIn("NOT READ YET", self.shown(self.at(*places)))
+
+    def test_the_example_page_cannot_settle_it_but_the_own_page_can(self):
+        data, current = self.at("Lakshadweep"), state("packaged_food_maker", premises=True)
+        example = legal.find(data, "shops")
+        for source in (None, example["source"]):
+            with self.assertRaisesRegex(ValueError, "own State"):
+                legal.confirm(data, current, "shops", "shall start this trade without a licence", source, today=TODAY, fetch=page())
+        legal.confirm(data, current, "shops", "shall start this trade without a licence", OFFICIAL, today=TODAY, fetch=page())
+        self.assertEqual(next(r for r in legal.assess(data, current, TODAY)[0] if r["id"] == "shops")["status"], "open")
+
+    def test_state_pages_are_whole_and_real(self):
+        places = set(yaml.safe_load((legal.ROOT / "onboarding/places.yaml").read_text(encoding="utf-8")))
+        self.assertEqual(set(DATA["state_pages"]), {d["id"] for d in DATA["duties"] if d.get("states") == "all"})
+        for key, rows in DATA["state_pages"].items():
+            self.assertLessEqual(set(rows), places, key)
+            for place, row in rows.items():
+                with self.subTest(duty=key, place=place):
+                    self.assertTrue(row["law"] and len(row["quote"].split()) >= 3)
+                    host = urlsplit(row["source"]).hostname
+                    self.assertTrue(host.endswith(".gov.in") or host == "prsindia.org" and "copy held by PRS" in row["law"], host)
+
+    def test_every_state_page_is_opened_again_within_7_days(self):
+        week = [name for n in range(7) for name, _, _ in legal.readings(DATA, TODAY + timedelta(days=n))]
+        self.assertEqual(set(week), {name for name, _, _ in legal.readings(DATA)})
+
+
 class LinkOnlyPages(unittest.TestCase):
     """An AI with only the link reads these. On 29 Dec 2026 one skipped the big data file and used old lists."""
 
@@ -287,6 +352,12 @@ class LinkOnlyPages(unittest.TestCase):
         top = (ROOT / "START_HERE.md").read_text(encoding="utf-8")[:1200]
         self.assertIn("legal/pages/README.md", top)
         self.assertIn("desks/pages/README.md", top)
+
+    def test_every_link_between_pages_works(self):
+        built = pages.build()
+        for name, text in built.items():
+            for target in re.findall(r"\]\(([a-z_-]+\.md)\)", text):
+                self.assertIn(f"{name.rsplit('/', 1)[0]}/{target}", built, name)
 
     def test_the_chat_file_holds_every_duty_and_every_task(self):
         """On 29 Dec 2026 Gemini could not open GitHub at all. This file is then the whole of MWID."""

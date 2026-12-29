@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
@@ -130,8 +131,18 @@ class Honest(unittest.TestCase):
             mwid.show(company, {"date": "2026-12-29", "rules": [row]})
         self.assertIn("NO PAGE OPENED", out.getvalue())
 
+    def test_a_page_cut_off_part_way_is_not_a_page(self):
+        import rule_figures
+
+        def cut(command, **_):
+            Path(command[command.index("-o") + 1]).write_text("half a page " * 50, encoding="utf-8")
+            return SimpleNamespace(stdout="200 0", returncode=28)
+        with patch.object(rule_figures.subprocess, "run", cut):
+            self.assertEqual(rule_figures.fetch_text("https://a.gov.in")[:2], (0, ""))
+
     def test_a_duty_nobody_read_says_so(self):
-        for row in DATA["duties"]:
+        unread = {k: v for k, v in DATA["duties"][0].items() if k not in ("quote", "seen")}
+        for row in [*DATA["duties"], dict(unread, id="unread")]:
             out = io.StringIO()
             with redirect_stdout(out):
                 legal.show_duty(row, {})

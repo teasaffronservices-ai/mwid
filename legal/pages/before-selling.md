@@ -71,11 +71,13 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 ### Check that the activity is allowed at all
 
 - Applies to: every business
-- Do: Check whether the item, service or method is banned, restricted or needs prior permission in each state you will sell in.
+- Do: Search the law for this exact activity before spending money. Some activities are banned outright: online money games, prize chits and money circulation, narcotic drugs, trade in protected wildlife. Others are legal only in some states.
 - Papers: dated note with the official page
 - Check: the exact item is named; every selling state is checked
-- Law: State and central prohibitions. State government and the sector ministry. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Promotion and Regulation of Online Gaming Act 2025; Prize Chits and Money Circulation Schemes (Banning) Act 1978; Narcotic Drugs and Psychotropic Substances Act 1985. State government and the sector ministry. [Official page](https://indiacode.gov.in/items/3f25a855-f9a7-4c7d-9e25-0244131cd467) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/3f25a855-f9a7-4c7d-9e25-0244131cd467))
+- Page read 2026-12-30: "No person shall offer, aid, abet, induce or otherwise indulge or engage in the offering of online money game"
+- Also: Prize Chits and Money Circulation Schemes (Banning) Act 1978 section 3. [Official page](https://indiacode.gov.in/items/a57f0805-678c-4628-847f-f846532d9ede) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/a57f0805-678c-4628-847f-f846532d9ede)): "No person shall promote or conduct any prize chit or money circulation scheme"
+- Also: Narcotic Drugs and Psychotropic Substances Act 1985 section 8. [Official page](https://indiacode.gov.in/items/1e3a2ead-1c1a-47d2-8cb6-b2101ede7862) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/1e3a2ead-1c1a-47d2-8cb6-b2101ede7862)): "except for medical or scientific purposes and in the manner and to the extent provided by the provisions of this Act"
 
 ## 2. Register the business (settle before selling or advertising)
 
@@ -85,8 +87,8 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Use the owner's PAN for a sole owner. Get a separate PAN for a partnership, LLP or company. Get a TAN if tax will be deducted from payments.
 - Papers: PAN; TAN, if tax is deducted
 - Check: the name matches the bank and registrations exactly
-- Law: Income-tax Act 2025. Income Tax Department. [Official page](https://www.incometax.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Income-tax Act 2025 section 262. Income Tax Department. [Official page](https://www.incometaxindia.gov.in/w/section-262-72)
+- Seen in a search extract only, open the page, 2026-12-30: "he is carrying on any business or profession whose total sales, turnover or gross receipts are or is likely to exceed"
 
 ### Open a separate bank account
 
@@ -109,11 +111,12 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 ### Write and register the partnership deed
 
 - Applies to: partnership
-- Do: Write each partner's money, work, profit share, exit and dispute terms. Register the firm in the state.
+- Do: Write the shares, duties, exit and dispute terms and get the deed signed. Then register the firm with the state Registrar of Firms. An unregistered firm cannot sue a customer to enforce a contract.
 - Papers: signed partnership deed; firm registration
 - Check: every partner signed; exit and death of a partner are covered
-- Law: Indian Partnership Act 1932. State Registrar of Firms. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Indian Partnership Act 1932 sections 58 and 69. State Registrar of Firms. [Official page](https://indiacode.gov.in/items/88551320-8d4b-4e62-8e9d-3fedb4b0d443) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/88551320-8d4b-4e62-8e9d-3fedb4b0d443))
+- Page read 2026-12-30: "unless the firm is registered and the persons suing are or have been shown in the Register of Firms as partners in the firm"
+- Also: Indian Partnership Act 1932 section 58. [Official page](https://indiacode.gov.in/items/43352914-3ec3-44e4-80cc-fcd1baaade11) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/43352914-3ec3-44e4-80cc-fcd1baaade11)): "a statement in the prescribed form and accompanied by the prescribed fee"
 
 ### File the LLP agreement
 
@@ -166,8 +169,9 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: List each such deal. Get board, audit committee or shareholder approval where the law asks, at a fair price. A listed company also follows stock exchange rules.
 - Papers: list of related parties; approval minutes; price evidence; disclosure
 - Check: the interested person did not vote; the price matches an outside quote; no loan went to a director's business without the approval the law asks
-- Law: Companies Act 2013 sections 185 and 188; SEBI listing regulations. Ministry of Corporate Affairs and SEBI. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Companies Act 2013 sections 185 and 188; SEBI listing regulations. Ministry of Corporate Affairs and SEBI. [Official page](https://indiacode.gov.in/items/584e553c-8b2a-4809-bb68-d4d442573bee) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/584e553c-8b2a-4809-bb68-d4d442573bee))
+- Page read 2026-12-30: "Except with the consent of the Board of Directors given by a resolution at a meeting of the Board"
+- Also: Companies Act 2013 section 185. [Official page](https://indiacode.gov.in/items/1a594f86-5926-475b-81d6-84033c9ddd49) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/1a594f86-5926-475b-81d6-84033c9ddd49)): "No company shall, directly or indirectly, advance any loan"
 
 ### Do not take public money against a promised return without registration
 
@@ -183,20 +187,18 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 ### Register the shop or office
 
 - Applies to: premises
-- Do: Register or intimate under the state shops law, or use the state's current replacement process.
-- Papers: shops registration or intimation; address proof
+- Do: Open the State's own page first: some States ask every shop to register, others only above a number of workers, and small shops may send a short intimation instead. Count all workers, note the days allowed from opening, apply online, and note when it must be renewed or changed.
+- Papers: shops registration or intimation; address proof; list of workers on the opening day
 - Check: the address and number of workers match reality
-- Law: State Shops and Establishments law. State labour department. [Official page](https://labour.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State labour department. Open [state-shops.md](state-shops.md) and use only the founder's own State. Pages read there: Andhra Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Maharashtra, Meghalaya, Nagaland, Odisha, Puducherry, Punjab, Rajasthan, Sikkim, Telangana, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Get the local trade licence
 
 - Applies to: premises
-- Do: Ask the municipality or panchayat whether this activity needs a trade licence at this address.
+- Do: Look up this activity in the schedule of the city or town's own law. If it is listed, get the licence for this address before work starts. If it is not listed, keep the municipality or panchayat's written answer. Note the yearly end date.
 - Papers: trade licence, or the written answer that none is needed
 - Check: the licence names this activity and this address
-- Law: State municipal law. Municipality or panchayat. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. Municipality or panchayat. Open [state-trade-licence.md](state-trade-licence.md) and use only the founder's own State. Pages read there: Arunachal Pradesh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Manipur, Puducherry, Punjab, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Prove the right to use the place
 
@@ -204,8 +206,9 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Sign the lease, rent or licence agreement, pay stamp duty and register it if required. Get the owner's consent for registrations.
 - Papers: rent, lease or ownership proof; owner's consent; stamp duty proof
 - Check: the agreement allows this business use; the end date is in the calendar
-- Law: Registration Act 1908; State stamp law. State registration department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Registration Act 1908 sections 17 and 49; Indian Stamp Act 1899 section 17. State registration department. [Official page](https://indiacode.gov.in/items/f77f0426-ad1a-49ac-bec4-25eb07529625) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/f77f0426-ad1a-49ac-bec4-25eb07529625))
+- Page read 2026-12-30: "leases of immovable property from year to year, or for any term exceeding one year, or reserving a yearly rent"
+- Also: Indian Stamp Act 1899 section 17. [Official page](https://indiacode.gov.in/items/cc8e6c92-2b7c-4e05-addf-510c616829b6) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/cc8e6c92-2b7c-4e05-addf-510c616829b6)): "shall be stamped before or at the time of execution"
 
 ### Check that business from home is allowed
 
@@ -219,11 +222,10 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 ### Get building and land use approval
 
 - Applies to: land or building
-- Do: Confirm land use, building plan, completion and occupancy approvals before spending on the work.
+- Do: Confirm that the land use allows this business. Get written permission before any building work, extra floor or change of use begins, then the completion and occupancy papers before anyone moves in.
 - Papers: land use proof; approved plan; occupancy certificate
-- Check: the approved use covers this business
-- Law: State building rules. Municipality or development authority. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Check: the approved use covers this business; no work started before the written permission
+- Law: made by each State. Municipality or development authority. Open [state-building.md](state-building.md) and use only the founder's own State. Pages read there: Arunachal Pradesh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Manipur, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Uttar Pradesh, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Get pollution control consent
 
@@ -259,7 +261,7 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Papers: signed contract or permission; entry passes; insurance
 - Check: each person and vehicle has a valid pass
 - Law: Contract with the operator; security rules of the place. Site operator and its regulator. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Good practice, not the wording of a law.
 
 ### Keep vehicle and driver papers valid
 
@@ -267,5 +269,7 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Check commercial registration, permit, fitness, insurance, pollution certificate, tax and driver licence.
 - Papers: vehicle papers with end dates; driver licences
 - Check: no trip starts with an expired paper
-- Law: Motor Vehicles Act 1988. State transport department. [Official page](https://parivahan.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Motor Vehicles Act 1988 sections 3, 39, 56 and 66. State transport department. [Official page](https://indiacode.gov.in/items/7704d1bd-bdf2-453b-8308-adbb72ec4406) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/7704d1bd-bdf2-453b-8308-adbb72ec4406))
+- Page read 2026-12-30: "save in accordance with the conditions of a permit granted or countersigned by a Regional or State Transport Authority"
+- Also: Motor Vehicles Act 1988 section 56. [Official page](https://indiacode.gov.in/items/465d2706-54cb-4e49-ba6a-03c246685c9c) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/465d2706-54cb-4e49-ba6a-03c246685c9c)): "unless it carries a certificate of fitness"
+- Also: Motor Vehicles Act 1988 section 3. [Official page](https://indiacode.gov.in/items/9ee73621-a1e9-450f-a444-b5ca74bd87bf) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/9ee73621-a1e9-450f-a444-b5ca74bd87bf)): "unless his driving licence specifically entitles him so to do"

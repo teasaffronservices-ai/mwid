@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Makes or sells alcohol
 
-Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food, alcohol, premises.
 
@@ -12,8 +12,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ### Get the state excise licence
 
 - Applies to: alcohol
-- Do: Get the excise licence for the exact activity. Check dry days, age limit, hours and the ban on advertising.
+- Do: Check first whether the State bans the sale: some do. Where it is allowed, get the State excise licence for the exact activity and place. Check dry days, lowest buyer age, hours, stock register and the ban on advertising.
 - Papers: excise licence; stock register
 - Check: the buyer's age is checked; no public advertising without legal advice
-- Law: State excise law. State excise department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State excise department. Open [state-alcohol-licence.md](state-alcohol-licence.md) and use only the founder's own State. Pages read there: Andaman and Nicobar Islands, Andhra Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Karnataka, Ladakh, Maharashtra, Mizoram, Nagaland, Odisha, Puducherry, Punjab, Rajasthan, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.

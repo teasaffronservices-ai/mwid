@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Scrap, recycling or waste
 
-Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, services, waste business.
 
@@ -15,8 +15,8 @@ Shared duties that surely apply to this kind: Get pollution control consent; Pub
 - Do: Get authorisation or recycler registration for each kind of waste.
 - Papers: authorisation; movement records; yearly return
 - Check: waste goes only to registered recyclers
-- Law: Waste management rules for each stream. State Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Hazardous and Other Wastes Rules 2016 rule 6; Solid Waste Management Rules 2026; Plastic Waste Rules 2016. State Pollution Control Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/27ebb416-af1a-4705-aeac-611ae53b633e/content)
+- Page read 2026-12-30: "shall be required to make an application in Form 1 to the State Pollution Control Board and obtain an authorisation"
 
 ## 6. On every sale
 
@@ -26,5 +26,6 @@ Shared duties that surely apply to this kind: Get pollution control consent; Pub
 - Do: Record seller identity, vehicle and material. Check local dealer permission and stolen goods rules.
 - Papers: purchase register; seller identity record; permission, if needed
 - Check: restricted waste is refused
-- Law: State scrap dealer law; Hazardous Waste Rules 2016. State police and Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: State scrap dealer law; Hazardous and Other Wastes Rules 2016 rule 6. State police and Pollution Control Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/27ebb416-af1a-4705-aeac-611ae53b633e/content)
+- Page read 2026-12-30: "shall maintain a record of hazardous and other wastes managed by him in Form 3"
+- A State may add its own rule. Ask its department and read that page too.

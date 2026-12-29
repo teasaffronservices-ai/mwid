@@ -45,6 +45,48 @@ def duties_for(data, kind=None):
             and legal.evaluate(d["when"], facts)[0] is not False]
 
 
+def link(source):
+    """India Code gives code the text at one address and people the page at another. Show both."""
+    page = legal.human_link(source)
+    return f"[Official page]({page})" + (f" ([same text for an AI]({source}))" if page != source else "")
+
+
+def law_lines(data, duty):
+    """The law, its page and the words read there, with nothing presented as more certain than it is."""
+    if duty.get("states") == "all":
+        return [f"- Law: made by each State. {duty['authority']}. Open [state-{duty['id'].replace('_', '-')}.md](state-{duty['id'].replace('_', '-')}.md) and use only the founder's own State. "
+                f"Pages read there: {', '.join(data['state_pages'][duty['id']])}. For any other State: NOT READ YET, find its page and quote it before relying on this."]
+    lines = [f"- Law: {duty['law']}. {duty['authority']}. {link(duty['source'])}"]
+    if duty.get("practice"):
+        return lines + ["- Good practice, not the wording of a law."]
+    if not duty.get("quote"):
+        return lines + ["- NOT READ YET. Open the page and quote it before relying on this."]
+    how = "Seen in a search extract only, open the page," if duty.get("seen_in") else "Page read"
+    lines.append(f"- {how} {duty['seen']}: \"{duty['quote']}\"")
+    lines += [f"- Also: {more['law']}. {link(more['source'])}: \"{more['quote']}\"" for more in duty.get("also", [])]
+    if duty.get("states") == "some":
+        lines.append("- A State may add its own rule. Ask its department and read that page too.")
+    return lines
+
+
+AMENDED = "An Act can be amended after its file was published. Ask the department for the current text before filing."
+
+
+def state_law(data):
+    """One page for each duty that State law decides, State by State."""
+    title = {d["id"]: d["title"] for d in data["duties"]}
+    pages = {}
+    for key, known in data["state_pages"].items():
+        pages[f"legal/pages/state-{key.replace('_', '-')}.md"] = [
+            MADE, f"# {title[key]}: the law of each State", "",
+            "Use only the row of the founder's own State, never another State's. "
+            "A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.", "",
+            AMENDED, "",
+            "| State | Law | Words read there |", "|---|---|---|",
+            *(f"| {state} | [{page['law']}]({legal.human_link(page['source'])}) | \"{page['quote']}\" |" for state, page in known.items())]
+    return pages
+
+
 def duty_lines(data, duties):
     order = list(data["stages"])
     lines, stage = [], None
@@ -53,16 +95,9 @@ def duty_lines(data, duties):
             stage = duty["stage"]
             gate = " (settle before selling or advertising)" if data["stages"][stage]["gate"] else ""
             lines += [f"## {data['stages'][stage]['name']}{gate}", ""]
-        if duty.get("practice"):
-            read = "Good practice, not the wording of a law."
-        elif duty.get("quote"):
-            how = "Seen in a search extract only, open the page," if duty.get("seen_in") else "Page read"
-            read = f"{how} {duty['seen']}: \"{duty['quote']}\""
-        else:
-            read = "NOT READ YET. Open the page and quote it before relying on this."
         lines += [f"### {duty['title']}", "", f"- Applies to: {in_words(duty['when'])}", f"- Do: {duty['do']}",
                   f"- Papers: {'; '.join(duty['documents'])}", f"- Check: {'; '.join(duty['checks'])}",
-                  f"- Law: {duty['law']}. {duty['authority']}. [Official page]({duty['source']})", f"- {read}", ""]
+                  *law_lines(data, duty), ""]
     return lines
 
 
@@ -71,10 +106,10 @@ def legal_pages(data):
     index = [MADE, "# Legal duties by kind of business", "",
              "For an AI that has only this link. Follow these steps in order.", "",
              "1. Find every kind below that fits. One business is often several kinds: a repair shop that also sells online is at least 2.",
-             "2. Open [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and the page of each kind. Together they hold every duty MWID knows for that business.",
+             "2. Open [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md), [when-things-change.md](when-things-change.md) and the page of each kind. Together they hold every duty MWID knows for that business.",
              "3. Ask the founder the questions in before-selling.md. Until a question is answered, keep the duty and mark it as a question.",
              "4. Give the duties in the order of the numbered stages, each with its papers, checks and official page.",
-             "5. Where a duty says NOT READ YET, open its official page. If it will not open, say so and hold that duty.",
+             "5. Where State law decides, open the State page named there and use the founder's own State only. Where it says NOT READ YET, find and open the official page. If it will not open, say so and hold that duty.",
              "6. Nothing is sold or advertised while a duty of stages 1 to 5 is open. This is not legal advice: a professional confirms what is filed.",
              "7. These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.",
              "8. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.",
@@ -84,7 +119,7 @@ def legal_pages(data):
         index.append(f"| {kind['name']} | [{key}.md]({key}.md) |")
         own = duties_for(data, key)
         body = [MADE, f"# {kind['name']}", "",
-                f"Duties this trade can bring: {len(own)}. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.", "",
+                f"Duties this trade can bring: {len(own)}. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.", "",
                 "Taken as true for this kind: " + ", ".join(f.replace("_", " ") for f in kind["is"]) + ".", ""]
         facts = {name: True for name in kind["is"]}
         sure = [d["title"] for d in duties_for(data) if d["when"].strip() != "*" and legal.evaluate(d["when"], facts)[0]]
@@ -104,10 +139,16 @@ def legal_pages(data):
         MADE, "# Duties any business may meet before it sells, stages 4 and 5", "",
         f"Duties here: {len(early) - len(first)}. Stages 1 to 3 and the questions are in [before-selling.md](before-selling.md).", "",
         *duty_lines(data, [d for d in early if d not in first])]
+    running = [d for d in shared if d not in early and d["stage"] not in ("change", "trouble", "close")]
     pages["legal/pages/after-starting.md"] = [
         MADE, "# Duties any business may meet once it runs", "",
-        f"Duties here: {len(shared) - len(early)}. The questions are in [before-selling.md](before-selling.md).", "",
-        *duty_lines(data, [d for d in shared if d not in early])]
+        f"Duties here: {len(running)}, stages 6 to 9. Stages 10 to 12 are in [when-things-change.md](when-things-change.md). The questions are in [before-selling.md](before-selling.md).", "",
+        *duty_lines(data, running)]
+    pages["legal/pages/when-things-change.md"] = [
+        MADE, "# Duties any business may meet when it changes, has trouble or closes, stages 10 to 12", "",
+        f"Duties here: {len(shared) - len(early) - len(running)}. Stages 6 to 9 are in [after-starting.md](after-starting.md).", "",
+        *duty_lines(data, [d for d in shared if d not in early and d not in running])]
+    pages.update(state_law(data))
     pages["legal/pages/README.md"] = index
     return pages
 
@@ -162,7 +203,7 @@ You run a company for 1 founder in India. This file is all you need when you can
 def chat_file(pages):
     """Everything for an assistant that takes an attachment but cannot open links."""
     parts = [CHAT_RULES, "## PART 1. LEGAL DUTIES"]
-    first = ["README.md", "before-selling.md", "before-first-sale.md", "after-starting.md"]
+    first = ["README.md", "before-selling.md", "before-first-sale.md", "after-starting.md", "when-things-change.md"]
     for folder, heading in (("legal/pages/", None), ("desks/pages/", "## PART 2. THE WORK OF EVERY DESK")):
         if heading:
             parts.append(heading)
@@ -171,6 +212,11 @@ def chat_file(pages):
         for name in names:
             text = pages[name].replace(MADE + "\n", "")
             text = re.sub(r"\[([^\]]+)\]\((?:\.\./)*[A-Za-z0-9_./-]+\.md\)", r"\1", text)
+            text = re.sub(r" \(\[same text for an AI\]\([^)]+\)\)", "", text)  # This reader opens no links.
+            text = re.sub(r" Read before-selling\.md[^\n]*? with this page: they hold[^\n]*", "", text)
+            if name.startswith("legal/pages/state-"):
+                text = text.replace(AMENDED + "\n\n", "")
+            text = re.sub(r" Pages read there: [^.]*\. For any other State: NOT READ YET, find its page and quote it before relying on this\.", " A State missing there is NOT READ YET.", text)
             parts.append(f"<!-- page: {name} -->\n" + re.sub(r"(?m)^#", "###", text).strip())
     return MADE + "\n" + "\n\n".join(parts) + "\n"
 

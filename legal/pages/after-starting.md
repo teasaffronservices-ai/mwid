@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Duties any business may meet once it runs
 
-Duties here: 47. The questions are in [before-selling.md](before-selling.md).
+Duties here: 39, stages 6 to 9. Stages 10 to 12 are in [when-things-change.md](when-things-change.md). The questions are in [before-selling.md](before-selling.md).
 
 ## 6. On every sale
 
@@ -17,11 +17,11 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 ### Prove where second-hand goods came from
 
 - Applies to: goods and used goods
-- Do: Record seller identity and serial number. Describe condition, faults and warranty truthfully. Wipe data from devices.
+- Do: Keep the seller's identity and proof of ownership for every item bought. Say clearly that it is used and list every known fault. A promise about the item binds you even if the maker never made it.
 - Papers: seller identity record; condition report; data wipe record
 - Check: serial numbers are checked for theft; refurbished is stated
-- Law: Consumer Protection Act 2019. State police and consumer authority. [Official page](https://consumeraffairs.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Consumer Protection Act 2019 sections 2 and 86. State police and consumer authority. [Official page](https://indiacode.gov.in/items/aba2dc95-d881-4b4e-bff1-3e3af3fb1679) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/aba2dc95-d881-4b4e-bff1-3e3af3fb1679))
+- Page read 2026-12-30: "he has made an express warranty of a product independent of any express warranty made by a manufacturer"
 
 ### Choose how GST is valued on second-hand goods
 
@@ -38,8 +38,9 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Keep the invoice, packing list, shipping bill and bank proof. Settle GST export treatment before shipping.
 - Papers: export invoice; shipping bill; bank realisation proof; undertaking or tax payment proof
 - Check: the payment arrived within the current time limit
-- Law: Foreign Exchange Management Act 1999; IGST Act 2017. Bank, Customs and GST department. [Official page](https://www.rbi.org.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Foreign Exchange Management Act 1999 sections 7 and 8; Customs Act 1962 section 50. Bank, Customs and GST department. [Official page](https://indiacode.gov.in/items/6316d032-29df-4867-8756-bdeb6bc5a6a9) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/6316d032-29df-4867-8756-bdeb6bc5a6a9))
+- Page read 2026-12-30: "shall take all reasonable steps to realise and repatriate to India such foreign exchange within such period"
+- Also: Customs Act 1962 section 50. [Official page](https://indiacode.gov.in/items/18f634c2-317a-49da-9a2c-bfe69b1e2548) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/18f634c2-317a-49da-9a2c-bfe69b1e2548)): "the accuracy and completeness of the information given therein"
 
 ### Keep import papers for every lot
 
@@ -47,8 +48,9 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Keep bill of entry, duty proof, supplier invoice and certificates. Print importer details and country of origin.
 - Papers: bill of entry; duty receipt; country of origin proof
 - Check: every imported pack carries the importer name and origin
-- Law: Customs Act 1962; Packaged Commodities Rules 2011. Customs and Legal Metrology. [Official page](https://www.cbic.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Customs Act 1962 section 46; Packaged Commodities Rules 2011. Customs and Legal Metrology. [Official page](https://indiacode.gov.in/items/8873621f-c79a-421b-91e9-fd6128f2dae8) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/8873621f-c79a-421b-91e9-fd6128f2dae8))
+- Page read 2026-12-30: "a bill of entry for home consumption or warehousing"
+- Also: Packaged Commodities Rules 2011. [Official page](https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/Book_on_Legal_Metrology_Packaged_Commodities_Rules%2C2011_with_all_amendments_whatsnews.pdf): "for any imported package the name and address of the importer shall be mentioned"
 
 ### Give a proper bill for every sale
 
@@ -56,8 +58,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Use a tax invoice if registered for GST, or a bill with your details if not. Keep numbers in order.
 - Papers: invoice or bill; credit note for returns
 - Check: every required field is present; numbers have no gap or repeat; tax follows the place of supply
-- Law: CGST Rules 2017 rules 46 to 55. CBIC. [Official page](https://cbic-gst.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: CGST Act 2017 section 31; CGST Rules 2017 rules 46 to 55. CBIC. [Official page](https://indiacode.gov.in/items/936ca22a-d000-407d-b1ba-fcbc9d7709ca) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/936ca22a-d000-407d-b1ba-fcbc9d7709ca))
+- Page read 2026-12-30: "issue a tax invoice showing the description, quantity and value of goods, the tax charged thereon"
 
 ### Do not charge GST without registration
 
@@ -65,8 +67,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Show no GST number, rate or amount on bills until registered.
 - Papers: bill sample
 - Check: no tax line is on the bill
-- Law: CGST Act 2017 section 32. CBIC. [Official page](https://cbic-gst.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: CGST Act 2017 section 32. CBIC. [Official page](https://indiacode.gov.in/items/306a33c4-cdaf-4f66-a8e5-79e7c979791c) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/306a33c4-cdaf-4f66-a8e5-79e7c979791c))
+- Page read 2026-12-30: "A person who is not a registered person shall not collect in respect of any supply of goods or services or both any amount by way of tax"
 
 ### Stay within cash limits
 
@@ -74,8 +76,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Check the current limits on cash receipts, cash expenses and cash loans.
 - Papers: cash book
 - Check: no receipt is split to avoid the limit
-- Law: Income-tax Act 2025. Income Tax Department. [Official page](https://www.incometax.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Income-tax Act 2025 section 186. Income Tax Department. [Official page](https://wm.incometaxindia.gov.in/web/guest/w/section-186-41)
+- Seen in a search extract only, open the page, 2026-12-30: "No person shall receive an amount of Rs. 200000 or more"
 
 ### Sell only goods you can trace
 
@@ -94,8 +96,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Keep proof for each fact, comparison, test, award, review and offer. Print terms that matter next to the claim.
 - Papers: claim support file; approved advertisement
 - Check: the proof is dated and covers this exact product; no free claim with a hidden cost; no bait offer without stock
-- Law: Guidelines for Prevention of Misleading Advertisements 2022. Central Consumer Protection Authority. [Official page](https://consumeraffairs.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Consumer Protection Act 2019 section 21; Guidelines for Prevention of Misleading Advertisements 2022. Central Consumer Protection Authority. [Official page](https://indiacode.gov.in/items/6b74596c-eade-4efd-9031-8de6c4832193) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/6b74596c-eade-4efd-9031-8de6c4832193))
+- Page read 2026-12-30: "a penalty which may extend to ten lakh rupees"
 
 ### Remove cure and treatment claims
 
@@ -103,8 +105,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Check every health word against the law that bans advertising cures for listed conditions.
 - Papers: claim check sheet
 - Check: no disease, cure, treatment or before and after claim without legal clearance
-- Law: Drugs and Magic Remedies (Objectionable Advertisements) Act 1954. Ministry of Health and FSSAI. [Official page](https://cdsco.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Drugs and Magic Remedies (Objectionable Advertisements) Act 1954 section 3. Ministry of Health and FSSAI. [Official page](https://indiacode.gov.in/items/d9b6d80c-3612-41ef-8e67-b14406b72be9) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/d9b6d80c-3612-41ef-8e67-b14406b72be9))
+- Page read 2026-12-30: "no person shall take any part in the publication of any advertisement referring to any drug in terms which suggest or are calculated to lead to the use of that drug for"
 
 ### Use only pictures, music, fonts and code you have rights to
 
@@ -112,8 +114,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Keep the licence for each item. Get written consent from people shown.
 - Papers: licence list; model and location releases
 - Check: commercial use is allowed; the licence covers the platform and period
-- Law: Copyright Act 1957. Copyright Office. [Official page](https://copyright.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Copyright Act 1957 sections 30 and 51. Copyright Office. [Official page](https://indiacode.gov.in/items/a2bf72c8-ace6-401c-b3e8-7da8d0a292ba) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/a2bf72c8-ace6-401c-b3e8-7da8d0a292ba))
+- Page read 2026-12-30: "when any person, without a licence granted by the owner of the copyright"
 
 ### Label realistic AI pictures, voices and videos
 
@@ -130,8 +132,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Register as a sender with the telecom operator, register headers and templates, and use only consented numbers.
 - Papers: sender registration; template approval; consent list; opt-out record
 - Check: opt-outs are removed before every send
-- Law: Telecom Commercial Communications Customer Preference Regulations 2018. TRAI and telecom operators. [Official page](https://trai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Telecommunications Act 2023 section 28; Telecom Commercial Communications Customer Preference Regulations 2018. TRAI and telecom operators. [Official page](https://indiacode.gov.in/items/f985c198-32dc-456b-9b19-c5d80a30dc9c) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/f985c198-32dc-456b-9b19-c5d80a30dc9c))
+- Page read 2026-12-30: "specified message means any message offering, advertising or promoting goods, services"
 
 ### Get music licences
 
@@ -139,17 +141,17 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Find the right holders for the song and the recording. Get licences before an event, or for background music.
 - Papers: music licences for the date and place
 - Check: both the composition and the recording are covered
-- Law: Copyright Act 1957. Copyright societies and right holders. [Official page](https://copyright.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Copyright Act 1957 sections 33 and 51. Copyright societies and right holders. [Official page](https://indiacode.gov.in/items/a2bf72c8-ace6-401c-b3e8-7da8d0a292ba) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/a2bf72c8-ace6-401c-b3e8-7da8d0a292ba))
+- Page read 2026-12-30: "permits for profit any place to be used for the communication of the work to the public"
+- Also: Copyright Act 1957 section 33A. [Official page](https://indiacode.gov.in/items/a4677fc4-c93c-4103-8fc3-2989304bd2e3) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/a4677fc4-c93c-4103-8fc3-2989304bd2e3)): "Every copyright society shall publish its tariff scheme"
 
 ### Get permission for advertisements on vehicles, walls or public places
 
 - Applies to: outdoor ads
-- Do: Ask the transport office for vehicles and the municipality for places. Check size, light, content and fee.
+- Do: Ask the municipality for walls, boards, signs and places, and the transport office for vehicles. Get the written permission before the advertisement goes up. Check size, light, content, fee and dates.
 - Papers: written permission; fee receipt; artwork approved
 - Check: the permission covers each vehicle or site and its dates
-- Law: State motor vehicle rules; municipal advertisement rules. State transport department and municipality. [Official page](https://parivahan.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State transport department and municipality. Open [state-outdoor-ads.md](state-outdoor-ads.md) and use only the founder's own State. Pages read there: Arunachal Pradesh, Delhi, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Maharashtra, Puducherry, Punjab, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ## 8. Before and after hiring
 
@@ -258,8 +260,9 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Employ no child. Check limits on adolescent work, night work and foreign workers.
 - Papers: age proof; identity proof
 - Check: age proof is seen before the first day
-- Law: Child and Adolescent Labour Act 1986. Labour department. [Official page](https://labour.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Child and Adolescent Labour (Prohibition and Regulation) Act 1986 sections 3 and 3A. Labour department. [Official page](https://indiacode.gov.in/items/3e0e974b-424f-4b05-828e-2ef1ff229cf4) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/3e0e974b-424f-4b05-828e-2ef1ff229cf4))
+- Page read 2026-12-30: "No child shall be employed or permitted to work in any occupation or process"
+- Also: Child and Adolescent Labour Act 1986 section 3A. [Official page](https://indiacode.gov.in/items/6f18115b-5bf5-4c93-9868-22a2931a2840) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/6f18115b-5bf5-4c93-9868-22a2931a2840)): "No adolescent shall be employed or permitted to work in any of the hazardous occupations"
 
 ### Use written freelancer agreements
 
@@ -267,8 +270,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Write scope, fee, tax deduction, ownership of work, confidentiality and data access.
 - Papers: freelancer agreement; PAN; invoice; tax deduction working
 - Check: the person is not really an employee; tax is deducted where the limits are met
-- Law: Indian Contract Act 1872; Income-tax Act 2025. Income Tax Department. [Official page](https://www.incometax.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Indian Contract Act 1872 section 10; Copyright Act 1957 section 19; Income-tax Act 2025 section 393. Income Tax Department. [Official page](https://indiacode.gov.in/items/9ac3ab80-c45b-4756-a257-8e2d2a0cc8fd) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/9ac3ab80-c45b-4756-a257-8e2d2a0cc8fd))
+- Page read 2026-12-30: "made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object"
 
 ## 9. Every month, quarter and year
 
@@ -278,8 +281,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Use the finance and GST desks for sales, purchase match and payment. File nil returns too.
 - Papers: return receipts; reconciliation; payment proof
 - Check: sales match books, invoices and gateway; credit is only what is allowed
-- Law: CGST Act 2017. CBIC. [Official page](https://www.gst.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: CGST Act 2017 section 39. CBIC. [Official page](https://indiacode.gov.in/items/107dde23-3694-4a63-95bd-7cdc494b9224) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/107dde23-3694-4a63-95bd-7cdc494b9224))
+- Page read 2026-12-30: "furnish, a return, electronically, of inward and outward supplies of goods or services or both"
 
 ### Pay advance tax and file the income tax return
 
@@ -287,8 +290,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Estimate tax each quarter, pay on time, check the tax statement and file the return.
 - Papers: computation; payment proof; return acknowledgement
 - Check: every bank account and income source is included
-- Law: Income-tax Act 2025. Income Tax Department. [Official page](https://www.incometax.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Income-tax Act 2025. Income Tax Department. [Official page](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tax-payments)
+- Page read 2026-12-30: "by way of tax deducted or collected at source (TDS /TCS ), advance tax, self-assessment tax, or regular assessment"
 
 ### Deduct, deposit and report tax on payments
 
@@ -296,17 +299,17 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Check each payment type against the current limits. Deposit and file statements on time.
 - Papers: deduction working; payment proof; statements; certificates
 - Check: each payee's PAN is checked; every month is closed
-- Law: Income-tax Act 2025 section 393. Income Tax Department. [Official page](https://www.incometax.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Income-tax Act 2025 section 393. Income Tax Department. [Official page](https://www.incometax.gov.in/iec/foportal/newformpage/forms/form140-um)
+- Page read 2026-12-30: "31st May (of the following financial year)"
 
 ### Check profession tax in your state
 
 - Applies to: staff at least 1 or professional or company
-- Do: Check the employer and the owner separately in rules/india/state.yaml.
+- Do: Check whether your state has this tax. Where it does, register and pay for the business and for staff. The Constitution caps it for each person each year. rules/india/state.yaml has the page for each state.
 - Papers: applicability note; registration; payment proof
 - Check: the local body is checked where it collects the tax
-- Law: State profession tax law. State tax department or local body. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Constitution of India article 276; State profession tax law. State tax department or local body. [Official page](https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf)
+- Page read 2026-12-30: "Taxes on professions, trades, callings and employments"
 
 ### Keep books and proof for the legal period
 
@@ -314,8 +317,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Keep sales, purchases, bank, stock and tax records with a backup.
 - Papers: books of account; backup check
 - Check: a random bill can be found within 5 minutes
-- Law: CGST Act 2017 section 35; Income-tax Act 2025. Income Tax Department and CBIC. [Official page](https://cbic-gst.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: CGST Act 2017 sections 35 and 36; Income-tax Act 2025. Income Tax Department and CBIC. [Official page](https://indiacode.gov.in/items/a64f276c-fe2f-4089-95db-03f8f01b7ed3) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/a64f276c-fe2f-4089-95db-03f8f01b7ed3))
+- Page read 2026-12-30: "a true and correct account of"
 
 ### Renew every licence before it ends
 
@@ -329,20 +332,21 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 ### Complete the company's yearly filings
 
 - Applies to: company
-- Do: Hold board and yearly meetings, get accounts audited and file accounts, yearly return and director details.
+- Do: Hold the annual meeting. File the financial statements within 30 days of it, then the annual return. Complete director identity checks and any audit on time.
 - Papers: audited accounts; minutes; filing receipts
 - Check: each filing has a receipt and a date
-- Law: Companies Act 2013. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Companies Act 2013 sections 92 and 137. Ministry of Corporate Affairs. [Official page](https://indiacode.gov.in/items/7d916706-e74b-4300-a269-01aec80df66c) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/7d916706-e74b-4300-a269-01aec80df66c))
+- Page read 2026-12-30: "shall be filed with the Registrar within thirty days of the date of annual general meeting"
 
 ### Complete the LLP's yearly filings
 
 - Applies to: llp
-- Do: File the yearly return and the statement of accounts. Check whether an audit applies.
+- Do: File the annual return within 60 days of the end of the year. Prepare the statement of account and solvency within 6 months and file it. A late annual return costs 100 rupees a day.
 - Papers: yearly return; statement of accounts
 - Check: both filings have receipts
-- Law: LLP Act 2008. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: LLP Act 2008 sections 34 and 35. Ministry of Corporate Affairs. [Official page](https://indiacode.gov.in/items/6c66e5f8-4669-45bb-9508-f9f6f3e755fe) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/6c66e5f8-4669-45bb-9508-f9f6f3e755fe))
+- Page read 2026-12-30: "within sixty days of closure of its financial year"
+- Also: LLP Act 2008 section 34. [Official page](https://indiacode.gov.in/items/ba46b717-13b1-4223-abbf-f0f2f01f2dc1) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/ba46b717-13b1-4223-abbf-f0f2f01f2dc1)): "within a period of six months from the end of each financial year, prepare a Statement of Account and Solvency"
 
 ### Pay small suppliers on time
 
@@ -350,92 +354,15 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 - Do: Mark which suppliers are micro or small and pay within the legal period.
 - Papers: supplier Udyam status; payment ageing
 - Check: no bill is past the legal period
-- Law: MSMED Act 2006 sections 15 and 16. Ministry of MSME. [Official page](https://samadhaan.msme.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: MSMED Act 2006 sections 15 and 16. Ministry of MSME. [Official page](https://indiacode.gov.in/items/8262cc6e-b6eb-458a-bd51-8bb2d2fa2789) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/8262cc6e-b6eb-458a-bd51-8bb2d2fa2789))
+- Page read 2026-12-30: "in no case the period agreed upon between the supplier and the buyer in writing shall exceed forty-five days"
+- Also: MSMED Act 2006 section 16. [Official page](https://indiacode.gov.in/items/4c1531ca-bde5-4c27-b3c4-52bfedee2c88) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/4c1531ca-bde5-4c27-b3c4-52bfedee2c88)): "at three times of the bank rate notified by the Reserve Bank"
 
 ### File the food business yearly return and pay renewal on time
 
 - Applies to: food and (maker or imports or food packed)
-- Do: Check which licence holders must file the yearly production return, its form and last date.
+- Do: Makers and importers with a licence file the yearly return online on FoSCoS by 31 May. Milk product makers check the half-yearly return. Pay the licence fee on time.
 - Papers: return receipt, or a note why it does not apply
 - Check: quantities match the batch records
-- Law: Licensing and Registration Regulations 2011. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
-
-## 10. When something changes or grows
-
-### Protect the brand
-
-- Applies to: brand owner or advertises
-- Do: File the trade mark in the right classes and watch for objections and copies.
-- Papers: application receipt; use evidence; watch log
-- Check: the owner on the application is the business
-- Law: Trade Marks Act 1999. Trade Marks Registry. [Official page](https://ipindia.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
-
-### Tell each authority when facts change
-
-- Applies to: every business
-- Do: A new address, product, owner, state, activity or turnover level can change a duty. Run python3 mwid.py legal again and update each registration.
-- Papers: amended certificates
-- Check: every certificate shows the current facts
-- Law: Each licence's own rules. Each issuing authority. [Official page](https://www.india.gov.in/)
-- Good practice, not the wording of a law.
-
-### Review insurance against real risks
-
-- Applies to: every business
-- Do: Check fire, stock, transit, product, public, professional, cyber and vehicle cover.
-- Papers: policy list; quotation comparison
-- Check: the insured activity and address match reality
-- Law: Insurance contract terms. IRDAI. [Official page](https://irdai.gov.in/)
-- Good practice, not the wording of a law.
-
-## 11. When something goes wrong
-
-### Be ready to recall food
-
-- Applies to: food
-- Do: Keep a recall plan and trace every batch one step back and one step forward.
-- Papers: recall plan; batch and customer trace record
-- Check: a trial recall finds every pack of 1 batch
-- Law: Food Recall Procedure Regulations 2017. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
-
-### Answer every official or legal notice on time
-
-- Applies to: every business
-- Do: Record the date received, last date, facts and evidence. Get a professional before replying.
-- Papers: notice; reply; proof of filing
-- Check: the last date is in the calendar the same day
-- Law: The law named in the notice. The authority that sent it. [Official page](https://www.india.gov.in/)
-- Good practice, not the wording of a law.
-
-### Handle complaints and unsafe products
-
-- Applies to: every business
-- Do: Record, investigate, refund, repair or recall. Preserve evidence.
-- Papers: complaint register; recall record
-- Check: a safety complaint stops sales of that batch until checked
-- Law: Consumer Protection Act 2019. Department of Consumer Affairs. [Official page](https://consumeraffairs.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
-
-### Respond to a data breach
-
-- Applies to: personal data
-- Do: Contain it, preserve logs, check reporting duties to CERT-In, the Data Protection Board and customers.
-- Papers: incident record; reports sent
-- Check: the time of discovery is recorded
-- Law: CERT-In directions; Digital Personal Data Protection Act 2023. CERT-In and the Data Protection Board. [Official page](https://www.cert-in.org.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
-
-## 12. When closing or handing over
-
-### Close or hand over properly
-
-- Applies to: every business
-- Do: List every customer who is owed work or money first. Offer each one the choice of a refund or a move, and move nobody without a yes. Tell them the closing date openly. Then settle staff, suppliers, tax and loans. Cancel each registration only after that place has really closed.
-- Papers: closure checklist; list of customers with refund or choice; cancellation orders; final returns
-- Check: no registration is left running; records have a keeper
-- Law: Each registration's own closing rules. Each issuing authority. [Official page](https://www.india.gov.in/)
-- Good practice, not the wording of a law.
+- Law: Licensing and Registration of Food Businesses Regulations 2011 regulation 2.1.13. FSSAI. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/271c8fca-57c4-4d05-b0fb-b23dbee0102e/content)
+- Page read 2026-12-30: "Every licensee shall on or before 31st May of each year, submit a return electronically or in physical form"

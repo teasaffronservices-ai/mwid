@@ -46,7 +46,39 @@ def load():
     kinds, facts, stages = read("kinds.yaml"), read("facts.yaml"), read("stages.yaml")
     documents = {name: dict(spec, fields=spec["fields"].split()) for name, spec in read("documents.yaml").items()}
     return {"kinds": kinds, "ask": facts["ask"], "sector": set(facts["sector"]), "stages": stages,
-            "duties": read("obligations.yaml"), "documents": documents}
+            "duties": read("obligations.yaml"), "documents": documents, "state_pages": read("state_pages.yaml"), "places": home_states()}
+
+
+def home_states():
+    """The States of this business, as the founder named them. None are known before setup."""
+    path = ROOT / "founder/company.json"
+    try:
+        named = json.loads(path.read_text(encoding="utf-8"))["facts"].get("state") or ""
+    except (OSError, ValueError, KeyError, AttributeError):
+        return []
+    return [part.strip() for part in named.split(",") if part.strip()]
+
+
+def at_home(data, duty):
+    """Read a duty made by State law for the founder's own States. Another State's words never settle it."""
+    if duty.get("states") != "all":
+        return duty
+    known = data["state_pages"].get(duty["id"], {})
+    own = [dict(known[place], state=place) for place in data["places"] if place in known]
+    unread = [place for place in data["places"] if place not in known]
+    here = {k: v for k, v in duty.items() if k not in ("quote", "seen", "seen_in")}
+    here["example"] = {k: duty[k] for k in ("law", "source", "quote")}
+    here["unread_states"] = unread
+    if own:
+        here.update(law=own[0]["law"], source=own[0]["source"], quote=own[0]["quote"], also=own[1:])
+    if own and not unread:
+        here["seen"] = duty["seen"]
+    return here
+
+
+def human_link(source):
+    """India Code serves its text at an address for code. People need the page itself."""
+    return re.sub(r"/server/api/core/items/", "/items/", source)
 
 
 def blank():
@@ -170,6 +202,7 @@ def assess(data, state, today=None):
         applies, missing = evaluate(duty["when"], facts)
         if applies is False:
             continue
+        duty = at_home(data, duty)
         record = state["duties"].get(duty["id"], {})
         current = seen(duty, record, today, state.get("pages", {}).get(duty["id"]))
         for name in missing:
@@ -182,7 +215,9 @@ def assess(data, state, today=None):
         elif record.get("status") == "done" and expires and date.fromisoformat(expires) < today:
             status, why = "expired", f"ended on {expires}"
         elif not current:
-            status, why = "confirm", "read the official page before relying on this"
+            where = duty.get("unread_states") if duty.get("states") == "all" else None
+            status, why = "confirm", ("read the official page before relying on this" if where is None else
+                                      f"find and read the page of {', '.join(where)}" if where else "name the State first, then read its own page")
         elif record.get("status") == "done":
             soon = expires and (date.fromisoformat(expires) - today).days <= RENEW_DAYS
             status, why = ("renew", f"ends on {expires}") if soon else ("done", record["proof"])
@@ -252,7 +287,9 @@ def reading(duty, quote, source, today, fetch):
 
 
 def confirm(data, state, key, quote, source=None, note="", today=None, fetch=refresh_rules.fetch_text):
-    duty = find(data, key)
+    duty = at_home(data, find(data, key))
+    if duty.get("states") == "all" and not duty.get("quote") and source in (None, duty["example"]["source"]):
+        raise ValueError("State law decides this. Give the page of the founder's own State with --source")
     record = state["duties"].setdefault(key, {})
     record["confirmed"] = dict(reading(duty, quote, source or duty["source"], today or india_today(), fetch), note=note)
     return record["confirmed"]
@@ -260,7 +297,7 @@ def confirm(data, state, key, quote, source=None, note="", today=None, fetch=ref
 
 def done(data, state, key, proof, checks, expires=None, today=None):
     today = today or india_today()
-    duty = find(data, key)
+    duty = at_home(data, find(data, key))
     record = state["duties"].setdefault(key, {})
     if not seen(duty, record, today, state.get("pages", {}).get(key)):
         raise ValueError(f"first read the official page: python3 mwid.py legal confirm {key} --quote \"exact words\"")
@@ -350,33 +387,63 @@ def show_path(data, rows, questions):
         print(f"\nDO NEXT: python3 mwid.py legal show {todo['id']}")
 
 
+def show_law(law, source, quote, seen_in=False, day=None):
+    print(f"  Law: {law}\n  Official page: {human_link(source)}" + (f"\n  Same text for code and AI: {source}" if human_link(source) != source else ""))
+    if quote:
+        print(f"  Words seen {'in a search copy of that page' if seen_in else 'there'}{f' on {day}' if day else ''}: \"{quote}\"")
+
+
 def show_duty(row, record):
-    print(f"{row['title']}\n  Do: {row['do']}\n  Authority: {row['authority']}\n  Law: {row['law']}\n  Official page: {row['source']}")
-    if row.get("quote"):
-        print(f"  Words seen {'in a search copy of that page' if row.get('seen_in') else 'there'} on {row['seen']}: \"{row['quote']}\"")
-    elif not row.get("practice"):
-        print("  NOT READ YET. This link is where to start. Find the page for this duty, read it and quote it before relying on this.")
+    print(f"{row['title']}\n  Do: {row['do']}\n  Authority: {row['authority']}")
+    if row.get("states") == "all" and not row.get("quote"):
+        place = ", ".join(row["unread_states"]) or "the founder's State (not named yet)"
+        print(f"  NOT READ YET for {place}. State law decides this. Find that State's page, read it and quote it before relying on this.")
+        print("  An example from another State, to know what to look for. It does not settle this duty:")
+        show_law(row["example"]["law"], row["example"]["source"], row["example"]["quote"])
+    else:
+        show_law(row["law"], row["source"], row.get("quote"), row.get("seen_in"), row.get("seen"))
+        if row.get("unread_states"):
+            print(f"  NOT READ YET for {', '.join(row['unread_states'])}. Find that State's own page too.")
+        elif not row.get("quote") and not row.get("practice"):
+            print("  NOT READ YET. This link is where to start. Find the page for this duty, read it and quote it before relying on this.")
+    for more in row.get("also", []):
+        print("  And:")
+        show_law((f"{more['state']}: " if more.get("state") else "") + more["law"], more["source"], more["quote"])
+    if row.get("states") == "some":
+        print("  Your State may add its own rule. Ask its department and read that page too.")
     print("  Papers to hold:\n" + "\n".join(f"    - {d}" for d in row["documents"]))
     print("  Checks that must be true:\n" + "\n".join(f"    - {c}" for c in row["checks"]))
     print("  Close it with: python3 mwid.py legal done " + row["id"] + " --proof \"...\"" + " --check \"...\"" * len(row["checks"]))
     print(f"  Status: {record.get('status', 'open')}")
 
 
+def readings(data, day=None):
+    """Every (name, source, quote) recorded. State pages are large, so 1 in 7 is opened each day unless all are asked for."""
+    rows = []
+    for duty in data["duties"]:
+        if duty.get("quote"):
+            rows.append((duty["id"], duty["source"], duty["quote"]))
+        rows += [(f"{duty['id']} (also)", more["source"], more["quote"]) for more in duty.get("also", [])]
+    states = [(f"{key} in {place}", page["source"], page["quote"])
+              for key, pages in data["state_pages"].items() for place, page in pages.items()]
+    return rows + [row for n, row in enumerate(states) if day is None or n % 7 == day.toordinal() % 7]
+
+
 def recheck(data, today=None, fetch=refresh_rules.fetch_text):
-    """Open every quoted source again and say what code saw. It changes nothing."""
-    rows = [d for d in data["duties"] if d.get("quote")]
-    urls = list(dict.fromkeys(d["source"] for d in rows))
+    """Open the quoted sources again and say what code saw. It changes nothing."""
+    rows = readings(data, today)
+    urls = list(dict.fromkeys(source for _, source, _ in rows))
     with ThreadPoolExecutor(8) as pool:
         pages = dict(zip(urls, pool.map(lambda u: refresh_rules.read_page({"source": u}, fetch), urls)))
-    return [(d["id"], *refresh_rules.judge(dict(d, value=""), *pages[d["source"]])) for d in rows]
+    return [(name, *refresh_rules.judge({"quote": quote, "value": ""}, *pages[source])) for name, source, quote in rows]
 
 
 def public_section(results):
     """Duties by kind of business whose recorded words code could or could not see today."""
     gone = [r for r in results if r[1] != "reread"]
     lines = ["", "## Duties by kind of business", "",
-             f"{len(results)} duties in legal/obligations.yaml carry words from an official page. "
-             f"Code saw {len(results) - len(gone)} of them again today. Every other duty must be read at its source before it is relied on.", ""]
+             f"{len(results)} recorded readings of official pages were due today, from legal/obligations.yaml and 1 in 7 of the State pages. "
+             f"Code saw {len(results) - len(gone)} of them again. The rest are listed here: read each at its source before relying on it.", ""]
     lines += [f"- {key}: {note}" for key, _, note in gone]
     return "\n".join(lines) + "\n"
 
@@ -445,7 +512,7 @@ def main(argv=None):
             print("Then: python3 mwid.py legal facts NAME=yes NAME=no staff=NUMBER ...")
             return 0
         elif args.command == "show":
-            show_duty(find(data, args.duty), state["duties"].get(args.duty, {}))
+            show_duty(at_home(data, find(data, args.duty)), state["duties"].get(args.duty, {}))
             return 0
         elif args.command == "confirm":
             if not confirm(data, state, args.duty, args.quote, args.source, args.note)["code_checked"]:

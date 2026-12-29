@@ -57,10 +57,12 @@ def fetch_text(url, *, page=None, force_ocr=False):
     with tempfile.TemporaryDirectory() as directory:
         target = Path(directory) / "source"
         proc = subprocess.run(
-            ["curl", "-sL", "--connect-timeout", "8", "-m", "20", "-o", str(target), "-w", "%{http_code} %{http_connect}", url],
+            ["curl", "-sL", "--connect-timeout", "8", "--speed-limit", "500", "--speed-time", "15", "-m", "60", "-o", str(target), "-w", "%{http_code} %{http_connect}", url],
             capture_output=True, text=True,
         )
         status, proxy_status = map(int, proc.stdout.split()) if proc.stdout.strip() else (0, 0)
+        if proc.returncode and status == 200:
+            return 0, "", proxy_status  # Cut off part way. Half a page must never look like changed wording.
         if status != 200 or not target.is_file():
             return status, "", proxy_status
         body = target.read_bytes()

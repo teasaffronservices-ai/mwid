@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Travel agent, tours or trekking
 
-Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, travel.
 
@@ -15,8 +15,9 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Check activity registration, guide certificates, route permits, group insurance and rescue plan for each trip.
 - Papers: activity registration; permits; insurance; rescue plan
 - Check: permits cover the exact route and dates
-- Law: State adventure tourism rules; Wild Life (Protection) Act 1972. State tourism and forest departments. [Official page](https://tourism.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Wild Life (Protection) Act 1972 sections 27 and 28; State adventure tourism rules. State tourism and forest departments. [Official page](https://indiacode.gov.in/items/7ded296a-944b-4c46-a38a-da1f998e0dcb) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/7ded296a-944b-4c46-a38a-da1f998e0dcb))
+- Page read 2026-12-30: "grant to any person a permit to enter or reside in a sanctuary"
+- A State may add its own rule. Ask its department and read that page too.
 
 ## 5. Before the first sale (settle before selling or advertising)
 
@@ -26,5 +27,6 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Check state travel trade registration, guide and trek permits, insurance, and tax on overseas packages.
 - Papers: registration, if required; permits; package terms; insurance
 - Check: refund for cancelled travel is written
-- Law: State tourism law; Income-tax Act 2025. State tourism department. [Official page](https://tourism.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: State tourist trade law; Motor Vehicles Act 1988 section 66. State tourism department. [Official page](https://indiacode.gov.in/items/7704d1bd-bdf2-453b-8308-adbb72ec4406) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/7704d1bd-bdf2-453b-8308-adbb72ec4406))
+- Page read 2026-12-30: "save in accordance with the conditions of a permit granted or countersigned"
+- A State may add its own rule. Ask its department and read that page too.

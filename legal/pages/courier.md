@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Courier, delivery or warehousing
 
-Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, logistics.
 
@@ -15,5 +15,6 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Check registration as a common carrier, storage licence for the goods and insurance.
 - Papers: carrier registration; goods receipt; storage licence, if needed
 - Check: loss and damage terms are given before pick-up
-- Law: Carriage by Road Act 2007. State transport department. [Official page](https://morth.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Carriage by Road Act 2007 section 3; Warehousing (Development and Regulation) Act 2007 section 3. State transport department. [Official page](https://indiacode.gov.in/items/6609851d-1e31-426a-8e0f-a4098030808c) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/6609851d-1e31-426a-8e0f-a4098030808c))
+- Page read 2026-12-30: "unless he has been granted a certificate of registration"
+- Also: Warehousing (Development and Regulation) Act 2007 section 3. [Official page](https://indiacode.gov.in/items/953d1fd2-79ec-4814-b8aa-06a40f687c18) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/953d1fd2-79ec-4814-b8aa-06a40f687c18)): "no such registration shall be required for warehouses which do not propose to issue negotiable warehouse receipt"

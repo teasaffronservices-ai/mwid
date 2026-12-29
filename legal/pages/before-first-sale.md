@@ -65,8 +65,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Check the tariff code, import or export policy, destination rules, sanctions and quality certificates.
 - Papers: tariff code note; permission or certificate, if needed; buyer country label rules
 - Check: the exact tariff code is checked on the date of shipment
-- Law: Foreign Trade Policy; Customs Act 1962. DGFT and Customs. [Official page](https://www.dgft.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Foreign Trade (Development and Regulation) Act 1992 section 11; Customs Act 1962. DGFT and Customs. [Official page](https://indiacode.gov.in/items/898b1361-04ca-4109-89c7-45348f310bbb) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/898b1361-04ca-4109-89c7-45348f310bbb))
+- Page read 2026-12-30: "No export or import shall be made by any person except in accordance with the provisions of this Act"
 
 ### Check wildlife and plant material rules
 
@@ -74,8 +74,9 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Check whether any wood, shell, feather, leather, ivory, coral, plant or live animal needs a wildlife or plant health permit.
 - Papers: species list; permit or certificate, if needed
 - Check: the species name of each natural material is known
-- Law: Wild Life (Protection) Act 1972; plant quarantine rules. Wildlife Crime Control Bureau and plant quarantine. [Official page](https://wccb.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Wild Life (Protection) Act 1972 sections 44 and 49B; Destructive Insects and Pests Act 1914. Wildlife Crime Control Bureau and plant quarantine. [Official page](https://indiacode.gov.in/items/037f4d23-7890-430f-ae70-9c84bc94ff88) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/037f4d23-7890-430f-ae70-9c84bc94ff88))
+- Page read 2026-12-30: "a manufacturer of or dealer In, any animal article"
+- Also: Wild Life (Protection) Act 1972 section 49B. [Official page](https://indiacode.gov.in/items/49be6411-25ec-464f-890f-02173a2d722d) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/49be6411-25ec-464f-890f-02173a2d722d)): "a manufacturer of, or dealer in, scheduled animal articles"
 
 ### Check registration as a plastic or packaging maker
 
@@ -83,8 +84,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: If you make plastic goods, bags or packaging, check registration, thickness, marking and responsibility targets.
 - Papers: registration, or a note why not
 - Check: recycled content and markings follow the current rules
-- Law: Plastic Waste Management Rules 2016. Central or State Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Plastic Waste Management Rules 2016. Central or State Pollution Control Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/67a87c49-6699-4e39-956d-7a7394249e77/content)
+- Page read 2026-12-30: "No person shall manufacture carry bags or recycle plastic bags or multilayered packaging unless the person has obtained a registration"
 
 ## 5. Before the first sale (settle before selling or advertising)
 
@@ -148,8 +149,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Write what is sold, price, delivery time, cancellation, refund, warranty and complaint steps in plain words.
 - Papers: terms; refund and cancellation policy; delivery policy
 - Check: the policy matches what the desk really does; statutory rights are not removed
-- Law: Consumer Protection Act 2019. Department of Consumer Affairs. [Official page](https://consumeraffairs.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Consumer Protection Act 2019 section 2; Consumer Protection (E-Commerce) Rules 2020. Department of Consumer Affairs. [Official page](https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf)
+- Page read 2026-12-30: "information relating to return, refund, exchange, warranty and guarantee, delivery and shipment, modes of payment, and grievance redressal mechanism"
 
 ### Publish a privacy notice and record consent
 
@@ -166,8 +167,9 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Limit access, encrypt, log and set a deletion date. Keep a written security practice.
 - Papers: access list; security practice; vendor data agreement
 - Check: only named people can open the records
-- Law: Information Technology Act 2000; Digital Personal Data Protection Act 2023. MeitY. [Official page](https://www.meity.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Information Technology Act 2000 section 43A; Sensitive Personal Data Rules 2011; Digital Personal Data Protection Act 2023. MeitY. [Official page](https://indiacode.gov.in/items/d6b5c4f4-007b-4ed8-9a6f-a05c6305fb1d) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/d6b5c4f4-007b-4ed8-9a6f-a05c6305fb1d))
+- Page read 2026-12-30: "is negligent in implementing and maintaining reasonable security practices and procedures"
+- Also: Sensitive Personal Data Rules 2011. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/e9545daf-b012-49cd-a697-388039b9b7e0/content): "shall provide a privacy policy for handling of or dealing in personal information"
 
 ### Get a parent's verifiable consent
 
@@ -181,11 +183,11 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 ### Set up lawful repeat charges
 
 - Applies to: subscriptions
-- Do: Tell the customer the amount, date and how to stop. Follow the current card and UPI mandate rules: extra check at sign-up, notice at least 24 hours before each charge, a way to opt out, no fee for it, and a fresh check above the limit in the direction. Read the limit on the page.
+- Do: Take a clear yes and an extra approval step from the customer's bank for the first charge. The bank tells the customer at least 24 hours before each charge. Let the customer change or cancel at any time.
 - Papers: mandate record; reminder message; cancellation steps
 - Check: cancelling is as easy as joining
-- Law: RBI recurring payment directions. Reserve Bank of India. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: RBI Digital Payments E-mandate Framework 2026. Reserve Bank of India. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374)
+- Page read 2026-12-30: "at least 24 hours prior to the actual charge / debit"
 
 ### Meet the platform duties for user posts
 
@@ -211,8 +213,9 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Work out what is owed in work or refund, by month. Check whether an advance held beyond 365 days counts as a deposit. Keep unearned money apart and do not fund old bills with it.
 - Papers: list of customers with service still owed; separate account statement; lawyer's note on long advances
 - Check: bank balance set aside covers unearned money; refunds due are paid in time; tax on advances is paid
-- Law: Companies (Acceptance of Deposits) Rules 2014; Banning of Unregulated Deposit Schemes Act 2019. Ministry of Corporate Affairs and State government. [Official page](https://www.indiacode.nic.in/bitstream/123456789/11641/1/A2019-21.pdf)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Companies Act 2013 section 73; Banning of Unregulated Deposit Schemes Act 2019 section 3. Ministry of Corporate Affairs and State government. [Official page](https://indiacode.gov.in/items/dfd516bb-8c7c-49f0-8f60-8a7a54396b3e) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/dfd516bb-8c7c-49f0-8f60-8a7a54396b3e))
+- Page read 2026-12-30: "no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter"
+- Also: Banning of Unregulated Deposit Schemes Act 2019 section 3. [Official page](https://indiacode.gov.in/items/909a8c1e-b2d1-44ce-bc0c-29634ada3d1c) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/909a8c1e-b2d1-44ce-bc0c-29634ada3d1c)): "the Unregulated Deposit Schemes shall be banned"
 
 ### Display the licence and the food safety board
 
@@ -220,5 +223,5 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Show the licence and the food safety display board for this kind of place where customers can see them.
 - Papers: photo of the display
 - Check: the number, colour and size follow the current order
-- Law: FSSAI display board order; Licensing conditions. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations 2011. FSSAI. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/271c8fca-57c4-4d05-b0fb-b23dbee0102e/content)
+- Page read 2026-12-30: "shall be displayed at a prominent place at all times within the premises"

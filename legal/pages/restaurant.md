@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Restaurant, cafe, cloud kitchen, caterer or food stall
 
-Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food, food service, premises.
 
@@ -12,17 +12,15 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open [state-fire.md](state-fire.md) and use only the founder's own State. Pages read there: Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Karnataka, Kerala, Ladakh, Maharashtra, Meghalaya, Mizoram, Nagaland, Punjab, Rajasthan, Sikkim, Telangana, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Check police eating house and local health permission
 
 - Applies to: food service and premises
-- Do: Ask whether the city or state needs an eating house registration, health licence or outdoor seating permission.
+- Do: Find out whether the city or State asks for an eating house licence, a police registration, a health licence or permission for outdoor seats. Get each one before opening.
 - Papers: registration or written answer
 - Check: the seating count and hours match the permission
-- Law: State police law; municipal health rules. State police and municipality. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State police and municipality. Open [state-eating-house.md](state-eating-house.md) and use only the founder's own State. Pages read there: Arunachal Pradesh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Maharashtra, Punjab. For any other State: NOT READ YET, find its page and quote it before relying on this.

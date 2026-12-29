@@ -1,0 +1,35 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Get fire safety clearance: the law of each State
+
+Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+An Act can be amended after its file was published. Ask the department for the current text before filing.
+
+| State | Law | Words read there |
+|---|---|---|
+| Andhra Pradesh | [Andhra Pradesh Fire Service Act, 1999, section 19](https://indiacode.gov.in/server/api/core/bitstreams/473d8822-8f41-41fb-84a9-5149d6c10eea/content) | "shall provide fire safety measures in it and maintain them in good repair and efficient condition at all times" |
+| Arunachal Pradesh | [Arunachal Pradesh Fire and Emergency Services Act, 1991, section 11](https://indiacode.gov.in/server/api/core/bitstreams/4397dc3d-3502-4f50-a72d-1801d8918cb4/content) | "owners or occupiers of premises in any area or of any class of premises" |
+| Assam | [Assam Fire Service Act, 1985, section 13 (warehouse or workshop licence)](https://indiacode.gov.in/server/api/core/bitstreams/08966eec-5f88-4180-8b01-7d17029bd956/content) | "No building or place shall be used as a" |
+| Bihar | [Bihar Fire Service Act, 2014](https://indiacode.gov.in/server/api/core/bitstreams/6571394f-6a1a-49a1-89fd-0315ad98bad2/content) | "the owners and occupiers of certain premises and buildings as specified in this behalf to ensure fire prevention and fire safety measures" |
+| Chandigarh | [Haryana Fire and Emergency Services Act, 2022 as it applies in Chandigarh](https://indiacode.gov.in/server/api/core/bitstreams/0292dd59-caa9-4706-adc4-b3d2ca644000/content) | "fire prevention and fire safety measures in accordance with the parameters laid down by the National" |
+| Chhattisgarh | [Chhattisgarh Fire and Emergency Service Act, 2018](https://indiacode.gov.in/server/api/core/bitstreams/57465059-1515-4cab-a407-985f9d8263dc/content) | "to take such fire prevention and fire safety measures as may be" |
+| Delhi | [Delhi Fire Service Act, 2007, section 25](https://indiacode.gov.in/server/api/core/bitstreams/37288bc4-94f9-4d73-8902-ddc7228c820c/content) | "to take such fire prevention and fire safety measures as may be prescribed" |
+| Goa | [Goa Fire Force Act, 1986, section 13](https://indiacode.gov.in/server/api/core/bitstreams/47bee12d-5821-4832-b055-2b6e11c8ad3c/content) | "require owners or occupiers of premises in any area or of any class of premises" |
+| Gujarat | [Gujarat Fire Prevention and Life Safety Measures Act, 2013](https://indiacode.gov.in/server/api/core/bitstreams/8511846b-945a-45e1-970f-8c65c6302570/content) | "shall appoint a fire safety officer, having such qualifications as may be" |
+| Haryana | [Haryana Fire and Emergency Services Act, 2022](https://indiacode.gov.in/server/api/core/bitstreams/1f88e1ec-93d4-4159-9161-740b1075b296/content) | "to provide fire prevention and fire safety measures in accordance with the parameters laid down by the National" |
+| Himachal Pradesh | [Himachal Pradesh Fire Fighting Services Act, 1984, section 9](https://indiacode.gov.in/server/api/core/bitstreams/36eea2e1-18e8-4ff1-8ab9-6eaf1b133b1a/content) | "owners or occupiers of premises in any area or of any class of premises" |
+| Jammu and Kashmir | [Jammu and Kashmir Fire Force Act, 1967, section 13](https://indiacode.gov.in/server/api/core/bitstreams/0aeefa23-c9d8-42b7-834f-0236878aaa68/content) | "owners or occupiers of premises in any area or of any class of premises" |
+| Karnataka | [Karnataka Fire Force Act, 1964, section 13](https://indiacode.gov.in/server/api/core/bitstreams/6e2b1a28-aa0e-434b-bd15-7d0d3a868656/content) | "requiring owners or occupiers of premises in any area or any class of" |
+| Kerala | [Kerala Fire Force Act, 1962, section 13](https://indiacode.gov.in/server/api/core/bitstreams/ed06ceef-171d-40f4-a686-1f492daaf116/content) | "owners or occupiers of premises in any area or of any class of premises" |
+| Ladakh | [Jammu and Kashmir Fire Force Act, 1967 as it applies in Ladakh, section 13](https://indiacode.gov.in/server/api/core/bitstreams/4c281b18-e18b-477a-a640-1b6e3cb858ba/content) | "owners or occupiers of premises in any area or of any class of premises" |
+| Maharashtra | [Maharashtra Fire Prevention and Life Safety Measures Act, 2006, section 3](https://indiacode.gov.in/server/api/core/bitstreams/4081d7a7-4a33-4ee7-bf88-ab7661f8c568/content) | "Owners or occupiers’ liability to provide for fire prevention and life safety measures" |
+| Meghalaya | [Meghalaya Fire and Emergency Services Act, 2012](https://indiacode.gov.in/server/api/core/bitstreams/07f5f1e4-f04b-4774-8d8a-55a91696b79c/content) | "or occupier thereof shall have previously obtained a license" |
+| Mizoram | [Mizoram Fire Service Act, 2013, section 13](https://indiacode.gov.in/server/api/core/bitstreams/8cc19307-d56e-4bf5-87ad-d054804129fb/content) | "require owners or occupiers of premises in any area or of any class of premises" |
+| Nagaland | [Nagaland Fire and Emergency Service Act, 2021, section 24](https://indiacode.gov.in/server/api/core/bitstreams/f32f93f3-aaef-40a2-9eed-45c788cafb6b/content) | "Owner or Occupiers liability to provide Fire Prevention and Life Safety Measures" |
+| Punjab | [Punjab Fire and Emergency Service Act, 2024](https://indiacode.gov.in/server/api/core/bitstreams/84c1cf26-199e-41dd-97b2-c75824d2ec8b/content) | "shall procure a Provisional Fire Safety Certificate and a Final Fire Safety Certificate from a Nominated Authority" |
+| Rajasthan | [Rajasthan Municipalities Act, 2009, section 255](https://indiacode.gov.in/items/93322bcb-21b1-43c8-b3a7-0422bc2e1786) | "require the owner or the occupier to obtain a no objection certificate in this behalf" |
+| Sikkim | [Sikkim Fire Service Act, 1981, section 20 (warehouse or workshop licence)](https://indiacode.gov.in/server/api/core/bitstreams/260610e9-454f-48c8-a607-6180eec122dc/content) | "No building or place shall be used as a warehouse or workshop unless" |
+| Telangana | [Telangana Fire Service Act, 1999, section 19](https://indiacode.gov.in/server/api/core/bitstreams/c87df5d1-6a72-4053-975d-cea286d2ad89/content) | "Owner’s or occupier’s liability to provide for fire prevention and fire safety measures" |
+| Uttar Pradesh | [Uttar Pradesh Fire and Emergency Services Act, 2022, section 26](https://indiacode.gov.in/server/api/core/bitstreams/108dd4d0-2ada-4adc-a7d3-5416aa95c56b/content) | "the fire safety certificate, issued under section 26 of this Act, shall be cancelled" |
+| Uttarakhand | [Uttarakhand Fire and Emergency Service, Fire Prevention and Fire Safety Act, 2016](https://indiacode.gov.in/server/api/core/bitstreams/48ae5f14-0a3b-4980-a54f-a2a43a60d2de/content) | "appoint a fire-safety officer, who shall ensure the compliance" |
+| West Bengal | [West Bengal Fire Services Act, 1950, section 12 (warehouse licence)](https://indiacode.gov.in/server/api/core/bitstreams/fbaade01-6143-4713-bf91-a04d948d36f2/content) | "unless the owner or occupier thereof shall have previously" |

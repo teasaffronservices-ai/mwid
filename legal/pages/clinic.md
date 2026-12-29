@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Clinic, dental, physiotherapy or diagnostic centre
 
-Duties this trade can bring: 7. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 7. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, health service, premises, sensitive data, bio waste, professional.
 
@@ -12,22 +12,24 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ### Hold the right professional registration
 
 - Applies to: professional
-- Do: Check registration, practice name, advertising and fee rules of the professional council.
+- Do: Find the council or register for this profession and check that each practising person is on it. Examples below: doctors, advocates, architects, pharmacists. Any other regulated profession has its own Act.
 - Papers: registration certificate; practice certificate
 - Check: the registration is current; advertising follows the council's rules
-- Law: The law governing that profession. The professional council. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: National Medical Commission Act 2019 section 34; Advocates Act 1961 section 29; Architects Act 1972 section 37; Pharmacy Act 1948 section 42. The professional council. [Official page](https://indiacode.gov.in/items/4dd3eb58-0d35-4e40-a5e8-396f3e45f742) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/4dd3eb58-0d35-4e40-a5e8-396f3e45f742))
+- Page read 2026-12-30: "be allowed to practice medicine as a qualified medical practitioner"
+- Also: Advocates Act 1961 section 29. [Official page](https://indiacode.gov.in/items/f60fbc2b-e0b3-4ac2-aa49-cbaec88bf97c) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/f60fbc2b-e0b3-4ac2-aa49-cbaec88bf97c)): "only one class of persons entitled to practise the profession of law, namely, advocates"
+- Also: Architects Act 1972 section 37. [Official page](https://indiacode.gov.in/items/9b177b24-87fb-4b8e-8100-40c24fb08992) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/9b177b24-87fb-4b8e-8100-40c24fb08992)): "no person other than a registered architect, or a firm of architects shall use the title and style of architect"
+- Also: Pharmacy Act 1948 section 42. [Official page](https://indiacode.gov.in/items/2ecd5202-c5d5-4367-8ffd-1509daead7f0) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/2ecd5202-c5d5-4367-8ffd-1509daead7f0)): "no person other than a registered pharmacist shall compound, prepare, mix, or dispense any medicine on the prescription"
 
 ## 3. Before using a place (settle before selling or advertising)
 
 ### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open [state-fire.md](state-fire.md) and use only the founder's own State. Pages read there: Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Karnataka, Kerala, Ladakh, Maharashtra, Meghalaya, Mizoram, Nagaland, Punjab, Rajasthan, Sikkim, Telangana, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Register the clinic or laboratory
 
@@ -72,8 +74,8 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ### File the yearly bio-medical waste report
 
 - Applies to: bio waste
-- Do: Keep daily records and send the yearly report on time.
+- Do: Keep daily records and send the yearly report in Form IV by 30 June.
 - Papers: yearly report; daily record; accident record
 - Check: bag counts match the handover slips
-- Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/370cdd92-f445-4eb2-88b2-f7599ca19acd/content)
+- Page read 2026-12-30: "shall submit an annual report to the prescribed authority in Form-IV, on or before the 30th June of every year"

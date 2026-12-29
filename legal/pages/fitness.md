@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Gym, yoga or sports training
 
-Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, fitness, plays music.
 
@@ -12,11 +12,10 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ### Get fire safety clearance
 
 - Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the fire department which certificate applies to this use, floor area and number of people.
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: made by each State. State fire department. Open [state-fire.md](state-fire.md) and use only the founder's own State. Pages read there: Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Karnataka, Kerala, Ladakh, Maharashtra, Meghalaya, Mizoram, Nagaland, Punjab, Rajasthan, Sikkim, Telangana, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ## 5. Before the first sale (settle before selling or advertising)
 
@@ -26,8 +25,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Take health information, emergency contact and informed consent. Check trainer certificates and local licence.
 - Papers: health form; trainer certificate; equipment service record
 - Check: first aid and emergency steps are on the wall
-- Law: Consumer Protection Act 2019. Municipality and consumer authority. [Official page](https://consumeraffairs.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Consumer Protection Act 2019 section 85. Municipality and consumer authority. [Official page](https://indiacode.gov.in/items/6221bb36-7551-46ef-9b13-fda3a82c734b) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/6221bb36-7551-46ef-9b13-fda3a82c734b))
+- Page read 2026-12-30: "the service provider did not issue adequate instructions or"
 
 ## 7. Before every advertisement or post
 

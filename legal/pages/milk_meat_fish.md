@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Dairy, meat, poultry or fish
 
-Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food, animal food.
 
@@ -15,5 +15,5 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Check slaughter, cold chain, residue and local licence rules for the exact product.
 - Papers: supplier licence; cold chain record
 - Check: temperature is recorded from receipt to sale
-- Law: FSSAI and local rules. FSSAI and municipality. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards Act 2006 section 26; Licensing and Registration Regulations 2011 Schedule 4. FSSAI and municipality. [Official page](https://indiacode.gov.in/items/84614729-fef5-4562-a5c9-8125fbab500a) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/84614729-fef5-4562-a5c9-8125fbab500a))
+- Page read 2026-12-30: "for which a licence is required, except in accord"

@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Solar or energy installation
 
-Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, services, construction, solar, electrical work.
 
@@ -35,5 +35,6 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Use licensed electricians. Get the power company's approval before connecting.
 - Papers: electrical licence; grid approval; test report
 - Check: approved equipment list is checked
-- Law: Electricity Act 2003. State electricity authority. [Official page](https://powermin.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Electricity Act 2003 section 53; Central Electricity Authority safety regulations 2023. State electricity authority. [Official page](https://indiacode.gov.in/items/6ffdc248-82b8-4f31-98ae-acf50a23c64e) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/6ffdc248-82b8-4f31-98ae-acf50a23c64e))
+- Page read 2026-12-30: "eliminating or reducing the risks of personal injury to any person, or damage to property"
+- Also: Rooftop solar connections: government release on the 2024 change to the Electricity (Rights of Consumers) Rules. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2008289): "requirement of technical feasibility study, for systems up to a capacity of 10 kW"

@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Health supplements, protein or nutrition products
 
-Duties this trade can bring: 4. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food, packs, food packed, supplement.
 
@@ -15,8 +15,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Find the standard for this exact food, test it at a recognised laboratory and support the shelf life with evidence.
 - Papers: product specification; laboratory report; shelf life evidence
 - Check: the sample is the product as sold; the laboratory is recognised; the report covers every limit in the standard
-- Law: Food Products Standards Regulations 2011. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards Act 2006 section 26. FSSAI. [Official page](https://indiacode.gov.in/items/84614729-fef5-4562-a5c9-8125fbab500a) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/84614729-fef5-4562-a5c9-8125fbab500a))
+- Page read 2026-12-30: "shall ensure that the articles of food satisfy the requirements of this Act and the rules and regulations made thereunder at all stages of production, processing, import, distribution and sale"
 
 ### Approve the food label line by line
 
@@ -33,8 +33,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Match each ingredient, dose and claim to the health supplement regulations.
 - Papers: ingredient and dose table; claim support
 - Check: no medicine claim; every dose is within its limit
-- Law: Nutraceutical Regulations. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards Act 2006 section 22; Health Supplements and Nutraceuticals Regulations. FSSAI. [Official page](https://indiacode.gov.in/items/29085729-5eaf-4036-81d9-768a0521995d) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/29085729-5eaf-4036-81d9-768a0521995d))
+- Page read 2026-12-30: "no person shall manufacture, distribute, sell or import any novel food, genetically modified articles of food, irradiated food, organic foods, foods for special dietary uses, functional foods, neutraceuticals, health supplements"
 
 ## 7. Before every advertisement or post
 

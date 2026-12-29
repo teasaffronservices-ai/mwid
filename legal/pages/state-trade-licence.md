@@ -1,0 +1,29 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Get the local trade licence: the law of each State
+
+Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+An Act can be amended after its file was published. Ask the department for the current text before filing.
+
+| State | Law | Words read there |
+|---|---|---|
+| Arunachal Pradesh | [Arunachal Pradesh Municipal Corporation Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/1aa90a14-4bc6-4dc2-9d06-55ecea5ea8e7/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Dadra and Nagar Haveli and Daman and Diu | [Goa Municipalities Act, 1968 as it applies there](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "except under and in accordance with the conditions of a licence granted under the provisions of the bye-laws" |
+| Delhi | [New Delhi Municipal Council Act, 1994 (the city corporation has its own like section 417)](https://indiacode.gov.in/server/api/core/bitstreams/6cf3cc7a-27ec-4ab6-aff7-9729393be945/content) | "with the terms of a licence granted by the Chairperson in this behalf" |
+| Goa | [Goa Municipalities Act, 1968](https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content) | "except under and in accordance with the conditions of a licence granted under the provisions of the bye-laws" |
+| Haryana | [Haryana Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/d0f2ee69-b3a3-40ae-aa1e-f409aeec7967/content) | "following purposes without or otherwise than in conformity with the terms of a" |
+| Himachal Pradesh | [Himachal Pradesh Municipal Corporation Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/5a3337d3-27f8-4bf2-ba73-cf1ae0fe00c2/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Jammu and Kashmir | [Jammu and Kashmir Municipal Corporation Act, 2000](https://indiacode.gov.in/server/api/core/bitstreams/74731f72-68ad-4fcd-b94c-56ef85dc0db4/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Jharkhand | [Jharkhand Municipal Act, 2011](https://indiacode.gov.in/server/api/core/bitstreams/25f56509-8560-4182-80dd-6bbf64c31eea/content) | "purposes mentioned in the Schedule without or otherwise than in conformity with the terms of a license granted by the Municipal Commissioner" |
+| Karnataka | [Karnataka Municipal Corporations Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/7c409b3e-be77-4431-a3b4-4d0b0e85b749/content) | "without a licence obtained from the Commissioner and except in accordance" |
+| Kerala | [Kerala Panchayat Raj Act, 1994, section 232 (copy held by PRS Legislative Research; towns follow section 447 of the Municipality Act)](https://prsindia.org/files/bills_acts/acts_states/kerala/1994/1994KERALA13.pdf) | "Purpose for which places may not be used without a license" |
+| Madhya Pradesh | [Madhya Pradesh Municipal Corporation Act, 1956](https://indiacode.gov.in/server/api/core/bitstreams/e13cb633-ab82-4ce4-a65e-bece32c1b051/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
+| Maharashtra | [Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965](https://indiacode.gov.in/server/api/core/bitstreams/3b395335-cd21-44aa-ae4c-8b444577229b/content) | "No person shall use any premises in the municipal area for any of the purposes specified in Schedule VII except under" |
+| Manipur | [Manipur Municipalities Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/2092e4ae-70ba-4a3a-be74-7a9b5e7b0fef/content) | "no place shall be used without a licence" |
+| Puducherry | [Puducherry Municipalities Act, 1973, Schedule III](https://indiacode.gov.in/server/api/core/bitstreams/103bb32a-c1d0-41c5-be3e-a87a63c85266/content) | "shall be used for any one or more of the purposes specified in Schedule III without the licence of the Commissioner" |
+| Punjab | [Punjab Municipal Corporation Act, 1976](https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content) | "poses without or otherwise than in conformity with the terms of a licence granted by the Commissioner in this behalf" |
+| Tamil Nadu | [Tamil Nadu Urban Local Bodies Rules, 2023, rule 289](https://tnurbantree.tn.gov.in/sivagangai/wp-content/uploads/sites/38/2023/07/2023-Service-Rules-404-pages.pdf) | "No person shall carry on any trade or business mentioned in Schedules I, II or III" |
+| Telangana | [Telangana Municipalities Act, 2019](https://indiacode.gov.in/server/api/core/bitstreams/0981f9f8-6e27-437b-80fb-fff2017f60c1/content) | "no place within the limits of the town shall be used for anyone or more of the purposes specified in the rules" |
+| Tripura | [Tripura Municipal Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/70c19afd-9a6e-4cbb-b00d-153f599ff906/content) | "No person shall use or allow to be used any premises for any" |
+| Uttar Pradesh | [Uttar Pradesh Municipal Corporation Act, 1959, section 438](https://indiacode.gov.in/items/cf861ef3-8c1d-42c2-a07c-b7bcf43e8082) | "Except under and in conformity with the terms and conditions of a licence granted by the" |
+| West Bengal | [West Bengal Municipal Corporation Act, 2006, Schedule IV](https://indiacode.gov.in/server/api/core/bitstreams/ab65ef4f-6a89-49dc-bfd3-d03286e9ac8e/content) | "No person shall use, or shall permit to be used, any premises for any of" |

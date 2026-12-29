@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Online games or e-sports
 
-Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, online, software, online game, for children.
 
@@ -23,8 +23,9 @@ Shared duties that surely apply to this kind: Show the required details on the w
 ### Set child safety rules
 
 - Applies to: for children and (coaching or childcare or events or online game)
-- Do: Write contact, supervision, photo and complaint rules. Verify staff.
+- Do: Check every adult who works with children. Write who to tell and how. Anyone who knows or fears that a child was harmed must report it to the police; the head of an organisation who stays silent can go to jail.
 - Papers: child safety policy; staff verification
 - Check: a complaint about harm to a child is reported to the authorities at once
-- Law: Protection of Children from Sexual Offences Act 2012. State child protection authority. [Official page](https://wcd.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Protection of Children from Sexual Offences Act 2012 sections 19 and 21. State child protection authority. [Official page](https://indiacode.gov.in/items/49f755b0-242b-4d8e-a584-a2c684c0bf6e) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/49f755b0-242b-4d8e-a584-a2c684c0bf6e))
+- Page read 2026-12-30: "he shall provide such information to"
+- Also: Protection of Children from Sexual Offences Act 2012 section 21. [Official page](https://indiacode.gov.in/items/2b0ab7f7-f5b9-4fb0-b0b3-a716653d95a4) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/2b0ab7f7-f5b9-4fb0-b0b3-a716653d95a4)): "being in-charge of any company or an institution"

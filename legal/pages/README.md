@@ -4,10 +4,10 @@
 For an AI that has only this link. Follow these steps in order.
 
 1. Find every kind below that fits. One business is often several kinds: a repair shop that also sells online is at least 2.
-2. Open [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and the page of each kind. Together they hold every duty MWID knows for that business.
+2. Open [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md), [when-things-change.md](when-things-change.md) and the page of each kind. Together they hold every duty MWID knows for that business.
 3. Ask the founder the questions in before-selling.md. Until a question is answered, keep the duty and mark it as a question.
 4. Give the duties in the order of the numbered stages, each with its papers, checks and official page.
-5. Where a duty says NOT READ YET, open its official page. If it will not open, say so and hold that duty.
+5. Where State law decides, open the State page named there and use the founder's own State only. Where it says NOT READ YET, find and open the official page. If it will not open, say so and hold that duty.
 6. Nothing is sold or advertised while a duty of stages 1 to 5 is open. This is not legal advice: a professional confirms what is filed.
 7. These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.
 8. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.

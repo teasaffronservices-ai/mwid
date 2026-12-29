@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Photography, film or video production
 
-Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, films.
 
@@ -15,5 +15,5 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Get venue, police or heritage permission and signed releases.
 - Papers: location permission; releases
 - Check: public places, children and monuments are checked
-- Law: Local permissions; Copyright Act 1957. Local authority. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Wild Life (Protection) Act 1972 section 28; Copyright Act 1957; local permissions. Local authority. [Official page](https://indiacode.gov.in/items/7ded296a-944b-4c46-a38a-da1f998e0dcb) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/7ded296a-944b-4c46-a38a-da1f998e0dcb))
+- Page read 2026-12-30: "without making any change in the habitat or causing any adverse impact to the habitat or wild life"

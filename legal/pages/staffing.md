@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Recruitment, staffing or labour supply
 
-Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, staffing, personal data.
 
@@ -12,11 +12,12 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ### Get placement or contractor licence
 
 - Applies to: staffing
-- Do: Check state placement agency registration, contractor licence and overseas recruitment licence. Never charge a worker illegally.
+- Do: A contractor who supplies 50 or more workers needs a licence. Many states also license placement agencies. Overseas jobs need separate registration.
 - Papers: licence; client contract; worker records
 - Check: overseas jobs need separate registration
-- Law: Occupational Safety, Health and Working Conditions Code 2020; Emigration law. State labour department and Protector of Emigrants. [Official page](https://labour.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Occupational Safety, Health and Working Conditions Code 2020 sections 45 and 47; State placement agency law. State labour department and Protector of Emigrants. [Official page](https://indiacode.gov.in/items/d31dbefb-54bc-4af6-a247-a5fbbbb1b20c) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/d31dbefb-54bc-4af6-a247-a5fbbbb1b20c))
+- Page read 2026-12-30: "every manpower supply contractor who has employed, on any day of the preceding twelve months, fifty or more contract labour"
+- Also: Occupational Safety Code 2020 section 47. [Official page](https://indiacode.gov.in/items/12294d11-ddaf-4a98-bd8e-f7d5a66a7013) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/12294d11-ddaf-4a98-bd8e-f7d5a66a7013)): "except under and in accordance with a licence issued to him"
 
 ### Check overseas recruitment registration
 
