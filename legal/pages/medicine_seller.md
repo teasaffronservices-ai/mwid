@@ -1,0 +1,39 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Pharmacy or medicine sales
+
+Duties this trade can bring: 3. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: goods, medicine, premises.
+
+## 4. Before making or offering it (settle before selling or advertising)
+
+### Get the drug sale licence and a registered pharmacist
+
+- Applies to: medicine
+- Do: Get the retail or wholesale licence for the premises. A registered pharmacist must supervise prescription sales.
+- Papers: drug licence; pharmacist registration; purchase and sale registers
+- Check: prescription medicine is sold only against a valid prescription; expired stock is separated
+- Law: Drugs Rules 1945 rule 61. State drugs control department. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf)
+- Page read 2026-12-29: "licences to sell drugs"
+
+## 5. Before the first sale (settle before selling or advertising)
+
+### Get legal advice before selling medicine online
+
+- Applies to: medicine and online
+- Do: Confirm the current legal position for online sale and home delivery of medicine.
+- Papers: written legal advice
+- Check: prescription check and pharmacist sign-off work before dispatch
+- Law: Drugs and Cosmetics Act 1940. CDSCO. [Official page](https://cdsco.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
+## 6. On every sale
+
+### Keep medicine registers and prescriptions
+
+- Applies to: medicine
+- Do: Keep purchase and sale records, the special registers for listed medicines, prescriptions and cold storage logs.
+- Papers: purchase and sale records; special registers; temperature log; licence display
+- Check: every restricted sale has a prescription and a pharmacist
+- Law: Drugs Rules 1945 rule 65. State drugs control department. [Official page](https://cdsco.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.

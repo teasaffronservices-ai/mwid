@@ -1,0 +1,17 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# DJ, music, dance or performance
+
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: services, plays music, performer.
+
+## 5. Before the first sale (settle before selling or advertising)
+
+### Agree performance terms in writing
+
+- Applies to: performer
+- Do: Write date, time, fee, advance, cancellation, travel, sound, recording rights and safety.
+- Papers: performance contract; music licence position
+- Check: the contract says who gets the music licence
+- Law: Indian Contract Act 1872. Contract law. [Official page](https://www.india.gov.in/)
+- Good practice, not the wording of a law.

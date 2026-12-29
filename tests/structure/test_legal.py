@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import desk  # noqa: E402
 import flow  # noqa: E402
 import legal  # noqa: E402
+import pages  # noqa: E402
 import refresh_rules  # noqa: E402
 import work  # noqa: E402
 
@@ -260,6 +261,29 @@ class DeskTasks(unittest.TestCase):
         text = legal.public_section([("a", "reread", "ok"), ("b", "unread", "page did not open")])
         self.assertIn("Code saw 1 of them", text)
         self.assertIn("- b: page did not open", text)
+
+
+class LinkOnlyPages(unittest.TestCase):
+    """An AI with only the link reads these. On 29 Dec 2026 one skipped the big data file and used old lists."""
+
+    def test_pages_match_the_data(self):
+        self.assertEqual(pages.stale(), [])
+
+    def test_no_duty_is_lost_for_1_kind_or_2_kinds_together(self):
+        shared = {d["id"] for d in pages.duties_for(DATA)}
+        own = {k: {d["id"] for d in pages.duties_for(DATA, k)} for k in DATA["kinds"]}
+        for a in DATA["kinds"]:
+            for b in DATA["kinds"]:
+                facts = legal.facts_for(DATA, {"kinds": [a, b], "facts": {}})
+                need = {d["id"] for d in DATA["duties"] if legal.evaluate(d["when"], facts)[0] is not False}
+                self.assertLessEqual(need, shared | own[a] | own[b], (a, b))
+
+    def test_pages_stay_short_and_are_named_first(self):
+        for name, text in pages.build().items():
+            self.assertLess(len(text), 30000, name)
+        top = (ROOT / "START_HERE.md").read_text(encoding="utf-8")[:1200]
+        self.assertIn("legal/pages/README.md", top)
+        self.assertIn("desks/pages/README.md", top)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,60 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# operations.process
+
+## Write and update standard operating procedures
+
+Records needed:
+
+- procedures: id, name, owner, steps, last_done, last_updated, problems
+
+Ask the founder:
+
+- How often are access and procedures reviewed, in days?
+
+Steps:
+
+1. Watch the work being done once
+2. Write 1 action per step
+3. Add the check and what to do if it fails
+4. Ask a new person to follow it
+5. Date it and name an owner
+
+Result columns: step, do, check, if_wrong
+
+## Bottleneck and time-waste review
+
+Records needed:
+
+- timelog: date, person, activity, kind, hours, could_hand_over
+
+Ask the founder:
+
+- What is 1 hour of your time worth, in rupees?
+
+Steps:
+
+1. Follow 1 order from start to end and time each wait
+2. Find the slowest step
+3. Fix that before others
+4. Measure again after 2 weeks
+
+Result columns: bottleneck, proof, hours_lost, fix, expected_gain
+
+## Office, utilities and subscriptions upkeep
+
+Records needed:
+
+- tools: id, name, purpose, monthly_cost, last_used, owner, two_factor, renews
+
+Ask the founder:
+
+- After how many days without use is a tool or rule reviewed?
+
+Steps:
+
+1. List rent, power, internet, phone, tools and services
+2. Match each to a bill and a use
+3. Check notice periods
+4. Ask for the founder's yes before cancelling
+
+Result columns: item, action, saving, by

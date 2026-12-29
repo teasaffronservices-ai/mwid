@@ -1,0 +1,17 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Marketing, design, content or advertising agency
+
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: services, makes ads.
+
+## 7. Before every advertisement or post
+
+### Check client claims before publishing
+
+- Applies to: makes ads
+- Do: Get the client's written proof and approval for each claim, picture, logo and song.
+- Papers: client approval; claim proof; licences for pictures, fonts and music
+- Check: the contract says who answers for a false claim
+- Law: Guidelines for Prevention of Misleading Advertisements 2022. Central Consumer Protection Authority. [Official page](https://consumeraffairs.gov.in/)
+- Good practice, not the wording of a law.

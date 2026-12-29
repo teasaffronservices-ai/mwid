@@ -1,0 +1,71 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# operations.inventory-and-production
+
+## Stock levels and reorder alerts
+
+Records needed:
+
+- stock: product, on_hand, reserved, on_order, daily_use, lead_days, safety, pack_size, unit_cost
+
+Steps:
+
+1. Match the system count to the shelf for the top items
+2. Take away stock already promised
+3. Let code work out what to buy
+4. Check shelf life and cash before ordering
+
+Result columns: product, buy, supplier, order_by, reason
+
+## Production or batch planning
+
+Records needed:
+
+- plan: product, make_qty, by
+- recipes: product, material, per_unit, waste_pct
+- materials: id, on_hand, unit, unit_cost, expires
+
+Steps:
+
+1. Start from orders and stock, not hope
+2. Let code work out materials with waste
+3. Check machine, people, power and packing
+4. Buy what is short first
+5. Get the founder's yes
+
+Result columns: batch, product, qty, start, material_ok, people_ok
+
+## Expiry, wastage and shrinkage tracking
+
+Records needed:
+
+- stock_counts: product, date, book, counted, unit_cost
+- batches: id, product, made, expires, qty_made, qty_good, qty_left, recipe_version, qc_pass, released_by, label_ok
+
+Ask the founder:
+
+- What stock difference needs an investigation, in percent?
+- How many days ahead do you want a warning?
+
+Steps:
+
+1. Count again before blaming anyone
+2. Check entries, returns, samples and damage
+3. Block expired stock at once
+4. Fix the biggest value first
+
+Result columns: product, cause, proof, action, owner
+
+## Quality checks and batch records
+
+Records needed:
+
+- batches: id, product, made, expires, qty_made, qty_good, qty_left, recipe_version, qc_pass, released_by, label_ok
+
+Steps:
+
+1. Record lots, weights, time and temperature as it happens
+2. Test against the written standard
+3. Keep failed units apart
+4. Release only with a name and a date
+
+Result columns: batch, check, result, ok, checked_by

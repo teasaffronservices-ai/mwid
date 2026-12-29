@@ -1,0 +1,69 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# marketing-and-growth.partnerships-and-pr
+
+## Partner, collab and distributor prospecting
+
+Records needed:
+
+- partners: id, name, kind, reach, fit, cost, contact, status, last
+
+Steps:
+
+1. List partners who already serve the same customer
+2. Check reputation, licence and payment record
+3. Write what they gain
+4. Send 1 personal message and 1 follow-up
+
+Result columns: partner, why_fit, offer_to_them, ask, first_message
+
+## Press and podcast pitch drafts
+
+Records needed:
+
+- partners: id, name, kind, reach, fit, cost, contact, status, last
+
+Steps:
+
+1. Find a person who wrote on this subject
+2. Offer a story, number or access that is new
+3. Keep the pitch under 150 words
+4. Attach proof and pictures
+5. Do not send the same pitch to many
+
+Result columns: outlet, person, story, proof, pitch
+
+## Events, fairs and pop-ups calendar
+
+Records needed:
+
+- partners: id, name, kind, reach, fit, cost, contact, status, last
+
+Steps:
+
+1. Ask past sellers what they really sold
+2. Count stall, travel, staff, stock and time
+3. Work out break-even
+4. Check permits, power, payment and insurance
+5. Decide before the booking date
+
+Result columns: event, date, cost, expected_sales, permits, last_date
+
+## Referral and loyalty programme running
+
+Records needed:
+
+- customers: id, first, last, orders, spent, margin_pct, consent, segment, unhappy
+
+Ask the founder:
+
+- After how many days does a customer usually buy again?
+
+Steps:
+
+1. Work out the reward from margin, using code
+2. Write who qualifies and when it ends
+3. Block self-referral and repeat accounts
+4. Pay rewards only after the return period
+5. Check that the reward is not hidden in reviews
+
+Result columns: rule, reward, cost_pct, abuse_check

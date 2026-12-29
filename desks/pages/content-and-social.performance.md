@@ -1,0 +1,59 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# content-and-social.performance
+
+## Post-level stats: reach, retention, saves, shares, follows
+
+Records needed:
+
+- posts: id, date, platform, format, topic, reach, saves, shares, comments, follows, watch_pct
+
+Ask the founder:
+
+- Below what reach is a post too small to judge?
+
+Steps:
+
+1. Read numbers at the same age for each post
+2. Let code work out the rates
+3. Compare with your own middle result, not the best one
+4. Check for deleted posts and paid reach
+
+Result columns: post, finding, next_test
+
+## What worked and why, fed back into the playbook
+
+Records needed:
+
+- posts: id, date, platform, format, topic, reach, saves, shares, comments, follows, watch_pct
+
+Ask the founder:
+
+- Below what reach is a post too small to judge?
+
+Steps:
+
+1. Compare the top 3 and bottom 3
+2. Change 1 thing at a time in the explanation
+3. Look at first seconds, topic, proof and format
+4. Do not call it a rule before 3 results agree
+
+Result columns: finding, proof_posts, likely_cause, test, keep_or_drop
+
+## Monthly content report
+
+Records needed:
+
+- posts: id, date, platform, format, topic, reach, saves, shares, comments, follows, watch_pct
+
+Ask the founder:
+
+- Below what reach is a post too small to judge?
+
+Steps:
+
+1. Show reach, saves, shares, follows and sales
+2. Compare with last month and the goal
+3. Explain odd days
+4. List what stops, continues and starts
+
+Result columns: part, text, number

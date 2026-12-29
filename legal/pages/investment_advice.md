@@ -1,0 +1,17 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Stock tips, investment advice or trading education
+
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: services, investment advice.
+
+## 2. Register the business (settle before selling or advertising)
+
+### Do not advise on investments without SEBI registration
+
+- Applies to: investment advice
+- Do: Get registration before giving advice, tips or research. Teaching must not carry live tips or return promises.
+- Papers: SEBI registration, or legal advice that it is not needed
+- Check: course content is checked for live prices, tips and profit claims
+- Law: SEBI Act 1992; Investment Advisers Regulations 2013; Research Analysts Regulations 2014. SEBI. [Official page](https://www.sebi.gov.in/sebi_data/docfiles/34058_t.html)
+- Page read 2026-12-29: "no person shall act as an investment adviser or a research analyst unless he has obtained a certificate of registration"

@@ -1,0 +1,65 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# people.hiring-and-freelancers
+
+## Decide hire vs freelancer vs agent for a task
+
+Records needed:
+
+- timelog: date, person, activity, kind, hours, could_hand_over
+
+Ask the founder:
+
+- What is 1 hour of your time worth, in rupees?
+
+Steps:
+
+1. Write the task, hours and skill
+2. Ask whether it should be done at all
+3. Compare full cost, law, time and quality
+4. Try it with a small paid task
+5. Ask for the founder's yes
+
+Result columns: option, cost, time_to_start, risk, choose
+
+## Job post, screening and interview questions
+
+Steps:
+
+1. Write what the person will achieve in 90 days
+2. Keep only real must-haves
+3. Give everyone the same questions and paid task
+4. Never ask about family plans, religion, caste or health
+5. Score before you discuss
+
+Result columns: part, text, fair
+
+## Offer letter and onboarding checklist
+
+Records needed:
+
+- staff: id, name, role, joined, left, wage_basis, monthly_wage, daily_wage, min_wage, min_wage_checked, bank_ok, letter
+
+Steps:
+
+1. Use python3 mwid.py legal draft appointment_letter
+2. Check minimum wage and social security
+3. Collect papers before the first day
+4. Plan the first week, access and safety training
+
+Result columns: item, done, proof
+
+## Freelancer brief, tracking and payment
+
+Records needed:
+
+- freelancers: id, name, task, start, due, fee, agreement, delivered, accepted, paid, tax_position
+
+Steps:
+
+1. Write the result, format, date and number of changes
+2. Sign the freelancer agreement first
+3. Check the work against the brief
+4. Work out tax deduction
+5. Pay only accepted work
+
+Result columns: job, brief_ok, accepted, pay, tax

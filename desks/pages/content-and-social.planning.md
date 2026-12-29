@@ -1,0 +1,50 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# content-and-social.planning
+
+## Content calendar for next 2 weeks
+
+Records needed:
+
+- calendar: id, date, platform, topic, goal, status, claim_checked, rights_checked, link
+
+Steps:
+
+1. Read last month's results first
+2. Give every post 1 goal
+3. Mix teach, show, prove and sell
+4. Check claims and rights before approval
+5. Leave room for news
+
+Result columns: date, platform, topic, goal, hook, proof, owner
+
+## Idea bank fed by scouts and comments
+
+Records needed:
+
+- voice: id, date, source, text, theme, mood
+
+Steps:
+
+1. Take ideas from customer questions, scouts and comments
+2. Write the exact person and doubt
+3. Drop anything already posted
+4. Score fit and evidence
+5. Keep the source
+
+Result columns: idea, source, person, fit, evidence
+
+## Repurpose one piece into every platform format
+
+Records needed:
+
+- posts: id, date, platform, format, topic, reach, saves, shares, comments, follows, watch_pct
+
+Steps:
+
+1. Choose a piece that already worked
+2. Rewrite the opening for each platform
+3. Change length, shape and next step
+4. Check music and picture rights again
+5. Do not post the same file everywhere
+
+Result columns: format, change, first_line, length, rights_ok

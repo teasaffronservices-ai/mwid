@@ -1,0 +1,68 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# strategy.pricing
+
+## Unit cost and margin per product kept current
+
+Records needed:
+
+- products: id, name, price, tax_pct, hsn, unit, active, min_price
+- costs: product, item, amount, source, checked
+
+Ask the founder:
+
+- How old may a cost price be, in days?
+- What is the lowest margin you accept, in percent of price?
+
+Steps:
+
+1. Update every cost with its bill and date
+2. Include packing, payment fee, delivery, returns and wastage
+3. Let code work out the margin
+4. Send every product under the floor to the founder
+
+Result columns: product, change, reason, approval_needed
+
+## Price test proposals
+
+Records needed:
+
+- products: id, name, price, tax_pct, hsn, unit, active, min_price
+- costs: product, item, amount, source, checked
+
+Ask the founder:
+
+- What discount do you want to test, in percent?
+- What is the lowest margin you accept, in percent of price?
+- What does 1 order cost you besides the product: advertising, payment fee, delivery, packing?
+
+Steps:
+
+1. Choose 1 product and change only the price
+2. Set the pass mark and the stop mark first
+3. Check that the new price is above the safe price
+4. Check pack price, marketplace price and reduced price rules
+5. Run it long enough to judge
+
+Result columns: product, old_price, new_price, people_needed, run_days, pass_mark, stop_mark
+
+## Discount and offer guardrails
+
+Records needed:
+
+- products: id, name, price, tax_pct, hsn, unit, active, min_price
+- costs: product, item, amount, source, checked
+
+Ask the founder:
+
+- What discount do you want to test, in percent?
+- What is the lowest margin you accept, in percent of price?
+- What does 1 order cost you besides the product: advertising, payment fee, delivery, packing?
+
+Steps:
+
+1. List every discount, free item, coupon and delivery offer that can be used together
+2. Test the worst mix with code
+3. Set the lowest safe price for each product
+4. Check that the claimed earlier price is true
+
+Result columns: offer, allowed, limit, reason

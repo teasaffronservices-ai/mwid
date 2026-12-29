@@ -1,0 +1,74 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# content-and-social.community
+
+## Reply to comments and DMs (safe ones auto, rest to founder)
+
+Records needed:
+
+- messages: id, at, from_whom, channel, text, link, asks_for_money, asks_for_code, new_sender
+
+Ask the founder:
+
+- Which web addresses are truly yours, your bank's and your tools'? A list
+
+Steps:
+
+1. Answer simple facts from the knowledge base
+2. Send complaints, prices, law, health and press to the founder
+3. Never ask for card numbers, codes or passwords
+4. Move private details to a private message
+
+Result columns: message, reply, group, reason
+
+## Flag complaints and crises immediately
+
+Records needed:
+
+- tickets: id, opened, customer, question, kind, value, angry, acknowledged, closed, answer
+
+Ask the founder:
+
+- Within how many hours is every complaint acknowledged?
+- Within how many days is every complaint settled?
+- Above what amount does a customer problem come straight to you?
+
+Steps:
+
+1. Look for danger, injury, legal threat, hate and fast spreading
+2. Save screenshots with time
+3. Stop planned posts if it is a crisis
+4. Send facts and a holding reply to the founder within the hour
+
+Result columns: item, level, facts, first_reply, owner
+
+## Creator and influencer shortlist and outreach
+
+Records needed:
+
+- partners: id, name, kind, reach, fit, cost, contact, status, last
+
+Steps:
+
+1. Check that comments and views look real
+2. Match the audience to the customer
+3. Read 10 past paid posts
+4. Write a personal message with a clear offer
+5. Use the creator agreement with disclosure words
+
+Result columns: name, reason, audience_real, cost, offer, disclosure
+
+## User-generated content collection with permission
+
+Records needed:
+
+- posts: id, date, platform, format, topic, reach, saves, shares, comments, follows, watch_pct
+
+Steps:
+
+1. Ask permission in writing for the exact use
+2. Keep the creator's name and link
+3. Check other people, music and logos in it
+4. Do not change its meaning
+5. Remove it when asked
+
+Result columns: content, creator, permission_file, where_used, until

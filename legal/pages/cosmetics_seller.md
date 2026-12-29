@@ -1,0 +1,46 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Sells beauty products made by others
+
+Duties this trade can bring: 4. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: goods, cosmetic.
+
+## 4. Before making or offering it (settle before selling or advertising)
+
+### Get the cosmetic manufacturing licence
+
+- Applies to: cosmetic and maker
+- Do: Get the state licence before making cosmetics for sale, even from home or for another brand. If someone else makes it, keep their licence and an agreement.
+- Papers: cosmetic manufacturing licence; formula; test report; agreement with the maker, if any
+- Check: the licence covers this product type and address; ingredients meet the standard
+- Law: Drugs and Cosmetics Act 1940; Cosmetics Rules 2020 rule 23. State Licensing Authority and CDSCO. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
+- Page read 2026-12-29: "Application for grant of license or loan license to manufacture"
+
+### Register imported cosmetics
+
+- Applies to: cosmetic and imports
+- Do: Get the import registration for each product, pack and factory before import.
+- Papers: import registration certificate
+- Check: pack sizes and factory match the certificate
+- Law: Cosmetics Rules 2020. CDSCO. [Official page](https://cdsco.gov.in/opencms/opencms/en/Cosmetics/cosmetics/)
+- Page read 2026-12-29: "No cosmetic shall be imported into India unless the product is registered under the rules"
+
+### Approve the cosmetic label
+
+- Applies to: cosmetic
+- Do: Check the label items of the Cosmetics Rules and the packaged goods rules. Remove any cure or treatment claim.
+- Papers: approved label proof; claim support
+- Check: ingredients, batch, dates, maker, licence number and warnings are present
+- Law: Cosmetics Rules 2020. CDSCO and Legal Metrology. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
+- NOT READ YET. Open the page and quote it before relying on this.
+
+## 6. On every sale
+
+### Keep cosmetic batch and test records
+
+- Applies to: cosmetic and maker
+- Do: Record materials, batch, test and release for every batch and pay the licence retention fee when due.
+- Papers: batch record; test record; retention fee receipt
+- Check: every pack can be traced to a tested batch
+- Law: Cosmetics Rules 2020. State Licensing Authority. [Official page](https://cdsco.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.

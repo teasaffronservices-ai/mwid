@@ -1,0 +1,17 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# News or current affairs publishing online
+
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: services, publishes, news.
+
+## 2. Register the business (settle before selling or advertising)
+
+### Check digital news publisher duties
+
+- Applies to: news
+- Do: Check the publisher code, complaint levels, details to furnish and foreign funding limits.
+- Papers: publisher details filed; code of ethics; complaint officer
+- Check: corrections are dated and visible
+- Law: IT Rules 2021 Part III. Ministry of Information and Broadcasting. [Official page](https://www.meity.gov.in/static/uploads/2026/03/0b576f2071694b52e4cd6bb1b6dfab1e.pdf)
+- Page read 2026-12-29: "Digital Media Ethics Code"

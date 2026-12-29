@@ -1,0 +1,17 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Loans, credit, chit or deposit schemes
+
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: services, lending.
+
+## 2. Register the business (settle before selling or advertising)
+
+### Do not lend or take deposits without the right authority
+
+- Applies to: lending
+- Do: Check RBI registration, state money lending licence, chit fund registration and the ban on unregulated deposits.
+- Papers: RBI or State registration; legal advice
+- Check: no money is taken from the public before authority is held
+- Law: RBI Act 1934; Banning of Unregulated Deposit Schemes Act 2019; State money lending law. Reserve Bank of India and State government. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12934)
+- Page read 2026-12-29: "without obtaining a Certificate of Registration"

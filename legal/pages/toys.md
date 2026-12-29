@@ -1,0 +1,17 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Toys or products for children
+
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: goods, toys, bis product, for children.
+
+## 4. Before making or offering it (settle before selling or advertising)
+
+### Sell only toys that carry the standard mark
+
+- Applies to: toys
+- Do: Test electric and non-electric toys to the right standard. Check the artisan and geographical indication exemption before relying on it.
+- Papers: BIS licence of the maker; test report; age grading
+- Check: age grade, warnings and mark are on the toy and pack
+- Law: Toys (Quality Control) Order 2020. BIS and DPIIT. [Official page](https://www.dpiit.gov.in/static/uploads/2026/07/ba1d31cfe37145dfd7d1c6887882dc6f.pdf)
+- Page read 2026-12-29: "Product certification for toys is mandatory in India due to the Quality Control Order"

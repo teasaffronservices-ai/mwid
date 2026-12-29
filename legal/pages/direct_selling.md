@@ -1,0 +1,17 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Direct selling or network marketing
+
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: goods, direct selling.
+
+## 2. Register the business (settle before selling or advertising)
+
+### Meet the direct selling rules
+
+- Applies to: direct selling
+- Do: No pyramid or money circulation. Give contracts, cooling off, buy back and complaint handling.
+- Papers: direct seller contracts; complaint officer; declaration
+- Check: income comes from sales, not from joining
+- Law: Consumer Protection (Direct Selling) Rules 2021. Department of Consumer Affairs. [Official page](https://consumeraffairs.gov.in/public/upload/files/232214_1732704293.pdf)
+- Page read 2026-12-29: "adequate grievance redressal mechanism"

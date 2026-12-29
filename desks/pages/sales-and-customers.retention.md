@@ -1,0 +1,91 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# sales-and-customers.retention
+
+## Review and rating requests after delivery
+
+Records needed:
+
+- orders: id, date, customer, channel, total, paid, mode, pin, address_ok, phone_ok, past_returns, status, promised
+- tickets: id, opened, customer, question, kind, value, angry, acknowledged, closed, answer
+
+Ask the founder:
+
+- How many days after delivery do you ask for a review?
+
+Steps:
+
+1. Ask only after delivery
+2. Ask every customer the same way, happy or not
+3. Never pay for, buy or write reviews
+4. Fix open problems first
+
+Result columns: customer, message, sent_after_delivery
+
+## Reply to public reviews
+
+Records needed:
+
+- reviews: id, date, place, stars, text, replied, customer
+
+Steps:
+
+1. Thank or say sorry in the first line
+2. Answer the real point
+3. Keep order and personal details private
+4. Offer 1 clear way to fix it
+5. Report fake reviews with proof
+
+Result columns: review, reply, private_facts_removed, to_founder
+
+## Repeat-purchase reminders
+
+Records needed:
+
+- customers: id, first, last, orders, spent, margin_pct, consent, segment, unhappy
+
+Ask the founder:
+
+- After how many days does a customer usually buy again?
+
+Steps:
+
+1. Use the product's real use-up time
+2. Message only people who code marks may message
+3. Remind once and then stop
+4. Remind before you discount
+
+Result columns: customer, reason, message, send_on
+
+## Churn and lost-deal reasons analysis
+
+Records needed:
+
+- leads: id, date, name, channel, contact, need, budget, decision, when_days, last_touch, next_step, value, status, reason
+
+Steps:
+
+1. Ask in their own words why they left
+2. Separate price, product, service and timing
+3. Look for a reason that grows
+4. Give each top reason 1 fix
+
+Result columns: reason, count, quote, fix, owner
+
+## Customer segments and lifetime value
+
+Records needed:
+
+- customers: id, first, last, orders, spent, margin_pct, consent, segment, unhappy
+
+Ask the founder:
+
+- After how many days does a customer usually buy again?
+
+Steps:
+
+1. Group by behaviour, never by sensitive facts
+2. Use margin and not sales for worth
+3. Do not predict from 1 order
+4. Choose 1 action for each group
+
+Result columns: group, count, worth, action

@@ -1,0 +1,26 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Makes or packs food or drinks
+
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: goods, food, maker, packs, food packed.
+
+## 4. Before making or offering it (settle before selling or advertising)
+
+### Test the food and fix its shelf life
+
+- Applies to: food packed
+- Do: Find the standard for this exact food, test it at a recognised laboratory and support the shelf life with evidence.
+- Papers: product specification; laboratory report; shelf life evidence
+- Check: the sample is the product as sold; the laboratory is recognised; the report covers every limit in the standard
+- Law: Food Products Standards Regulations 2011. FSSAI. [Official page](https://www.fssai.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
+### Approve the food label line by line
+
+- Applies to: food packed
+- Do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
+- Papers: approved label proof; ingredient and nutrition working
+- Check: name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
+- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.

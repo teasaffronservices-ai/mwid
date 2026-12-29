@@ -1,0 +1,57 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# sales-and-customers.orders
+
+## Order intake and confirmation
+
+Records needed:
+
+- orders: id, date, customer, channel, total, paid, mode, pin, address_ok, phone_ok, past_returns, status, promised
+
+Ask the founder:
+
+- Above what order value do you not accept cash on delivery?
+
+Steps:
+
+1. Check stock, price, address and payment
+2. Hold what code flags
+3. Confirm item, price, date and return terms to the customer
+4. Tell the customer at once if something is missing
+
+Result columns: order, action, reason
+
+## Payment link and collection chase
+
+Records needed:
+
+- orders: id, date, customer, channel, total, paid, mode, pin, address_ok, phone_ok, past_returns, status, promised
+
+Steps:
+
+1. Check that the payment did not arrive under another reference
+2. Send the right link and amount
+3. Remind politely, then call
+4. Never threaten or shame
+5. Close when paid
+
+Result columns: order, message, next_date, stop_when
+
+## Cash-on-delivery risk check
+
+Records needed:
+
+- orders: id, date, customer, channel, total, paid, mode, pin, address_ok, phone_ok, past_returns, status, promised
+
+Ask the founder:
+
+- Above what order value do you not accept cash on delivery?
+
+Steps:
+
+1. Check phone, address, value and past returns
+2. Call before shipping a risky order
+3. Offer prepayment
+4. Use the same rule for every customer
+5. Never judge by name or area alone
+
+Result columns: order, risk, action, reason
