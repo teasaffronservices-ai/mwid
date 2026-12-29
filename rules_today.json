@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "at": "2026-12-29T16:54:58.594243+00:00",
+ "date": "2026-12-30",
+ "at": "2026-12-29T20:27:31.188952+00:00",
  "facts": {},
  "rules": [
   {
@@ -146,16 +146,16 @@
   {
    "rule": "GST registration base thresholds",
    "file": "rules/india/gst.yaml",
-   "source": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_2_00042_201712_1517807328102&filename=a2017-12.pdf&type=actfile",
+   "source": "https://indiacode.gov.in/server/api/core/bitstreams/ab59ae7d-dcb8-40e1-83c5-4e1ccc46821b/content",
    "applies_to": "Suppliers subject to section 22 of the CGST Act",
    "checked": "2026-12-13",
    "next_check": "2027-01-21",
-   "page": "unread",
-   "note": "page did not open (HTTP 0)",
-   "state": "to_read",
-   "hold": true,
-   "proof": null,
-   "why": "page did not open (HTTP 0). Last verified 2026-12-13. Open the page with your own browser"
+   "page": "reread",
+   "note": "recorded words are still on the page",
+   "state": "current",
+   "hold": false,
+   "proof": "code found the words",
+   "why": "recorded words are still on the page"
   },
   {
    "rule": "Quarterly GST return baseline",
@@ -230,16 +230,16 @@
   {
    "rule": "GST books retention section 36",
    "file": "rules/india/gst.yaml",
-   "source": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_2_00042_201712_1517807328102&filename=a2017-12.pdf&type=actfile",
+   "source": "https://indiacode.gov.in/server/api/core/bitstreams/ab59ae7d-dcb8-40e1-83c5-4e1ccc46821b/content",
    "applies_to": "Registered persons keeping books and records under CGST Act section 35(1)",
    "checked": "2026-12-13",
    "next_check": "2027-01-12",
-   "page": "unread",
-   "note": "page did not open (HTTP 0)",
-   "state": "to_read",
-   "hold": true,
-   "proof": null,
-   "why": "page did not open (HTTP 0). Last verified 2026-12-13. Open the page with your own browser"
+   "page": "reread",
+   "note": "recorded words are still on the page",
+   "state": "current",
+   "hold": false,
+   "proof": "code found the words",
+   "why": "recorded words are still on the page"
   },
   {
    "rule": "Monthly GSTR-3B baseline",
@@ -678,12 +678,12 @@
   {
    "rule": "Jharkhand profession tax screening",
    "file": "rules/india/state.yaml",
-   "source": "https://www.indiacode.nic.in/bitstream/123456789/5445/1/the_jharkhand_tax_on_professions%2C_traders%2C_calling_and_employments_act%2C_2011.pdf",
+   "source": "https://indiacode.gov.in/server/api/core/bitstreams/e47a82ac-fde0-4ec4-b0a8-940dcf19192f/content",
    "applies_to": "Employer onboarding evidence screening only",
    "checked": "2026-12-04",
    "next_check": "2026-12-15",
-   "page": "unread",
-   "note": "page opened with no readable rule text",
+   "page": "reread",
+   "note": "recorded words are still on the page",
    "state": "to_read",
    "hold": true,
    "proof": null,
@@ -818,16 +818,16 @@
   {
    "rule": "Andhra Pradesh profession tax evidence routing",
    "file": "rules/india/state.yaml",
-   "source": "https://www.indiacode.nic.in/bitstream/123456789/16343/1/act_no_22_of_1987.pdf",
+   "source": "https://indiacode.gov.in/server/api/core/bitstreams/18924406-a7b4-4407-aefd-530796f1c9f3/content",
    "applies_to": "Employer onboarding evidence screening only",
    "checked": "2026-12-04",
    "next_check": "2026-12-23",
-   "page": "unread",
-   "note": "page opened with no readable rule text",
+   "page": "not_found",
+   "note": "code did not find the recorded words on the page",
    "state": "to_read",
    "hold": true,
    "proof": null,
-   "why": "review was due 2026-12-23. Open the page and look for later notifications"
+   "why": "code did not find the recorded words on the page. Open the page, read what it says now and record it"
   },
   {
    "rule": "Assam profession tax evidence routing",
@@ -846,12 +846,12 @@
   {
    "rule": "Bihar profession tax evidence routing",
    "file": "rules/india/state.yaml",
-   "source": "https://www.indiacode.nic.in/bitstream/123456789/7872/1/10-11.pdf",
+   "source": "https://indiacode.gov.in/server/api/core/bitstreams/20aee8db-9c12-445a-810a-487ed89a50aa/content",
    "applies_to": "Employer onboarding evidence screening only",
    "checked": "2026-12-03",
    "next_check": "2026-12-26",
-   "page": "unread",
-   "note": "page opened with no readable rule text",
+   "page": "reread",
+   "note": "recorded words are still on the page",
    "state": "to_read",
    "hold": true,
    "proof": null,
@@ -869,7 +869,7 @@
    "state": "to_read",
    "hold": true,
    "proof": null,
-   "why": "page did not open (HTTP 0). Last verified 2026-12-03. Open the page with your own browser"
+   "why": "review was due 2026-12-29. Open the page and look for later notifications"
   },
   {
    "rule": "Kerala profession tax evidence routing",
@@ -1014,30 +1014,30 @@
   {
    "rule": "Rajasthan profession tax notification rescission",
    "file": "rules/india/state.yaml",
-   "source": "https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf",
+   "source": "https://indiacode.gov.in/server/api/core/bitstreams/d961681a-f41c-4e11-9f30-74e8540905da/content",
    "applies_to": "Rajasthan current employer onboarding; historical periods require separate review",
    "checked": "2026-12-13",
    "next_check": "2027-01-29",
-   "page": "unread",
-   "note": "page opened with no readable rule text",
-   "state": "to_read",
-   "hold": true,
-   "proof": null,
-   "why": "page opened with no readable rule text. Last verified 2026-12-13. Open the page with your own browser"
+   "page": "reread",
+   "note": "recorded words are still on the page",
+   "state": "current",
+   "hold": false,
+   "proof": "code found the words",
+   "why": "recorded words are still on the page"
   },
   {
    "rule": "Mizoram profession tax evidence routing",
    "file": "rules/india/state.yaml",
-   "source": "https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf",
+   "source": "https://indiacode.gov.in/server/api/core/bitstreams/94855ff4-16ca-4c14-9807-3fe1243a0d7b/content",
    "applies_to": "Mizoram employer onboarding",
    "checked": "2026-12-13",
    "next_check": "2027-01-30",
-   "page": "unread",
-   "note": "page opened with no readable rule text",
-   "state": "to_read",
-   "hold": true,
-   "proof": null,
-   "why": "page opened with no readable rule text. Last verified 2026-12-13. Open the page with your own browser"
+   "page": "reread",
+   "note": "recorded words are still on the page",
+   "state": "current",
+   "hold": false,
+   "proof": "code found the words",
+   "why": "recorded words are still on the page"
   },
   {
    "rule": "Puducherry profession tax local-body screening",
