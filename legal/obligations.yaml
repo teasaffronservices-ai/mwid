@@ -1,0 +1,2422 @@
+# Every duty MWID considers, chosen by code from the kind of business and the founder's facts.
+# quote: words seen on the official page. A duty without one must be confirmed by reading its source first.
+# practice: sound working practice, not wording of a law, so there is nothing to quote.
+# No limit, rate or date is written here unless it was read at the source. seen: the day of that reading.
+- id: form
+  when: '*'
+  stage: decide
+  title: Choose the legal form and record why
+  do: Compare sole owner, partnership, LLP and company on liability, tax, cost and yearly filings. Get a professional's view if there is more than 1 owner
+    or real risk.
+  documents:
+  - founder decision note
+  - ownership shares, if more than 1 owner
+  checks:
+  - the owner, the share of each owner and who can sign are written down
+  authority: Ministry of Corporate Affairs
+  law: Companies Act 2013; LLP Act 2008; Indian Partnership Act 1932
+  source: https://www.mca.gov.in/
+  practice: true
+- id: name
+  when: '*'
+  stage: decide
+  title: Check the name before using it
+  do: Search the trade mark register, company names, web domains and social handles for the same or a similar name in the same trade.
+  documents:
+  - dated search results
+  checks:
+  - searches cover the exact name, similar sounds and the right classes
+  - no conflict is left unexplained
+  authority: Trade Marks Registry
+  law: Trade Marks Act 1999
+  source: https://ipindia.gov.in/
+  practice: true
+- id: banned
+  when: '*'
+  stage: decide
+  title: Check that the activity is allowed at all
+  do: Check whether the item, service or method is banned, restricted or needs prior permission in each state you will sell in.
+  documents:
+  - dated note with the official page
+  checks:
+  - the exact item is named
+  - every selling state is checked
+  authority: State government and the sector ministry
+  law: State and central prohibitions
+  source: https://www.india.gov.in/
+- id: pan
+  when: '*'
+  stage: set_up
+  title: Get the business tax identity
+  do: Use the owner's PAN for a sole owner. Get a separate PAN for a partnership, LLP or company. Get a TAN if tax will be deducted from payments.
+  documents:
+  - PAN
+  - TAN, if tax is deducted
+  checks:
+  - the name matches the bank and registrations exactly
+  authority: Income Tax Department
+  law: Income-tax Act 2025
+  source: https://www.incometax.gov.in/
+- id: bank
+  when: '*'
+  stage: set_up
+  title: Open a separate bank account
+  do: Keep business money out of the personal account from the first day.
+  documents:
+  - bank account proof
+  - identity proof of the owner
+  checks:
+  - every business receipt and payment goes through this account
+  authority: Bank
+  law: Banking know-your-customer rules
+  source: https://www.rbi.org.in/
+  practice: true
+- id: udyam
+  when: '*'
+  stage: set_up
+  title: Register as a micro, small or medium enterprise
+  do: Register on the official Udyam site. It is free. Keep turnover and investment figures current.
+  documents:
+  - Udyam certificate
+  checks:
+  - the activity codes match the real work
+  - the official site was used
+  authority: Ministry of MSME
+  law: MSMED Act 2006
+  source: https://udyamregistration.gov.in/
+- id: partnership_deed
+  when: partnership
+  stage: set_up
+  title: Write and register the partnership deed
+  do: Write each partner's money, work, profit share, exit and dispute terms. Register the firm in the state.
+  documents:
+  - signed partnership deed
+  - firm registration
+  checks:
+  - every partner signed
+  - exit and death of a partner are covered
+  authority: State Registrar of Firms
+  law: Indian Partnership Act 1932
+  source: https://www.mca.gov.in/
+- id: llp_agreement
+  when: llp
+  stage: set_up
+  title: File the LLP agreement
+  do: Sign the LLP agreement and file it with the registrar within the current time limit.
+  documents:
+  - LLP agreement
+  - filing receipt
+  checks:
+  - partners, shares and duties match what was filed
+  authority: Ministry of Corporate Affairs
+  law: LLP Act 2008
+  source: https://www.mca.gov.in/
+- id: company_start
+  when: company
+  stage: set_up
+  title: Finish the first company filings
+  do: Declare commencement of business, appoint the first auditor, hold the first board meeting, issue share certificates and open statutory registers.
+  documents:
+  - certificate of incorporation
+  - commencement filing
+  - auditor appointment
+  - board minutes
+  - share certificates
+  - registers
+  checks:
+  - each first filing has a receipt and was made within its time limit
+  authority: Ministry of Corporate Affairs
+  law: Companies Act 2013
+  source: https://www.mca.gov.in/
+- id: gst
+  when: '*'
+  stage: set_up
+  title: Decide whether GST registration is needed
+  do: Test turnover, kind of supply, states, online selling and compulsory categories against the current rules in rules/india/gst.yaml. Register, or record
+    why not.
+  documents:
+  - GST decision note
+  - GST certificate, if registered
+  checks:
+  - goods and services are tested separately
+  - every selling state is listed
+  authority: CBIC and State tax department
+  law: CGST Act 2017 sections 22 to 24
+  source: https://www.gst.gov.in/
+- id: shops
+  when: premises
+  stage: place
+  title: Register the shop or office
+  do: Register or intimate under the state shops law, or use the state's current replacement process.
+  documents:
+  - shops registration or intimation
+  - address proof
+  checks:
+  - the address and number of workers match reality
+  authority: State labour department
+  law: State Shops and Establishments law
+  source: https://labour.gov.in/
+- id: trade_licence
+  when: premises
+  stage: place
+  title: Get the local trade licence
+  do: Ask the municipality or panchayat whether this activity needs a trade licence at this address.
+  documents:
+  - trade licence, or the written answer that none is needed
+  checks:
+  - the licence names this activity and this address
+  authority: Municipality or panchayat
+  law: State municipal law
+  source: https://www.india.gov.in/
+- id: premises_right
+  when: premises
+  stage: place
+  title: Prove the right to use the place
+  do: Sign the lease, rent or licence agreement, pay stamp duty and register it if required. Get the owner's consent for registrations.
+  documents:
+  - rent, lease or ownership proof
+  - owner's consent
+  - stamp duty proof
+  checks:
+  - the agreement allows this business use
+  - the end date is in the calendar
+  authority: State registration department
+  law: Registration Act 1908; State stamp law
+  source: https://www.india.gov.in/
+- id: home_use
+  when: '!premises'
+  stage: place
+  title: Check that business from home is allowed
+  do: Check housing society rules, rent agreement and local land use rules for this activity.
+  documents:
+  - society or landlord consent, if needed
+  checks:
+  - customer visits, storage, smell, noise and signboards are covered
+  authority: Housing society, landlord and municipality
+  law: Local land use rules and agreements
+  source: https://www.india.gov.in/
+  practice: true
+- id: fire
+  when: food_service | lodging | coaching | childcare | health_service | factory_like | dangerous_goods | events | fitness
+  stage: place
+  title: Get fire safety clearance
+  do: Ask the fire department which certificate applies to this use, floor area and number of people.
+  documents:
+  - fire safety certificate or written answer
+  - extinguisher service record
+  checks:
+  - exits are clear
+  - extinguishers are in date
+  - staff know what to do
+  authority: State fire department
+  law: State fire service law; building rules
+  source: https://www.india.gov.in/
+- id: building
+  when: land_or_building
+  stage: place
+  title: Get building and land use approval
+  do: Confirm land use, building plan, completion and occupancy approvals before spending on the work.
+  documents:
+  - land use proof
+  - approved plan
+  - occupancy certificate
+  checks:
+  - the approved use covers this business
+  authority: Municipality or development authority
+  law: State building rules
+  source: https://www.india.gov.in/
+- id: pollution
+  when: pollutes | factory_like | waste_business | health_service
+  stage: place
+  title: Get pollution control consent
+  do: Check the category of the activity with the state board. Get consent to establish before set-up and consent to operate before starting.
+  documents:
+  - category note
+  - consent to establish
+  - consent to operate
+  checks:
+  - the consent covers the real capacity, fuel and discharge
+  authority: State Pollution Control Board
+  law: Water Act 1974; Air Act 1981
+  source: https://cpcb.nic.in/
+- id: factory
+  when: factory_like & staff>=10
+  stage: place
+  title: Check factory registration and plan approval
+  do: Check the worker and power limits for a factory in this state, then get plan approval and licence if covered.
+  documents:
+  - factory applicability note
+  - plan approval
+  - licence
+  checks:
+  - contract workers are counted
+  authority: State factories department
+  law: Occupational Safety, Health and Working Conditions Code 2020
+  source: https://labour.gov.in/
+- id: food_licence
+  when: food
+  stage: product
+  title: Get the food registration or licence
+  do: Choose registration or licence by turnover and activity, for each place where food is made, stored or sold. Use rules/india/business.yaml for the
+    current limits.
+  documents:
+  - food registration or licence for each place
+  - food safety declaration
+  - water and layout documents, if asked
+  checks:
+  - the number is active on the official site
+  - the kind of business and address match
+  - the end date is in the calendar
+  authority: FSSAI and State food authority
+  law: Food Safety and Standards Act 2006 section 31
+  source: https://fssai.gov.in/business/registration
+  quote: every Food Business Operator in the country is required to be licensed/registered
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
+- id: food_hygiene
+  when: food
+  stage: product
+  title: Run the kitchen or store to the hygiene schedule
+  do: Put the cleaning, water, pest, temperature and worker health checks of Schedule 4 on a daily sheet. Train the food handler.
+  documents:
+  - daily hygiene record
+  - worker medical fitness
+  - training certificate, if required
+  checks:
+  - no day is blank
+  - a failed check has an action
+  authority: FSSAI
+  law: Licensing and Registration Regulations 2011, Schedule 4
+  source: https://www.fssai.gov.in/
+- id: food_test
+  when: food_packed
+  stage: product
+  title: Test the food and fix its shelf life
+  do: Find the standard for this exact food, test it at a recognised laboratory and support the shelf life with evidence.
+  documents:
+  - product specification
+  - laboratory report
+  - shelf life evidence
+  checks:
+  - the sample is the product as sold
+  - the laboratory is recognised
+  - the report covers every limit in the standard
+  authority: FSSAI
+  law: Food Products Standards Regulations 2011
+  source: https://www.fssai.gov.in/
+- id: food_label
+  when: food_packed
+  stage: product
+  title: Approve the food label line by line
+  do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
+  documents:
+  - approved label proof
+  - ingredient and nutrition working
+  checks:
+  - name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
+  authority: FSSAI and Legal Metrology
+  law: Labelling and Display Regulations 2020
+  source: https://www.fssai.gov.in/
+- id: food_bill
+  when: food
+  stage: each_sale
+  title: Print the food licence number on every bill
+  do: Put the 14 digit number on every receipt, invoice and cash memo, and display it where food is sold.
+  documents:
+  - bill sample
+  checks:
+  - the number on the bill matches the licence
+  authority: FSSAI
+  law: FSSAI order on declaring the number on bills
+  source: https://fssai.gov.in/upload/uploadfiles/files/FAQs_Licensing_Registration_21_12_2022.pdf
+  quote: it is mandatory to declare 14-digit FSSAI License or Registration number on cash receipts
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
+- id: food_recall
+  when: food
+  stage: trouble
+  title: Be ready to recall food
+  do: Keep a recall plan and trace every batch one step back and one step forward.
+  documents:
+  - recall plan
+  - batch and customer trace record
+  checks:
+  - a trial recall finds every pack of 1 batch
+  authority: FSSAI
+  law: Food Recall Procedure Regulations 2017
+  source: https://www.fssai.gov.in/
+- id: supplement_rules
+  when: supplement
+  stage: product
+  title: Check supplement ingredients and claims
+  do: Match each ingredient, dose and claim to the health supplement regulations.
+  documents:
+  - ingredient and dose table
+  - claim support
+  checks:
+  - no medicine claim
+  - every dose is within its limit
+  authority: FSSAI
+  law: Nutraceutical Regulations
+  source: https://www.fssai.gov.in/
+- id: animal_food_rules
+  when: animal_food
+  stage: product
+  title: Meet the extra rules for animal products
+  do: Check slaughter, cold chain, residue and local licence rules for the exact product.
+  documents:
+  - supplier licence
+  - cold chain record
+  checks:
+  - temperature is recorded from receipt to sale
+  authority: FSSAI and municipality
+  law: FSSAI and local rules
+  source: https://www.fssai.gov.in/
+- id: water_bis
+  when: packaged_water
+  stage: product
+  title: Check certification for packaged water
+  do: Confirm the current FSSAI and BIS position for packaged drinking water before making or selling it.
+  documents:
+  - certification or written position
+  - test reports
+  checks:
+  - source water and finished water are both tested
+  authority: FSSAI and BIS
+  law: Food Safety and Standards Act 2006; BIS Act 2016
+  source: https://www.fssai.gov.in/
+- id: alcohol_licence
+  when: alcohol
+  stage: product
+  title: Get the state excise licence
+  do: Get the excise licence for the exact activity. Check dry days, age limit, hours and the ban on advertising.
+  documents:
+  - excise licence
+  - stock register
+  checks:
+  - the buyer's age is checked
+  - no public advertising without legal advice
+  authority: State excise department
+  law: State excise law
+  source: https://www.india.gov.in/
+- id: tobacco_rules
+  when: tobacco
+  stage: product
+  title: Follow tobacco sale and warning rules
+  do: Check pack warnings, the ban on selling to minors and near schools, the advertising ban and e-cigarette ban.
+  documents:
+  - warning label proof
+  - vendor licence, where required
+  checks:
+  - distance, age and warning rules are checked
+  authority: Ministry of Health
+  law: Cigarettes and Other Tobacco Products Act 2003
+  source: https://www.mohfw.gov.in/
+- id: cosmetic_make
+  when: cosmetic & maker
+  stage: product
+  title: Get the cosmetic manufacturing licence
+  do: Get the state licence before making cosmetics for sale, even from home or for another brand. If someone else makes it, keep their licence and an agreement.
+  documents:
+  - cosmetic manufacturing licence
+  - formula
+  - test report
+  - agreement with the maker, if any
+  checks:
+  - the licence covers this product type and address
+  - ingredients meet the standard
+  authority: State Licensing Authority and CDSCO
+  law: Drugs and Cosmetics Act 1940; Cosmetics Rules 2020 rule 23
+  source: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf
+  quote: Application for grant of license or loan license to manufacture
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
+- id: cosmetic_import
+  when: cosmetic & imports
+  stage: product
+  title: Register imported cosmetics
+  do: Get the import registration for each product, pack and factory before import.
+  documents:
+  - import registration certificate
+  checks:
+  - pack sizes and factory match the certificate
+  authority: CDSCO
+  law: Cosmetics Rules 2020
+  source: https://cdsco.gov.in/opencms/opencms/en/Cosmetics/cosmetics/
+  quote: No cosmetic shall be imported into India unless the product is registered under the rules
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
+- id: cosmetic_label
+  when: cosmetic
+  stage: product
+  title: Approve the cosmetic label
+  do: Check the label items of the Cosmetics Rules and the packaged goods rules. Remove any cure or treatment claim.
+  documents:
+  - approved label proof
+  - claim support
+  checks:
+  - ingredients, batch, dates, maker, licence number and warnings are present
+  authority: CDSCO and Legal Metrology
+  law: Cosmetics Rules 2020
+  source: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf
+- id: ayush_licence
+  when: ayush
+  stage: product
+  title: Get the AYUSH manufacturing licence
+  do: Get the state licence for making the product, or keep the licence of the maker. Check the advertising limits.
+  documents:
+  - AYUSH licence
+  - formula source
+  - test report
+  checks:
+  - the formula or book source is named
+  - no banned disease claim
+  authority: State AYUSH authority
+  law: Drugs and Cosmetics Act 1940
+  source: https://ayush.gov.in/
+- id: medicine_licence
+  when: medicine
+  stage: product
+  title: Get the drug sale licence and a registered pharmacist
+  do: Get the retail or wholesale licence for the premises. A registered pharmacist must supervise prescription sales.
+  documents:
+  - drug licence
+  - pharmacist registration
+  - purchase and sale registers
+  checks:
+  - prescription medicine is sold only against a valid prescription
+  - expired stock is separated
+  authority: State drugs control department
+  law: Drugs Rules 1945 rule 61
+  source: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf
+  quote: licences to sell drugs
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
+- id: medicine_online
+  when: medicine & online
+  stage: first_sale
+  title: Get legal advice before selling medicine online
+  do: Confirm the current legal position for online sale and home delivery of medicine.
+  documents:
+  - written legal advice
+  checks:
+  - prescription check and pharmacist sign-off work before dispatch
+  authority: CDSCO
+  law: Drugs and Cosmetics Act 1940
+  source: https://cdsco.gov.in/
+- id: device_sale
+  when: medical_device
+  stage: product
+  title: Register to sell medical devices
+  do: Get the sale registration, or the manufacturing or import licence for the device class.
+  documents:
+  - registration certificate in Form MD-42, or licence
+  - device class note
+  checks:
+  - the class of every device is recorded
+  authority: State Licensing Authority and CDSCO
+  law: Medical Devices Rules 2017
+  source: https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/MDfAq24.pdf
+  quote: required to obtain Registration certificate in Form MD-42
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
+- id: clinic_reg
+  when: health_service
+  stage: place
+  title: Register the clinic or laboratory
+  do: Register under the state clinical establishment law. Check extra licences for X-ray, ultrasound, blood, pharmacy and surgery.
+  documents:
+  - clinic registration
+  - doctor and staff registrations
+  - extra licences
+  checks:
+  - every practitioner's registration is valid in this state
+  authority: State health department
+  law: Clinical Establishments Act 2010 or State law
+  source: https://clinicalestablishments.mohfw.gov.in/
+- id: bio_waste
+  when: bio_waste
+  stage: place
+  title: Get bio-medical waste authorisation
+  do: Get authorisation and a contract with an approved common treatment facility.
+  documents:
+  - authorisation
+  - waste contract
+  - daily waste record
+  checks:
+  - waste is separated by colour and handed over on time
+  authority: State Pollution Control Board
+  law: Bio-Medical Waste Management Rules 2016
+  source: https://cpcb.nic.in/
+- id: profession_reg
+  when: professional
+  stage: set_up
+  title: Hold the right professional registration
+  do: Check registration, practice name, advertising and fee rules of the professional council.
+  documents:
+  - registration certificate
+  - practice certificate
+  checks:
+  - the registration is current
+  - advertising follows the council's rules
+  authority: The professional council
+  law: The law governing that profession
+  source: https://www.india.gov.in/
+- id: bis
+  when: goods & (bis_product | electronics | toys)
+  stage: product
+  title: Check compulsory BIS certification
+  do: Search the current lists for the exact product. If covered, only certified goods from the certified factory may be made, imported, stored or sold.
+  documents:
+  - BIS list search
+  - licence or registration number
+  - test report
+  checks:
+  - the number is live on the BIS site
+  - the mark is on the product and pack
+  - brand, model and factory match
+  authority: BIS and the ordering ministry
+  law: BIS Act 2016; the Quality Control Order for the product
+  source: https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-i-mark-scheme/?lang=en
+  quote: Safety of Toys
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
+- id: electronics_crs
+  when: electronics
+  stage: product
+  title: Check the electronics registration list
+  do: Search the compulsory registration list for each model, including adapters and batteries inside it.
+  documents:
+  - list search
+  - registration number
+  checks:
+  - adapters, batteries and chargers are checked separately
+  authority: BIS and MeitY
+  law: Compulsory Registration Order
+  source: https://www.crsbis.in/BIS/products-bis.do
+  quote: products are covered under Compulsory Registration Scheme
+  seen: '2026-12-29'
+- id: toys_mark
+  when: toys
+  stage: product
+  title: Sell only toys that carry the standard mark
+  do: Test electric and non-electric toys to the right standard. Check the artisan and geographical indication exemption before relying on it.
+  documents:
+  - BIS licence of the maker
+  - test report
+  - age grading
+  checks:
+  - age grade, warnings and mark are on the toy and pack
+  authority: BIS and DPIIT
+  law: Toys (Quality Control) Order 2020
+  source: https://www.dpiit.gov.in/static/uploads/2026/07/ba1d31cfe37145dfd7d1c6887882dc6f.pdf
+  quote: Product certification for toys is mandatory in India due to the Quality Control Order
+  seen: '2026-12-29'
+- id: wireless
+  when: electronics
+  stage: product
+  title: Check radio equipment approval
+  do: Anything with Wi-Fi, Bluetooth, SIM or radio may need equipment type approval or telecom certification before import or sale.
+  documents:
+  - approval certificate for the radio module
+  checks:
+  - the certificate is for this model or module
+  authority: Department of Telecommunications
+  law: Telecommunications law and equipment approval rules
+  source: https://saralsanchar.gov.in/
+- id: ewaste
+  when: electronics & (maker | imports | brand_owner | repair)
+  stage: product
+  title: Register for electronic waste responsibility
+  do: Check the size exemption, then register as a producer, manufacturer or refurbisher on the central portal. Plan returns, substance limits and handover
+    to a registered recycler.
+  documents:
+  - registration certificate
+  - yearly targets and returns
+  checks:
+  - the right role is chosen
+  - suppliers are registered too
+  authority: Central Pollution Control Board
+  law: E-Waste (Management) Rules 2022
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1881761&reg=48&lang=2
+  quote: All the manufacturer, producer, refurbisher and recycler are required to register on portal developed by CPCB
+  seen: '2026-12-29'
+- id: battery
+  when: electronics & (maker | imports | brand_owner)
+  stage: product
+  title: Register for battery waste responsibility
+  do: If the product is or contains a battery, check registration as a battery producer.
+  documents:
+  - registration certificate, or a note why not
+  checks:
+  - batteries inside products are counted
+  authority: Central Pollution Control Board
+  law: Battery Waste Management Rules 2022
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155124&reg=48&lang=2
+  quote: the producers, including importers, have been given mandatory Extended Producer Responsibility (EPR) targets
+  seen: '2026-12-29'
+- id: hallmark
+  when: jewellery
+  stage: product
+  title: Register as a jeweller and sell hallmarked gold
+  do: Check the turnover limit, district list and caratage. Register with BIS and hallmark before sale where covered.
+  documents:
+  - BIS jeweller registration
+  - hallmark record
+  - purity bill
+  checks:
+  - each article's code is checked in the official app
+  - weight and purity are on the bill
+  authority: BIS
+  law: BIS Act 2016; Hallmarking Regulations 2018
+  source: https://www.bis.gov.in/hallmarking-jewellers/?lang=en
+  quote: has to mandatorily get registered with BIS
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
+- id: aml_jewel
+  when: jewellery
+  stage: each_sale
+  title: Follow cash limits and customer identity rules
+  do: Check the current cash receipt limit, PAN requirement and anti money laundering duties for precious metals.
+  documents:
+  - high value sale record
+  - customer identity record
+  checks:
+  - no cash is taken above the legal limit
+  authority: Financial Intelligence Unit and Income Tax Department
+  law: Prevention of Money Laundering Act 2002; Income-tax Act 2025
+  source: https://fiuindia.gov.in/
+- id: textile_label
+  when: textile
+  stage: product
+  title: Label clothes correctly
+  do: Check the fibre content and packaged goods declarations for the exact article.
+  documents:
+  - label proof
+  - fibre test or supplier declaration
+  checks:
+  - fibre content is supported by evidence
+  authority: Ministry of Textiles and Legal Metrology
+  law: Textile labelling orders; Packaged Commodities Rules 2011
+  source: https://texmin.gov.in/
+- id: publishing_rules
+  when: publishing
+  stage: product
+  title: Check publishing permissions
+  do: Get written rights for text and pictures. Check periodical registration and copy deposit rules.
+  documents:
+  - rights agreements
+  - registration, if a periodical
+  checks:
+  - every picture and long quotation has a licence
+  authority: Press Registrar General
+  law: Press and Registration of Periodicals Act 2023; Copyright Act 1957
+  source: https://prgi.gov.in/
+- id: chemical_rules
+  when: chemical
+  stage: product
+  title: Check chemical, disinfectant and hazard rules
+  do: Check whether the item is a drug, insecticide or hazardous chemical. Print safety warnings.
+  documents:
+  - classification note
+  - safety data sheet
+  - label proof
+  checks:
+  - storage, warning and disposal steps are written
+  authority: State authority for the class found
+  law: Drugs, insecticide and hazardous chemical rules
+  source: https://cpcb.nic.in/
+- id: farm_licence
+  when: farm_input
+  stage: product
+  title: Get the dealer licence for seeds, fertiliser or pesticide
+  do: Get the licence or authorisation for each class, with the required qualified person.
+  documents:
+  - dealer licence
+  - principal certificate
+  - stock register
+  checks:
+  - the product is registered
+  - the batch is in date
+  authority: State agriculture department
+  law: Seeds, fertiliser and insecticide law
+  source: https://agriwelfare.gov.in/
+- id: farm_rules
+  when: farm
+  stage: product
+  title: Check farm produce and nursery rules
+  do: Check market, nursery, organic claim and transport rules for the exact crop.
+  documents:
+  - nursery or market registration, if needed
+  - organic certificate, if claimed
+  checks:
+  - no organic claim without a valid certificate
+  authority: State agriculture department
+  law: State agriculture law; organic certification rules
+  source: https://agriwelfare.gov.in/
+- id: animal_rules
+  when: animals
+  stage: product
+  title: Get animal welfare registration
+  do: Check pet shop, breeding, boarding, transport and feed rules.
+  documents:
+  - animal welfare registration
+  - vet records
+  checks:
+  - space, feed, water and vet care are recorded
+  authority: State Animal Welfare Board
+  law: Prevention of Cruelty to Animals Act 1960
+  source: https://awbi.gov.in/
+- id: used_goods_rules
+  when: goods & used_goods
+  stage: each_sale
+  title: Prove where second-hand goods came from
+  do: Record seller identity and serial number. Describe condition, faults and warranty truthfully. Wipe data from devices.
+  documents:
+  - seller identity record
+  - condition report
+  - data wipe record
+  checks:
+  - serial numbers are checked for theft
+  - refurbished is stated
+  authority: State police and consumer authority
+  law: Consumer Protection Act 2019
+  source: https://consumeraffairs.gov.in/
+- id: vehicle_trade
+  when: vehicles_sale
+  stage: product
+  title: Get the vehicle dealer authorisation
+  do: Check trade certificate and used vehicle dealer authorisation.
+  documents:
+  - trade certificate or dealer authorisation
+  - transfer records
+  checks:
+  - ownership transfer is completed and recorded
+  authority: State transport department
+  law: Motor Vehicles Act 1988
+  source: https://parivahan.gov.in/
+- id: dangerous
+  when: dangerous_goods
+  stage: place
+  title: Get the explosives, petroleum or gas licence
+  do: Get the licence before storing any quantity above the exempt limit.
+  documents:
+  - licence
+  - site plan
+  - safety training record
+  checks:
+  - the quantity stored is within the licence
+  authority: PESO and district authority
+  law: Explosives Act 1884; Petroleum Act 1934
+  source: https://peso.gov.in/
+- id: pack_reg
+  when: packs | imports
+  stage: product
+  title: Register as packer, maker or importer of packaged goods
+  do: Register the packer or importer name and address within the time limit.
+  documents:
+  - packer or importer registration
+  checks:
+  - the name and address on the pack match the registration
+  authority: Legal Metrology
+  law: Packaged Commodities Rules 2011 rule 27
+  source: https://consumeraffairs.gov.in/public/upload/admin/cmsfiles/whatsnews/FAQs_on_Packaged_Commodities,_Rules_2011_whatsnews.pdf
+  quote: within ninety days
+  seen: '2026-12-29'
+- id: pack_label
+  when: goods & (packs | imports | brand_owner)
+  stage: product
+  title: Print every packaged goods declaration
+  do: Check name and address, common name, net quantity, month and year, price including taxes, unit price, size, customer care and country of origin.
+  documents:
+  - approved pack proof
+  checks:
+  - each item is on the pack and on the online listing
+  - no price sticker raises the printed price
+  authority: Legal Metrology
+  law: Packaged Commodities Rules 2011 rule 6
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2263113&reg=48&lang=2
+  quote: Prescribes mandatory declarations for pre-packaged commodities
+  seen: '2026-12-29'
+- id: weights
+  when: weighs
+  stage: first_sale
+  title: Get scales and measures verified
+  do: Buy approved scales and have them stamped before use and again when due.
+  documents:
+  - verification certificate
+  checks:
+  - the stamp is visible and in date
+  authority: State Legal Metrology department
+  law: Legal Metrology Act 2009
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2263113&reg=48&lang=2
+  quote: Requires verification and stamping
+  seen: '2026-12-29'
+- id: plastic
+  when: plastic_packaging & (brand_owner | imports | maker | marketplace_owner)
+  stage: product
+  title: Decide plastic packaging responsibility
+  do: Check your role, enterprise size and states on the central portal. Register, or keep proof of the exemption. Check banned single-use items and markings.
+  documents:
+  - registration, or exemption note with Udyam certificate
+  - packaging supplier registration
+  checks:
+  - thickness, recycling mark and registration details on the pack are checked
+  authority: Central or State Pollution Control Board
+  law: Plastic Waste Management Rules 2016
+  source: https://eprplastic.cpcb.gov.in/epr-lms/faqs/
+  quote: The Micro & Small category of Brandowners are exempted from fulfilling EPR obligation
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
+- id: iec
+  when: exports | (goods & imports)
+  stage: set_up
+  title: Get the importer exporter code
+  do: Get the code before the first shipment and confirm its details every year.
+  documents:
+  - importer exporter code
+  - yearly update proof
+  checks:
+  - bank and address match
+  - the yearly confirmation is in the calendar
+  authority: DGFT
+  law: Foreign Trade (Development and Regulation) Act 1992
+  source: https://www.dgft.gov.in/CP/?opt=iec-profile-management
+  quote: No export or import shall be made by any person without obtaining an IEC unless specifically exempted
+  seen: '2026-12-29'
+- id: trade_policy
+  when: exports | imports
+  stage: product
+  title: Check whether the item may cross the border
+  do: Check the tariff code, import or export policy, destination rules, sanctions and quality certificates.
+  documents:
+  - tariff code note
+  - permission or certificate, if needed
+  - buyer country label rules
+  checks:
+  - the exact tariff code is checked on the date of shipment
+  authority: DGFT and Customs
+  law: Foreign Trade Policy; Customs Act 1962
+  source: https://www.dgft.gov.in/
+- id: export_docs
+  when: exports
+  stage: each_sale
+  title: Keep export papers and bring the money home
+  do: Keep the invoice, packing list, shipping bill and bank proof. Settle GST export treatment before shipping.
+  documents:
+  - export invoice
+  - shipping bill
+  - bank realisation proof
+  - undertaking or tax payment proof
+  checks:
+  - the payment arrived within the current time limit
+  authority: Bank, Customs and GST department
+  law: Foreign Exchange Management Act 1999; IGST Act 2017
+  source: https://www.rbi.org.in/
+- id: import_docs
+  when: imports & goods
+  stage: each_sale
+  title: Keep import papers for every lot
+  do: Keep bill of entry, duty proof, supplier invoice and certificates. Print importer details and country of origin.
+  documents:
+  - bill of entry
+  - duty receipt
+  - country of origin proof
+  checks:
+  - every imported pack carries the importer name and origin
+  authority: Customs and Legal Metrology
+  law: Customs Act 1962; Packaged Commodities Rules 2011
+  source: https://www.cbic.gov.in/
+- id: site_disclosures
+  when: online
+  stage: first_sale
+  title: Show the required details on the website or page
+  do: Show legal name, address, website, customer care and grievance officer. Show full price, origin, delivery, return, refund, warranty and payment terms
+    before payment.
+  documents:
+  - screenshots of each disclosure
+  - seller details page
+  checks:
+  - a stranger can find each item without asking
+  - the checkout has no pre-ticked box
+  authority: Department of Consumer Affairs
+  law: Consumer Protection (E-Commerce) Rules 2020
+  source: https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf
+  quote: shall provide the following information in a clear and accessible manner on its platform, displayed prominently to its users
+  seen: '2026-12-29'
+- id: site_2027
+  when: online | marketplace_owner
+  stage: first_sale
+  title: Prepare for the amended online selling rules
+  do: Check the start date in the Gazette. Add the earlier price next to a reduced price, label sponsored listings, give complaint copies and do the yearly
+    dark pattern check with a displayed certificate.
+  documents:
+  - dark pattern self-audit
+  - certificate
+  - price history of the last 30 days
+  checks:
+  - the earlier price is the lowest of the last 30 days
+  authority: Department of Consumer Affairs
+  law: Consumer Protection (E-Commerce) (Amendment) Rules 2026
+  source: https://consumeraffairs.gov.in/public/upload/files/E%20Commerce%20Amendment%20Rules%202026_1789127949.pdf
+  quote: the lowest price of a good or service thirty days prior to the announcement of price reduction
+  seen: '2026-12-29'
+- id: grievance
+  when: online | marketplace
+  stage: first_sale
+  title: Appoint a grievance officer and keep a complaint register
+  do: Publish the name and contact. Acknowledge each complaint within 48 hours and settle it within 1 month.
+  documents:
+  - grievance officer notice
+  - complaint register
+  checks:
+  - each complaint has a number, both dates and the outcome
+  authority: Department of Consumer Affairs
+  law: Consumer Protection (E-Commerce) Rules 2020
+  source: https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf
+  quote: within forty-eight hours and redresses the complaint within one month
+  seen: '2026-12-29'
+- id: market_seller
+  when: marketplace
+  stage: first_sale
+  title: Sign and follow the marketplace seller terms
+  do: Keep the written contract. Give the platform true business, tax, origin, price and return details. Do not post reviews of your own goods.
+  documents:
+  - marketplace contract
+  - listing check
+  checks:
+  - the listing matches the pack
+  - returns of faulty goods are accepted
+  authority: Department of Consumer Affairs
+  law: Consumer Protection (E-Commerce) Rules 2020 rule 6
+  source: https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf
+  quote: have a prior written contract with the respective e-commerce entity
+  seen: '2026-12-29'
+- id: market_owner
+  when: marketplace_owner
+  stage: first_sale
+  title: Meet the marketplace duties
+  do: Check the required legal form, seller details, ranking explanation, complaint tickets, tax collection and foreign investment limits.
+  documents:
+  - seller agreements
+  - seller identity records
+  - ranking explanation
+  - tax collection registration
+  checks:
+  - every seller's identity and tax number is checked
+  authority: Consumer Affairs, CBIC and DPIIT
+  law: Consumer Protection (E-Commerce) Rules 2020 rule 5; CGST Act 2017 section 52
+  source: https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf
+  quote: a ticket number for each complaint lodged
+  seen: '2026-12-29'
+- id: policies
+  when: online | services
+  stage: first_sale
+  title: Publish terms, refund and delivery policies
+  do: Write what is sold, price, delivery time, cancellation, refund, warranty and complaint steps in plain words.
+  documents:
+  - terms
+  - refund and cancellation policy
+  - delivery policy
+  checks:
+  - the policy matches what the desk really does
+  - statutory rights are not removed
+  authority: Department of Consumer Affairs
+  law: Consumer Protection Act 2019
+  source: https://consumeraffairs.gov.in/
+- id: privacy
+  when: personal_data
+  stage: first_sale
+  title: Publish a privacy notice and record consent
+  do: List each kind of data, why it is needed, who gets it, how long it is kept, and how to withdraw or complain. Check which data protection rules have
+    started in rules/india/privacy.yaml.
+  documents:
+  - privacy notice
+  - consent record
+  - list of data and vendors
+  checks:
+  - nothing is collected without a purpose
+  - withdrawal is as easy as consent
+  authority: MeitY and the Data Protection Board
+  law: Digital Personal Data Protection Act 2023
+  source: https://www.meity.gov.in/
+- id: sensitive
+  when: sensitive_data
+  stage: first_sale
+  title: Protect sensitive records
+  do: Limit access, encrypt, log and set a deletion date. Keep a written security practice.
+  documents:
+  - access list
+  - security practice
+  - vendor data agreement
+  checks:
+  - only named people can open the records
+  authority: MeitY
+  law: Information Technology Act 2000; Digital Personal Data Protection Act 2023
+  source: https://www.meity.gov.in/
+- id: children_data
+  when: for_children & personal_data
+  stage: first_sale
+  title: Get a parent's verifiable consent
+  do: Check the children's data rules and their start date. No tracking or targeted advertising to children.
+  documents:
+  - parent consent record
+  checks:
+  - age is asked before data is taken
+  authority: MeitY
+  law: Digital Personal Data Protection Act 2023 section 9
+  source: https://www.meity.gov.in/
+- id: subscription
+  when: subscriptions
+  stage: first_sale
+  title: Set up lawful repeat charges
+  do: Tell the customer the amount, date and how to stop. Follow the current card and UPI mandate rules.
+  documents:
+  - mandate record
+  - reminder message
+  - cancellation steps
+  checks:
+  - cancelling is as easy as joining
+  authority: Reserve Bank of India
+  law: RBI recurring payment directions
+  source: https://www.rbi.org.in/
+- id: user_content
+  when: user_content
+  stage: first_sale
+  title: Meet the platform duties for user posts
+  do: Publish rules, name the complaint officer, meet takedown times and label synthetic content.
+  documents:
+  - platform rules
+  - complaint officer notice
+  - takedown log
+  checks:
+  - response times are measured from receipt
+  authority: MeitY
+  law: IT (Intermediary Guidelines and Digital Media Ethics Code) Rules 2021
+  source: https://www.meity.gov.in/static/uploads/2026/03/0b576f2071694b52e4cd6bb1b6dfab1e.pdf
+  quote: synthetically generated information
+  seen: '2026-12-29'
+- id: invoice
+  when: '*'
+  stage: each_sale
+  title: Give a proper bill for every sale
+  do: Use a tax invoice if registered for GST, or a bill with your details if not. Keep numbers in order.
+  documents:
+  - invoice or bill
+  - credit note for returns
+  checks:
+  - every required field is present
+  - numbers have no gap or repeat
+  - tax follows the place of supply
+  authority: CBIC
+  law: CGST Rules 2017 rules 46 to 55
+  source: https://cbic-gst.gov.in/
+- id: no_gst
+  when: '!gst_registered'
+  stage: each_sale
+  title: Do not charge GST without registration
+  do: Show no GST number, rate or amount on bills until registered.
+  documents:
+  - bill sample
+  checks:
+  - no tax line is on the bill
+  authority: CBIC
+  law: CGST Act 2017 section 32
+  source: https://cbic-gst.gov.in/
+- id: cash_limit
+  when: '*'
+  stage: each_sale
+  title: Stay within cash limits
+  do: Check the current limits on cash receipts, cash expenses and cash loans.
+  documents:
+  - cash book
+  checks:
+  - no receipt is split to avoid the limit
+  authority: Income Tax Department
+  law: Income-tax Act 2025
+  source: https://www.incometax.gov.in/
+- id: service_contract
+  when: services
+  stage: first_sale
+  title: Have a written agreement before work starts
+  do: Write scope, price, changes, dates, ownership of work, confidentiality, late payment, cancellation and disputes.
+  documents:
+  - signed client agreement or accepted quotation
+  checks:
+  - both parties, scope, price and signature are present
+  - stamp duty is checked
+  authority: Contract law; State stamp law
+  law: Indian Contract Act 1872
+  source: https://www.india.gov.in/
+  practice: true
+- id: claims
+  when: advertises
+  stage: advertise
+  title: Support every claim before it is published
+  do: Keep proof for each fact, comparison, test, award, review and offer. Print terms that matter next to the claim.
+  documents:
+  - claim support file
+  - approved advertisement
+  checks:
+  - the proof is dated and covers this exact product
+  - no free claim with a hidden cost
+  - no bait offer without stock
+  authority: Central Consumer Protection Authority
+  law: Guidelines for Prevention of Misleading Advertisements 2022
+  source: https://consumeraffairs.gov.in/
+- id: health_claims
+  when: food | cosmetic | ayush | supplement | medicine | health_service | fitness
+  stage: advertise
+  title: Remove cure and treatment claims
+  do: Check every health word against the law that bans advertising cures for listed conditions.
+  documents:
+  - claim check sheet
+  checks:
+  - no disease, cure, treatment or before and after claim without legal clearance
+  authority: Ministry of Health and FSSAI
+  law: Drugs and Magic Remedies (Objectionable Advertisements) Act 1954
+  source: https://cdsco.gov.in/
+- id: influencer
+  when: promotes_others
+  stage: advertise
+  title: Disclose every paid or free promotion
+  do: Say it is an advertisement, sponsored or a paid promotion in the post itself, in the same language, in picture and sound.
+  documents:
+  - brand agreement
+  - screenshot of the disclosure
+  checks:
+  - the label is clear without opening more text
+  - free goods and discounts count too
+  authority: Department of Consumer Affairs
+  law: Endorsement guidelines under the Consumer Protection Act 2019
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1892527&reg=48&lang=2
+  quote: must disclose any material connection with the advertiser
+  seen: '2026-12-29'
+- id: health_creator
+  when: promotes_others & (food | fitness | health_service | supplement)
+  stage: advertise
+  title: Add the health disclaimer or qualification
+  do: Show the qualification of a certified expert, or a clear disclaimer when not one.
+  documents:
+  - certificate copy or disclaimer text
+  checks:
+  - personal opinion and professional advice are kept apart
+  authority: Department of Consumer Affairs
+  law: Additional influencer guidelines for health and wellness
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1947344&reg=48&lang=2
+  quote: must provide clear disclaimers
+  seen: '2026-12-29'
+- id: ads_for_clients
+  when: makes_ads
+  stage: advertise
+  title: Check client claims before publishing
+  do: Get the client's written proof and approval for each claim, picture, logo and song.
+  documents:
+  - client approval
+  - claim proof
+  - licences for pictures, fonts and music
+  checks:
+  - the contract says who answers for a false claim
+  authority: Central Consumer Protection Authority
+  law: Guidelines for Prevention of Misleading Advertisements 2022
+  source: https://consumeraffairs.gov.in/
+  practice: true
+- id: rights
+  when: advertises | publishes | makes_ads | films | software
+  stage: advertise
+  title: Use only pictures, music, fonts and code you have rights to
+  do: Keep the licence for each item. Get written consent from people shown.
+  documents:
+  - licence list
+  - model and location releases
+  checks:
+  - commercial use is allowed
+  - the licence covers the platform and period
+  authority: Copyright Office
+  law: Copyright Act 1957
+  source: https://copyright.gov.in/
+- id: ai_label
+  when: ai_content
+  stage: advertise
+  title: Label realistic AI pictures, voices and videos
+  do: Mark synthetic content and keep its origin data. Never show a real person saying or doing what they did not.
+  documents:
+  - label proof
+  - consent of any person shown
+  checks:
+  - the platform's own declaration is also filled in
+  authority: MeitY
+  law: IT Rules 2021 as amended in February 2026
+  source: https://www.meity.gov.in/static/uploads/2026/03/0b576f2071694b52e4cd6bb1b6dfab1e.pdf
+  quote: synthetically generated information
+  seen: '2026-12-29'
+- id: bulk
+  when: bulk_messages
+  stage: advertise
+  title: Register before sending bulk SMS or calls
+  do: Register as a sender with the telecom operator, register headers and templates, and use only consented numbers.
+  documents:
+  - sender registration
+  - template approval
+  - consent list
+  - opt-out record
+  checks:
+  - opt-outs are removed before every send
+  authority: TRAI and telecom operators
+  law: Telecom Commercial Communications Customer Preference Regulations 2018
+  source: https://trai.gov.in/
+- id: coaching_ads
+  when: coaching
+  stage: advertise
+  title: Follow the coaching advertisement rules
+  do: No guaranteed selection or rank. Use a student's name or photo only with written consent taken after the result, and show the course they took.
+  documents:
+  - student consent dated after the result
+  - result proof
+  checks:
+  - course, duration and paid or free status are shown
+  authority: Central Consumer Protection Authority
+  law: Guidelines for Prevention of Misleading Advertisement in Coaching Sector 2024
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2073013&reg=48&lang=2
+  quote: without their written consent
+  seen: '2026-12-29'
+- id: coaching_reg
+  when: coaching & premises
+  stage: place
+  title: Check coaching centre registration
+  do: Check the state's coaching law or guidelines for registration, age, space, fee refund and records.
+  documents:
+  - state registration or written answer
+  - fee and refund policy
+  - tutor qualifications
+  checks:
+  - space per student, exits, fees and refunds are published
+  authority: State education department
+  law: Coaching centre guidelines and State law
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298513&reg=48&lang=2
+  quote: specifying conditions and necessary documents for registration
+  seen: '2026-12-29'
+- id: childcare_rules
+  when: childcare
+  stage: place
+  title: Get childcare and playschool approval
+  do: Check state playschool or creche registration, staff checks, space, food and transport safety.
+  documents:
+  - registration
+  - staff police verification
+  - parent consent
+  - emergency contacts
+  checks:
+  - 2 adults can always see the children
+  - pick-up persons are named
+  authority: State women and child department
+  law: State playschool and creche rules
+  source: https://wcd.gov.in/
+- id: children_safety
+  when: for_children & (coaching | childcare | events | online_game)
+  stage: first_sale
+  title: Set child safety rules
+  do: Write contact, supervision, photo and complaint rules. Verify staff.
+  documents:
+  - child safety policy
+  - staff verification
+  checks:
+  - a complaint about harm to a child is reported to the authorities at once
+  authority: State child protection authority
+  law: Protection of Children from Sexual Offences Act 2012
+  source: https://wcd.gov.in/
+- id: fitness_rules
+  when: fitness
+  stage: first_sale
+  title: Set health and safety terms for members
+  do: Take health information, emergency contact and informed consent. Check trainer certificates and local licence.
+  documents:
+  - health form
+  - trainer certificate
+  - equipment service record
+  checks:
+  - first aid and emergency steps are on the wall
+  authority: Municipality and consumer authority
+  law: Consumer Protection Act 2019
+  source: https://consumeraffairs.gov.in/
+- id: salon_rules
+  when: salon
+  stage: first_sale
+  title: Set hygiene and skin safety rules
+  do: Do patch tests, clean tools, use licensed products and check local licence for massage or tattoo.
+  documents:
+  - consent and patch test record
+  - cleaning record
+  checks:
+  - single-use items are not reused
+  - medical procedures are done only by a doctor
+  authority: Municipality and State health department
+  law: Local licence rules; Consumer Protection Act 2019
+  source: https://www.india.gov.in/
+- id: music
+  when: plays_music
+  stage: advertise
+  title: Get music licences
+  do: Find the right holders for the song and the recording. Get licences before an event, or for background music.
+  documents:
+  - music licences for the date and place
+  checks:
+  - both the composition and the recording are covered
+  authority: Copyright societies and right holders
+  law: Copyright Act 1957
+  source: https://copyright.gov.in/
+- id: event_perm
+  when: events
+  stage: place
+  title: Get permission for each event
+  do: Check police, municipality, fire, sound, traffic, food and entertainment permissions for the venue and date.
+  documents:
+  - permission list with receipts
+  - venue contract
+  - insurance
+  checks:
+  - loudspeaker times are followed
+  - crowd limit and exits are set
+  authority: Police and municipality
+  law: State police and municipal law; Noise Pollution Rules 2000
+  source: https://www.india.gov.in/
+- id: performer_rules
+  when: performer
+  stage: first_sale
+  title: Agree performance terms in writing
+  do: Write date, time, fee, advance, cancellation, travel, sound, recording rights and safety.
+  documents:
+  - performance contract
+  - music licence position
+  checks:
+  - the contract says who gets the music licence
+  authority: Contract law
+  law: Indian Contract Act 1872
+  source: https://www.india.gov.in/
+  practice: true
+- id: drone_rules
+  when: drone
+  stage: place
+  title: Register the drone and pilot
+  do: Check drone class, registration number, remote pilot certificate, airspace map and insurance before flying.
+  documents:
+  - drone registration
+  - pilot certificate
+  - flight permission
+  - insurance
+  checks:
+  - the zone colour is checked on the day
+  authority: DGCA
+  law: Drone Rules 2021
+  source: https://digitalsky.dgca.gov.in/
+- id: film_perm
+  when: films
+  stage: place
+  title: Get location and people permission
+  do: Get venue, police or heritage permission and signed releases.
+  documents:
+  - location permission
+  - releases
+  checks:
+  - public places, children and monuments are checked
+  authority: Local authority
+  law: Local permissions; Copyright Act 1957
+  source: https://www.india.gov.in/
+- id: news_rules
+  when: news
+  stage: set_up
+  title: Check digital news publisher duties
+  do: Check the publisher code, complaint levels, details to furnish and foreign funding limits.
+  documents:
+  - publisher details filed
+  - code of ethics
+  - complaint officer
+  checks:
+  - corrections are dated and visible
+  authority: Ministry of Information and Broadcasting
+  law: IT Rules 2021 Part III
+  source: https://www.meity.gov.in/static/uploads/2026/03/0b576f2071694b52e4cd6bb1b6dfab1e.pdf
+  quote: Digital Media Ethics Code
+  seen: '2026-12-29'
+- id: game_rules
+  when: online_game
+  stage: product
+  title: Make sure the game is not an online money game
+  do: Check the ban on online money games and their promotion. Register if offered as an e-sport or if notified. Add safety and complaint features.
+  documents:
+  - game classification note
+  - registration, if required
+  - complaint process
+  checks:
+  - no stake is paid in the hope of winning money
+  authority: Online Gaming Authority of India
+  law: Promotion and Regulation of Online Gaming Act 2025 and Rules 2026
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254606&reg=48&lang=2
+  quote: every online game intended to be offered as an e-sport
+  seen: '2026-12-29'
+- id: sebi
+  when: investment_advice
+  stage: set_up
+  title: Do not advise on investments without SEBI registration
+  do: Get registration before giving advice, tips or research. Teaching must not carry live tips or return promises.
+  documents:
+  - SEBI registration, or legal advice that it is not needed
+  checks:
+  - course content is checked for live prices, tips and profit claims
+  authority: SEBI
+  law: SEBI Act 1992; Investment Advisers Regulations 2013; Research Analysts Regulations 2014
+  source: https://www.sebi.gov.in/sebi_data/docfiles/34058_t.html
+  quote: no person shall act as an investment adviser or a research analyst unless he has obtained a certificate of registration
+  seen: '2026-12-29'
+- id: lend
+  when: lending
+  stage: set_up
+  title: Do not lend or take deposits without the right authority
+  do: Check RBI registration, state money lending licence, chit fund registration and the ban on unregulated deposits.
+  documents:
+  - RBI or State registration
+  - legal advice
+  checks:
+  - no money is taken from the public before authority is held
+  authority: Reserve Bank of India and State government
+  law: RBI Act 1934; Banning of Unregulated Deposit Schemes Act 2019; State money lending law
+  source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12934
+  quote: without obtaining a Certificate of Registration
+  seen: '2026-12-29'
+- id: insure_sell
+  when: insurance
+  stage: set_up
+  title: Get the insurance intermediary licence
+  do: Get the agent, point of sales person, broker or web aggregator licence before selling.
+  documents:
+  - IRDAI licence
+  - training certificate
+  checks:
+  - the insurer appointment is current
+  authority: IRDAI
+  law: Insurance Act 1938
+  source: https://irdai.gov.in/
+- id: pay_auth
+  when: payments
+  stage: set_up
+  title: Get RBI authorisation for handling others' money
+  do: Check payment system, payment aggregator, wallet and escrow rules. Use a licensed partner if not authorised.
+  documents:
+  - RBI authorisation or partner agreement
+  checks:
+  - customer money never sits in your own account without authority
+  authority: Reserve Bank of India
+  law: Payment and Settlement Systems Act 2007
+  source: https://www.rbi.org.in/
+- id: rera
+  when: real_estate
+  stage: set_up
+  title: Register as a real estate agent or register the project
+  do: Register before advertising or dealing in a registered project. Print the registration number in every advertisement.
+  documents:
+  - agent or project registration
+  - client agreements
+  checks:
+  - each project's registration number is live
+  authority: State Real Estate Regulatory Authority
+  law: Real Estate (Regulation and Development) Act 2016 sections 3 and 9
+  source: https://rera.mohua.gov.in/new-img-rera/FAQs-on-RERA.pdf
+  quote: the promoter is required to register its project
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
+- id: construct
+  when: construction
+  stage: first_sale
+  title: Meet contractor and worker duties
+  do: Check contractor licence, worker registration, welfare cess, electrical or plumbing licence and site safety.
+  documents:
+  - contractor licence
+  - worker register
+  - site safety plan
+  - insurance
+  checks:
+  - every worker is named and covered for injury
+  authority: State labour department
+  law: Occupational Safety, Health and Working Conditions Code 2020; Building worker cess
+  source: https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf
+  quote: 5.1. Registration (Section 3)
+  seen: '2026-12-29'
+- id: electrician
+  when: construction & solar
+  stage: first_sale
+  title: Get electrical and grid approvals
+  do: Use licensed electricians. Get the power company's approval before connecting.
+  documents:
+  - electrical licence
+  - grid approval
+  - test report
+  checks:
+  - approved equipment list is checked
+  authority: State electricity authority
+  law: Electricity Act 2003
+  source: https://powermin.gov.in/
+- id: lodge
+  when: lodging
+  stage: place
+  title: Register the lodging and record guests
+  do: Check homestay or hotel registration, police registration, guest identity record and foreign guest reporting.
+  documents:
+  - registration
+  - guest register
+  - foreign guest reports
+  checks:
+  - identity copies are stored safely
+  authority: State tourism department and police
+  law: State tourism and police rules; Immigration and Foreigners Act 2025
+  source: https://tourism.gov.in/
+- id: travel_rules
+  when: travel
+  stage: first_sale
+  title: Set travel terms and permits
+  do: Check state travel trade registration, guide and trek permits, insurance, and tax on overseas packages.
+  documents:
+  - registration, if required
+  - permits
+  - package terms
+  - insurance
+  checks:
+  - refund for cancelled travel is written
+  authority: State tourism department
+  law: State tourism law; Income-tax Act 2025
+  source: https://tourism.gov.in/
+- id: transport_rules
+  when: transport | vehicles
+  stage: place
+  title: Keep vehicle and driver papers valid
+  do: Check commercial registration, permit, fitness, insurance, pollution certificate, tax and driver licence.
+  documents:
+  - vehicle papers with end dates
+  - driver licences
+  checks:
+  - no trip starts with an expired paper
+  authority: State transport department
+  law: Motor Vehicles Act 1988
+  source: https://parivahan.gov.in/
+- id: aggregator
+  when: transport & marketplace_owner
+  stage: set_up
+  title: Get the vehicle aggregator licence
+  do: Get the state licence before connecting riders and drivers. Check security deposit, driver checks, insurance, trip records and data security.
+  documents:
+  - aggregator licence
+  checks:
+  - driver, vehicle, fare and safety rules are met
+  authority: State transport department
+  law: Motor Vehicles Act 1988 section 93
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1676403
+  quote: mandatory re-requisite for permitting business operations by the aggregator
+  seen: '2026-12-29'
+- id: carrier
+  when: logistics | (transport & goods)
+  stage: set_up
+  title: Check goods carrier and warehouse registration
+  do: Check registration as a common carrier, storage licence for the goods and insurance.
+  documents:
+  - carrier registration
+  - goods receipt
+  - storage licence, if needed
+  checks:
+  - loss and damage terms are given before pick-up
+  authority: State transport department
+  law: Carriage by Road Act 2007
+  source: https://morth.nic.in/
+- id: rental_rules
+  when: rental
+  stage: first_sale
+  title: Use a rental agreement and check papers
+  do: Check the vehicle rental scheme licence, identity, deposit, damage and insurance terms.
+  documents:
+  - rental agreement
+  - identity record
+  - condition photos
+  checks:
+  - deposit return time is written
+  authority: State transport or local authority
+  law: Motor Vehicles Act 1988; Indian Contract Act 1872
+  source: https://parivahan.gov.in/
+- id: staffing_rules
+  when: staffing
+  stage: set_up
+  title: Get placement or contractor licence
+  do: Check state placement agency registration, contractor licence and overseas recruitment licence. Never charge a worker illegally.
+  documents:
+  - licence
+  - client contract
+  - worker records
+  checks:
+  - overseas jobs need separate registration
+  authority: State labour department and Protector of Emigrants
+  law: Occupational Safety, Health and Working Conditions Code 2020; Emigration law
+  source: https://labour.gov.in/
+- id: psara
+  when: security_agency
+  stage: set_up
+  title: Get the private security agency licence
+  do: Get the state licence, train guards and verify their records.
+  documents:
+  - agency licence
+  - guard training and verification
+  checks:
+  - each state of operation is covered
+  authority: State Controlling Authority
+  law: Private Security Agencies (Regulation) Act 2005
+  source: https://psara.gov.in/
+- id: cleaning_rules
+  when: cleaning
+  stage: first_sale
+  title: Check pesticide, laundry and worker safety rules
+  do: Pest control needs a licence and trained staff. Check waste water rules for laundry.
+  documents:
+  - pest control licence, if used
+  - safety gear record
+  checks:
+  - no person enters a sewer or septic tank by hand
+  authority: State agriculture and labour departments
+  law: Insecticides Act 1968; Manual Scavengers Act 2013
+  source: https://labour.gov.in/
+- id: waste
+  when: waste_business
+  stage: place
+  title: Get waste handling authorisation
+  do: Get authorisation or recycler registration for each kind of waste.
+  documents:
+  - authorisation
+  - movement records
+  - yearly return
+  checks:
+  - waste goes only to registered recyclers
+  authority: State Pollution Control Board
+  law: Waste management rules for each stream
+  source: https://cpcb.nic.in/
+- id: direct_rules
+  when: direct_selling
+  stage: set_up
+  title: Meet the direct selling rules
+  do: No pyramid or money circulation. Give contracts, cooling off, buy back and complaint handling.
+  documents:
+  - direct seller contracts
+  - complaint officer
+  - declaration
+  checks:
+  - income comes from sales, not from joining
+  authority: Department of Consumer Affairs
+  law: Consumer Protection (Direct Selling) Rules 2021
+  source: https://consumeraffairs.gov.in/public/upload/files/232214_1732704293.pdf
+  quote: adequate grievance redressal mechanism
+  seen: '2026-12-29'
+- id: franchise_rules
+  when: franchise
+  stage: set_up
+  title: Settle the franchise agreement
+  do: Check brand ownership, territory, fees, supply, exit and who holds each licence.
+  documents:
+  - franchise agreement
+  - trade mark licence
+  - licence responsibility list
+  checks:
+  - the brand owner really owns the mark
+  authority: Contract law; Trade Marks Registry
+  law: Indian Contract Act 1872; Trade Marks Act 1999
+  source: https://ipindia.gov.in/
+- id: nonprofit_rules
+  when: nonprofit
+  stage: set_up
+  title: Register the trust, society or company and its donations
+  do: Register the body, then tax exemption, donor certificate, CSR and foreign money approvals before use.
+  documents:
+  - registration deed
+  - tax registrations
+  - foreign contribution approval
+  checks:
+  - no foreign money before approval
+  authority: Charity Commissioner, Income Tax Department and MHA
+  law: State trust law; Income-tax Act 2025; Foreign Contribution (Regulation) Act 2010
+  source: https://fcraonline.nic.in/
+- id: marketplace_goods
+  when: goods
+  stage: each_sale
+  title: Sell only goods you can trace
+  do: Keep the supplier bill, authorisation for branded goods and batch or serial number.
+  documents:
+  - purchase bill
+  - brand authorisation, if branded
+  checks:
+  - no copied, expired or recalled item is sold
+  authority: Department of Consumer Affairs
+  law: Consumer Protection Act 2019; Trade Marks Act 1999
+  source: https://consumeraffairs.gov.in/
+  practice: true
+- id: offer_letter
+  when: staff>=1
+  stage: hire
+  title: Give every employee an appointment letter
+  do: State job, pay, hours, leave, social security and notice. Collect identity, bank and nominee details.
+  documents:
+  - appointment letter
+  - employee record
+  - nomination
+  checks:
+  - the letter is signed before the first day
+  authority: Labour department
+  law: Occupational Safety, Health and Working Conditions Code 2020
+  source: https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf
+  quote: Issuance of appointment letter to all employees
+  seen: '2026-12-29'
+- id: wages
+  when: staff>=1
+  stage: hire
+  title: Pay at least the minimum wage on time, with a wage slip
+  do: Find the current state minimum for the skill and place. Pay overtime at the legal rate.
+  documents:
+  - wage register
+  - attendance register
+  - wage slip
+  - minimum wage order
+  checks:
+  - pay is at or above the minimum after allowed deductions
+  - records are kept for 5 years
+  authority: Labour department
+  law: Code on Wages 2019
+  source: https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf
+  quote: Employers must issue wage slips in prescribed form to all employees
+  seen: '2026-12-29'
+- id: injury
+  when: staff>=1
+  stage: hire
+  title: Cover workers for injury
+  do: Get employee compensation cover where ESI does not apply. Record and report accidents.
+  documents:
+  - insurance policy or ESI record
+  - accident register
+  checks:
+  - drivers, helpers and part-time workers are covered
+  authority: Labour department
+  law: Code on Social Security 2020
+  source: https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf
+  quote: Every employer must pay compensation if an employee suffers injury or death
+  seen: '2026-12-29'
+- id: exit_pay
+  when: staff>=1
+  stage: hire
+  title: Settle all dues when someone leaves
+  do: Pay wages within 2 working days. Pay gratuity where due within 30 days.
+  documents:
+  - full and final statement
+  - proof of payment
+  - access removal
+  checks:
+  - leave, deductions and gratuity are worked out line by line
+  authority: Labour department
+  law: Code on Wages 2019 section 17; Code on Social Security 2020
+  source: https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf
+  quote: the employer is required to pay all due wages within two working days
+  seen: '2026-12-29'
+- id: esi
+  when: staff>=10
+  stage: hire
+  title: Register for employees' state insurance
+  do: Register and pay contributions for covered employees in covered areas.
+  documents:
+  - ESI registration
+  - monthly contribution receipts
+  checks:
+  - every covered person is added from the first day
+  authority: ESIC
+  law: Code on Social Security 2020 chapter IV
+  source: https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf
+  quote: every establishment employing 10 or more persons, except seasonal factories
+  seen: '2026-12-29'
+- id: osh
+  when: staff>=10
+  stage: hire
+  title: Register the establishment
+  do: Apply for registration on the labour portal within 60 days.
+  documents:
+  - registration certificate
+  - registers
+  - yearly return
+  checks:
+  - the count includes contract workers
+  authority: Labour department
+  law: Occupational Safety, Health and Working Conditions Code 2020 section 3
+  source: https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf
+  quote: Every establishment employing 10 or more employees must apply for registration within 60 days
+  seen: '2026-12-29'
+- id: posh
+  when: staff>=10
+  stage: hire
+  title: Form the internal committee against sexual harassment
+  do: Form the committee, publish the policy, train staff, file the yearly report and enter details on SHe-Box. Smaller workplaces must tell staff about
+    the local committee.
+  documents:
+  - committee order
+  - policy
+  - training record
+  - yearly report
+  checks:
+  - an outside member is on the committee
+  - the presiding officer is a senior woman employee
+  authority: Ministry of Women and Child Development
+  law: Sexual Harassment of Women at Workplace Act 2013
+  source: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2227013&reg=3&lang=2
+  quote: Mandatory for workplaces with 10 or more employees
+  seen: '2026-12-29'
+- id: posh_small
+  when: staff>=1 & staff<10
+  stage: hire
+  title: Tell staff how to report sexual harassment
+  do: Display the district local committee's contact and a written policy.
+  documents:
+  - policy
+  - notice with contact
+  checks:
+  - the contact number works
+  authority: District officer
+  law: Sexual Harassment of Women at Workplace Act 2013
+  source: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2227013&reg=3&lang=2
+  quote: workplaces with fewer than 10 employees or complaints against the employer
+  seen: '2026-12-29'
+- id: epf
+  when: staff>=20
+  stage: hire
+  title: Register for provident fund
+  do: Register and pay monthly. The wage limit changed to Rs 25,000 on 17 September 2026.
+  documents:
+  - EPF registration
+  - monthly returns
+  checks:
+  - everyone within the wage limit is enrolled
+  authority: EPFO
+  law: Code on Social Security 2020 chapter III
+  source: https://www.labour.gov.in/static/uploads/2026/12/c04cb2d8b2c5c0cf867ffa37f23f7f43.pdf
+  quote: The wage ceiling has been revised to INR 25000
+  seen: '2026-12-29'
+- id: grievance_staff
+  when: staff>=20
+  stage: hire
+  title: Form a grievance committee for workers
+  do: Form the committee with equal members from both sides.
+  documents:
+  - committee order
+  - grievance register
+  checks:
+  - the committee has no more than 10 members
+  authority: Labour department
+  law: Industrial Relations Code 2020 section 4
+  source: https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf
+  quote: Every industrial establishment employing 20 or more workers must constitute one or more Grievance Redressal Committees
+  seen: '2026-12-29'
+- id: creche
+  when: staff>=50
+  stage: hire
+  title: Provide a creche facility
+  do: Provide or share a creche.
+  documents:
+  - creche arrangement proof
+  checks:
+  - parents have been told in writing
+  authority: Labour department
+  law: Code on Social Security 2020 chapter VI
+  source: https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf
+  quote: Employers must provide a crèche facility in every establishment employing 50 or more employees
+  seen: '2026-12-29'
+- id: young
+  when: staff>=1
+  stage: hire
+  title: Check age and right to work
+  do: Employ no child. Check limits on adolescent work, night work and foreign workers.
+  documents:
+  - age proof
+  - identity proof
+  checks:
+  - age proof is seen before the first day
+  authority: Labour department
+  law: Child and Adolescent Labour Act 1986
+  source: https://labour.gov.in/
+- id: contractors
+  when: freelancers
+  stage: hire
+  title: Use written freelancer agreements
+  do: Write scope, fee, tax deduction, ownership of work, confidentiality and data access.
+  documents:
+  - freelancer agreement
+  - PAN
+  - invoice
+  - tax deduction working
+  checks:
+  - the person is not really an employee
+  - tax is deducted where the limits are met
+  authority: Income Tax Department
+  law: Indian Contract Act 1872; Income-tax Act 2025
+  source: https://www.incometax.gov.in/
+- id: gst_returns
+  when: gst_registered
+  stage: regular
+  title: File GST returns and pay on time
+  do: Use the finance and GST desks for sales, purchase match and payment. File nil returns too.
+  documents:
+  - return receipts
+  - reconciliation
+  - payment proof
+  checks:
+  - sales match books, invoices and gateway
+  - credit is only what is allowed
+  authority: CBIC
+  law: CGST Act 2017
+  source: https://www.gst.gov.in/
+- id: income_tax
+  when: '*'
+  stage: regular
+  title: Pay advance tax and file the income tax return
+  do: Estimate tax each quarter, pay on time, check the tax statement and file the return.
+  documents:
+  - computation
+  - payment proof
+  - return acknowledgement
+  checks:
+  - every bank account and income source is included
+  authority: Income Tax Department
+  law: Income-tax Act 2025
+  source: https://www.incometax.gov.in/
+- id: tds
+  when: freelancers | staff>=1 | company | premises
+  stage: regular
+  title: Deduct, deposit and report tax on payments
+  do: Check each payment type against the current limits. Deposit and file statements on time.
+  documents:
+  - deduction working
+  - payment proof
+  - statements
+  - certificates
+  checks:
+  - each payee's PAN is checked
+  - every month is closed
+  authority: Income Tax Department
+  law: Income-tax Act 2025 section 393
+  source: https://www.incometax.gov.in/
+- id: prof_tax
+  when: staff>=1 | professional | company
+  stage: regular
+  title: Check profession tax in your state
+  do: Check the employer and the owner separately in rules/india/state.yaml.
+  documents:
+  - applicability note
+  - registration
+  - payment proof
+  checks:
+  - the local body is checked where it collects the tax
+  authority: State tax department or local body
+  law: State profession tax law
+  source: https://www.india.gov.in/
+- id: books
+  when: '*'
+  stage: regular
+  title: Keep books and proof for the legal period
+  do: Keep sales, purchases, bank, stock and tax records with a backup.
+  documents:
+  - books of account
+  - backup check
+  checks:
+  - a random bill can be found within 5 minutes
+  authority: Income Tax Department and CBIC
+  law: CGST Act 2017 section 35; Income-tax Act 2025
+  source: https://cbic-gst.gov.in/
+- id: renewals
+  when: '*'
+  stage: regular
+  title: Renew every licence before it ends
+  do: Keep one register with number, address, start, end and owner. Start renewals early.
+  documents:
+  - licence register
+  checks:
+  - no licence is past its end date
+  authority: Each issuing authority
+  law: Each licence's own rules
+  source: https://www.india.gov.in/
+  practice: true
+- id: company_year
+  when: company
+  stage: regular
+  title: Complete the company's yearly filings
+  do: Hold board and yearly meetings, get accounts audited and file accounts, yearly return and director details.
+  documents:
+  - audited accounts
+  - minutes
+  - filing receipts
+  checks:
+  - each filing has a receipt and a date
+  authority: Ministry of Corporate Affairs
+  law: Companies Act 2013
+  source: https://www.mca.gov.in/
+- id: llp_year
+  when: llp
+  stage: regular
+  title: Complete the LLP's yearly filings
+  do: File the yearly return and the statement of accounts. Check whether an audit applies.
+  documents:
+  - yearly return
+  - statement of accounts
+  checks:
+  - both filings have receipts
+  authority: Ministry of Corporate Affairs
+  law: LLP Act 2008
+  source: https://www.mca.gov.in/
+- id: msme_pay
+  when: '*'
+  stage: regular
+  title: Pay small suppliers on time
+  do: Mark which suppliers are micro or small and pay within the legal period.
+  documents:
+  - supplier Udyam status
+  - payment ageing
+  checks:
+  - no bill is past the legal period
+  authority: Ministry of MSME
+  law: MSMED Act 2006 sections 15 and 16
+  source: https://samadhaan.msme.gov.in/
+- id: trademark
+  when: brand_owner | advertises
+  stage: change
+  title: Protect the brand
+  do: File the trade mark in the right classes and watch for objections and copies.
+  documents:
+  - application receipt
+  - use evidence
+  - watch log
+  checks:
+  - the owner on the application is the business
+  authority: Trade Marks Registry
+  law: Trade Marks Act 1999
+  source: https://ipindia.gov.in/
+- id: change_notice
+  when: '*'
+  stage: change
+  title: Tell each authority when facts change
+  do: A new address, product, owner, state, activity or turnover level can change a duty. Run python3 mwid.py legal again and update each registration.
+  documents:
+  - amended certificates
+  checks:
+  - every certificate shows the current facts
+  authority: Each issuing authority
+  law: Each licence's own rules
+  source: https://www.india.gov.in/
+  practice: true
+- id: insurance_cover
+  when: '*'
+  stage: change
+  title: Review insurance against real risks
+  do: Check fire, stock, transit, product, public, professional, cyber and vehicle cover.
+  documents:
+  - policy list
+  - quotation comparison
+  checks:
+  - the insured activity and address match reality
+  authority: IRDAI
+  law: Insurance contract terms
+  source: https://irdai.gov.in/
+  practice: true
+- id: notice_reply
+  when: '*'
+  stage: trouble
+  title: Answer every official or legal notice on time
+  do: Record the date received, last date, facts and evidence. Get a professional before replying.
+  documents:
+  - notice
+  - reply
+  - proof of filing
+  checks:
+  - the last date is in the calendar the same day
+  authority: The authority that sent it
+  law: The law named in the notice
+  source: https://www.india.gov.in/
+  practice: true
+- id: complaint
+  when: '*'
+  stage: trouble
+  title: Handle complaints and unsafe products
+  do: Record, investigate, refund, repair or recall. Preserve evidence.
+  documents:
+  - complaint register
+  - recall record
+  checks:
+  - a safety complaint stops sales of that batch until checked
+  authority: Department of Consumer Affairs
+  law: Consumer Protection Act 2019
+  source: https://consumeraffairs.gov.in/
+- id: data_breach
+  when: personal_data
+  stage: trouble
+  title: Respond to a data breach
+  do: Contain it, preserve logs, check reporting duties to CERT-In, the Data Protection Board and customers.
+  documents:
+  - incident record
+  - reports sent
+  checks:
+  - the time of discovery is recorded
+  authority: CERT-In and the Data Protection Board
+  law: CERT-In directions; Digital Personal Data Protection Act 2023
+  source: https://www.cert-in.org.in/
+- id: food_return
+  when: food & (maker | imports | food_packed)
+  stage: regular
+  title: File the food business yearly return and pay renewal on time
+  do: Check which licence holders must file the yearly production return, its form and last date.
+  documents:
+  - return receipt, or a note why it does not apply
+  checks:
+  - quantities match the batch records
+  authority: FSSAI
+  law: Licensing and Registration Regulations 2011
+  source: https://www.fssai.gov.in/
+- id: food_board
+  when: food & (premises | food_service)
+  stage: first_sale
+  title: Display the licence and the food safety board
+  do: Show the licence and the food safety display board for this kind of place where customers can see them.
+  documents:
+  - photo of the display
+  checks:
+  - the number, colour and size follow the current order
+  authority: FSSAI
+  law: FSSAI display board order; Licensing conditions
+  source: https://www.fssai.gov.in/
+- id: eating_house
+  when: food_service & premises
+  stage: place
+  title: Check police eating house and local health permission
+  do: Ask whether the city or state needs an eating house registration, health licence or outdoor seating permission.
+  documents:
+  - registration or written answer
+  checks:
+  - the seating count and hours match the permission
+  authority: State police and municipality
+  law: State police law; municipal health rules
+  source: https://www.india.gov.in/
+- id: cosmetic_records
+  when: cosmetic & maker
+  stage: each_sale
+  title: Keep cosmetic batch and test records
+  do: Record materials, batch, test and release for every batch and pay the licence retention fee when due.
+  documents:
+  - batch record
+  - test record
+  - retention fee receipt
+  checks:
+  - every pack can be traced to a tested batch
+  authority: State Licensing Authority
+  law: Cosmetics Rules 2020
+  source: https://cdsco.gov.in/
+- id: hallmark_show
+  when: jewellery
+  stage: first_sale
+  title: Display the jeweller certificate and offer testing
+  do: Display the registration, a magnifying glass and purity details, and print hallmark charges on the bill.
+  documents:
+  - photo of the display
+  - bill sample
+  checks:
+  - weight, purity, making charge and hallmark charge are separate
+  authority: BIS
+  law: BIS (Hallmarking) Regulations 2018
+  source: https://www.bis.gov.in/
+- id: wildlife
+  when: exports | imports | animals
+  stage: product
+  title: Check wildlife and plant material rules
+  do: Check whether any wood, shell, feather, leather, ivory, coral, plant or live animal needs a wildlife or plant health permit.
+  documents:
+  - species list
+  - permit or certificate, if needed
+  checks:
+  - the species name of each natural material is known
+  authority: Wildlife Crime Control Bureau and plant quarantine
+  law: Wild Life (Protection) Act 1972; plant quarantine rules
+  source: https://wccb.gov.in/
+- id: farm_records
+  when: farm_input
+  stage: each_sale
+  title: Keep farm input registers and price display
+  do: Display stock and price, give a bill with batch number and send the stock returns that apply.
+  documents:
+  - stock register
+  - sale register
+  - returns
+  - photo of the display
+  checks:
+  - every sale shows the batch and buyer
+  authority: State agriculture department
+  law: Seeds, fertiliser and insecticide law
+  source: https://agriwelfare.gov.in/
+- id: bio_report
+  when: bio_waste
+  stage: regular
+  title: File the yearly bio-medical waste report
+  do: Keep daily records and send the yearly report on time.
+  documents:
+  - yearly report
+  - daily record
+  - accident record
+  checks:
+  - bag counts match the handover slips
+  authority: State Pollution Control Board
+  law: Bio-Medical Waste Management Rules 2016
+  source: https://cpcb.nic.in/
+- id: radiation
+  when: health_service
+  stage: place
+  title: Check X-ray and radiation approval
+  do: If any X-ray, dental X-ray or CT is used, get the approval, layout and safety checks before use.
+  documents:
+  - approval
+  - quality test
+  - safety officer record, or a note that none is used
+  checks:
+  - staff wear dose badges where required
+  authority: Atomic Energy Regulatory Board
+  law: Atomic Energy (Radiation Protection) Rules 2004
+  source: https://www.aerb.gov.in/
+- id: ayush_gmp
+  when: ayush
+  stage: product
+  title: Meet good manufacturing practice for AYUSH products
+  do: Meet the Schedule T conditions, use named standards and keep batch records. Check whether the item is really a food.
+  documents:
+  - good manufacturing certificate
+  - batch record
+  - classification note
+  checks:
+  - the product is not sold as both a food and a medicine
+  authority: State AYUSH authority
+  law: Drugs Rules 1945 Schedule T and rule 161
+  source: https://ayush.gov.in/
+- id: plastic_maker
+  when: factory_like | packs
+  stage: product
+  title: Check registration as a plastic or packaging maker
+  do: If you make plastic goods, bags or packaging, check registration, thickness, marking and responsibility targets.
+  documents:
+  - registration, or a note why not
+  checks:
+  - recycled content and markings follow the current rules
+  authority: Central or State Pollution Control Board
+  law: Plastic Waste Management Rules 2016
+  source: https://cpcb.nic.in/
+- id: vehicle_records
+  when: vehicles_sale & used_goods
+  stage: each_sale
+  title: Keep used vehicle registers and tell the authority
+  do: Record every vehicle taken in, test drive, handover and transfer, and file the online intimation.
+  documents:
+  - vehicle register
+  - trip register
+  - handover intimation
+  checks:
+  - no vehicle is used except for allowed trips
+  authority: State transport department
+  law: Central Motor Vehicles Rules 1989, used vehicle dealer rules
+  source: https://parivahan.gov.in/
+- id: spa_rules
+  when: salon
+  stage: place
+  title: Check spa and massage permission
+  do: If massage or spa service is offered, check local permission, staff verification, therapist proof, register and camera rules.
+  documents:
+  - permission or written answer
+  - staff verification
+  - therapist certificates
+  checks:
+  - private rooms, hours and registers follow the local order
+  authority: Municipality and police
+  law: State and city spa guidelines
+  source: https://www.india.gov.in/
+- id: animal_records
+  when: animals
+  stage: regular
+  title: Keep animal registers and send the yearly report
+  do: Record purchase, sale, health and death of animals and send the yearly report where it applies.
+  documents:
+  - animal registers
+  - vet records
+  - yearly report
+  checks:
+  - every animal has a source and a health record
+  authority: State Animal Welfare Board
+  law: Prevention of Cruelty to Animals (Pet Shop) Rules 2018
+  source: https://awbi.gov.in/
+- id: medicine_records
+  when: medicine
+  stage: each_sale
+  title: Keep medicine registers and prescriptions
+  do: Keep purchase and sale records, the special registers for listed medicines, prescriptions and cold storage logs.
+  documents:
+  - purchase and sale records
+  - special registers
+  - temperature log
+  - licence display
+  checks:
+  - every restricted sale has a prescription and a pharmacist
+  authority: State drugs control department
+  law: Drugs Rules 1945 rule 65
+  source: https://cdsco.gov.in/
+- id: overseas_jobs
+  when: staffing
+  stage: set_up
+  title: Check overseas recruitment registration
+  do: Sending workers abroad needs separate registration, security, fee limits and online returns.
+  documents:
+  - registration, or a note that no overseas jobs are handled
+  checks:
+  - no worker pays more than the legal fee
+  authority: Protector General of Emigrants
+  law: Emigration law
+  source: https://emigrate.gov.in/
+- id: scrap_records
+  when: waste_business
+  stage: each_sale
+  title: Record who sold the scrap
+  do: Record seller identity, vehicle and material. Check local dealer permission and stolen goods rules.
+  documents:
+  - purchase register
+  - seller identity record
+  - permission, if needed
+  checks:
+  - restricted waste is refused
+  authority: State police and Pollution Control Board
+  law: State scrap dealer law; Hazardous Waste Rules 2016
+  source: https://cpcb.nic.in/
+- id: trek_rules
+  when: travel
+  stage: place
+  title: Get adventure, forest and protected area permits
+  do: Check activity registration, guide certificates, route permits, group insurance and rescue plan for each trip.
+  documents:
+  - activity registration
+  - permits
+  - insurance
+  - rescue plan
+  checks:
+  - permits cover the exact route and dates
+  authority: State tourism and forest departments
+  law: State adventure tourism rules; Wild Life (Protection) Act 1972
+  source: https://tourism.gov.in/
+- id: closing
+  when: '*'
+  stage: close
+  title: Close or hand over properly
+  do: Settle staff, suppliers, customers, tax and loans. Cancel or transfer each registration and keep records.
+  documents:
+  - closure checklist
+  - cancellation orders
+  - final returns
+  checks:
+  - no registration is left running
+  - records have a keeper
+  authority: Each issuing authority
+  law: Each registration's own closing rules
+  source: https://www.india.gov.in/
+  practice: true

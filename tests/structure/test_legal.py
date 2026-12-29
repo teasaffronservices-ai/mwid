@@ -1,0 +1,266 @@
+"""The kind of business must bring up every duty, and no duty may close on a promise."""
+import ast
+from datetime import timedelta
+import io
+import json
+from contextlib import redirect_stdout
+from pathlib import Path
+import sys
+from tempfile import TemporaryDirectory
+import unittest
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
+import desk  # noqa: E402
+import flow  # noqa: E402
+import legal  # noqa: E402
+import refresh_rules  # noqa: E402
+import work  # noqa: E402
+
+DATA = legal.load()
+TODAY = refresh_rules.india_today()
+OFFICIAL = "https://www.example.gov.in/act"
+PAGE = "No person shall start this trade without a licence from the authority. " * 8
+
+# What a careful adviser would never leave out, written before the engine was run.
+MUST = {
+    "I make pickle at home and sell it online": "food_licence food_label food_test food_bill food_return gst pan",
+    "I run a small cafe": "food_licence food_hygiene food_board fire eating_house",
+    "I sell handmade soap": "cosmetic_make cosmetic_label cosmetic_records",
+    "I import toys": "toys_mark bis iec import_docs trade_policy pack_reg",
+    "I give stock market tips": "sebi",
+    "I am a fitness influencer": "influencer health_creator rights",
+    "I run a coaching centre": "coaching_ads coaching_reg fire children_safety",
+    "I sell gold jewellery": "hallmark hallmark_show aml_jewel",
+    "I run a homestay": "lodge fire",
+    "I am a wedding DJ": "music performer_rules event_perm",
+    "I run a taxi booking app": "aggregator transport_rules market_owner",
+    "I refurbish old phones and sell them online": "ewaste used_goods_rules electronics_crs wireless",
+    "I run a security guard agency": "psara",
+    "I export handicrafts": "iec export_docs trade_policy wildlife",
+    "I sell pesticides and seeds": "farm_licence farm_records",
+    "I run a dental clinic": "clinic_reg bio_waste bio_report radiation profession_reg",
+    "I sell herbal churna": "ayush_licence ayush_gmp health_claims",
+    "I give small loans": "lend",
+    "I am a property broker": "rera",
+    "I run a playschool": "childcare_rules children_safety fire",
+    "I manufacture plastic buckets": "pollution fire plastic_maker factory",
+    "I shoot weddings with a drone": "drone_rules film_perm rights",
+    "I sell second hand cars": "vehicle_trade used_goods_rules vehicle_records",
+    "I run an online quiz game": "game_rules",
+    "I write a news blog": "news_rules rights",
+    "I run a beauty salon": "salon_rules spa_rules",
+    "I run a pet shop": "animal_rules animal_records",
+    "I run a pharmacy": "medicine_licence medicine_records",
+    "I run a placement agency": "staffing_rules overseas_jobs",
+    "I organise treks": "travel_rules trek_rules",
+    "I collect scrap": "waste scrap_records",
+}
+
+
+def page(text=PAGE, status=200):
+    return lambda url, page=None, force_ocr=False: (status, text, 0)
+
+
+def state(*kinds, **facts):
+    return dict(legal.blank(), kinds=list(kinds), facts=facts)
+
+
+def status(current, today=TODAY):
+    return {r["id"]: r["status"] for r in legal.assess(DATA, current, today)[0]}
+
+
+class Coverage(unittest.TestCase):
+    def test_31_businesses_bring_up_their_own_duties(self):
+        for text, must in MUST.items():
+            with self.subTest(business=text):
+                kinds = legal.suggest(text, DATA["kinds"])
+                self.assertTrue(kinds)
+                self.assertEqual(set(must.split()) - set(status(state(*kinds))), set())
+
+    def test_nothing_is_dropped_while_a_fact_is_unknown(self):
+        self.assertEqual(len(status(state())), len(DATA["duties"]))
+        self.assertEqual(status(state("packaged_food_maker"))["epf"], "ask")
+        self.assertNotIn("epf", status(state("packaged_food_maker", staff=19)))
+        self.assertIn("epf", status(state("packaged_food_maker", staff=20)))
+        self.assertNotIn("sebi", status(state("packaged_food_maker")))
+        self.assertIn("sebi", status(state("packaged_food_maker", investment_advice=True)), "the founder's answer wins")
+
+    def test_every_reference_resolves(self):
+        names = set(DATA["ask"]) | DATA["sector"]
+        self.assertEqual(len({d["id"] for d in DATA["duties"]}), len(DATA["duties"]))
+        for duty in DATA["duties"]:
+            with self.subTest(duty=duty["id"]):
+                self.assertIn(duty["stage"], DATA["stages"])
+                self.assertTrue(duty["documents"] and duty["checks"] and duty["law"])
+                host = urlsplit(duty["source"]).hostname
+                self.assertTrue(host.endswith((".gov.in", ".nic.in", ".org.in", "crsbis.in")), host)
+                if duty["when"] != "*":
+                    text = duty["when"].replace("!", " not ").replace("&", " and ").replace("|", " or ").strip()
+                    used = {n.id for n in ast.walk(ast.parse(text, mode="eval")) if isinstance(n, ast.Name)}
+                    self.assertLessEqual(used, names)
+        for kind in DATA["kinds"].values():
+            self.assertLessEqual(set(kind["is"]), names)
+
+    def test_condition_language(self):
+        check = lambda text, **facts: legal.evaluate(text, facts)[0]
+        self.assertEqual([check("a & b", a=True), check("a & b", a=False), check("a | b", a=True), check("!a", a=False)], [None, False, True, True])
+        self.assertEqual([check("staff>=10", staff=9), check("staff>=10", staff=10), check("staff>=1 & staff<10", staff=10)], [False, True, False])
+        self.assertEqual(legal.evaluate("a & (b | c)", {"a": True, "b": False})[1], {"c"})
+
+
+class Gates(unittest.TestCase):
+    def setUp(self):
+        self.state = state("packaged_food_maker", staff=0)
+
+    def confirm(self, key, quote="shall start this trade without a licence", source=OFFICIAL, fetch=page()):
+        return legal.confirm(DATA, self.state, key, quote, source, today=TODAY, fetch=fetch)
+
+    def close(self, key, checks=None, proof="Certificate in the licence folder", **more):
+        duty = legal.find(DATA, key)
+        notes = [f"check number {n} seen on paper" for n, _ in enumerate(duty["checks"])] if checks is None else checks
+        legal.done(DATA, self.state, key, proof, notes, today=TODAY, **more)
+
+    def test_a_duty_needs_its_source_its_papers_and_each_check(self):
+        with self.assertRaisesRegex(ValueError, "first read the official page"):
+            self.close("food_label")
+        with self.assertRaises(ValueError):
+            self.confirm("food_label", "small sellers do not need any licence")
+        with self.assertRaisesRegex(ValueError, "official government"):
+            self.confirm("food_label", source="https://blog.example.com/a")
+        self.assertTrue(self.confirm("food_label")["code_checked"])
+        for bad in ({"proof": "yes"}, {"checks": []}, {"checks": ["all is fine now"] * 2}, {"expires": TODAY.isoformat()}):
+            with self.assertRaises(ValueError):
+                self.close("food_label", **bad)
+        self.close("food_label", expires=(TODAY + timedelta(days=200)).isoformat())
+        self.assertEqual(status(self.state)["food_label"], "done")
+
+    def test_expiry_renewal_and_old_readings_come_back(self):
+        self.confirm("food_label")
+        self.close("food_label", expires=(TODAY + timedelta(days=80)).isoformat())
+        self.assertEqual(status(self.state, TODAY + timedelta(days=30))["food_label"], "renew")
+        self.assertEqual(status(self.state, TODAY + timedelta(days=81))["food_label"], "expired")
+        self.confirm("food_test")
+        self.close("food_test")
+        self.assertEqual(status(self.state, TODAY + timedelta(days=legal.CONFIRM_DAYS + 1))["food_test"], "confirm")
+
+    def test_a_law_that_changed_on_its_page_reopens_the_duty(self):
+        self.confirm("food_label")
+        self.close("food_label")
+        tomorrow = TODAY + timedelta(days=1)
+        legal.refresh(DATA, self.state, tomorrow, page())
+        self.assertEqual(status(self.state, tomorrow)["food_label"], "done")
+        legal.refresh(DATA, self.state, tomorrow, page("A new rule replaces the earlier one from today. " * 10))
+        self.assertEqual(status(self.state, tomorrow)["food_label"], "confirm")
+        legal.refresh(DATA, self.state, tomorrow, page("", 503))
+        self.assertEqual(status(self.state, tomorrow)["food_label"], "done", "a page that is down is not a change")
+
+    def test_skipping_needs_a_reason_and_official_words(self):
+        with self.assertRaises(ValueError):
+            legal.skip(DATA, self.state, "food_test", "not needed", "shall start this trade without a licence", OFFICIAL, TODAY, page())
+        legal.skip(DATA, self.state, "food_test", "The rule covers other kinds of food only", "shall start this trade without a licence", OFFICIAL, TODAY, page())
+        self.assertEqual(status(self.state)["food_test"], "not_needed")
+
+    def test_selling_waits_but_filing_does_not(self):
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "work.jsonl"
+            item, _ = flow.start(path, "Get the licence and open the shop", "strategy.direction", 0)
+            for n, step in enumerate(item["steps"]):
+                flow.answer(path, item["id"], step["n"], "done", f"note for step number {n}")
+            stops = legal.blockers(legal.assess(DATA, self.state, TODAY)[0])
+            self.assertTrue(stops)
+            finish = lambda kind: flow.finish(path, item["id"], "ready", kinds=[kind], report={"rules": []}, ledger=Path(folder), own_holds=stops)
+            self.assertIn("Do not sell yet", finish("sell")[0]["note"])
+            self.assertIn("Your yes to file", finish("file")[0]["note"])
+
+    def test_documents_refuse_a_gap(self):
+        with TemporaryDirectory() as folder:
+            folder = Path(folder)
+            for name, spec in DATA["documents"].items():
+                full = {f.rstrip("?"): "text" for f in spec["fields"]}
+                self.assertIn(spec["name"], legal.draft(DATA, name, full, folder).read_text(encoding="utf-8"))
+                must = next(f for f in spec["fields"] if not f.endswith("?"))
+                with self.assertRaisesRegex(ValueError, must):
+                    legal.draft(DATA, name, dict(full, **{must: " "}), folder)
+            with self.assertRaisesRegex(ValueError, "not part"):
+                legal.draft(DATA, "nda", {"colour": "red"}, folder)
+
+
+class DeskTasks(unittest.TestCase):
+    def test_every_task_has_steps_and_a_result(self):
+        inventory = json.loads((ROOT / "docs/task_inventory.json").read_text(encoding="utf-8"))
+        tasks = desk.tasks()
+        self.assertEqual((len(tasks), sum(map(len, tasks.values()))), (51, 204))
+        self.assertEqual(sum(len(rows) for desks in inventory.values() for rows in desks.values()), 204)
+        schemas = desk.tables.schema()
+        for name, rows in tasks.items():
+            for spec in rows:
+                with self.subTest(desk=name, task=spec["task"]):
+                    self.assertGreaterEqual(len(spec["steps"]), 3)
+                    self.assertTrue(spec["gives"])
+                    self.assertTrue(all(j in desk.deskwork.JOBS for j in spec.get("job", [])))
+                    self.assertTrue(all(t in schemas for t in desk.needed_tables(spec)))
+        used = {j for rows in tasks.values() for spec in rows for j in spec.get("job", [])}
+        self.assertEqual(used, set(desk.deskwork.JOBS))
+        settings = {s for j in desk.deskwork.JOBS.values() for s in j["settings"]}
+        self.assertEqual(settings, set(desk.SETTING_LIST()))
+
+    def test_a_task_from_bad_data_to_a_passed_result(self):
+        spec = desk.find("finance.cash-and-payments", "Receivables chase")
+        with TemporaryDirectory() as folder:
+            folder = Path(folder)
+            data, out = folder / "data", folder / "work"
+            go = lambda: desk.verify("W1", spec, TODAY, folder=out, data=data, settings={})
+            self.assertTrue(any("table missing" in e for e in go()))
+            for name in ("invoices", "receipts"):
+                desk.tables.new(name, data)
+            head = (data / "invoices.csv").read_text(encoding="utf-8")
+            (data / "invoices.csv").write_text(head + "I1,2026-13-01,A,,Goa,100,0,0,0,100,2026-12-01,,\n", encoding="utf-8")
+            self.assertTrue(any("2026-13-01" in e for e in go()))
+            (data / "invoices.csv").write_text(head + "I1,2026-11-01,A,,Goa,100,0,0,0,100,2026-12-01,,\n", encoding="utf-8")
+            with (data / "receipts.csv").open("a", encoding="utf-8") as stream:
+                stream.write("R1,2026-12-02,I9,5,upi,\n")
+            errors = go()
+            self.assertTrue(any("no rows" in e for e in errors) and any("problems.csv" in e for e in errors))
+            desk.write(out / "W1/output.csv", ["invoice", "message", "next_date", "stop_when"], [{"invoice": "I1", "message": "x", "next_date": TODAY, "stop_when": "paid"}])
+            form = desk.read_rows(out / "W1/problems.csv")
+            desk.write(out / "W1/problems.csv", list(form[0]), [dict(form[0], action="find the invoice", owner="founder", by=TODAY)])
+            self.assertEqual(go(), [])
+
+    def test_code_steps_and_repeated_notes_are_refused(self):
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "work.jsonl"
+            item, _ = flow.start(path, "Chase late invoices", "finance.cash-and-payments", 2)
+            self.assertIn(item["id"], item["steps"][0]["step"])
+            with self.assertRaisesRegex(ValueError, "only code"):
+                flow.answer(path, item["id"], 1, "done", "I looked at everything")
+            flow.answer(path, item["id"], 2, "done", "matched all open payments")
+            with self.assertRaisesRegex(ValueError, "already used"):
+                flow.answer(path, item["id"], 3, "done", "matched all open payments")
+            self.assertEqual(work.load(path)[item["id"]]["task"], "Receivables chase")
+
+    def test_founder_numbers(self):
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "settings.yaml"
+            for bad in (("minimum_cash", "lots"), ("minimum_cash", "-5"), ("nothing", "1"), ("report_month", "Nov")):
+                with self.assertRaises(ValueError):
+                    desk.set_value(*bad, path)
+            desk.set_value("minimum_cash", "Rs 50,000", path)
+            self.assertEqual(desk.load_settings(TODAY, path)["minimum_cash"], "50000")
+            self.assertNotIn("small_supplier_days", desk.load_settings(TODAY, path), "a legal limit has no opening value")
+
+    def test_scheduled_model_gets_steps_but_no_figures_without_approval(self):
+        spec = desk.find("finance.reporting", "Profit and loss, balance sheet")
+        text = desk.brief(spec, TODAY, share=False)
+        self.assertIn("Do these steps in order", text)
+        self.assertNotIn("Figures worked out", text)
+
+    def test_public_section_names_what_code_could_not_see(self):
+        text = legal.public_section([("a", "reread", "ok"), ("b", "unread", "page did not open")])
+        self.assertIn("Code saw 1 of them", text)
+        self.assertIn("- b: page did not open", text)
+
+
+if __name__ == "__main__":
+    unittest.main()

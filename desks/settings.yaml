@@ -1,0 +1,61 @@
+# Numbers the founder controls. start: MWID's opening value, shown to the founder and easy to change.
+# No start means code stops and asks, because the answer is the founder's own or comes from the law.
+acknowledge_hours: {ask: "Within how many hours is every complaint acknowledged?", start: 48, why: "48 hours in the Consumer Protection (E-Commerce) Rules 2020"}
+resolve_days: {ask: "Within how many days is every complaint settled?", start: 30, why: "1 month in the Consumer Protection (E-Commerce) Rules 2020"}
+ask_after_days: {ask: "How many days after delivery do you ask for a review?", start: 3}
+backup_days: {ask: "How old may a backup be, in days?", start: 1}
+restore_test_days: {ask: "How often is a restore tested, in days?", start: 30}
+cash_available: {ask: "How much cash can be used to pay bills this week?"}
+cash_now: {ask: "How much cash does the business have today?"}
+opening_cash: {ask: "What is the bank and cash balance today?"}
+minimum_cash: {ask: "Below what cash balance do you want a warning?"}
+runway_months_wanted: {ask: "How many months of cash do you want to keep?", start: 6}
+cash_on_delivery: {ask: "Is this parcel cash on delivery? yes or no", start: false}
+cod_limit: {ask: "Above what order value do you not accept cash on delivery?"}
+checkin_days: {ask: "How often do you check in with each person, in days?", start: 30}
+cost_max_age_days: {ask: "How old may a cost price be, in days?", start: 60}
+cost_per_order: {ask: "What does 1 order cost you besides the product: advertising, payment fee, delivery, packing?"}
+minimum_margin_pct: {ask: "What is the lowest margin you accept, in percent of price?"}
+discount_pct: {ask: "What discount do you want to test, in percent?"}
+cover_needed: {ask: "Which kinds of insurance do you need? A list, such as [fire, product, vehicle]"}
+credit_cgst: {ask: "CGST credit carried forward on the portal?"}
+credit_sgst: {ask: "SGST credit carried forward on the portal?"}
+credit_igst: {ask: "IGST credit carried forward on the portal?"}
+credit_use_limit_pct: {ask: "Warn when how much of a credit limit is used, in percent?", start: 70}
+fatigue_drop_pct: {ask: "How far may a click rate fall before a creative is refreshed, in percent?", start: 30}
+gap_minutes: {ask: "How many minutes are needed between bookings?", start: 15}
+high_value: {ask: "Above what amount does a customer problem come straight to you?"}
+home_state: {ask: "In which state is the business registered for GST?"}
+hour_value: {ask: "What is 1 hour of your time worth, in rupees?"}
+look_back_days: {ask: "How many days of competitor history to compare?", start: 30}
+match_days: {ask: "How many days apart may a payment and its bank line be?", start: 3}
+max_cost_per_result: {ask: "What is the most you will pay for 1 order or lead?"}
+max_spend_per_day: {ask: "What is the most you will spend on advertising in 1 day?"}
+minimum_photos: {ask: "How many photos must a listing have?", start: 5}
+minimum_posts: {ask: "How many posts on a weekday before it is judged?", start: 4}
+minimum_reach: {ask: "Below what reach is a post too small to judge?", start: 200}
+minimum_results: {ask: "How many results before a campaign is judged?", start: 10}
+minimum_views: {ask: "How many views before a creative is judged?", start: 1000}
+needed_within_days: {ask: "Within how many days do you need the goods?"}
+quantity_needed: {ask: "How many do you need?"}
+normal_hours_per_day: {ask: "How many normal working hours are in 1 day?", start: 8, why: Check the wage rules of your state}
+overtime_rate_times: {ask: "Overtime is paid at how many times the normal rate?", start: 2, why: "At least twice the normal wage, Code on Wages 2019 section 14"}
+paid_days_in_month: {ask: "Divide a monthly wage by how many days? 30 if weekly offs are inside the wage, 26 if not"}
+parcel_kg: {ask: "What does the parcel weigh, in kg?"}
+zone: {ask: "Which courier zone does it go to?"}
+pay_month: {ask: "Which month is being paid?", start: last_month}
+report_month: {ask: "Which month is being reported?", start: last_month}
+quiet_days: {ask: "After how many days with no scan is a parcel chased?", start: 2}
+refund_days: {ask: "Within how many days do you decide a refund?"}
+repeat_days: {ask: "After how many days does a customer usually buy again?"}
+review_days: {ask: "How often are access and procedures reviewed, in days?", start: 90}
+rule_max_age_days: {ask: "How old may a tax rate or date check be, in days?", start: 30}
+shrink_limit_pct: {ask: "What stock difference needs an investigation, in percent?", start: 2}
+slow_seconds: {ask: "After how many seconds is a page too slow?", start: 3}
+small_supplier_days: {ask: "Within how many days must a micro or small supplier be paid? Read MSMED Act section 15 first"}
+sure_enough_pct: {ask: "How sure must a test result be, in percent?", start: 95}
+trusted_domains: {ask: "Which web addresses are truly yours, your bank's and your tools'? A list"}
+unused_days: {ask: "After how many days without use is a tool or rule reviewed?", start: 60}
+variance_pct: {ask: "How large may a budget gap be before it is explained, in percent?", start: 10}
+wage_check_days: {ask: "How old may a minimum wage check be, in days?", start: 90}
+warn_days: {ask: "How many days ahead do you want a warning?", start: 30}

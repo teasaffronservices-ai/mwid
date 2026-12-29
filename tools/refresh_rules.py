@@ -319,7 +319,8 @@ def main(argv=None):
             report.pop("own_rules"), report.pop("own_holds")
             (args.output / "rules_today.json").write_text(
                 json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-            (args.output / "README.md").write_text(public_page(report), encoding="utf-8")
+            import legal
+            (args.output / "README.md").write_text(public_page(report) + legal.public_section(legal.recheck(legal.load())), encoding="utf-8")
             print(public_page(report).splitlines()[4])
         elif args.command == "read":
             row = record_reading(args.rule, args.quote, args.amendments, args.amendments_source,

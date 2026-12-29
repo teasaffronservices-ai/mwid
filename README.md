@@ -22,6 +22,8 @@ MWID holds what every one-person company needs: 13 departments, 51 desks and the
 | Nothing gets forgotten | Every request ends as done, in progress, needs you, or not possible yet with a date ([work.py](tools/work.py)) |
 | Less approving | Work you approve 5 times unchanged is offered as automatic. Any change comes back to you ([routines.py](tools/routines.py)) |
 | The newest rules, each time you start | Code opens the official pages behind the rules that touch your business and holds anything it cannot confirm ([mwid.py](mwid.py), [today's page](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md)) |
+| Every legal duty for your kind of business | Say what you sell. Code brings up the duties, papers and checks for it in 12 stages, out of 168 across 69 kinds of business, and blocks selling until the first 5 stages are settled ([legal.py](tools/legal.py)) |
+| Real work in every department | 204 tasks with exact steps. 92 checked calculations read your tables, find mistakes and refuse a result with gaps ([deskwork.py](tools/deskwork.py), [work.yaml](desks/work.yaml)) |
 | No important step skipped | Each request gets its desk's steps as a checklist. It cannot close while one is open ([flow.py](tools/flow.py)) |
 | Rules for your own trade | 15 questions answered from official pages, with a hold on anything unsettled ([own_rules.py](tools/own_rules.py)) |
 | Everything switched on | One command turns on all 51 desks with your own model ([start.py](tools/start.py)) |

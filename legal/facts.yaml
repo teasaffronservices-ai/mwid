@@ -1,0 +1,43 @@
+# Facts that decide which duties apply. sector: decided by the kind of business.
+# ask: asked only when an unsettled duty depends on it. Code never guesses an answer.
+ask:
+  goods: Do you sell physical goods?
+  services: Do you sell services or work done for a client?
+  food: Is anything you sell eaten or drunk?
+  online: Do you sell or take orders through your own website, app or social media?
+  marketplace: Do you sell through a marketplace run by someone else?
+  imports: Do you sell anything made outside India, or bring goods in from abroad?
+  exports: Do you sell goods to customers outside India?
+  company: Is the business a registered company?
+  llp: Is the business a limited liability partnership (LLP)?
+  partnership: Is the business an ordinary partnership of 2 or more people?
+  gst_registered: Do you already have a GST registration?
+  personal_data: Do you keep customer names, numbers, addresses or other personal data?
+  staff: How many people work for you, not counting yourself? Give a number, 0 if none.
+  freelancers: Do you pay freelancers or contractors?
+  premises: Do you work from a shop, office, kitchen, workshop or other place that is not only your home?
+  maker: Do you make, assemble or process what you sell, or get it made under your own brand?
+  packs: Do you put goods into packs before the customer sees them?
+  brand_owner: Is your own brand name on what you sell?
+  plastic_packaging: Is any of your packaging plastic?
+  weighs: Do you sell anything by weight, length or volume, or use a scale or meter with customers?
+  advertises: Do you advertise, post offers or make claims about what you sell?
+  bulk_messages: Do you send promotional SMS or calls to many people?
+  user_content: Can other people post content on your website or app?
+  ai_content: Do you publish realistic pictures, voices or videos made or changed with AI?
+  subscriptions: Do you charge customers again automatically?
+  for_children: Are your customers or users under 18?
+  plays_music: Do you play or perform recorded or live music in public, at an event or in your premises?
+  vehicles: Does the business own or run vehicles?
+  pollutes: Does the work create smoke, waste water, chemical waste or loud noise?
+  land_or_building: Will you build, or change what a building is used for?
+  marketplace_owner: "Does your website or app connect customers with other sellers, drivers, hosts or service providers?"
+  used_goods: Is anything you sell second-hand or refurbished?
+  bis_product: "Is anything you sell electrical, electronic, a toy, footwear, a helmet, a cooker, steel or cement? These may need a compulsory standard mark"
+  sensitive_data: Do you hold health, financial or identity records of customers?
+sector: [food_packed, food_service, animal_food, packaged_water, alcohol, tobacco, cosmetic, ayush, supplement, medicine,
+  medical_device, health_service, bio_waste, professional, textile, toys, electronics, repair,
+  jewellery, publishing, chemical, farm_input, farm, animals, vehicles_sale, factory_like, software,
+  online_game, promotes_others, publishes, news, makes_ads, films, drone, events, performer, coaching, childcare, fitness,
+  salon, investment_advice, lending, insurance, payments, real_estate, construction, solar, lodging, travel, transport,
+  logistics, rental, staffing, security_agency, cleaning, waste_business, direct_selling, franchise, nonprofit, dangerous_goods]

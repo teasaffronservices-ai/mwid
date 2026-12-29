@@ -49,15 +49,19 @@ def open_steps(item):
     return [step for step in item.get("steps", []) if step["result"] is None]
 
 
-def open_request(path, desk, text, steps=None):
+def next_id(path):
+    return f"W{len(load(path)) + 1:04d}"
+
+
+def open_request(path, desk, text, steps=None, task=None):
     if desk not in desks():
         raise ValueError(f"no desk called {desk}. If no desk fits, open it for strategy.direction and "
                          "follow the new capability steps in docs/PLAN.md section 7")
     if not text.strip():
         raise ValueError("write down what the founder asked")
-    return append(path, {"id": f"W{len(load(path)) + 1:04d}", "desk": desk,
+    return append(path, {"id": next_id(path), "desk": desk,
                          "request": text.strip(), "state": "in_progress", "note": "", "by": None,
-                         **({"steps": steps} if steps else {})})
+                         **({"steps": steps} if steps else {}), **({"task": task} if task else {})})
 
 
 def set_state(path, key, state, note="", by=None, today=None, gated=False):

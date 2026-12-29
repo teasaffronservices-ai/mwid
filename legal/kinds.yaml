@@ -1,0 +1,72 @@
+# What kind of business is it? Code matches the founder's own words, then the founder confirms.
+# is: facts that are true for this kind. Sector facts not listed are taken as no once the founder confirms.
+# words: everyday words. A phrase in quotes style (two words) must appear together.
+packaged_food_maker: {name: Makes or packs food or drinks, is: [goods, food, maker, packs, food_packed], words: food snack pickle bakery bake cake biscuit chocolate sweets spice jam sauce juice beverage drink papad namkeen honey powder}
+restaurant: {name: "Restaurant, cafe, cloud kitchen, caterer or food stall", is: [goods, food, food_service, premises], words: restaurant cafe kitchen canteen caterer catering tiffin mess dhaba stall truck eatery meals}
+food_seller: {name: Sells food made by others, is: [goods, food], words: grocery kirana supermarket provision fruits vegetables wholesale}
+milk_meat_fish: {name: "Dairy, meat, poultry or fish", is: [goods, food, animal_food], words: dairy milk meat chicken mutton fish poultry egg eggs butcher paneer ghee}
+packaged_water: {name: Packaged drinking water, is: [goods, food, maker, packs, food_packed, bis_product, packaged_water], words: water mineral bottled}
+alcohol: {name: Makes or sells alcohol, is: [goods, food, alcohol, premises], words: alcohol wine beer liquor bar brewery pub spirits}
+tobacco: {name: Tobacco products, is: [goods, tobacco], words: tobacco cigarette cigar bidi hookah pan}
+cosmetics_maker: {name: "Makes soap, skin, hair or beauty products", is: [goods, cosmetic, maker, packs], words: soap cosmetic cosmetics skincare shampoo cream lotion lipstick beauty balm serum perfume}
+cosmetics_seller: {name: Sells beauty products made by others, is: [goods, cosmetic], words: cosmetic cosmetics beauty makeup}
+ayurveda: {name: "Ayurvedic, herbal or other traditional medicine", is: [goods, ayush, packs], words: ayurvedic ayurveda herbal unani siddha homeopathic churna}
+supplements: {name: "Health supplements, protein or nutrition products", is: [goods, food, packs, food_packed, supplement], words: supplement supplements protein vitamin nutraceutical nutrition gummies}
+medicine_seller: {name: Pharmacy or medicine sales, is: [goods, medicine, premises], words: pharmacy medical medicine medicines chemist drug}
+medical_devices: {name: Medical devices or diagnostic kits, is: [goods, medical_device], words: thermometer oximeter device devices diagnostic surgical mask wheelchair}
+clinic: {name: "Clinic, dental, physiotherapy or diagnostic centre", is: [services, health_service, premises, sensitive_data, bio_waste, professional], words: clinic doctor dentist dental physiotherapy physiotherapist diagnostic pathology lab hospital}
+clothing: {name: "Clothes, textiles or accessories", is: [goods, textile], words: clothes clothing garment garments apparel fashion saree kurta tshirt fabric textile boutique tailor tailoring}
+footwear: {name: Footwear or leather goods, is: [goods, bis_product], words: shoe shoes footwear sandal chappal leather}
+toys: {name: Toys or products for children, is: [goods, toys, bis_product, for_children], words: toy toys game puzzle doll baby}
+electronics: {name: "Electronics, electrical goods or batteries", is: [goods, electronics, bis_product], words: electronics electronic phone phones computer computers mobile charger laptop laptops battery batteries led speaker gadget appliance appliances earphone}
+repair: {name: Repairs products for customers, is: [services, repair], words: repair repairs repairing servicing mechanic garage fix refurbish refurbished}
+used_goods: {name: Sells second-hand or refurbished goods, is: [goods, used_goods], words: used old second refurbish refurbished thrift preloved resale}
+jewellery: {name: Jewellery or precious metal, is: [goods, jewellery], words: jewellery jewelry gold silver diamond ornaments}
+home_goods: {name: "Furniture, decor, kitchenware or handicrafts", is: [goods], words: furniture decor candle candles pottery kitchenware handicraft handmade art paintings gift gifts}
+stationery_books: {name: "Books, printing or stationery", is: [goods, publishing], words: book books printing print stationery publisher publishing magazine newspaper}
+chemicals: {name: "Cleaning products, chemicals or paints", is: [goods, chemical, packs], words: detergent cleaner cleaning phenyl chemical chemicals paint sanitizer sanitiser disinfectant}
+farm_inputs: {name: "Seeds, fertiliser or pesticide", is: [goods, farm_input], words: seed seeds fertiliser fertilizer pesticide insecticide}
+farming: {name: "Farming, nursery or farm produce", is: [goods, farm], words: farm farming farmer nursery plants organic mushroom hydroponic}
+animals: {name: "Pets, pet food or animal care", is: [goods, services, animals], words: pet pets dog cat grooming veterinary aquarium}
+vehicles_sale: {name: Sells vehicles or auto parts, is: [goods, vehicles_sale], words: bike bikes scooter car cars automobile spare}
+reseller: {name: "Shop, trader, reseller or online store for goods made by others", is: [goods], words: shop store retail reseller trader trading distributor wholesaler dropshipping dropship ecommerce resell}
+manufacturer: {name: Any other manufacturing or workshop, is: [goods, maker, premises, factory_like], words: manufacture manufacturing manufacturer factory workshop fabricate fabrication assembly plastic metal}
+importer: {name: Imports goods to sell, is: [goods, imports], words: import imports importer importing imported}
+exporter: {name: Exports goods or services, is: [exports], words: export exports exporter exporting overseas}
+marketplace_owner: {name: Runs a website or app where others sell, is: [services, online, marketplace_owner, user_content, personal_data], words: marketplace aggregator platform listing booking}
+software: {name: "Software, app, website or IT service", is: [services, software], words: software app apps saas website websites developer development coding hosting ai automation chatbot}
+online_games: {name: Online games or e-sports, is: [services, online, software, online_game, for_children], words: gaming esports game games}
+social_platform: {name: "Community, social or video platform where users post", is: [services, online, user_content, personal_data], words: community social forum dating networking}
+creator: {name: "Creator, influencer or paid promotion", is: [services, promotes_others, publishes], words: influencer creator youtube youtuber instagram blogger blog podcast podcaster vlog streamer newsletter}
+news_media: {name: News or current affairs publishing online, is: [services, publishes, news], words: news journalist journalism current affairs}
+agency: {name: "Marketing, design, content or advertising agency", is: [services, makes_ads], words: marketing advertising agency seo branding design designer graphic copywriting content writer}
+photo_video: {name: "Photography, film or video production", is: [services, films], words: photography photographer photo video videographer film editing drone}
+drone: {name: Uses drones, is: [services, drone], words: drone drones aerial}
+events: {name: "Events, weddings, exhibitions or shows", is: [services, events, plays_music], words: event events wedding weddings exhibition concert planner decorator}
+musician: {name: "DJ, music, dance or performance", is: [services, plays_music, performer], words: dj music singer band dance dancer performer}
+coaching: {name: "Coaching, tuition or training", is: [services, coaching, for_children], words: coaching tuition tutor tutoring classes teacher teaching course courses training exam}
+childcare: {name: "Playschool, creche or child care", is: [services, childcare, for_children, premises], words: playschool preschool creche daycare nanny kindergarten}
+fitness: {name: "Gym, yoga or sports training", is: [services, fitness, plays_music], words: gym yoga fitness trainer zumba sports pilates}
+salon: {name: "Salon, spa or beauty service", is: [services, salon, premises], words: salon parlour parlor spa barber hair makeup mehendi tattoo}
+regulated_professional: {name: "Law, accounts, architecture or another registered profession", is: [services, professional], words: lawyer advocate accountant architect ca cs notary auditor}
+consultant: {name: "Freelancer, consultant or other service to clients", is: [services], words: freelance freelancer consultant consulting consultancy advisor virtual assistant translator bookkeeping}
+investment_advice: {name: "Stock tips, investment advice or trading education", is: [services, investment_advice], words: stock stocks investment trading mutual portfolio crypto shares}
+lending: {name: "Loans, credit, chit or deposit schemes", is: [services, lending], words: loan loans lending finance credit chit microfinance deposit}
+insurance: {name: Sells or advises on insurance, is: [services, insurance], words: insurance policy}
+payments: {name: "Collects, holds or moves other people's money", is: [services, payments], words: wallet payment payments remittance escrow}
+real_estate: {name: "Property agent, rentals or developer", is: [services, real_estate], words: property estate broker realtor plots flats builder developer pg}
+construction: {name: "Construction, interiors or contracting", is: [services, construction], words: construction contractor interior interiors civil renovation plumbing plumber electrician carpenter carpentry electrical}
+solar: {name: Solar or energy installation, is: [goods, services, construction, solar], words: solar energy inverter panels}
+hotel: {name: "Hotel, homestay, hostel or guest house", is: [services, lodging, premises, personal_data], words: hotel homestay hostel guest resort airbnb lodge pg villa}
+travel: {name: "Travel agent, tours or trekking", is: [services, travel], words: travel tour tours tourism trek trekking visa ticketing}
+transport: {name: "Taxi, bus or goods transport", is: [services, transport, vehicles], words: taxi cab transport truck trucking bus fleet goods movers packers}
+courier: {name: "Courier, delivery or warehousing", is: [services, logistics], words: courier delivery logistics warehouse warehousing parcel}
+vehicle_rental: {name: Rents vehicles or equipment, is: [services, rental], words: rent rental rentals hire leasing}
+staffing: {name: "Recruitment, staffing or labour supply", is: [services, staffing, personal_data], words: recruitment recruiter staffing manpower placement hr}
+security_agency: {name: Security guards or detective service, is: [services, security_agency], words: security guard guards bouncer detective}
+cleaning: {name: "Cleaning, housekeeping, laundry or pest control", is: [services, cleaning], words: cleaning housekeeping laundry dry pest facility}
+recycling: {name: "Scrap, recycling or waste", is: [goods, services, waste_business], words: scrap recycling recycle waste kabadi ewaste}
+direct_selling: {name: Direct selling or network marketing, is: [goods, direct_selling], words: network mlm direct}
+franchise: {name: Buys or gives a franchise, is: [franchise], words: franchise franchisee}
+nonprofit: {name: "Trust, society or charity", is: [services, nonprofit], words: ngo charity trust foundation society donation nonprofit}
+fuel_fire: {name: "Fuel, gas, fireworks or explosives", is: [goods, dangerous_goods, premises], words: petrol diesel gas lpg cylinder fireworks crackers explosives}

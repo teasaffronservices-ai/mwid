@@ -228,9 +228,9 @@ class GeneralOnly(unittest.TestCase):
     def test_public_instructions_name_no_single_trade(self):
         """A founder's own trade belongs in private files (DECISIONS.md, 29 Dec 2026)."""
         words = re.compile(r"\b(chai|tea|masala|coffee board|tea board|spices board)\b", re.I)
-        folders = [ROOT / name for name in ("playbooks", "org", "rules", "schemas")]
+        folders = [ROOT / name for name in ("playbooks", "org", "rules", "schemas", "legal", "desks")]
         files = [p for f in folders for p in f.rglob("*") if p.suffix in (".md", ".yaml", ".json")]
-        files += [ROOT / "tools" / n for n in ("own_rules.py", "work.py", "routines.py", "start.py", "flow.py", "refresh_rules.py")]
+        files += [ROOT / "tools" / n for n in ("own_rules.py", "work.py", "routines.py", "start.py", "flow.py", "refresh_rules.py", "legal.py", "desk.py", "deskwork.py", "tables.py")]
         files += [ROOT / "mwid.py", ROOT / "onboarding/everyday_words.json", ROOT / "onboarding/rule_scope.json"]
         files += [ROOT / n for n in ("AGENTS.md", "START_HERE.md", "README.md")]
         found = [p.relative_to(ROOT).as_posix() for p in files if words.search(p.read_text(encoding="utf-8"))]
@@ -238,7 +238,8 @@ class GeneralOnly(unittest.TestCase):
 
     def test_private_files_stay_out_of_git(self):
         for path in ("founder/models.yaml", "founder/brief.md", "memory/tax-and-compliance/own-rules.yaml",
-                     "memory/founder-office/work.jsonl", "founder/company.json",
+                     "memory/founder-office/work.jsonl", "founder/company.json", "founder/settings.yaml", "founder/data/invoices.csv",
+                     "memory/tax-and-compliance/legal.json", "drafts/work/W0001/output.csv", "drafts/legal/nda.md",
                      "memory/tax-and-compliance/rules-today.json", "memory/tax-and-compliance/rule-readings.jsonl", "memory/governance/routines.jsonl"):
             result = subprocess.run(["git", "check-ignore", "-q", path], cwd=ROOT)
             self.assertEqual(result.returncode, 0, path)

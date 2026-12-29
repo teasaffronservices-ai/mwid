@@ -1,0 +1,1927 @@
+# How every desk does every task. job: the code in tools/deskwork.py that does the sums and checks.
+# tables: the business records to read. steps: done in order, each with a note. gives: the columns of the result.
+founder-office.chief-of-staff:
+- task: 'Morning brief: what happened, what needs a yes, what is due'
+  job:
+  - approval_queue
+  steps:
+  - Take what happened since the last brief from the work record and ledger, not from memory
+  - List every decision waiting, with amount and last date
+  - List what is due today and in the next 7 days
+  - Put the 3 most important lines first and keep the whole brief under 200 words
+  gives: section:one=happened/needs_yes/due/blocked item source
+- task: 'Evening wrap: done, blocked, tomorrow'
+  job:
+  - promise_check
+  steps:
+  - Check each item planned this morning and mark it done only with proof
+  - For each blocked item name what it waits for
+  - Carry unfinished work to tomorrow with a date
+  gives: section:one=done/blocked/tomorrow item proof
+- task: 'Approval queue: batch every pending yes/no into one message'
+  job:
+  - approval_queue
+  steps:
+  - Join duplicate requests
+  - Order by last date, then money
+  - Write each as a question that can be answered yes or no
+  - Say what happens if the founder says nothing
+  gives: decision recommendation reason cost_of_waiting
+- task: 'Weekly review: numbers, wins, misses, next week''s 3 priorities'
+  job:
+  - goal_gap
+  steps:
+  - Take the numbers from finance, sales and marketing results
+  - Compare each with last week and the goal
+  - Name misses plainly with their cause
+  - Choose exactly 3 priorities for next week, each with an owner and a date
+  gives: kind:one=number/win/miss/priority item proof next_step
+- task: 'Monthly founder letter: how the business really did'
+  job:
+  - profit_and_loss
+  steps:
+  - Take profit, cash and customers from checked results
+  - Say what really caused the change
+  - Name the biggest risk
+  - End with the 1 decision that matters most
+  gives: part:one=result/why/risk/next text proof
+- task: Route any new founder request to the right department
+  steps:
+  - Read the whole request and split it if it holds more than 1 job
+  - Pick the desk with python3 mwid.py ask
+  - Say which facts are missing
+  - Set the date the founder needs it
+  gives: desk why facts_needed last_date:date?
+- task: 'New-capability procedure: research, draft role, test, approve, log'
+  steps:
+  - Say why no desk covers this today
+  - Look for how good companies do it, with sources
+  - Draft the role, limits, inputs and outputs
+  - Test it on 3 cases, including 1 that should be refused
+  - Ask the founder before it is used
+  gives: part:one=need/search/draft_role/test/risk/approval text proof
+founder-office.calendar-and-inbox:
+- task: Triage email and messages into act / reply / ignore
+  job:
+  - scam_check
+  steps:
+  - Run the scam check before opening any link
+  - Put legal, tax, bank and safety messages in act
+  - Hold anything that asks for money, codes or changed bank details
+  - Give each act item a date
+  gives: message group:one=act/reply/ignore/hold reason last_date:date?
+- task: Draft replies in founder's voice
+  tables:
+  - messages
+  steps:
+  - Read the whole thread, not the last message
+  - Use the founder's own words from past replies
+  - Leave out any price, date or promise the founder has not approved
+  - Mark each reply as a draft
+  gives: message reply facts_used promises_made:yes
+- task: Schedule meetings and send reminders
+  job:
+  - meeting_check
+  steps:
+  - Check for clashes and travel time
+  - Offer 2 or 3 times in the other person's time zone
+  - Write the purpose in 1 line
+  - Set reminders 1 day and 1 hour before
+  gives: who purpose start:time end:time place_or_link reminder_sent:yes
+- task: Prepare a one-page brief before every meeting
+  job:
+  - meeting_check
+  steps:
+  - Read past messages, orders and promises with this person
+  - Write what we want from the meeting
+  - List 3 questions to ask
+  - Add the numbers needed, with their source
+  - Keep it to 1 page
+  gives: part:one=who/history/goal/questions/numbers/risk/next text source
+- task: Log promises made in meetings and chase them
+  job:
+  - promise_check
+  steps:
+  - Write each promise in the words used
+  - Give each one an owner and a date
+  - Confirm it with the other person
+  - Chase 2 days before, on the day and 2 days after
+  gives: promise who by:date proof
+founder-office.founder-growth:
+- task: 'Track founder''s time: deep work vs admin'
+  job:
+  - time_split
+  steps:
+  - Check that the log covers a full week
+  - Compare deep work with admin
+  - Name the 3 biggest time losses
+  - Propose 1 thing to stop, 1 to hand over and 1 to automate
+  gives: finding hours:num change expected_hours_back:num
+- task: Suggest one skill or book matched to current bottleneck
+  job:
+  - time_split
+  steps:
+  - Find the 1 limit that slows the business most, with proof
+  - Choose a skill that removes that limit
+  - Offer 1 choice, not a list
+  - Give a first step that takes under 1 hour
+  gives: bottleneck proof skill_or_book why first_step
+- task: Grow the founder profile from answers and decisions
+  tables:
+  - decisions
+  steps:
+  - Use only what the founder said or decided
+  - Write the exact decision it came from
+  - Do not guess mood, health or beliefs
+  - Ask before a pattern changes how desks work
+  gives: learned from_what confidence:one=stated/seen_often/seen_once needs_founder_yes:yes
+- task: Ask the next most useful onboarding question
+  steps:
+  - Look at which held work waits for a fact
+  - Choose the 1 question that frees the most work
+  - Check that it was never answered before
+  - Ask it in 1 line with choices where possible
+  gives: question why_now what_it_unlocks
+strategy.direction:
+- task: Set and review the yearly goal and quarterly targets
+  job:
+  - goal_gap
+  steps:
+  - Read last year's result and the cash position
+  - Set 1 yearly goal and at most 3 quarterly targets
+  - Make each target a number with a date
+  - Check that the targets fit the money and hours available
+  - Name what will not be done
+  gives: goal metric target:num due:date owner check_every
+- task: 'Business model check: who pays, why, margin per unit'
+  job:
+  - unit_margin
+  steps:
+  - Name the exact person who pays
+  - Say why they choose this over their present choice, with their own words
+  - Take margin from code
+  - Check whether customers come back
+  - Name the assumption that would break the model
+  gives: question:one=who_pays/why_us/margin/repeat/risk answer proof
+- task: Kill-or-double-down review of every product and channel
+  job:
+  - profitability
+  steps:
+  - Take contribution from code, after returns and advertising
+  - Look at the trend and not 1 month
+  - Count the founder's hours too
+  - Decide on evidence and write what would change the decision
+  gives: item verdict:one=stop/keep/double number reason
+- task: 'Scenario plan: best, base, worst for next 6 months'
+  job:
+  - scenario_cash
+  steps:
+  - Write 3 cases with different sales, cost and payment delay
+  - Let code find the lowest cash point
+  - Name an early sign for the worst case
+  - Write the action to take when the sign appears
+  gives: case:one=best/base/worst assumption trigger action
+- task: Evaluate a new venture or idea the founder brings
+  job:
+  - idea_rank
+  steps:
+  - Name the customer and the problem
+  - Collect proof that people already pay for a fix
+  - Work out price, cost and break-even with code
+  - Run python3 mwid.py legal for the new activity
+  - Design the smallest test with a pass mark set before it starts
+  gives: part:one=customer/problem/proof/money/law/test/decision text source
+strategy.market-and-competitors:
+- task: Track competitor prices, launches, offers
+  job:
+  - rival_moves
+  steps:
+  - Check the same 5 to 10 competitors every week
+  - Record the price with pack size, link and date
+  - Compare per unit and not per pack
+  - Suggest a response only when customers would really switch
+  gives: competitor change our_move:one=none/watch/respond reason
+- task: Competitor content and ad teardown
+  tables:
+  - competitors
+  steps:
+  - Choose the 5 strongest pieces this week
+  - Write what stops the viewer, what is promised and how it is proved
+  - Read the comments for doubts
+  - Take the idea behind it, never the words, pictures or design
+  gives: link hook offer proof_used gap we_can_use
+- task: 'Customer research: reviews, comments, complaints mining'
+  job:
+  - voice_themes
+  steps:
+  - Collect reviews, comments, complaints and lost deals
+  - Keep the customer's exact words
+  - Group by theme and count
+  - Keep a theme seen once apart from a finding
+  - Send each theme to the desk that can fix it
+  gives: theme count:int quote source action
+- task: Market size and segment refresh
+  steps:
+  - Count real buyers from the bottom up
+  - Check with a second method
+  - Write each assumption and its source
+  - Give a low and a high figure
+  gives: segment people:num spend_each:money yearly_size:money method source checked:date
+- task: 'Opportunity log: new segments, cities, channels, partnerships'
+  job:
+  - idea_rank
+  steps:
+  - Take leads from scouts, customers and competitors
+  - Check law, margin and hours before liking it
+  - Rank by fit and effort
+  - Offer the top 3 with a small first test
+  gives: opportunity proof first_test cost:money pass_mark
+strategy.pricing:
+- task: Unit cost and margin per product kept current
+  job:
+  - unit_margin
+  steps:
+  - Update every cost with its bill and date
+  - Include packing, payment fee, delivery, returns and wastage
+  - Let code work out the margin
+  - Send every product under the floor to the founder
+  gives: product change reason approval_needed:yes
+- task: Price test proposals
+  job:
+  - offer_guard
+  steps:
+  - Choose 1 product and change only the price
+  - Set the pass mark and the stop mark first
+  - Check that the new price is above the safe price
+  - Check pack price, marketplace price and reduced price rules
+  - Run it long enough to judge
+  gives: product old_price:money new_price:money people_needed:int run_days:int pass_mark stop_mark
+- task: Discount and offer guardrails
+  job:
+  - offer_guard
+  steps:
+  - List every discount, free item, coupon and delivery offer that can be used together
+  - Test the worst mix with code
+  - Set the lowest safe price for each product
+  - Check that the claimed earlier price is true
+  gives: offer allowed:yes limit reason
+strategy.funding:
+- task: Cash runway and funding need forecast
+  job:
+  - runway
+  steps:
+  - Use the last 3 closed months
+  - Leave out money that is not yet certain
+  - Let code find the months left
+  - Say when to start raising money or cutting cost, counting the time it takes
+  gives: finding number:num action by:date
+- task: Grants, schemes and loans the business qualifies for
+  job:
+  - grant_fit
+  steps:
+  - Read the rule on the official page, not on a blog
+  - Check each condition against real papers
+  - Mark unknown as check
+  - List the papers and the last date
+  - Never pay an agent who promises approval
+  gives: scheme fits:one=yes/no/check missing last_date:date source_url:url
+- task: Investor update draft (if raising)
+  job:
+  - profit_and_loss
+  steps:
+  - Take numbers only from closed books
+  - Show bad news before good news
+  - Use the same measures every month
+  - End with 1 clear request
+  gives: part:one=result/numbers/good/bad/ask text proof
+- task: Pitch deck and data room upkeep (if raising)
+  tables:
+  - goals
+  - actuals
+  steps:
+  - List every claim in the deck
+  - Attach the proof for each
+  - Check that the deck, books and data room show the same numbers
+  - Remove customer personal data
+  - Log who gets access
+  gives: slide claim number proof_file checked:yes
+brand-and-creative.brand-identity:
+- task: 'Brand book: voice, colours, fonts, logo rules from founder taste test'
+  steps:
+  - Start from the taste test and real customers
+  - Write 3 voice rules with a right and a wrong example
+  - Choose colours and check that text can be read on them
+  - Set clear space, smallest size and wrong uses of the logo
+  - Check rights for each font
+  gives: part:one=promise/voice/colour/font/logo/picture/never rule example contrast_ok:yes?
+- task: Check every outgoing asset against the brand book
+  steps:
+  - Compare name, logo, colour, font, voice and picture style, one by one
+  - Read every word for spelling and price
+  - Check that the claim has proof
+  - Send back with the exact fix
+  gives: asset rule ok:yes fix
+- task: Brand refresh proposal when taste or market shifts
+  job:
+  - voice_themes
+  steps:
+  - Collect proof that the present look fails
+  - List what customers already recognise and keep it
+  - Show 2 directions next to the present one
+  - Count the cost of changing packs, site and registrations
+  gives: change reason cost:money keep risk
+brand-and-creative.design:
+- task: Social graphics and carousels
+  tables:
+  - calendar
+  steps:
+  - Read the goal and 1 message
+  - Get the present size from the platform's own page
+  - Put the main point where it is seen first
+  - Check it at phone size
+  - Export and open every file
+  gives: file width:int height:int text_checked:yes contrast_ok:yes rights_ok:yes alt_text
+- task: Packaging, labels and print files
+  tables:
+  - products
+  steps:
+  - Get the die line from the printer
+  - Place every item from python3 mwid.py legal draft product_label or food_label
+  - Check batch and date space, barcode and text height
+  - Print it at real size and read every word
+  - Get the founder's yes before printing
+  gives: file size_mm colours:one=CMYK/spot/RGB bleed_mm:num barcode_scans:yes legal_checked:yes approved_by
+- task: Photo editing and retouching
+  steps:
+  - Keep the original file
+  - Fix light, dust, crop and colour only
+  - Do not change size, quantity or result of the product
+  - Check skin, hands, edges and text
+  - Check consent of people shown
+  gives: file change true_to_product:yes consent:yes
+- task: Presentation and document design
+  steps:
+  - Write the 1 decision the reader must take
+  - Give each page 1 message
+  - Take every number from a checked result
+  - Check spelling, page numbers and links
+  - Export and open the file
+  gives: page message proof font_size_ok:yes
+- task: Ad creatives in all required sizes
+  tables:
+  - ads
+  steps:
+  - Get the present sizes from the ad platform
+  - Make at least 3 different ideas, not 3 colours
+  - Show product, benefit and proof
+  - Check claims and platform rules
+  - Name each file by idea, size and version
+  gives: file placement width:int height:int claim proof first_line
+brand-and-creative.video-and-audio:
+- task: Reel and short video scripts
+  tables:
+  - voice
+  steps:
+  - Pick 1 viewer, 1 problem and 1 result
+  - Write the first 2 seconds before the rest
+  - Tie every line to a picture that can be filmed
+  - Add proof and 1 next step
+  - Read it aloud with a timer
+  gives: second_from:num second_to:num picture sound text purpose
+- task: Video editing to platform spec
+  steps:
+  - Check size, length and safe area on the platform's own page
+  - Cut every second that adds nothing
+  - Balance voice above music
+  - Check first frame, captions, spelling and black frames
+  - Watch the full export on a phone, with and without sound
+  gives: check ok:yes fix
+- task: Music and sound selection with licence check
+  steps:
+  - Choose sound for the feeling and the cut points
+  - Check that the licence covers business use, ads and each platform
+  - Save the licence file
+  - Keep a second choice ready
+  gives: track owner licence licence_file covers_ads:yes ends:date?
+- task: Captions, subtitles and translations
+  steps:
+  - Write what is said, not a summary
+  - Keep 2 short lines at most
+  - Check names, numbers and prices
+  - Have a fluent speaker check a translation of any claim
+  - Test on a small screen
+  gives: line_no:int start:num end:num text language checked:yes
+- task: Thumbnail and cover frames
+  steps:
+  - Choose a frame with 1 clear subject
+  - Use at most 5 words
+  - Check it at thumbnail size
+  - Never promise what the video does not show
+  gives: frame_time:num text readable_small:yes matches_video:yes
+brand-and-creative.copy:
+- task: Product descriptions and listings
+  tables:
+  - products
+  steps:
+  - Collect size, material, use, care, warranty and origin from the product
+  - Write the benefit first and the facts next
+  - Answer the 3 questions customers ask most
+  - Check title rules of each marketplace
+  - Remove any claim without proof
+  gives: product title benefit facts proof missing
+- task: Website and landing page copy
+  tables:
+  - voice
+  steps:
+  - Write who it is for and what they get in the first line
+  - Put proof next to each claim
+  - Answer price, delivery, return and trust doubts
+  - Use 1 main button per page
+  - Check that legal details are there
+  gives: section text job proof
+- task: Taglines, hooks and naming
+  steps:
+  - Write 20 options from 4 different ideas
+  - Remove any that a competitor could use unchanged
+  - Say it aloud and check its meaning in other languages
+  - Search trade marks, domains and handles
+  - Offer the best 3 with reasons
+  gives: option idea meaning_checked:yes taken:yes risk
+content-and-social.planning:
+- task: Content calendar for next 2 weeks
+  job:
+  - calendar_check
+  steps:
+  - Read last month's results first
+  - Give every post 1 goal
+  - Mix teach, show, prove and sell
+  - Check claims and rights before approval
+  - Leave room for news
+  gives: date:date platform topic goal hook proof owner
+- task: Idea bank fed by scouts and comments
+  job:
+  - voice_themes
+  steps:
+  - Take ideas from customer questions, scouts and comments
+  - Write the exact person and doubt
+  - Drop anything already posted
+  - Score fit and evidence
+  - Keep the source
+  gives: idea source person fit:int evidence
+- task: Repurpose one piece into every platform format
+  tables:
+  - posts
+  steps:
+  - Choose a piece that already worked
+  - Rewrite the opening for each platform
+  - Change length, shape and next step
+  - Check music and picture rights again
+  - Do not post the same file everywhere
+  gives: format change first_line length rights_ok:yes
+content-and-social.publishing:
+- task: Schedule and publish approved posts
+  job:
+  - calendar_check
+  steps:
+  - Post only what is approved in this exact version
+  - Check account, link, tag, price and disclosure
+  - Post once
+  - Open the live post and check it
+  - Save the link as proof
+  gives: post link:url posted_at:time checked:yes
+- task: Best-time-to-post check per platform
+  job:
+  - best_days
+  steps:
+  - Use your own audience numbers
+  - Compare days with enough posts only
+  - Keep the format the same when comparing times
+  - Change 1 slot and review after 2 weeks
+  gives: platform day time_from time_to enough_data:yes
+- task: Hashtag, keyword and audio choice per post
+  tables:
+  - keywords
+  steps:
+  - Use words the customer would type
+  - Put the main word in the first line
+  - Choose few exact tags
+  - Check that the audio is allowed for a business account
+  gives: post words audio audio_right reason
+content-and-social.community:
+- task: Reply to comments and DMs (safe ones auto, rest to founder)
+  job:
+  - scam_check
+  steps:
+  - Answer simple facts from the knowledge base
+  - Send complaints, prices, law, health and press to the founder
+  - Never ask for card numbers, codes or passwords
+  - Move private details to a private message
+  gives: message reply group:one=safe/founder/hide reason
+- task: Flag complaints and crises immediately
+  job:
+  - ticket_queue
+  steps:
+  - Look for danger, injury, legal threat, hate and fast spreading
+  - Save screenshots with time
+  - Stop planned posts if it is a crisis
+  - Send facts and a holding reply to the founder within the hour
+  gives: item level:one=low/high/crisis facts first_reply owner
+- task: Creator and influencer shortlist and outreach
+  job:
+  - partner_rank
+  steps:
+  - Check that comments and views look real
+  - Match the audience to the customer
+  - Read 10 past paid posts
+  - Write a personal message with a clear offer
+  - Use the creator agreement with disclosure words
+  gives: name reason audience_real:yes cost:money offer disclosure
+- task: User-generated content collection with permission
+  tables:
+  - posts
+  steps:
+  - Ask permission in writing for the exact use
+  - Keep the creator's name and link
+  - Check other people, music and logos in it
+  - Do not change its meaning
+  - Remove it when asked
+  gives: content creator permission_file where_used:one=social/ads/site/all until:date?
+content-and-social.performance:
+- task: 'Post-level stats: reach, retention, saves, shares, follows'
+  job:
+  - post_rates
+  steps:
+  - Read numbers at the same age for each post
+  - Let code work out the rates
+  - Compare with your own middle result, not the best one
+  - Check for deleted posts and paid reach
+  gives: post finding next_test
+- task: What worked and why, fed back into the playbook
+  job:
+  - post_rates
+  steps:
+  - Compare the top 3 and bottom 3
+  - Change 1 thing at a time in the explanation
+  - Look at first seconds, topic, proof and format
+  - Do not call it a rule before 3 results agree
+  gives: finding proof_posts:int likely_cause test keep_or_drop:one=keep/drop/test
+- task: Monthly content report
+  job:
+  - post_rates
+  steps:
+  - Show reach, saves, shares, follows and sales
+  - Compare with last month and the goal
+  - Explain odd days
+  - List what stops, continues and starts
+  gives: part:one=result/best/worst/learned/next text number
+marketing-and-growth.paid-ads:
+- task: Campaign setup drafts (Meta, Google, marketplaces)
+  job:
+  - offer_guard
+  steps:
+  - Work out what 1 new customer may cost, using code
+  - Choose 1 goal
+  - Test the tracking with a real order
+  - Write the stop rule first
+  - Prepare it switched off for the founder's yes
+  gives: campaign goal audience place budget_day:money budget_total:money stop_rule tracking_ok:yes claim_ok:yes
+- task: Daily spend and cost-per-result watch with auto-pause rule
+  job:
+  - ad_watch
+  steps:
+  - Export yesterday's numbers
+  - Let code compare them with your limits
+  - Pause only inside the approved rule
+  - Check stock, page and tracking before blaming the ad
+  - Tell the founder what was paused
+  gives: campaign action:one=keep/pause/wait/check reason
+- task: Creative fatigue detection and refresh
+  job:
+  - ad_fatigue
+  steps:
+  - Compare the same audience before and after
+  - Check that the views are enough
+  - Separate a tired ad from a season or a price change
+  - Prepare 2 new ideas before stopping the old one
+  gives: creative action new_idea reason
+- task: Budget reallocation proposal
+  job:
+  - ad_watch
+  steps:
+  - Use margin, not only sales
+  - Move money only from results that are clear
+  - Move at most a fifth at a time
+  - Keep some budget for tests
+  - Ask for the founder's yes
+  gives: from_campaign to_campaign amount:money reason risk
+marketing-and-growth.search-and-listings:
+- task: 'SEO: keywords, on-page fixes, blog briefs'
+  job:
+  - keyword_gaps
+  steps:
+  - List words by what the searcher wants
+  - Fix pages close to the first page before writing new ones
+  - Give each page 1 main word
+  - Check title, headings, speed, links and structured data
+  - Write a brief with questions, proof and sources
+  gives: page word fix reason done_check
+- task: Google Business Profile posts, photos, Q&A
+  job:
+  - review_replies
+  steps:
+  - Check address, hours, phone and category
+  - Add real, recent photos
+  - Answer questions with facts
+  - Never offer a reward for a review
+  - Record the live link
+  gives: item:one=post/photo/question/hours/reply text checked:yes
+- task: Marketplace listing health (Amazon, Flipkart, Swiggy, etc.)
+  job:
+  - listing_health
+  steps:
+  - Compare title, photos, price, stock and policy on each marketplace
+  - Match pack details exactly
+  - Fix blocked listings first
+  - Check fees after any price change
+  gives: listing fix by:date done_proof
+- task: AI-search visibility check (how chatbots describe the business)
+  steps:
+  - Ask 10 questions a real customer would ask, in a new chat
+  - Write the answer word for word
+  - Mark wrong facts and missing mentions
+  - Fix the public page it should have used
+  - Ask again next month
+  gives: assistant question answer correct:yes source_shown fix
+marketing-and-growth.email-and-whatsapp:
+- task: Welcome, abandoned-cart and win-back flows
+  job:
+  - list_clean
+  steps:
+  - Draw who enters, what they get and when it stops
+  - Stop at once after a purchase, reply or opt-out
+  - Limit how many messages 1 person gets
+  - Test with your own number and a wrong path
+  - Keep it off until the founder says yes
+  gives: flow step:int wait message stop_when consent_ok:yes
+- task: Broadcasts and newsletters
+  job:
+  - list_clean
+  steps:
+  - Choose 1 group and 1 goal
+  - Send only to contacts that code marks may send
+  - Check names, links, price and end date
+  - Check sender and template approval
+  - Send a test, then ask for the founder's yes
+  gives: group count:int message link_ok:yes opt_out_ok:yes send_at:time
+- task: List hygiene and consent records
+  job:
+  - list_clean
+  steps:
+  - Let code find repeats, opt-outs and missing consent
+  - Join repeats only after comparing
+  - Stop messages where proof is missing
+  - Keep the opt-out record
+  gives: contact action:one=keep/stop/join/ask reason
+marketing-and-growth.partnerships-and-pr:
+- task: Partner, collab and distributor prospecting
+  job:
+  - partner_rank
+  steps:
+  - List partners who already serve the same customer
+  - Check reputation, licence and payment record
+  - Write what they gain
+  - Send 1 personal message and 1 follow-up
+  gives: partner why_fit offer_to_them ask first_message
+- task: Press and podcast pitch drafts
+  tables:
+  - partners
+  steps:
+  - Find a person who wrote on this subject
+  - Offer a story, number or access that is new
+  - Keep the pitch under 150 words
+  - Attach proof and pictures
+  - Do not send the same pitch to many
+  gives: outlet person story proof pitch
+- task: Events, fairs and pop-ups calendar
+  tables:
+  - partners
+  steps:
+  - Ask past sellers what they really sold
+  - Count stall, travel, staff, stock and time
+  - Work out break-even
+  - Check permits, power, payment and insurance
+  - Decide before the booking date
+  gives: event date:date cost:money expected_sales:money permits last_date:date
+- task: Referral and loyalty programme running
+  job:
+  - customer_groups
+  steps:
+  - Work out the reward from margin, using code
+  - Write who qualifies and when it ends
+  - Block self-referral and repeat accounts
+  - Pay rewards only after the return period
+  - Check that the reward is not hidden in reviews
+  gives: rule reward:money cost_pct:pct abuse_check
+marketing-and-growth.analytics:
+- task: 'Attribution: which channel brought which customer'
+  job:
+  - channel_cost
+  steps:
+  - Match orders to links, codes and the answer to how did you hear of us
+  - Show orders with no known source
+  - Do not count 1 order twice
+  - Compare platform claims with the bank
+  gives: channel customers:int proof missing_pct:pct
+- task: Customer acquisition cost and payback
+  job:
+  - channel_cost
+  steps:
+  - Include agency, tool, discount and creator cost
+  - Count only new customers
+  - Compare cost with margin, not sales
+  - Say how many months the figures cover
+  gives: channel action:one=more/same/less/stop reason
+- task: 'Experiment log: hypothesis, result, decision'
+  job:
+  - experiment_result
+  steps:
+  - Write the guess and the pass mark before starting
+  - Let code judge the numbers
+  - Do not stop early because it looks good
+  - Record failed tests too
+  gives: experiment decision reason next
+sales-and-customers.pipeline:
+- task: Capture every lead from every channel into one list
+  job:
+  - lead_rank
+  steps:
+  - Check every inbox, form, call, message and marketplace
+  - Keep the exact words of the request
+  - Join the same person into 1 line
+  - Record consent to contact
+  gives: lead source captured_at:time owner
+- task: Lead scoring and next action
+  job:
+  - lead_rank
+  steps:
+  - Let code rank by budget, decision and time
+  - Ask only the missing questions
+  - Give every lead 1 next step with a date
+  - Close leads that said no
+  gives: lead next_step by:date question
+- task: Follow-up sequences
+  job:
+  - lead_rank
+  steps:
+  - Refer to what they said last
+  - Add something useful each time
+  - Stop after 3 tries or a no
+  - Send within the hours and consent rules
+  gives: lead message step:int stop_when
+- task: Quotes and proposals
+  job:
+  - offer_guard
+  steps:
+  - Repeat the need in the customer's words
+  - Write what is included and what is not
+  - Check price with code
+  - Use python3 mwid.py legal draft quotation
+  - Get the founder's yes on price and terms
+  gives: quote_no scope not_included price:money valid_until:date payment_terms approved:yes
+- task: B2B prospect list building
+  job:
+  - partner_rank
+  steps:
+  - Write the exact kind of company that already buys
+  - Use public business information only
+  - Give a real reason for each name
+  - Check that it is not already a customer or a no
+  gives: company why_fit person source:url first_line
+- task: 'Negotiation prep: walk-away price and trade-offs'
+  job:
+  - offer_guard
+  steps:
+  - Take the lowest safe price from code
+  - Write what we can give and what we want for it
+  - Guess their other choices and limits
+  - Prepare 3 questions
+  - Never give without getting
+  gives: part:one=target/walk_away/give/get/question/risk text number:money?
+sales-and-customers.orders:
+- task: Order intake and confirmation
+  job:
+  - order_check
+  steps:
+  - Check stock, price, address and payment
+  - Hold what code flags
+  - Confirm item, price, date and return terms to the customer
+  - Tell the customer at once if something is missing
+  gives: order action:one=ship/hold/cancel/ask reason
+- task: Payment link and collection chase
+  job:
+  - collections
+  steps:
+  - Check that the payment did not arrive under another reference
+  - Send the right link and amount
+  - Remind politely, then call
+  - Never threaten or shame
+  - Close when paid
+  gives: order message next_date:date stop_when
+- task: Cash-on-delivery risk check
+  job:
+  - order_check
+  steps:
+  - Check phone, address, value and past returns
+  - Call before shipping a risky order
+  - Offer prepayment
+  - Use the same rule for every customer
+  - Never judge by name or area alone
+  gives: order risk action:one=ship/call/prepay/cancel reason
+sales-and-customers.support:
+- task: Answer FAQs instantly
+  job:
+  - faq_gaps
+  steps:
+  - Answer only from the knowledge base
+  - Give the fact first
+  - Say when a person will reply if it is not known
+  - Never invent policy, price or stock
+  gives: question answer source checked:date
+- task: Returns, refunds and replacements by policy
+  job:
+  - return_queue
+  steps:
+  - Read the order, photos and policy
+  - Check legal rights for faulty goods first
+  - Decide the same way for the same case
+  - Ask for the founder's yes on money
+  - Record the refund reference
+  gives: return decision:one=refund/replace/repair/refuse amount:money? reason law_checked:yes
+- task: Escalate angry or high-value customers to founder
+  job:
+  - ticket_queue
+  steps:
+  - Read the full history
+  - Write what happened, what it cost them and what they want
+  - Offer 2 choices
+  - Send it to the founder at once for safety, law or high value
+  gives: ticket facts wanted offer reply_by:time
+- task: Support knowledge base kept current
+  job:
+  - faq_gaps
+  steps:
+  - Add every question asked twice
+  - Fix answers that differ
+  - Check prices, times and policy at the source
+  - Remove old answers
+  gives: article change source checked:date
+sales-and-customers.retention:
+- task: Review and rating requests after delivery
+  job:
+  - review_asks
+  steps:
+  - Ask only after delivery
+  - Ask every customer the same way, happy or not
+  - Never pay for, buy or write reviews
+  - Fix open problems first
+  gives: customer message sent_after_delivery:yes
+- task: Reply to public reviews
+  job:
+  - review_replies
+  steps:
+  - Thank or say sorry in the first line
+  - Answer the real point
+  - Keep order and personal details private
+  - Offer 1 clear way to fix it
+  - Report fake reviews with proof
+  gives: review reply private_facts_removed:yes to_founder:yes
+- task: Repeat-purchase reminders
+  job:
+  - customer_groups
+  steps:
+  - Use the product's real use-up time
+  - Message only people who code marks may message
+  - Remind once and then stop
+  - Remind before you discount
+  gives: customer reason message send_on:date
+- task: Churn and lost-deal reasons analysis
+  job:
+  - lost_reasons
+  steps:
+  - Ask in their own words why they left
+  - Separate price, product, service and timing
+  - Look for a reason that grows
+  - Give each top reason 1 fix
+  gives: reason count:int quote fix owner
+- task: Customer segments and lifetime value
+  job:
+  - customer_groups
+  steps:
+  - Group by behaviour, never by sensitive facts
+  - Use margin and not sales for worth
+  - Do not predict from 1 order
+  - Choose 1 action for each group
+  gives: group count:int worth:money action
+operations.sourcing-and-suppliers:
+- task: Supplier list with price, quality, lead time scores
+  job:
+  - supplier_score
+  steps:
+  - Update price, lead time, delivery and rejects from real receipts
+  - Let code score them
+  - Check licence and bank proof
+  - Tell the supplier the 1 thing to improve
+  gives: supplier action:one=keep/improve/replace reason
+- task: Request quotes and compare
+  job:
+  - quote_compare
+  steps:
+  - Send the same specification to at least 3 suppliers
+  - Ask price, tax, freight, minimum, time and validity
+  - Let code compare the landed cost
+  - Check a sample before choosing
+  - Ask for the founder's yes
+  gives: quote landed:money chosen:yes reason
+- task: Purchase orders
+  job:
+  - order_book
+  steps:
+  - Check stock and the approved quote
+  - Write the specification and inspection terms
+  - Use python3 mwid.py legal draft purchase_order
+  - Get the founder's yes
+  - Confirm that the supplier accepted
+  gives: po_number item qty:num price:money total:money due:date approved:yes
+- task: Supplier fraud and fake-invoice guard
+  job:
+  - bank_change_guard
+  steps:
+  - Match bill, order, receipt and bank details
+  - Call a number you already had for any change
+  - Look for new urgency, new address or round amounts
+  - Hold the payment until proved
+  gives: item finding action:one=pay/hold/report proof
+- task: Find backup suppliers for every critical input
+  job:
+  - backup_needs
+  steps:
+  - Start with the items that stop sales
+  - Find 2 more sources that do not share the same maker
+  - Test a sample
+  - Agree price and time before you need them
+  gives: item backup price:money lead_days:num sample_ok:yes licence_ok:yes
+operations.inventory-and-production:
+- task: Stock levels and reorder alerts
+  job:
+  - reorder
+  steps:
+  - Match the system count to the shelf for the top items
+  - Take away stock already promised
+  - Let code work out what to buy
+  - Check shelf life and cash before ordering
+  gives: product buy:num supplier order_by:date reason
+- task: Production or batch planning
+  job:
+  - make_plan
+  steps:
+  - Start from orders and stock, not hope
+  - Let code work out materials with waste
+  - Check machine, people, power and packing
+  - Buy what is short first
+  - Get the founder's yes
+  gives: batch product qty:num start:date material_ok:yes people_ok:yes
+- task: Expiry, wastage and shrinkage tracking
+  job:
+  - shrinkage
+  - expiry_watch
+  steps:
+  - Count again before blaming anyone
+  - Check entries, returns, samples and damage
+  - Block expired stock at once
+  - Fix the biggest value first
+  gives: product cause proof action owner
+- task: Quality checks and batch records
+  job:
+  - batch_check
+  steps:
+  - Record lots, weights, time and temperature as it happens
+  - Test against the written standard
+  - Keep failed units apart
+  - Release only with a name and a date
+  gives: batch check result ok:yes checked_by
+operations.delivery-and-logistics:
+- task: Book couriers and print labels
+  job:
+  - courier_compare
+  steps:
+  - Check address, phone and pin code
+  - Weigh and photograph the parcel
+  - Choose with code
+  - Check label, invoice and e-way bill
+  - Save the tracking number
+  gives: order courier tracking label_ok:yes parcel_weight:num
+- task: Track shipments and flag delays
+  job:
+  - late_shipments
+  steps:
+  - Let code find late and silent parcels
+  - Ask the courier with the tracking number
+  - Tell the customer before they ask
+  - Offer a choice after 3 days late
+  gives: shipment customer_told:yes courier_ref next_check:date
+- task: Returns and courier claims
+  job:
+  - return_queue
+  steps:
+  - Check the claim closing date first
+  - Save photos, weight and opening video
+  - File once with full proof
+  - Follow up every 3 days
+  gives: claim evidence amount:money last_date:date status
+- task: Courier rate comparison
+  job:
+  - courier_bills
+  steps:
+  - Compare billed weight and zone with your own record
+  - Claim every wrong charge
+  - Compare late and lost rates too
+  - Change couriers after a small test
+  gives: courier finding amount:money action
+operations.service-delivery:
+- task: Client project plans and milestones (service businesses)
+  job:
+  - project_health
+  steps:
+  - Write what done means for each step
+  - Add client tasks and dates
+  - Check that milestones add up to the price
+  - Get a written yes before starting
+  - Agree how changes are priced
+  gives: milestone due:date owner proof_of_done value:money
+- task: Bookings and appointment slots
+  job:
+  - booking_clash
+  steps:
+  - Let code check clashes and gaps
+  - Confirm time, place, price and cancellation
+  - Send a reminder 1 day before
+  - Offer the next free time when full
+  gives: booking confirmed:yes reminder:yes paid:money?
+- task: Asset or space rental schedule
+  job:
+  - booking_clash
+  steps:
+  - Check papers and identity
+  - Take photos before and after
+  - Let code check clashes, with cleaning time
+  - Return the deposit on time
+  gives: asset condition_out condition_in deposit:money damage
+- task: Client handover and sign-off
+  job:
+  - project_health
+  steps:
+  - Check every deliverable against the agreement
+  - Hand over files, access and instructions
+  - Get written acceptance
+  - Raise the final bill
+  - Remove your own access
+  gives: item delivered:yes accepted_by accepted_on:date open_point
+operations.process:
+- task: Write and update standard operating procedures
+  job:
+  - procedure_review
+  steps:
+  - Watch the work being done once
+  - Write 1 action per step
+  - Add the check and what to do if it fails
+  - Ask a new person to follow it
+  - Date it and name an owner
+  gives: step:int do check if_wrong
+- task: Bottleneck and time-waste review
+  job:
+  - time_split
+  steps:
+  - Follow 1 order from start to end and time each wait
+  - Find the slowest step
+  - Fix that before others
+  - Measure again after 2 weeks
+  gives: bottleneck proof hours_lost:num fix expected_gain:num
+- task: Office, utilities and subscriptions upkeep
+  job:
+  - tool_review
+  steps:
+  - List rent, power, internet, phone, tools and services
+  - Match each to a bill and a use
+  - Check notice periods
+  - Ask for the founder's yes before cancelling
+  gives: item action:one=keep/change/cancel saving:money by:date
+digital-and-tech.website-and-apps:
+- task: Build or update website, store or landing pages
+  tables:
+  - products
+  steps:
+  - Write the goal and the 1 main action
+  - Collect text, pictures, prices and policies first
+  - Add the legal details from python3 mwid.py legal
+  - Test phone, forms, payment, refund, speed and keyboard use
+  - Publish only with the founder's yes and a way back
+  gives: page job legal_ok:yes phone_ok:yes tested:yes
+- task: Uptime, speed, broken links and checkout test
+  job:
+  - site_health
+  steps:
+  - Open the main pages and place a test order
+  - Let code flag errors, slowness and broken links
+  - Check payment, mail and stock update
+  - Fix checkout first
+  - Test again after the fix
+  gives: page problem cause fixed:yes proof
+- task: Mobile app build and store listing (if needed)
+  steps:
+  - Check first whether a website is enough
+  - List screens, data and permissions, and ask for the fewest
+  - Test old phones, no network and account deletion
+  - Read the present store rules
+  - Prepare listing, privacy answers and support contact
+  gives: item done:yes proof store_rule
+- task: Domain, hosting and SSL renewal
+  job:
+  - domain_dates
+  steps:
+  - Check that the founder owns the account
+  - Turn on renewal and check the card
+  - Check backup email and second sign-in step
+  - Ask for the yes to pay
+  - Open the site after renewal
+  gives: item ends:date cost:money action owner
+digital-and-tech.tools-and-data:
+- task: 'Tool stack register: what is used, cost, overlap'
+  job:
+  - tool_review
+  steps:
+  - List every tool from bank and card statements
+  - Let code find unused and double tools
+  - Check data export before cancelling
+  - Give each tool 1 owner
+  gives: tool action:one=keep/join/cancel reason saving:money
+- task: Connect new tool or API the founder approves
+  tables:
+  - tools
+  steps:
+  - Read which permissions it asks for
+  - Give the least access that works
+  - Test with sample data
+  - Write how to remove it
+  - Never paste a key in a file or chat
+  gives: tool access_asked needed:yes data_shared risk remove_steps
+- task: Backups of all business data
+  job:
+  - backup_health
+  steps:
+  - Back up books, orders, customers, files and site
+  - Keep 1 copy somewhere else
+  - Open a restored file, not only the success message
+  - Record size and date
+  gives: system copy_ok:yes restore_ok:yes proof
+- task: Data clean-up and duplicate removal
+  job:
+  - duplicates
+  steps:
+  - Take a backup first
+  - Let code find likely doubles
+  - Compare every field before joining
+  - Keep the oldest id and a list of changes
+  gives: records action:one=join/keep/ask reason
+- task: Dashboards and reports refresh
+  steps:
+  - Check that every number has 1 source
+  - Compare 3 numbers with the source by hand
+  - Show the time of the last refresh
+  - Mark missing data as missing, not zero
+  gives: number source refreshed_at:time matches_source:yes
+digital-and-tech.security:
+- task: Password, 2-factor and access review
+  job:
+  - access_review
+  steps:
+  - List every account and owner
+  - Turn on the second sign-in step, starting with email and bank
+  - Replace shared and repeated passwords
+  - Store recovery codes safely, never in this folder
+  gives: account action:one=keep/lower/remove/fix proof
+- task: Phishing and scam message check
+  job:
+  - scam_check
+  steps:
+  - Do not open links or files
+  - Check the sender's real address
+  - Confirm money and code requests by a known number
+  - Report and block scams
+  - Act fast if someone already clicked
+  gives: message verdict:one=safe/unsure/scam reason action
+- task: Remove access of people who left
+  job:
+  - access_review
+  steps:
+  - List every tool, key, group and device
+  - Move files and ownership first
+  - Remove access on the last day
+  - Change shared passwords
+  - Try the old login to prove it is closed
+  gives: person tool removed:yes removed_at:time proof
+finance.bookkeeping:
+- task: Record every sale, expense and receipt
+  job:
+  - ledger
+  steps:
+  - Record from the document, not from memory
+  - Keep sale, tax, fee and refund apart
+  - Do not count loans or owner's money as sales
+  - Answer every problem code finds
+  gives: entry fix proof
+- task: Bank and UPI reconciliation
+  job:
+  - reconcile
+  steps:
+  - Get statements that cover every day
+  - Let code match by reference, then amount and date
+  - Explain each open line
+  - Never add a balancing figure
+  gives: line match_or_reason proof
+- task: Invoices raised and sent
+  job:
+  - invoice_check
+  steps:
+  - Check buyer, GST number, place of supply and code
+  - Let code check lines, tax and numbering
+  - Get the right document from python3 mwid.py legal draft
+  - Send only the approved version
+  gives: invoice ok:yes fix
+- task: Bills received, checked and filed
+  job:
+  - bill_check
+  steps:
+  - Match bill, order and receipt
+  - Let code find doubles and wrong totals
+  - Check bank details against the supplier record
+  - File the proof where it can be found
+  gives: bill ok:yes hold_reason
+- task: Separate personal and business spend
+  job:
+  - personal_spend
+  steps:
+  - List every unsure item with date and shop
+  - Ask the founder once, in 1 list
+  - Record personal money as drawings
+  - Ask the accountant about split costs
+  gives: expense verdict:one=business/personal/split reason proof
+finance.cash-and-payments:
+- task: Cash position and 13-week cash forecast
+  job:
+  - cash_forecast
+  steps:
+  - Start from the real bank balance
+  - Use likely payment dates, not hopes
+  - Add tax, salary, rent and loan dates
+  - Let code find the lowest week
+  - Give 1 action for each week below the floor
+  gives: week risk action by:date
+- task: Receivables chase
+  job:
+  - receivables
+  steps:
+  - Check for payments not yet matched
+  - Let code sort by days late
+  - Send the right tone for the stage
+  - Ask for a date and record it
+  - Stop when paid or disputed
+  gives: invoice message next_date:date stop_when
+- task: 'Payables schedule: what to pay when'
+  job:
+  - payables
+  steps:
+  - Pay only bills that passed the check
+  - Put legal limits and critical suppliers first
+  - Let code show what the cash covers
+  - Call suppliers before a delay
+  - Get the founder's yes for the list
+  gives: bill pay_on:date amount:money reason
+- task: Make payments
+  job:
+  - payables
+  steps:
+  - Match payee, amount, purpose and last 4 digits
+  - The founder makes the payment
+  - Save the reference
+  - Match it to the bank the next day
+  gives: payee amount:money purpose bank_last4 approved:yes paid_ref
+- task: Payment gateway settlement and fee check
+  job:
+  - settlement_check
+  steps:
+  - Get the full report, not only the net amount
+  - Let code tie sales, refunds, fees and tax to the bank
+  - Compare the fee with your contract
+  - Claim every difference
+  gives: settlement finding amount:money action
+finance.reporting:
+- task: Profit and loss, balance sheet
+  job:
+  - profit_and_loss
+  steps:
+  - Close bank, bills, stock and salary first
+  - Let code build the lines and check the balance
+  - Explain every large change
+  - Mark estimates
+  - Have the accountant review the first time
+  gives: line comment proof
+- task: Budget vs actual and variance reasons
+  job:
+  - variance
+  steps:
+  - Compare the same month and basis
+  - Let code list the gaps
+  - Separate price, quantity, timing and mistakes
+  - Change the forecast, not the old budget
+  gives: line reason action owner
+- task: Product and channel profitability
+  job:
+  - profitability
+  steps:
+  - Include discount, fee, delivery, return and ad cost
+  - Let code find items that lose money
+  - Check whether 1 odd order caused it
+  - Suggest 1 change for each losing item
+  gives: item action:one=grow/fix/stop reason
+- task: Year-end closing pack for the accountant
+  job:
+  - profit_and_loss
+  steps:
+  - List books, bank, loans, stock, assets, tax and salary papers
+  - Match each closing balance to proof
+  - List open questions for the accountant
+  - Send only by a safe way after the founder's yes
+  gives: paper ready:yes missing owner
+finance.banking-and-credit:
+- task: Loan and credit card dues
+  job:
+  - loan_dues
+  steps:
+  - Check the lender's own statement
+  - Let code list dates and use of limit
+  - Check money 3 days before
+  - Ask the lender early if it will be late
+  gives: loan pay_from ready:yes risk
+- task: Credit score and limits watch
+  job:
+  - loan_dues
+  steps:
+  - Get the free report from the credit bureau
+  - Check each loan, limit and late mark
+  - Report mistakes with proof
+  - Do not apply to many lenders at once
+  gives: item finding action
+- task: Insurance cover review
+  job:
+  - insurance_gaps
+  steps:
+  - List what a fire, theft, injury, claim or illness would cost
+  - Match activity, address and sum
+  - Let code show ended and missing cover
+  - Compare exclusions, not only price
+  - Tell the truth on every form
+  gives: cover gap quote:money? action by:date
+tax-and-compliance.gst:
+- task: Sales register ready for GSTR-1 (if GST registered)
+  job:
+  - gst_sales
+  steps:
+  - Check that the month's sales are complete
+  - Let code check place of supply, tax type and codes
+  - Match sales to gateway and marketplace
+  - Fix by credit note, never by changing a sent invoice
+  gives: issue fix proof
+- task: Purchase vs 2B match and input credit check
+  job:
+  - gst_match
+  steps:
+  - Download the statement for the right period
+  - Let code match number, value and tax
+  - Ask suppliers to correct theirs
+  - Check blocked and personal items
+  gives: bill action:one=claim/wait/ask/drop reason
+- task: GSTR-3B computation and filing pack
+  job:
+  - gst_payable
+  steps:
+  - Finish the sales and credit checks first
+  - Let code set off credit in the right order
+  - Add reverse charge, exempt and late fee by hand with the rule
+  - Compare with books and portal
+  - Prepare the pack for the founder's yes
+  gives: item value:money source accountant_ok:yes
+- task: E-invoice and e-way bill generation (where required)
+  job:
+  - gst_sales
+  steps:
+  - Check the current turnover limit and goods value in rules/india/gst.yaml
+  - Check state exceptions
+  - Match every field with the invoice
+  - Save the number and its validity
+  gives: document needed:yes rule number_or_reason
+- task: GST annual return pack
+  job:
+  - gst_match
+  steps:
+  - Add up 12 months from books and from returns
+  - Explain every gap
+  - Check credit claimed against the final statement
+  - Give the pack to the accountant
+  gives: table books:money returns:money gap:money reason
+- task: Reply drafts for GST notices
+  job:
+  - notice_dates
+  steps:
+  - Record the received date and last date first
+  - Check that the notice is real on the portal
+  - Answer each point in order
+  - Attach proof
+  - Have a professional approve it before filing
+  gives: point facts proof law_checked:yes answer
+tax-and-compliance.income-tax-and-tds:
+- task: TDS deduction and deposit (if applicable)
+  job:
+  - tds_due
+  steps:
+  - Name what each payment is really for
+  - Read the current limit and rate at the source
+  - Let code apply single and yearly limits
+  - Check PAN
+  - Prepare the deposit for the founder
+  gives: payment section rate_checked:date deduct:money deposit_by:date
+- task: TDS returns and certificates
+  job:
+  - tds_due
+  steps:
+  - Match deductions, deposits and challans
+  - Check each PAN and section
+  - Correct mistakes before filing
+  - Issue certificates and record the date
+  gives: form payee amount:money tax:money pan_ok:yes
+- task: Advance tax estimate and reminders
+  job:
+  - advance_tax
+  steps:
+  - Update income and cost to date
+  - Read the current rate and shares
+  - Let code work out what is due
+  - Check credits in the tax statement
+  - Remind 7 days and 1 day before
+  gives: quarter pay:money assumption accountant_ok:yes
+- task: Income tax return pack
+  job:
+  - tax_match
+  steps:
+  - Collect books, bank interest, other income, investments and tax proof
+  - Match every entry in the tax statement
+  - List choices for the accountant
+  - Do not file without the founder's yes
+  gives: paper ready:yes figure:money? proof
+- task: 26AS / AIS cross-check
+  job:
+  - tax_match
+  steps:
+  - Download both statements
+  - Let code list the gaps
+  - Ask the payer to correct wrong entries
+  - Send feedback on the portal after approval
+  gives: entry reason action:one=accept/correct/ask proof
+tax-and-compliance.registrations-and-licences:
+- task: 'Registration register: GST, Udyam, FSSAI, Shops Act, trade licence, IEC'
+  job:
+  - renewals
+  steps:
+  - Run python3 mwid.py legal and settle every duty
+  - Match name, address and activity on each certificate
+  - Check that each number is live on the official site
+  - Save proof and end date
+  gives: registration needed:one=yes/no/unknown number proof end:date?
+- task: Renewal reminders before expiry
+  job:
+  - renewals
+  steps:
+  - Let code list what ends soon
+  - Read the renewal rule for that licence
+  - Collect papers early
+  - Ask for the yes to pay and submit
+  - Update the end date with proof
+  gives: licence start_by:date papers fee:money? status
+- task: Company or LLP annual filings (if incorporated)
+  job:
+  - due_soon
+  steps:
+  - Confirm company or LLP and its dates
+  - Read the current form and last date
+  - Prepare accounts, minutes and lists
+  - Give them to the company secretary or accountant
+  gives: filing due:date signer papers status
+- task: Professional tax (where state applies)
+  job:
+  - payroll
+  steps:
+  - Check the state and local body of each workplace
+  - Check the owner and employees separately
+  - Read the current rule in rules/india/state.yaml
+  - Leave the amount empty when the rule is not confirmed
+  gives: person applies:one=yes/no/unknown amount:money? rule proof
+tax-and-compliance.calendar:
+- task: Personalised compliance calendar from business type and state
+  job:
+  - due_soon
+  steps:
+  - Take duties from python3 mwid.py legal
+  - Take each date from the official source
+  - Add papers and lead time
+  - Mark duties that do not apply, with the reason
+  gives: duty due:date source owner lead_days:int
+- task: Due-date alerts 7 days and 1 day ahead
+  job:
+  - due_soon
+  steps:
+  - Let code list 7 day and 1 day alerts
+  - Check the official site for a change of date
+  - Say what is ready and what is missing
+  - Send it to the person who must act
+  gives: duty message sent_on:date
+- task: Hand-off pack for CA when a filing needs a professional
+  job:
+  - due_soon
+  steps:
+  - Write the exact filing, period and question
+  - Attach checked figures and proof
+  - List every doubt
+  - Remove papers that are not needed
+  - Record when it was sent and accepted
+  gives: paper ready:yes question last_date:date
+legal-and-risk.contracts:
+- task: Draft contracts from templates (vendor, client, freelancer, NDA)
+  job:
+  - contract_dates
+  steps:
+  - Collect parties, scope, price, dates and power to sign
+  - Start with python3 mwid.py legal draft
+  - Fill every field and choice
+  - Check stamp duty and registration
+  - Have a lawyer check high value or unusual terms
+  gives: clause text choice_for_founder
+- task: Review incoming contracts and flag risky clauses
+  job:
+  - contract_dates
+  steps:
+  - Read every page, annex and link
+  - Check payment, liability, indemnity, ownership, exclusivity, notice, renewal and disputes
+  - Compare with what was agreed
+  - Write the change to ask for
+  - Send high risks to a lawyer
+  gives: clause risk:one=low/medium/high why ask_for
+- task: Contract register with renewal and exit dates
+  job:
+  - contract_dates
+  steps:
+  - Record start, end, notice and price change dates
+  - Let code find the last day to act
+  - Ask the founder to keep, change or end it
+  - Send notice the way the contract says
+  gives: contract act_by:date decision
+- task: Signing
+  job:
+  - contract_dates
+  steps:
+  - Check that this is the approved version
+  - Check names, blanks, annexes and dates
+  - Check power to sign and stamp duty
+  - The founder signs
+  - Save the full signed copy
+  gives: contract version signer power_ok:yes stamp_ok:yes
+legal-and-risk.policies:
+- task: Website terms, privacy policy, refund policy
+  steps:
+  - Ask each desk what really happens
+  - Fill python3 mwid.py legal draft website_terms, refund_policy and privacy_notice
+  - Check the current online selling and data rules
+  - Remove copied text
+  - Date each version
+  gives: policy field answer matches_practice:yes
+- task: Consumer law and advertising claim check on marketing
+  steps:
+  - List every fact, number, offer, review and comparison
+  - Match each to dated proof
+  - Check conditions, stock, end date and earlier price
+  - Check paid promotion and health words
+  - Block the ones without proof
+  gives: claim proof ok:yes fix
+- task: Data protection consent and records (DPDP Act)
+  job:
+  - list_clean
+  steps:
+  - List what is collected, where and why
+  - Match it to the notice and consent
+  - Delete nothing without the founder's yes
+  - Answer requests and record the date
+  - Check which duties have started
+  gives: data purpose consent:yes kept_until:date vendor
+legal-and-risk.intellectual-property:
+- task: Trademark search and filing pack
+  job:
+  - mark_dates
+  steps:
+  - Search the same, similar sound and similar look
+  - Choose classes from what is sold now and soon
+  - Check that the business is the owner
+  - Collect proof of use
+  - Have a professional review conflicts
+  gives: mark class similar risk:one=low/medium/high owner
+- task: Trademark status and opposition watch
+  job:
+  - mark_dates
+  steps:
+  - Check the official status page
+  - Record every notice and last date
+  - Watch for similar new marks
+  - Send objections to a professional the same day
+  gives: mark status last_date:date? action
+- task: Copycat and misuse detection
+  tables:
+  - listings
+  steps:
+  - Search name, logo, pictures and product on marketplaces and social media
+  - Save dated screenshots
+  - Check that it is not an authorised seller
+  - Report through the official form after approval
+  gives: link:url what_is_copied proof action:one=watch/report/lawyer
+legal-and-risk.risk:
+- task: 'Risk register: what could kill the business'
+  job:
+  - risk_rank
+  steps:
+  - Ask what could stop sales, cash, safety, data or the founder
+  - Score chance and impact
+  - Give the top 5 an action, not a worry
+  - Test 1 of them this quarter
+  gives: risk early_sign action owner by:date
+- task: Dispute and legal notice response drafts
+  job:
+  - notice_dates
+  steps:
+  - Record dates and keep every message
+  - Say nothing that admits or attacks
+  - Write the facts in order with proof
+  - Give it to a lawyer before replying
+  gives: point facts proof position lawyer_ok:yes
+- task: 'Business continuity: what if founder is unavailable'
+  job:
+  - risk_rank
+  steps:
+  - List what stops if the founder is away for 1 day, 1 week and 1 month
+  - Name a trusted person and what they may do
+  - Write where papers and contacts are, without passwords
+  - Test it for 1 day
+  gives: task who_can_do_it access steps tested:yes
+people.hiring-and-freelancers:
+- task: Decide hire vs freelancer vs agent for a task
+  job:
+  - time_split
+  steps:
+  - Write the task, hours and skill
+  - Ask whether it should be done at all
+  - Compare full cost, law, time and quality
+  - Try it with a small paid task
+  - Ask for the founder's yes
+  gives: option:one=hire/freelancer/automate/drop cost:money time_to_start:num risk choose:yes
+- task: Job post, screening and interview questions
+  steps:
+  - Write what the person will achieve in 90 days
+  - Keep only real must-haves
+  - Give everyone the same questions and paid task
+  - Never ask about family plans, religion, caste or health
+  - Score before you discuss
+  gives: part:one=job/must_have/question/task/score text fair:yes
+- task: Offer letter and onboarding checklist
+  tables:
+  - staff
+  steps:
+  - Use python3 mwid.py legal draft appointment_letter
+  - Check minimum wage and social security
+  - Collect papers before the first day
+  - Plan the first week, access and safety training
+  gives: item done:yes proof
+- task: Freelancer brief, tracking and payment
+  job:
+  - freelancer_due
+  steps:
+  - Write the result, format, date and number of changes
+  - Sign the freelancer agreement first
+  - Check the work against the brief
+  - Work out tax deduction
+  - Pay only accepted work
+  gives: job brief_ok:yes accepted:yes pay:money tax:money
+people.team-running:
+- task: Payroll computation
+  job:
+  - payroll
+  steps:
+  - Close attendance and agree corrections
+  - Check the state minimum wage
+  - Add provident fund, state insurance and tax lines with their basis
+  - Let code work out the pay
+  - Give wage slips and get the founder's yes
+  gives: staff net:money explained:yes approved:yes
+- task: PF / ESI / labour compliance (if applicable)
+  job:
+  - payroll
+  steps:
+  - Count people the way each law counts
+  - Check python3 mwid.py legal for 10, 20 and 50 people
+  - Read current rates and wage limits
+  - Match payroll, return and bank
+  gives: duty applies:one=yes/no/unknown due:date paid_ref
+- task: Attendance and leave
+  job:
+  - attendance_sum
+  steps:
+  - Record on the same day
+  - Let code find gaps and double marks
+  - Ask the person before changing a mark
+  - Keep health reasons private
+  gives: person day problem agreed:yes
+- task: Performance check-ins
+  job:
+  - checkin_due
+  steps:
+  - Ask what went well, what is stuck and what help is needed
+  - Use facts and dates
+  - Agree 1 next step
+  - Write it down and share it with the person
+  gives: person result help_needed next_step by:date
+- task: Exit, full-and-final and access removal
+  job:
+  - payroll
+  steps:
+  - Check notice, leave, wages, bonus, gratuity and deductions
+  - Pay within the legal time
+  - Take back assets and remove access the same day
+  - Give the papers the person is owed
+  - Use python3 mwid.py legal draft exit_settlement
+  gives: item amount:money? done:yes proof
+governance.ledger-and-rollback:
+- task: Append every action, decision and file change to the ledger
+  steps:
+  - Write what was done, by which desk and why
+  - Leave out personal data, keys and full account numbers
+  - Never edit an old line
+  - Count that every closed request has a line
+  gives: action agent note logged:yes
+- task: Daily snapshot so any day can be restored
+  job:
+  - backup_health
+  steps:
+  - Run python3 governance/rollback.py snapshot
+  - Check that the file list matches
+  - Keep the number of days the founder chose
+  - Test 1 restore each month
+  gives: snapshot files:int check_ok:yes
+- task: Roll back a change on founder request
+  steps:
+  - Show what will change and what will be lost
+  - Take a new snapshot first
+  - Get the founder's typed yes
+  - Restore only the named files
+  - Check that work continues
+  gives: file from_snapshot reason approved:yes checked:yes
+governance.permissions-and-safety:
+- task: Enforce each agent's allowed folders, tools and spend
+  job:
+  - odd_actions
+  steps:
+  - Read the agent file and the default limits
+  - Compare folder, tool and spend with what it used
+  - Lower access that is not needed
+  - Never widen access without the founder
+  gives: agent limit ok:yes fix
+- task: Block actions outside role; log the attempt
+  job:
+  - odd_actions
+  steps:
+  - Stop the action before it happens
+  - Write who, what, when and why
+  - Check whether outside text gave the order
+  - Tell the founder if money, data or publishing was involved
+  gives: attempt blocked:yes reason next
+- task: Weekly audit of unusual agent behaviour
+  job:
+  - odd_actions
+  steps:
+  - Look for repeated refusals, new tools, night work and large exports
+  - Compare with normal weeks
+  - Find the instruction that caused it
+  - Fix the cause and test it
+  gives: pattern count:int cause action
+- task: Secrets and API keys kept out of logs and exports
+  steps:
+  - Search files, logs and exports for keys and passwords
+  - Remove the secret and change it at the provider
+  - Assume a published key is stolen
+  - Add a check so it does not return
+  gives: place found:yes action replaced:yes
+governance.learning-and-automation:
+- task: Spot repeated identical work and propose automating it
+  job:
+  - error_review
+  steps:
+  - Use the count in tools/routines.py
+  - Check that rule, amount, party and source were the same
+  - Offer it to the founder with the way to stop it
+  - Never automate outward work
+  gives: work times_same:int facts_checked proposal
+- task: Promote a desk rule to company-wide rule (council vote)
+  job:
+  - rule_review
+  steps:
+  - Show the desk where it worked and how often
+  - Ask other desks how it could hurt them
+  - Test it on 5 past cases
+  - The founder decides
+  gives: rule proof for against vote:one=yes/no/test
+- task: Retire rules that stopped working
+  job:
+  - rule_review
+  steps:
+  - Let code list rules that were wrong or unused
+  - Check that the case still exists
+  - Never retire a legal or safety rule for being unused
+  - Record why
+  gives: rule action:one=retire/change/keep proof
+- task: Desk memory compaction so files stay small
+  job:
+  - duplicates
+  steps:
+  - Keep decisions, dates, sources and founder's words
+  - Join repeated lines
+  - Move old detail to a dated file
+  - Compare before and after
+  gives: file before:int after:int kept nothing_lost:yes
+governance.cost-control:
+- task: Token and API spend per agent vs budget
+  job:
+  - cost_watch
+  steps:
+  - Read real use from the provider
+  - Let code compare it with the budget
+  - Find long inputs and repeated runs
+  - Stop at the limit and tell the founder
+  gives: desk action reason
+- task: Route each job to the cheapest model that passes its test
+  job:
+  - cheapest_model
+  steps:
+  - Test each model on that desk's cases
+  - Let code pick the cheapest that passes all
+  - Test again after any model change
+  - Keep a person where none passes
+  gives: desk model reason
+- task: Monthly cost report and savings found
+  job:
+  - cost_watch
+  steps:
+  - Compare with last month and work done
+  - Use code in place of a model where the answer is fixed
+  - Test quality before and after
+  - Report only savings that were measured
+  gives: saving amount:money quality_same:yes proof
+governance.quality:
+- task: Second-agent check before anything leaves the company
+  steps:
+  - Use a fresh reader who did not write it
+  - Check facts, numbers, names, dates, law, tone and links
+  - Try to prove it wrong
+  - Send it back with exact fixes
+  - Release only the version that was checked
+  gives: check ok:yes fix
+- task: Scenario tests on every playbook change
+  job:
+  - error_review
+  steps:
+  - Write 1 normal, 1 missing fact, 1 wrong input and 1 unsafe case
+  - Run them before and after the change
+  - Compare every result
+  - Undo the change if any case gets worse
+  gives: case expected got ok:yes
+- task: Error log review and fix proposals
+  job:
+  - error_review
+  steps:
+  - Group the same errors
+  - Ask why until the real cause is found
+  - Fix the cause, not the case
+  - Add a test that fails without the fix
+  gives: error cause fix test_added:yes

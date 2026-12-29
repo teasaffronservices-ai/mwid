@@ -1,0 +1,13 @@
+# The order in which a business meets its duties. gate: nothing may be sold or advertised while one of these is open.
+decide: {name: "1. Choose the legal form and name", gate: true}
+set_up: {name: "2. Register the business", gate: true}
+place: {name: "3. Before using a place", gate: true}
+product: {name: "4. Before making or offering it", gate: true}
+first_sale: {name: "5. Before the first sale", gate: true}
+each_sale: {name: "6. On every sale", gate: false}
+advertise: {name: "7. Before every advertisement or post", gate: false}
+hire: {name: "8. Before and after hiring", gate: false}
+regular: {name: "9. Every month, quarter and year", gate: false}
+change: {name: "10. When something changes or grows", gate: false}
+trouble: {name: "11. When something goes wrong", gate: false, event: true}
+close: {name: "12. When closing or handing over", gate: false, event: true}

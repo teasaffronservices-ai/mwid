@@ -131,9 +131,9 @@ class Flow(unittest.TestCase):
                            ledger=self.root / "ledger", own_holds=own)[0]["state"]
 
     def answered(self, desk="finance.reporting"):
-        item, _ = flow.start(self.path, "Prepare the monthly numbers", desk)
+        item, _ = flow.start(self.path, "Prepare the monthly numbers", desk, 0)
         for step in item["steps"]:
-            flow.answer(self.path, item["id"], step["n"], "done", "checked against the file")
+            flow.answer(self.path, item["id"], step["n"], "done", f"checked step {step['n']} against the file")
         return item["id"]
 
     def test_every_desk_gives_a_checklist(self):
@@ -144,7 +144,7 @@ class Flow(unittest.TestCase):
             self.assertGreater(len(flow.checklist(name, catalogue)), len(flow.CORE), name)
 
     def test_a_request_cannot_close_with_an_open_step(self):
-        item, _ = flow.start(self.path, "Prepare the monthly numbers", "finance.reporting")
+        item, _ = flow.start(self.path, "Prepare the monthly numbers", "finance.reporting", 0)
         with self.assertRaisesRegex(ValueError, "steps are open"):
             self.finish(item["id"])
         with self.assertRaisesRegex(ValueError, "checklist"):
@@ -167,7 +167,10 @@ class Flow(unittest.TestCase):
         self.assertEqual(self.finish(key, ["send"]), "done")
 
     def test_a_close_call_is_a_choice_and_no_match_is_never_refused(self):
-        self.assertEqual(flow.start(self.path, "File my GST return")[0]["desk"], "tax-and-compliance.gst")
+        row, choices = flow.start(self.path, "File my GST return")
+        self.assertIsNone(row)
+        self.assertEqual((choices["desk"], len(choices["tasks"])), ("tax-and-compliance.gst", 6))
+        self.assertEqual(flow.start(self.path, "File my GST return", None, 3)[0]["task"], "GSTR-3B computation and filing pack")
         item, ranked = flow.start(self.path, "Which app should I use for billing")
         self.assertIsNone(item)
         self.assertIn("digital-and-tech.tools-and-data", ranked)
@@ -182,6 +185,7 @@ class FrontDoor(unittest.TestCase):
                 {"rule": "Books", "state": "to_read", "hold": True, "why": "due", "source": OFFICIAL, "file": "x"}]}
             out, err = io.StringIO(), io.StringIO()
             with patch.object(mwid, "COMPANY", folder / "company.json"), patch.object(mwid, "OWN", folder / "own.yaml"), \
+                    patch.object(mwid.legal, "STATE", folder / "legal.json"), \
                     patch.object(work, "FILE", folder / "work.jsonl"), patch.object(mwid, "log"), \
                     patch.object(mwid, "newer_copy", return_value=None), \
                     patch.object(refresh_rules, "load_report", return_value=None), \
@@ -192,7 +196,7 @@ class FrontDoor(unittest.TestCase):
                 self.assertIn("STEP 1", out.getvalue())
                 self.assertEqual(mwid.main(["begin", "--doing", "I repair bicycles at home", "--stage", "idea"]), 0)
                 read.assert_called_once()
-                self.assertEqual(mwid.main(["ask", "File my GST return"]), 0)
+                self.assertEqual(mwid.main(["ask", "File my GST return", "--task", "3"]), 0)
                 self.assertEqual(read.call_count, 2)
                 self.assertEqual(mwid.main(["finish", "W0001", "--proof", "x"]), 1)
             self.assertIn("ASK THE FOUNDER", out.getvalue())
