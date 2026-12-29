@@ -181,10 +181,10 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 ### Set up lawful repeat charges
 
 - Applies to: subscriptions
-- Do: Tell the customer the amount, date and how to stop. Follow the current card and UPI mandate rules.
+- Do: Tell the customer the amount, date and how to stop. Follow the current card and UPI mandate rules: extra check at sign-up, notice at least 24 hours before each charge, a way to opt out, no fee for it, and a fresh check above the limit in the direction. Read the limit on the page.
 - Papers: mandate record; reminder message; cancellation steps
 - Check: cancelling is as easy as joining
-- Law: RBI recurring payment directions. Reserve Bank of India. [Official page](https://www.rbi.org.in/)
+- Law: RBI recurring payment directions. Reserve Bank of India. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374)
 - NOT READ YET. Open the page and quote it before relying on this.
 
 ### Meet the platform duties for user posts

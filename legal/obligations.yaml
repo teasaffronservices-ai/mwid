@@ -1157,7 +1157,8 @@
   when: subscriptions
   stage: first_sale
   title: Set up lawful repeat charges
-  do: Tell the customer the amount, date and how to stop. Follow the current card and UPI mandate rules.
+  do: 'Tell the customer the amount, date and how to stop. Follow the current card and UPI mandate rules: extra check at sign-up, notice at least 24 hours
+    before each charge, a way to opt out, no fee for it, and a fresh check above the limit in the direction. Read the limit on the page.'
   documents:
   - mandate record
   - reminder message
@@ -1166,7 +1167,7 @@
   - cancelling is as easy as joining
   authority: Reserve Bank of India
   law: RBI recurring payment directions
-  source: https://www.rbi.org.in/
+  source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374
 - id: user_content
   when: user_content
   stage: first_sale
@@ -2613,9 +2614,11 @@
   when: '*'
   stage: close
   title: Close or hand over properly
-  do: Settle staff, suppliers, customers, tax and loans. Cancel or transfer each registration and keep records.
+  do: List every customer who is owed work or money first. Offer each one the choice of a refund or a move, and move nobody without a yes. Tell them the
+    closing date openly. Then settle staff, suppliers, tax and loans. Cancel each registration only after that place has really closed.
   documents:
   - closure checklist
+  - list of customers with refund or choice
   - cancellation orders
   - final returns
   checks:

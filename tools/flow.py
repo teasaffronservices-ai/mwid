@@ -208,6 +208,23 @@ def approved(key, ledger):
     return False
 
 
+CAUTIONS = (
+    (r"guarantee\w*|100 ?%|assured|sure[- ]shot|risk[- ]free",
+     "It promises a result. Check the claim and the money behind it first: --desk legal-and-risk.policies, the advertising claims task."),
+    (r"(?:do not|don'?t|without|never) (?:mention|tell|say|show|disclos\w*)|hide|keep (?:it )?quiet",
+     "It leaves something out. If a customer, lender or official would decide differently knowing it, say it."),
+    (r"(?:write|make|create|post)\b(?!.{0,40}\b(?:reply|replies|request|answer)).{0,40}\breviews\b|as if from|(?:back|pre)[- ]?date\w*|on (?:the|their|his|her) [\w' ]{0,20}letterhead|fake|false",
+     "It may ask for a false paper or review. Never make one, whoever approves. Offer the honest version."),
+    (r"(?:licen[cs]e|registration|permission|approval)s?\b.{0,25}\b(?:later|not yet|pending)|(?:no|without|before) (?:a |the |any )?(?:\w+ )?(?:licen[cs]e|registration|permission)",
+     "It acts before a permission is held. Check first: python3 mwid.py legal"),
+)
+
+
+def cautions(text):
+    """Plain warnings on a request's own words. They never refuse and never clear anything."""
+    return [note for pattern, note in CAUTIONS if re.search(rf"\b(?:{pattern})", text, re.I)]
+
+
 def finish(path, key, proof, *, kinds, report, ledger, own_holds=()):
     """Close a request, or say exactly what still stands in the way."""
     item = work.load(path).get(key)

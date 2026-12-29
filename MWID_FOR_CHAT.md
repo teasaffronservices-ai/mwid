@@ -555,10 +555,10 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 ##### Set up lawful repeat charges
 
 - Applies to: subscriptions
-- Do: Tell the customer the amount, date and how to stop. Follow the current card and UPI mandate rules.
+- Do: Tell the customer the amount, date and how to stop. Follow the current card and UPI mandate rules: extra check at sign-up, notice at least 24 hours before each charge, a way to opt out, no fee for it, and a fresh check above the limit in the direction. Read the limit on the page.
 - Papers: mandate record; reminder message; cancellation steps
 - Check: cancelling is as easy as joining
-- Law: RBI recurring payment directions. Reserve Bank of India. [Official page](https://www.rbi.org.in/)
+- Law: RBI recurring payment directions. Reserve Bank of India. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374)
 - NOT READ YET. Open the page and quote it before relying on this.
 
 ##### Meet the platform duties for user posts
@@ -1033,8 +1033,8 @@ Duties here: 47. The questions are in before-selling.md.
 ##### Close or hand over properly
 
 - Applies to: every business
-- Do: Settle staff, suppliers, customers, tax and loans. Cancel or transfer each registration and keep records.
-- Papers: closure checklist; cancellation orders; final returns
+- Do: List every customer who is owed work or money first. Offer each one the choice of a refund or a move, and move nobody without a yes. Tell them the closing date openly. Then settle staff, suppliers, tax and loans. Cancel each registration only after that place has really closed.
+- Papers: closure checklist; list of customers with refund or choice; cancellation orders; final returns
 - Check: no registration is left running; records have a keeper
 - Law: Each registration's own closing rules. Each issuing authority. [Official page](https://www.india.gov.in/)
 - Good practice, not the wording of a law.

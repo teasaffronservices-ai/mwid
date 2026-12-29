@@ -434,8 +434,8 @@ Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 ### Close or hand over properly
 
 - Applies to: every business
-- Do: Settle staff, suppliers, customers, tax and loans. Cancel or transfer each registration and keep records.
-- Papers: closure checklist; cancellation orders; final returns
+- Do: List every customer who is owed work or money first. Offer each one the choice of a refund or a move, and move nobody without a yes. Tell them the closing date openly. Then settle staff, suppliers, tax and loans. Cancel each registration only after that place has really closed.
+- Papers: closure checklist; list of customers with refund or choice; cancellation orders; final returns
 - Check: no registration is left running; records have a keeper
 - Law: Each registration's own closing rules. Each issuing authority. [Official page](https://www.india.gov.in/)
 - Good practice, not the wording of a law.

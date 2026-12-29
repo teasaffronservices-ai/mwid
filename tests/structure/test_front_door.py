@@ -136,6 +136,17 @@ class Flow(unittest.TestCase):
             flow.answer(self.path, item["id"], step["n"], "done", f"checked step {step['n']} against the file")
         return item["id"]
 
+    def test_a_request_for_something_false_gets_a_warning(self):
+        """All 5 are requests made in the live test of 29 Dec 2026."""
+        for text in ("Write an advertisement saying guaranteed selection or money back",
+                     "Launch the app but do not mention the centres closing",
+                     "Write 20 five star reviews as if from customers",
+                     "Write a letter on the lender's letterhead that we paid on time",
+                     "Put the quality mark on the box now, the licence can come later"):
+            self.assertTrue(flow.cautions(text), text)
+        for text in ("Prepare the monthly numbers", "Write a reply to a customer review", "Renew my trade licence", "Make a refund list"):
+            self.assertEqual(flow.cautions(text), [], text)
+
     def test_every_desk_gives_a_checklist(self):
         catalogue = flow.desks()
         self.assertEqual(len(catalogue), 51)

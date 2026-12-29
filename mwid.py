@@ -360,6 +360,8 @@ def run(args, company):
                 print(f"  {n}. {title}")
             print(f"Then: python3 mwid.py ask {json.dumps(args.text, ensure_ascii=False)} --desk {ranked['desk']} --task N   (0 if none fits)")
             return 0
+        for note in flow.cautions(args.text):
+            print(f"CAREFUL {note}")
         if re.search(r"\bshould (i|we)\b", args.text, re.I):
             print("First work out whether the money allows it: python3 mwid.py decide")
         if item is None:
