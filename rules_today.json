@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "at": "2026-12-29T12:15:43.986025+00:00",
+ "at": "2026-12-29T13:09:06.559208+00:00",
  "facts": {},
  "rules": [
   {
@@ -38,12 +38,12 @@
    "applies_to": "Companies under Companies Act 2013 section 128(5), not automatically sole proprietors",
    "checked": "2026-11-26",
    "next_check": "2027-02-24",
-   "page": "unread",
-   "note": "page opened with no readable rule text",
-   "state": "to_read",
-   "hold": true,
-   "proof": null,
-   "why": "page opened with no readable rule text. Last verified 2026-11-26. Open the page with your own browser"
+   "page": "reread",
+   "note": "recorded words are still on the page",
+   "state": "current",
+   "hold": false,
+   "proof": "code found the words",
+   "why": "recorded words are still on the page"
   },
   {
    "rule": "Legal Metrology packaged commodity declarations",

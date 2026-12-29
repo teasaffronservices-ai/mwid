@@ -1,8 +1,8 @@
-# MWID rules, re-read 2026-12-29 12:15 UTC
+# MWID rules, re-read 2026-12-29 13:09 UTC
 
 Written by code (tools/refresh_rules.py), not by a person or an AI. It opened every official page behind the shared India rules. It does not renew a rule and it is not legal advice.
 
-77 rules. 37 still carry their recorded words or figures and are inside their review date. 40 are on hold.
+77 rules. 38 still carry their recorded words or figures and are inside their review date. 39 are on hold.
 
 AI: keep only the rules that touch this founder's business. For each one on hold, open its source yourself, look for later notifications and quote what you read. Until then, do not file, pay or publish on it. Then answer the questions in tools/own_rules.py for this exact business.
 
@@ -11,7 +11,6 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Rule | Applies to | Why | Source |
 |---|---|---|---|
 | FSSAI turnover categories | Food businesses classified by turnover under FSSAI order dated 2026-03-13 | page did not open (HTTP 502). Last verified 2026-12-13. Open the page with your own browser | https://www.fssai.gov.in/docs/food-law/advisory/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf |
-| Company books retention section 128 | Companies under Companies Act 2013 section 128(5), not automatically sole proprietors | page opened with no readable rule text. Last verified 2026-11-26. Open the page with your own browser | https://indiacode.gov.in/server/api/core/bitstreams/95902c38-5947-4457-a431-5062e234cab0/content |
 | FSSAI food labelling and display | Pre-packaged food; Food Safety and Standards (Labelling and Display) Regulations 2020, with applicable amendments and category exceptions | page did not open (HTTP 502). Last verified 2026-12-13. Open the page with your own browser | https://fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf |
 | GST registration base thresholds | Suppliers subject to section 22 of the CGST Act | page did not open (HTTP 0). Last verified 2026-12-13. Open the page with your own browser | https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_2_00042_201712_1517807328102&filename=a2017-12.pdf&type=actfile |
 | E-way bill Rule 138 threshold | Goods movement subject to CGST Rule 138; Tax must verify state notifications and exemptions | page did not open (HTTP 403). Last verified 2026-12-13. Open the page with your own browser | https://docs.ewaybillgst.gov.in/html/faq_new.html |
@@ -56,6 +55,7 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Rule | Applies to | Review due | Source |
 |---|---|---|---|
 | Udyam MSME classification | Enterprises tested on investment and turnover | 2027-02-11 | https://www.msme.gov.in/static/uploads/2025/06/b9b7d7adb50c3c02da56f95bd0936098.pdf |
+| Company books retention section 128 | Companies under Companies Act 2013 section 128(5), not automatically sole proprietors | 2027-02-24 | https://indiacode.gov.in/server/api/core/bitstreams/95902c38-5947-4457-a431-5062e234cab0/content |
 | Legal Metrology packaged commodity declarations | Pre-packaged retail commodities in India; Legal Metrology (Packaged Commodities) Rules 2011, subject to product and package exemptions | 2027-01-14 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602472 |
 | FSSAI food advertising and claims | Food labels, product names, captions, creator scripts and listings; Food Safety and Standards (Advertising and Claims) Regulations 2018 | 2027-02-04 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2022681 |
 | CCPA misleading advertisements and endorsements | Goods and services advertisements; Guidelines for Prevention of Misleading Advertisements and Endorsements for Misleading Advertisements 2022 | 2026-12-30 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=1897389 |
@@ -92,3 +92,17 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Tamil Nadu shops registration workflow | Covered Tamil Nadu establishments; Chennai reseller fixture | 2027-01-23 | https://labour.tn.gov.in/pdf/Shop_Act_Registration_procedure.pdf |
 | Meghalaya profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | 2027-03-04 | https://megpns.gov.in/gazette/2023/03/02-03-23-IIA.pdf |
 | Delhi profession tax local-body screening | Delhi employer onboarding evidence collection, including Cantonment workplaces | 2027-03-05 | https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2025/03/20250313722768798.pdf |
+
+## Duties by kind of business
+
+47 duties in legal/obligations.yaml carry words from an official page. Code saw 38 of them again today. Every other duty must be read at its source before it is relied on.
+
+- food_licence: page did not open (HTTP 502)
+- food_bill: page did not open (HTTP 502)
+- cosmetic_make: page did not open (HTTP 0)
+- cosmetic_import: page did not open (HTTP 0)
+- medicine_licence: page did not open (HTTP 0)
+- device_sale: page did not open (HTTP 0)
+- plastic: page did not open (HTTP 0)
+- iec: page did not open (HTTP 403)
+- rera: page did not open (HTTP 0)
