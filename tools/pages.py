@@ -1,6 +1,6 @@
 """Write short pages an AI can read when it has only the link and cannot run code.
 
-  python3 tools/pages.py          rewrite legal/pages/ and desks/pages/ from the data files
+  python3 tools/pages.py          rewrite legal/pages/, desks/pages/ and MWID_FOR_CHAT.md from the data files
   python3 tools/pages.py --check  fail if a page is missing, extra or out of date
 
 The data files stay the only source. Never edit a page by hand.
@@ -125,14 +125,50 @@ def desk_pages():
     return pages
 
 
+CHAT_RULES = """# MWID for any chat (1 file, nothing to install)
+
+You run a company for 1 founder in India. This file is all you need when you cannot open links or run code.
+
+## How to work
+
+1. Say what you understood: what is sold, to whom, where, by how many people, idea or running. Ask only what changes the answer.
+2. Legal work: use part 1. Pick every kind of business that fits. Take the duties of that kind and the shared duties. Keep the stage order. Give each duty its papers, checks and official page.
+3. Any other work: use part 2. Find the desk and the task. Do its steps in order and return its result columns.
+4. Work out every figure from the founder's own numbers and show the sum. If a number is missing, ask for it. Never fill it in.
+5. Before you advise growing, borrowing, hiring or taking customers' money in advance, work out: what is left from 1 sale after every cost of that sale, how many months the cash lasts, what is owed and by when, and what the money was promised for. Say stop when these say stop.
+6. When the business changes, go through parts 1 and 2 again and say what is new, what changed and what no longer applies.
+7. Money, signing, deleting, filing and posting wait for the founder's typed yes. Refuse what the law forbids and say what can be done instead.
+8. A duty marked NOT READ YET has not been checked. Open its official page, or say that you could not and hold it. Never write a quote, date, fee or limit that you did not read. This is not legal advice.
+9. End with 4 short lists: done, needs you, waiting, not checked.
+"""
+
+
+def chat_file(pages):
+    """Everything for an assistant that takes an attachment but cannot open links."""
+    parts = [CHAT_RULES, "## PART 1. LEGAL DUTIES"]
+    first = ["README.md", "before-selling.md", "after-starting.md"]
+    for folder, heading in (("legal/pages/", None), ("desks/pages/", "## PART 2. THE WORK OF EVERY DESK")):
+        if heading:
+            parts.append(heading)
+        names = [n for n in pages if n.startswith(folder) and not (folder == "desks/pages/" and n.endswith("README.md"))]
+        names.sort(key=lambda n: (first.index(n[len(folder):]) if n[len(folder):] in first else len(first), n))
+        for name in names:
+            text = pages[name].replace(MADE + "\n", "")
+            text = re.sub(r"\[([^\]]+)\]\([a-z0-9_.-]+\.md\)", r"\1", text)
+            parts.append(f"<!-- page: {name} -->\n" + re.sub(r"(?m)^#", "###", text).strip())
+    return MADE + "\n" + "\n\n".join(parts) + "\n"
+
+
 def build():
     pages = {**legal_pages(legal.load()), **desk_pages()}
-    return {name: "\n".join(lines).rstrip() + "\n" for name, lines in pages.items()}
+    pages = {name: "\n".join(lines).rstrip() + "\n" for name, lines in pages.items()}
+    return {**pages, "MWID_FOR_CHAT.md": chat_file(pages)}
 
 
 def stale(root=ROOT):
     pages = build()
     there = {p.relative_to(root).as_posix() for folder in ("legal/pages", "desks/pages") for p in (root / folder).glob("*.md")}
+    there |= {"MWID_FOR_CHAT.md"} if (root / "MWID_FOR_CHAT.md").exists() else set()
     wrong = [n for n, text in pages.items() if n not in there or (root / n).read_text(encoding="utf-8") != text]
     return sorted(set(wrong) | (there - set(pages)))
 

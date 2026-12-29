@@ -280,10 +280,16 @@ class LinkOnlyPages(unittest.TestCase):
 
     def test_pages_stay_short_and_are_named_first(self):
         for name, text in pages.build().items():
-            self.assertLess(len(text), 30000, name)
+            self.assertLess(len(text), 330000 if name == "MWID_FOR_CHAT.md" else 30000, name)
         top = (ROOT / "START_HERE.md").read_text(encoding="utf-8")[:1200]
         self.assertIn("legal/pages/README.md", top)
         self.assertIn("desks/pages/README.md", top)
+
+    def test_the_chat_file_holds_every_duty_and_every_task(self):
+        """On 29 Dec 2026 Gemini could not open GitHub at all. This file is then the whole of MWID."""
+        text = pages.build()["MWID_FOR_CHAT.md"]
+        self.assertEqual([d["id"] for d in DATA["duties"] if d["title"] not in text], [])
+        self.assertEqual([r["task"] for rows in desk.tasks().values() for r in rows if r["task"] not in text], [])
 
 
 if __name__ == "__main__":

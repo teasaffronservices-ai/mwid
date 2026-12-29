@@ -6,6 +6,7 @@ You are about to run a company for one founder. This folder is the company. Foll
 - For anything legal, open [legal/pages/README.md](legal/pages/README.md). It names the short pages for this exact kind of business: duties in order, papers, checks and official pages. Do not build a legal list from the playbooks or from memory.
 - For any other work, open [desks/pages/README.md](desks/pages/README.md) and follow the steps of the task that fits.
 - For the state of each rule today, open [today's rules page](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md).
+- If links do not open for you, ask the founder to attach [MWID_FOR_CHAT.md](MWID_FOR_CHAT.md). It holds all of these pages in 1 file.
 - Tell the founder which of these pages you used and which would not open.
 
 For agent and scheduled modes, install the pinned founder dependencies with
@@ -20,7 +21,7 @@ checked 2026-11-27 by the reviewer.
    **If you cannot run code** (you only have this link): open [today's rules page](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md), which code rewrites daily. Keep the rules that touch this business. Open each source yourself, look for later notifications, and quote what you read with its date. Take the duties for this kind of business from [legal/pages/README.md](legal/pages/README.md) and read the source of each one. Then answer every question in [tools/own_rules.py](tools/own_rules.py) from official pages. Tell the founder which points are unsettled before any selling, filing or publishing. Never say code checked something when you did it by hand.
    Offer the taste test (`onboarding/taste_test.md`) as optional.
 3. Pick how this company runs, with the founder. MWID works with any LLM; nothing depends on one app or one vendor:
-   - **Conversation mode (any chat LLM):** load `dist/MWID_CORE.md` (one file, built by `python3 tools/bundle.py`) into a project or the first message. Each time the founder opens the chat, run what is due in `heartbeats.yaml` and `scouts/scouts.yaml`, then give the brief.
+   - **Conversation mode (any chat LLM):** attach [MWID_FOR_CHAT.md](MWID_FOR_CHAT.md) to a project or the first message. `dist/MWID_CORE.md` (built by `python3 tools/bundle.py`) is the smaller core for a model that loads desks one at a time. Each time the founder opens the chat, run what is due in `heartbeats.yaml` and `scouts/scouts.yaml`, then give the brief.
    - **Agent mode (any coding or desktop agent that reads AGENTS.md):** the agent runs the scripts directly.
    - **Scheduled mode (no LLM open):** `.github/workflows/heartbeat.yml` on GitHub Actions, cron on any computer, or the founder's agent scheduler runs `python3 tools/heartbeat.py`, which runs scripts and scouts and calls whatever model is set (any OpenAI-compatible API, Anthropic, Google, or a local model).
      `python3 tools/start.py --provider <name> --model <model>` switches on every desk in one step, in the private file `founder/models.yaml`. `python3 tools/start.py` alone shows what is running.

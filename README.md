@@ -10,7 +10,7 @@
 
 - **Coding agents:** Clone or download the repository, open the folder in your agent, and ask it to read [START_HERE.md](START_HERE.md). The guide covers onboarding and runtime setup.
 - **First command, every time:** `python3 mwid.py`. It works for a new idea and for a business already running. Claude Code runs it for you when you open the folder and trust it.
-- **Chat assistants:** Run `python tools/bundle.py` from the extracted repository, then attach the generated `dist/MWID_CORE.md` to your chat. The GitHub source ZIP ships the bundle generator.
+- **Chat assistants (Gemini and others that cannot open links):** download [MWID_FOR_CHAT.md](MWID_FOR_CHAT.md), attach that 1 file to your chat and describe your business. It holds every legal duty and every desk's steps. Nothing to install.
 - **Any AI that only has this link:** read [the legal pages](legal/pages/README.md) for this kind of business, and [the desk pages](desks/pages/README.md) for any other work. They are short and need no code. Some chat apps keep an old copy of this page, so give yours the direct link to the legal pages.
 - **Explore without setup:** Browse the [organisation chart](org/chart.yaml), [playbooks](playbooks/), and [approval rules](governance/permissions.yaml).
 
