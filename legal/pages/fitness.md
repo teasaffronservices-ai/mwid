@@ -1,9 +1,11 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Gym, yoga or sports training
 
-Duties this trade can bring: 3. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, fitness, plays music.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Remove cure and treatment claims; Get music licences.
 
 ## 3. Before using a place (settle before selling or advertising)
 

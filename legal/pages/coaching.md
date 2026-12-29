@@ -1,9 +1,11 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Coaching, tuition or training
 
-Duties this trade can bring: 4. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, coaching, for children.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 ## 3. Before using a place (settle before selling or advertising)
 
@@ -19,7 +21,7 @@ Taken as true for this kind: services, coaching, for children.
 ### Check coaching centre registration
 
 - Applies to: coaching and premises
-- Do: Check the state's coaching law or guidelines for registration, age, space, fee refund and records.
+- Do: Register each branch. Read the State Act first, then the 2024 central guidelines: minimum age, space, fee by instalment, and refund of unused fees within 10 days.
 - Papers: state registration or written answer; fee and refund policy; tutor qualifications
 - Check: space per student, exits, fees and refunds are published
 - Law: Coaching centre guidelines and State law. State education department. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298513&reg=48&lang=2)

@@ -1,6 +1,8 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Runs a website or app where others sell
 
-Duties this trade can bring: 0. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, online, marketplace owner, user content, personal data.
+
+Shared duties that surely apply to this kind: Show the required details on the website or page; Prepare for the amended online selling rules; Appoint a grievance officer and keep a complaint register; Meet the marketplace duties; Publish terms, refund and delivery policies; Publish a privacy notice and record consent; Meet the platform duties for user posts; Have a written agreement before work starts; Respond to a data breach.

@@ -1,9 +1,11 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Hotel, homestay, hostel or guest house
 
-Duties this trade can bring: 2. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, lodging, premises, personal data.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Publish terms, refund and delivery policies; Publish a privacy notice and record consent; Have a written agreement before work starts; Deduct, deposit and report tax on payments; Respond to a data breach.
 
 ## 3. Before using a place (settle before selling or advertising)
 

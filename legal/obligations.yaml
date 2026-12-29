@@ -132,8 +132,8 @@
   when: '*'
   stage: set_up
   title: Decide whether GST registration is needed
-  do: Test turnover, kind of supply, states, online selling and compulsory categories against the current rules in rules/india/gst.yaml. Register, or record
-    why not.
+  do: Test turnover, kind of supply, states, online selling and compulsory categories against the current rules in rules/india/gst.yaml. A sale to another
+    State or an export can need registration from the first rupee, so check section 24 before the turnover limit. Register, or record why not.
   documents:
   - GST decision note
   - GST certificate, if registered
@@ -184,7 +184,7 @@
   law: Registration Act 1908; State stamp law
   source: https://www.india.gov.in/
 - id: home_use
-  when: '!premises'
+  when: home_work
   stage: place
   title: Check that business from home is allowed
   do: Check housing society rules, rent agreement and local land use rules for this activity.
@@ -770,6 +770,71 @@
   authority: State Animal Welfare Board
   law: Prevention of Cruelty to Animals Act 1960
   source: https://awbi.gov.in/
+- id: vet_reg
+  when: vet_service
+  stage: set_up
+  title: Use only a registered veterinary practitioner
+  do: Check the vet's name and number in the State or national register before the first case. Experience does not replace registration, and calling an
+    unregistered person registered is an offence (section 55). Ask the council in writing about calls by video and about sharing the fee.
+  documents:
+  - current registration certificate
+  - register search
+  - written agreement
+  - council's written view on video calls
+  checks:
+  - the name, number and end date match the register
+  - nobody unregistered treats, prescribes or is shown as a vet
+  authority: State Veterinary Council
+  law: Indian Veterinary Council Act 1984 section 30; veterinary practice regulations
+  source: https://dahd.gov.in/
+- id: pet_food_rules
+  when: pet_food
+  stage: product
+  title: Meet pet food safety, standard and label rules
+  do: Pet food is not human food, so do not copy the food licence onto it. Check the national pet food standard, tests, shelf life, animal origin rules
+    and pack label.
+  documents:
+  - recipe
+  - laboratory test
+  - shelf life proof
+  - approved label
+  checks:
+  - the label says it is for pets
+  - the standard for the exact product was checked on the date of making
+  authority: Bureau of Indian Standards and State animal husbandry department
+  law: Pet food standard IS 11968; State animal husbandry rules; Packaged Commodities Rules 2011
+  source: https://www.services.bis.gov.in/
+- id: animal_export
+  when: pet_food & exports
+  stage: product
+  title: Get the animal product health certificate for export
+  do: Ask animal quarantine and the buyer's country which plant approval, tests and certificate the product needs.
+  documents:
+  - plant approval, if asked
+  - health certificate
+  - buyer country import rules
+  checks:
+  - the certificate names the exact product and batch
+  authority: Animal Quarantine and Certification Services
+  law: Livestock Importation Act 1898; buyer country rules
+  source: https://aqcsindia.gov.in/
+- id: cremation_rules
+  when: cremation
+  stage: place
+  title: Get written permission to cremate animals
+  do: Ask the municipality and the pollution board before fixing the place or buying a furnace. The consent must match the furnace size and fuel. A bigger
+    one needs a new consent first.
+  documents:
+  - municipal permission naming the activity
+  - pollution consent for the furnace
+  - fuel storage note
+  - ash and smoke record
+  checks:
+  - the consent names the furnace, fuel and capacity
+  - the category was given in writing
+  authority: State Pollution Control Board and municipality
+  law: Air (Prevention and Control of Pollution) Act 1981 section 21; municipal law
+  source: https://cpcb.nic.in/
 - id: used_goods_rules
   when: goods & used_goods
   stage: each_sale
@@ -1306,7 +1371,8 @@
   when: coaching & premises
   stage: place
   title: Check coaching centre registration
-  do: Check the state's coaching law or guidelines for registration, age, space, fee refund and records.
+  do: 'Register each branch. Read the State Act first, then the 2024 central guidelines: minimum age, space, fee by instalment, and refund of unused fees
+    within 10 days.'
   documents:
   - state registration or written answer
   - fee and refund policy
@@ -1505,6 +1571,122 @@
   source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12934
   quote: without obtaining a Certificate of Registration
   seen: '2026-12-29'
+- id: loan_use
+  when: borrowed
+  stage: set_up
+  title: Use borrowed money only for what it was given for
+  do: Write what the loan was sanctioned for, what was bought, and what is left. Get the lender's written consent before any other use, including another
+    company you control.
+  documents:
+  - sanction letter
+  - use statement with bills
+  - lender consent, if the use changes
+  checks:
+  - money received equals money spent on the purpose plus money still in the bank
+  - nothing went to another company without written consent
+  authority: Reserve Bank of India and the lender
+  law: Loan agreement; RBI directions on wilful defaulters
+  source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13144
+  quote: transferring funds availed using credit facility to the subsidiaries / group companies or other entities
+  seen: '2026-12-29'
+- id: own_dealings
+  when: company & related_dealings
+  stage: set_up
+  title: Get approval for dealings with a business you or your family control
+  do: List each such deal. Get board, audit committee or shareholder approval where the law asks, at a fair price. A listed company also follows stock exchange
+    rules.
+  documents:
+  - list of related parties
+  - approval minutes
+  - price evidence
+  - disclosure
+  checks:
+  - the interested person did not vote
+  - the price matches an outside quote
+  - no loan went to a director's business without the approval the law asks
+  authority: Ministry of Corporate Affairs and SEBI
+  law: Companies Act 2013 sections 185 and 188; SEBI listing regulations
+  source: https://www.mca.gov.in/
+- id: public_return
+  when: public_money
+  stage: set_up
+  title: Do not take public money against a promised return without registration
+  do: Stop the offer first. Check whether it is a collective investment scheme, a deposit or a security. Paying a fixed return on something the public buys
+    and you run can be one, whatever it is called.
+  documents:
+  - SEBI or RBI registration
+  - written legal advice
+  - refund record, if money was already taken
+  checks:
+  - no offer, advertisement or receipt before registration is held
+  authority: SEBI, Reserve Bank of India and State government
+  law: SEBI Act 1992 section 11AA; Banning of Unregulated Deposit Schemes Act 2019
+  source: https://www.sebi.gov.in/sebi_data/docfiles/20623_t.html
+  quote: contributions, or payments made by the investors, are pooled and utilised
+  seen: '2026-12-29'
+- id: long_advance
+  when: long_advance
+  stage: first_sale
+  title: Protect money customers paid for later
+  do: Work out what is owed in work or refund, by month. Check whether an advance held beyond 365 days counts as a deposit. Keep unearned money apart and
+    do not fund old bills with it.
+  documents:
+  - list of customers with service still owed
+  - separate account statement
+  - lawyer's note on long advances
+  checks:
+  - bank balance set aside covers unearned money
+  - refunds due are paid in time
+  - tax on advances is paid
+  authority: Ministry of Corporate Affairs and State government
+  law: Companies (Acceptance of Deposits) Rules 2014; Banning of Unregulated Deposit Schemes Act 2019
+  source: https://www.indiacode.nic.in/bitstream/123456789/11641/1/A2019-21.pdf
+- id: ev_charging
+  when: ev_charging
+  stage: place
+  title: Meet the rules for a public electric vehicle charging point
+  do: Check the power connection, safety standards, listing on the national network, tariff ceiling and state rules.
+  documents:
+  - power connection approval
+  - electrical safety report
+  - charger certificates
+  - displayed tariff
+  checks:
+  - the electrical inspector or licensed contractor signed the safety report
+  - the tariff is within the ceiling
+  authority: Ministry of Power, State nodal agency and power company
+  law: Electricity Act 2003; Guidelines for Installation and Operation of Electric Vehicle Charging Infrastructure 2024
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200851
+  quote: outline the standards and protocols
+  seen: '2026-12-29'
+- id: outdoor_ads
+  when: outdoor_ads
+  stage: advertise
+  title: Get permission for advertisements on vehicles, walls or public places
+  do: Ask the transport office for vehicles and the municipality for places. Check size, light, content and fee.
+  documents:
+  - written permission
+  - fee receipt
+  - artwork approved
+  checks:
+  - the permission covers each vehicle or site and its dates
+  authority: State transport department and municipality
+  law: State motor vehicle rules; municipal advertisement rules
+  source: https://parivahan.gov.in/
+- id: controlled_site
+  when: controlled_site
+  stage: place
+  title: Get the operator's permission to work inside a controlled place
+  do: 'Airport, station, port, mall or campus: get the contract, passes, vehicle permits and insurance the operator asks for.'
+  documents:
+  - signed contract or permission
+  - entry passes
+  - insurance
+  checks:
+  - each person and vehicle has a valid pass
+  authority: Site operator and its regulator
+  law: Contract with the operator; security rules of the place
+  source: https://www.india.gov.in/
 - id: insure_sell
   when: insurance
   stage: set_up
@@ -1793,7 +1975,8 @@
   when: staff>=1
   stage: hire
   title: Pay at least the minimum wage on time, with a wage slip
-  do: Find the current state minimum for the skill and place. Pay overtime at the legal rate.
+  do: Find the current state minimum for the skill and place. Monthly pay is due by the 7th day of the next month (Code on Wages 2019, section 17). Unpaid
+    wages come before growth, discounts and new leases. Pay overtime at the legal rate.
   documents:
   - wage register
   - attendance register

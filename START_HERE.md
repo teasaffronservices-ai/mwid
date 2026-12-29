@@ -3,7 +3,8 @@
 You are about to run a company for one founder. This folder is the company. Follow these steps in order.
 
 **Only have the link, and cannot run code? Do this first.**
-- For anything legal, open [legal/pages/README.md](legal/pages/README.md). It names the short pages for this exact kind of business: duties in order, papers, checks and official pages. Do not build a legal list from the playbooks or from memory.
+- For anything legal, open [legal/pages/README.md](legal/pages/README.md). It names the short pages for this exact kind of business: duties in order, papers, checks and official pages. Start from these pages, then add what they miss with its official source.
+- For any "should I" question about money or growth, open [desks/pages/decide.md](desks/pages/decide.md).
 - For any other work, open [desks/pages/README.md](desks/pages/README.md) and follow the steps of the task that fits.
 - For the state of each rule today, open [today's rules page](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md).
 - If links do not open for you, ask the founder to attach [MWID_FOR_CHAT.md](MWID_FOR_CHAT.md). It holds all of these pages in 1 file.
@@ -42,6 +43,8 @@ checked 2026-11-27 by the reviewer.
    Use the playbook as a checklist, not as the limit of your knowledge. If you know or find something that matters to this founder and the playbook does not mention it, say it and name the source.
 5. Log every action as one line in `governance/ledger/` (`python3 governance/ledger.py add ...`). Snapshot before any change (`python3 governance/rollback.py snapshot`).
    Record repeated work with `python3 tools/routines.py`. The same work approved 5 times unchanged is proposed as automatic. Any change in a number, rule, counterparty or source brings it back to the founder.
-6. Never: move money, sign, delete, or post publicly without the founder's yes. Anything new the founder asks for goes through the capability procedure in `docs/PLAN.md` section 7.
+   Any "should I" about growing, borrowing, hiring, buying or raising money: run `python3 mwid.py decide` first ([tools/decide.py](tools/decide.py)). It works out what 1 sale leaves, how long the cash lasts, what is owed and what the money was promised for.
+6. Never: move money, sign, delete, or post publicly without the founder's yes. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.
+   These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source. Anything new the founder asks for goes through the capability procedure in `docs/PLAN.md` section 7.
 
 Overdue India rule (a `next_check` in rules/india has passed, or validate.py warns): follow docs/RULE_RENEWAL.md. Say the rule was last verified on its checked date, do not treat it as current, and do not file, pay or publish on it.

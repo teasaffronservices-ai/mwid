@@ -1,9 +1,11 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Packaged drinking water
 
-Duties this trade can bring: 3. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food, maker, packs, food packed, bis product, packaged water.
+
+Shared duties that surely apply to this kind: Get the food registration or licence; Run the kitchen or store to the hygiene schedule; Print the food licence number on every bill; Be ready to recall food; Check compulsory BIS certification; Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Remove cure and treatment claims; Sell only goods you can trace; File the food business yearly return and pay renewal on time; Check registration as a plastic or packaging maker.
 
 ## 4. Before making or offering it (settle before selling or advertising)
 

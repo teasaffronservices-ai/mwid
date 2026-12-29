@@ -1,9 +1,11 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Toys or products for children
 
-Duties this trade can bring: 1. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, toys, bis product, for children.
+
+Shared duties that surely apply to this kind: Check compulsory BIS certification; Sell only goods you can trace.
 
 ## 4. Before making or offering it (settle before selling or advertising)
 

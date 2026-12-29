@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Duties any business may meet once it runs
 
-Duties here: 46. The questions are in [before-selling.md](before-selling.md).
+Duties here: 47. The questions are in [before-selling.md](before-selling.md).
 
 ## 6. On every sale
 
@@ -142,6 +142,15 @@ Duties here: 46. The questions are in [before-selling.md](before-selling.md).
 - Law: Copyright Act 1957. Copyright societies and right holders. [Official page](https://copyright.gov.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
 
+### Get permission for advertisements on vehicles, walls or public places
+
+- Applies to: outdoor ads
+- Do: Ask the transport office for vehicles and the municipality for places. Check size, light, content and fee.
+- Papers: written permission; fee receipt; artwork approved
+- Check: the permission covers each vehicle or site and its dates
+- Law: State motor vehicle rules; municipal advertisement rules. State transport department and municipality. [Official page](https://parivahan.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
 ## 8. Before and after hiring
 
 ### Give every employee an appointment letter
@@ -156,7 +165,7 @@ Duties here: 46. The questions are in [before-selling.md](before-selling.md).
 ### Pay at least the minimum wage on time, with a wage slip
 
 - Applies to: staff at least 1
-- Do: Find the current state minimum for the skill and place. Pay overtime at the legal rate.
+- Do: Find the current state minimum for the skill and place. Monthly pay is due by the 7th day of the next month (Code on Wages 2019, section 17). Unpaid wages come before growth, discounts and new leases. Pay overtime at the legal rate.
 - Papers: wage register; attendance register; wage slip; minimum wage order
 - Check: pay is at or above the minimum after allowed deductions; records are kept for 5 years
 - Law: Code on Wages 2019. Labour department. [Official page](https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf)

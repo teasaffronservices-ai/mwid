@@ -3,7 +3,7 @@
 ask:
   goods: Do you sell physical goods?
   services: Do you sell services or work done for a client?
-  food: Is anything you sell eaten or drunk?
+  food: Is anything you sell eaten or drunk by people?
   online: Do you sell or take orders through your own website, app or social media?
   marketplace: Do you sell through a marketplace run by someone else?
   imports: Do you sell anything made outside India, or bring goods in from abroad?
@@ -16,6 +16,7 @@ ask:
   staff: How many people work for you, not counting yourself? Give a number, 0 if none.
   freelancers: Do you pay freelancers or contractors?
   premises: Do you work from a shop, office, kitchen, workshop or other place that is not only your home?
+  home_work: Is any part of the work done at your home?
   maker: Do you make, assemble or process what you sell, or get it made under your own brand?
   packs: Do you put goods into packs before the customer sees them?
   brand_owner: Is your own brand name on what you sell?
@@ -34,10 +35,17 @@ ask:
   marketplace_owner: "Does your website or app connect customers with other sellers, drivers, hosts or service providers?"
   used_goods: Is anything you sell second-hand or refurbished?
   bis_product: "Is anything you sell electrical, electronic, a toy, footwear, a helmet, a cooker, steel or cement? These may need a compulsory standard mark"
+  borrowed: Do you have, or plan, a loan or grant given for a stated purpose?
+  related_dealings: Does the business buy from, sell to, lend to or lease from another business that you, your family or a co-owner control?
+  public_money: Do you take money from the public, or plan to, and promise them a return?
+  long_advance: Do customers pay you for work that will be done more than 12 months later?
+  ev_charging: Do you run an electric vehicle charging point that others can use?
+  outdoor_ads: Do you put advertisements on vehicles, walls, hoardings or public places?
+  controlled_site: Do you work inside an airport, station, port, mall or campus run by someone else?
   sensitive_data: Do you hold health, financial or identity records of customers?
 sector: [food_packed, food_service, animal_food, packaged_water, alcohol, tobacco, cosmetic, ayush, supplement, medicine,
   medical_device, health_service, bio_waste, professional, textile, toys, electronics, repair,
-  jewellery, publishing, chemical, farm_input, farm, animals, vehicles_sale, factory_like, software,
+  jewellery, publishing, chemical, farm_input, farm, animals, vet_service, pet_food, cremation, vehicles_sale, factory_like, software,
   online_game, promotes_others, publishes, news, makes_ads, films, drone, events, performer, coaching, childcare, fitness,
   salon, investment_advice, lending, insurance, payments, real_estate, construction, solar, lodging, travel, transport,
   logistics, rental, staffing, security_agency, cleaning, waste_business, direct_selling, franchise, nonprofit, dangerous_goods]

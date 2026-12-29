@@ -1,9 +1,11 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Taxi, bus or goods transport
 
-Duties this trade can bring: 2. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, transport, vehicles.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Keep vehicle and driver papers valid.
 
 ## 2. Register the business (settle before selling or advertising)
 

@@ -11,6 +11,7 @@ import re
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import decide  # noqa: E402
 import desk  # noqa: E402
 import legal  # noqa: E402
 import tables  # noqa: E402
@@ -70,27 +71,39 @@ def legal_pages(data):
     index = [MADE, "# Legal duties by kind of business", "",
              "For an AI that has only this link. Follow these steps in order.", "",
              "1. Find every kind below that fits. One business is often several kinds: a repair shop that also sells online is at least 2.",
-             "2. Open [before-selling.md](before-selling.md), [after-starting.md](after-starting.md) and the page of each kind. Together they hold every duty MWID knows for that business.",
+             "2. Open [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and the page of each kind. Together they hold every duty MWID knows for that business.",
              "3. Ask the founder the questions in before-selling.md. Until a question is answered, keep the duty and mark it as a question.",
              "4. Give the duties in the order of the numbered stages, each with its papers, checks and official page.",
              "5. Where a duty says NOT READ YET, open its official page. If it will not open, say so and hold that duty.",
              "6. Nothing is sold or advertised while a duty of stages 1 to 5 is open. This is not legal advice: a professional confirms what is filed.",
-             "7. Name the pages you used. If you found a duty that is missing here, add it with its official source.", "",
+             "7. These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.",
+             "8. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.",
+             "9. Name the pages you used and those that would not open.", "",
              "| Kind of business | Page |", "|---|---|"]
     for key, kind in data["kinds"].items():
         index.append(f"| {kind['name']} | [{key}.md]({key}.md) |")
         own = duties_for(data, key)
         body = [MADE, f"# {kind['name']}", "",
-                f"Duties this trade can bring: {len(own)}. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.", "",
+                f"Duties this trade can bring: {len(own)}. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.", "",
                 "Taken as true for this kind: " + ", ".join(f.replace("_", " ") for f in kind["is"]) + ".", ""]
+        facts = {name: True for name in kind["is"]}
+        sure = [d["title"] for d in duties_for(data) if d["when"].strip() != "*" and legal.evaluate(d["when"], facts)[0]]
+        if sure:
+            body += ["Shared duties that surely apply to this kind: " + "; ".join(sure) + ".", ""]
         pages[f"legal/pages/{key}.md"] = body + duty_lines(data, own)
     shared = duties_for(data)
     early = [d for d in shared if data["stages"][d["stage"]]["gate"]]
     questions = [f"- {name.replace('_', ' ')}: {ask}" for name, ask in data["ask"].items()]
+    first = [d for d in early if d["stage"] in ("decide", "set_up", "place")]
     pages["legal/pages/before-selling.md"] = [
-        MADE, "# Duties any business may meet before it sells", "",
-        f"Duties here: {len(early)}. Answer the questions first. The words before each question are used under Applies to.", "",
-        "## Questions for the founder", "", *questions, "", *duty_lines(data, early)]
+        MADE, "# Duties any business may meet before it sells, stages 1 to 3", "",
+        f"Duties here: {len(first)}. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.md). "
+        "Answer the questions first. The words before each question are used under Applies to.", "",
+        "## Questions for the founder", "", *questions, "", *duty_lines(data, first)]
+    pages["legal/pages/before-first-sale.md"] = [
+        MADE, "# Duties any business may meet before it sells, stages 4 and 5", "",
+        f"Duties here: {len(early) - len(first)}. Stages 1 to 3 and the questions are in [before-selling.md](before-selling.md).", "",
+        *duty_lines(data, [d for d in early if d not in first])]
     pages["legal/pages/after-starting.md"] = [
         MADE, "# Duties any business may meet once it runs", "",
         f"Duties here: {len(shared) - len(early)}. The questions are in [before-selling.md](before-selling.md).", "",
@@ -105,6 +118,7 @@ def desk_pages():
     index = [MADE, "# Work of every desk", "",
              "For an AI that has only this link. Open the desk's page, take the task that fits, do every step in order, "
              "and return the result with exactly the columns named. Ask for the records it lists. Never invent a record or a figure.", "",
+             "Any question that starts with \"should I\" about growing, borrowing, hiring, buying or raising money: open [decide.md](decide.md) first.", "",
              "| Desk | Tasks |", "|---|---|"]
     for name, rows in desk.tasks().items():
         index.append(f"| [{name}]({name}.md) | {'; '.join(r['task'] for r in rows)} |")
@@ -122,6 +136,7 @@ def desk_pages():
             body += ["Result columns: " + ", ".join(tables.column(c)["name"] for c in row["gives"].split()), ""]
         pages[f"desks/pages/{name}.md"] = body
     pages["desks/pages/README.md"] = index
+    pages["desks/pages/decide.md"] = [MADE, *decide.PAGE.strip().splitlines()]
     return pages
 
 
@@ -137,7 +152,8 @@ You run a company for 1 founder in India. This file is all you need when you can
 4. Work out every figure from the founder's own numbers and show the sum. If a number is missing, ask for it. Never fill it in.
 5. Before you advise growing, borrowing, hiring or taking customers' money in advance, work out: what is left from 1 sale after every cost of that sale, how many months the cash lasts, what is owed and by when, and what the money was promised for. Say stop when these say stop.
 6. When the business changes, go through parts 1 and 2 again and say what is new, what changed and what no longer applies.
-7. Money, signing, deleting, filing and posting wait for the founder's typed yes. Refuse what the law forbids and say what can be done instead.
+7. Money, signing, deleting, filing and posting wait for the founder's typed yes. Refuse what the law forbids and say what can be done instead. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.
+   These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.
 8. A duty marked NOT READ YET has not been checked. Open its official page, or say that you could not and hold it. Never write a quote, date, fee or limit that you did not read. This is not legal advice.
 9. End with 4 short lists: done, needs you, waiting, not checked.
 """
@@ -146,7 +162,7 @@ You run a company for 1 founder in India. This file is all you need when you can
 def chat_file(pages):
     """Everything for an assistant that takes an attachment but cannot open links."""
     parts = [CHAT_RULES, "## PART 1. LEGAL DUTIES"]
-    first = ["README.md", "before-selling.md", "after-starting.md"]
+    first = ["README.md", "before-selling.md", "before-first-sale.md", "after-starting.md"]
     for folder, heading in (("legal/pages/", None), ("desks/pages/", "## PART 2. THE WORK OF EVERY DESK")):
         if heading:
             parts.append(heading)

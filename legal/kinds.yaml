@@ -27,7 +27,10 @@ stationery_books: {name: "Books, printing or stationery", is: [goods, publishing
 chemicals: {name: "Cleaning products, chemicals or paints", is: [goods, chemical, packs], words: detergent cleaner cleaning phenyl chemical chemicals paint sanitizer sanitiser disinfectant}
 farm_inputs: {name: "Seeds, fertiliser or pesticide", is: [goods, farm_input], words: seed seeds fertiliser fertilizer pesticide insecticide}
 farming: {name: "Farming, nursery or farm produce", is: [goods, farm], words: farm farming farmer nursery plants organic mushroom hydroponic}
-animals: {name: "Pets, pet food or animal care", is: [goods, services, animals], words: pet pets dog cat grooming veterinary aquarium}
+animals: {name: "Sells, breeds, boards or grooms animals", is: [goods, services, animals], words: pet pets dog dogs cat cats grooming boarding breeder aquarium}
+vet_care: {name: "Vet or animal health service, also by video call", is: [services, animals, vet_service], words: vet vets veterinary veterinarian animal pet pets}
+pet_food: {name: "Makes or sells food or treats for pets", is: [goods, pet_food], words: pet pets dog cat treats kibble}
+pet_cremation: {name: "Cremates or buries pets", is: [services, cremation, pollutes, premises], words: cremation cremate crematorium furnace burial pet pets}
 vehicles_sale: {name: Sells vehicles or auto parts, is: [goods, vehicles_sale], words: bike bikes scooter car cars automobile spare}
 reseller: {name: "Shop, trader, reseller or online store for goods made by others", is: [goods], words: shop store retail reseller trader trading distributor wholesaler dropshipping dropship ecommerce resell}
 manufacturer: {name: Any other manufacturing or workshop, is: [goods, maker, premises, factory_like], words: manufacture manufacturing manufacturer factory workshop fabricate fabrication assembly plastic metal}

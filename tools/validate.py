@@ -29,6 +29,8 @@ def main():
         r"teasaffronservices-ai/mwid/contents(?:/|[?#]|$))",
         re.IGNORECASE,
     )
+    # The message founders copy into an AI needs full links, 1 per line. Each must be a real file.
+    COPY_LINK = re.compile(r"https://raw\.githubusercontent\.com/teasaffronservices-ai/mwid/build/([A-Za-z0-9_./-]+)")
     for f in files:
         if f.suffix not in (".md", ".yaml", ".yml", ".py", ".json", ".mdc", ".txt", ".html"): continue
         t = f.read_text(errors="ignore"); rel = f.relative_to(R).as_posix()
@@ -36,6 +38,9 @@ def main():
         if SECRET.search(t): fail.append(f"possible secret: {rel}")
         if f.suffix in (".md", ".mdc", ".yaml", ".yml", ".json") and rel != "docs/BUILD_LOG.md":
             for number, line in enumerate(t.splitlines(), 1):
+                copied = COPY_LINK.fullmatch(line) if rel == "README.md" else None
+                if copied and (R / copied[1]).is_file():
+                    continue
                 if OWN_FILE_URL.search(line):
                     fail.append(f"{rel}:{number}: cite MWID repository files using a relative path")
     # agent files

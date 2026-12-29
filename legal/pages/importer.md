@@ -1,6 +1,8 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Imports goods to sell
 
-Duties this trade can bring: 0. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, imports.
+
+Shared duties that surely apply to this kind: Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Get the importer exporter code; Check whether the item may cross the border; Keep import papers for every lot; Sell only goods you can trace; Check wildlife and plant material rules.

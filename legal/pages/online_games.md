@@ -1,9 +1,11 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Online games or e-sports
 
-Duties this trade can bring: 2. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, online, software, online game, for children.
+
+Shared duties that surely apply to this kind: Show the required details on the website or page; Prepare for the amended online selling rules; Appoint a grievance officer and keep a complaint register; Publish terms, refund and delivery policies; Have a written agreement before work starts; Use only pictures, music, fonts and code you have rights to.
 
 ## 4. Before making or offering it (settle before selling or advertising)
 

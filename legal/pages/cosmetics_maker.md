@@ -1,9 +1,11 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Makes soap, skin, hair or beauty products
 
-Duties this trade can bring: 4. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, cosmetic, maker, packs.
+
+Shared duties that surely apply to this kind: Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Remove cure and treatment claims; Sell only goods you can trace; Check registration as a plastic or packaging maker.
 
 ## 4. Before making or offering it (settle before selling or advertising)
 

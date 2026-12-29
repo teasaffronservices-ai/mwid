@@ -20,11 +20,13 @@ import argparse
 import json
 from pathlib import Path
 import subprocess
+import re
 import sys
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 try:
+    import decide  # noqa: E402
     import desk
     import deskwork
     import flow
@@ -197,6 +199,7 @@ def build_parser():
         rule.add_argument(f"--{name}")
     commands.add_parser("read", add_help=False)
     commands.add_parser("legal", add_help=False)
+    commands.add_parser("decide", add_help=False, help="should I grow, borrow, hire, buy or raise money?")
     ask = commands.add_parser("ask")
     ask.add_argument("text")
     ask.add_argument("--desk", help="only if the chosen desk is wrong")
@@ -357,6 +360,8 @@ def run(args, company):
                 print(f"  {n}. {title}")
             print(f"Then: python3 mwid.py ask {json.dumps(args.text, ensure_ascii=False)} --desk {ranked['desk']} --task N   (0 if none fits)")
             return 0
+        if re.search(r"\bshould (i|we)\b", args.text, re.I):
+            print("First work out whether the money allows it: python3 mwid.py decide")
         if item is None:
             print("Pick the desk that fits best, then open it. Nothing is recorded yet:")
             for name in ranked:
@@ -378,6 +383,8 @@ def run(args, company):
         item = work.load(work.FILE).get(args.id)
         if item is None:
             raise ValueError(f"no request {args.id}")
+        if item["state"] == "done":
+            raise ValueError(f"{args.id} is already done")
         expected = flow.outward_kinds(item["request"])
         if args.outward is None and expected:
             raise ValueError(f"this request mentions {', '.join(expected)}. Add --outward {','.join(expected)}, "
@@ -387,6 +394,8 @@ def run(args, company):
                                  own_holds=own_rules_holds(company))
         log(f"request-{row['state']}", f"{args.id} {row['note']}")
         print(f"{args.id} {row['state']}: {row['note']}")
+        if row["state"] == "done" and own_rules_holds(company):
+            print("This closes the piece of work only. Selling and advertising stay blocked: python3 mwid.py legal")
         for hold in holds:
             print(f"HOLD {hold}")
     else:
@@ -405,6 +414,8 @@ def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     if argv[:1] == ["read"]:
         return refresh_rules.main(argv)
+    if argv[:1] == ["decide"]:
+        return decide.main(argv[1:])
     if argv[:1] == ["legal"]:
         company = load()
         if company is None:

@@ -36,3 +36,9 @@ class RepositoryCitationTests(unittest.TestCase):
             for line in (1, 2, 3):
                 self.assertIn(f"docs/citation-regression.md:{line}: cite MWID repository files",
                               result.stdout)
+            citation.unlink()
+            base = "https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/"
+            with (clone / "README.md").open("a", encoding="utf-8") as readme:
+                readme.write(f"\n{base}DECISIONS.md\n{base}no-such-file.md\nSee {base}DECISIONS.md\n")
+            result = subprocess.run(command, capture_output=True, text=True)
+            self.assertEqual(result.stdout.count("README.md:"), 2, result.stdout)

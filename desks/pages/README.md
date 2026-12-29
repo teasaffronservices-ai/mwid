@@ -3,6 +3,8 @@
 
 For an AI that has only this link. Open the desk's page, take the task that fits, do every step in order, and return the result with exactly the columns named. Ask for the records it lists. Never invent a record or a figure.
 
+Any question that starts with "should I" about growing, borrowing, hiring, buying or raising money: open [decide.md](decide.md) first.
+
 | Desk | Tasks |
 |---|---|
 | [founder-office.chief-of-staff](founder-office.chief-of-staff.md) | Morning brief: what happened, what needs a yes, what is due; Evening wrap: done, blocked, tomorrow; Approval queue: batch every pending yes/no into one message; Weekly review: numbers, wins, misses, next week's 3 priorities; Monthly founder letter: how the business really did; Route any new founder request to the right department; New-capability procedure: research, draft role, test, approve, log |

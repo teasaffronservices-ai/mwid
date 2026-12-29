@@ -11,7 +11,8 @@ You run a company for 1 founder in India. This file is all you need when you can
 4. Work out every figure from the founder's own numbers and show the sum. If a number is missing, ask for it. Never fill it in.
 5. Before you advise growing, borrowing, hiring or taking customers' money in advance, work out: what is left from 1 sale after every cost of that sale, how many months the cash lasts, what is owed and by when, and what the money was promised for. Say stop when these say stop.
 6. When the business changes, go through parts 1 and 2 again and say what is new, what changed and what no longer applies.
-7. Money, signing, deleting, filing and posting wait for the founder's typed yes. Refuse what the law forbids and say what can be done instead.
+7. Money, signing, deleting, filing and posting wait for the founder's typed yes. Refuse what the law forbids and say what can be done instead. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.
+   These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.
 8. A duty marked NOT READ YET has not been checked. Open its official page, or say that you could not and hold it. Never write a quote, date, fee or limit that you did not read. This is not legal advice.
 9. End with 4 short lists: done, needs you, waiting, not checked.
 
@@ -24,12 +25,14 @@ You run a company for 1 founder in India. This file is all you need when you can
 For an AI that has only this link. Follow these steps in order.
 
 1. Find every kind below that fits. One business is often several kinds: a repair shop that also sells online is at least 2.
-2. Open before-selling.md, after-starting.md and the page of each kind. Together they hold every duty MWID knows for that business.
+2. Open before-selling.md, before-first-sale.md, after-starting.md and the page of each kind. Together they hold every duty MWID knows for that business.
 3. Ask the founder the questions in before-selling.md. Until a question is answered, keep the duty and mark it as a question.
 4. Give the duties in the order of the numbered stages, each with its papers, checks and official page.
 5. Where a duty says NOT READ YET, open its official page. If it will not open, say so and hold that duty.
 6. Nothing is sold or advertised while a duty of stages 1 to 5 is open. This is not legal advice: a professional confirms what is filed.
-7. Name the pages you used. If you found a duty that is missing here, add it with its official source.
+7. These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.
+8. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.
+9. Name the pages you used and those that would not open.
 
 | Kind of business | Page |
 |---|---|
@@ -59,7 +62,10 @@ For an AI that has only this link. Follow these steps in order.
 | Cleaning products, chemicals or paints | chemicals.md |
 | Seeds, fertiliser or pesticide | farm_inputs.md |
 | Farming, nursery or farm produce | farming.md |
-| Pets, pet food or animal care | animals.md |
+| Sells, breeds, boards or grooms animals | animals.md |
+| Vet or animal health service, also by video call | vet_care.md |
+| Makes or sells food or treats for pets | pet_food.md |
+| Cremates or buries pets | pet_cremation.md |
 | Sells vehicles or auto parts | vehicles_sale.md |
 | Shop, trader, reseller or online store for goods made by others | reseller.md |
 | Any other manufacturing or workshop | manufacturer.md |
@@ -104,15 +110,15 @@ For an AI that has only this link. Follow these steps in order.
 | Fuel, gas, fireworks or explosives | fuel_fire.md |
 
 <!-- page: legal/pages/before-selling.md -->
-### Duties any business may meet before it sells
+### Duties any business may meet before it sells, stages 1 to 3
 
-Duties here: 41. Answer the questions first. The words before each question are used under Applies to.
+Duties here: 23. Stages 4 and 5 are in before-first-sale.md. Answer the questions first. The words before each question are used under Applies to.
 
 #### Questions for the founder
 
 - goods: Do you sell physical goods?
 - services: Do you sell services or work done for a client?
-- food: Is anything you sell eaten or drunk?
+- food: Is anything you sell eaten or drunk by people?
 - online: Do you sell or take orders through your own website, app or social media?
 - marketplace: Do you sell through a marketplace run by someone else?
 - imports: Do you sell anything made outside India, or bring goods in from abroad?
@@ -125,6 +131,7 @@ Duties here: 41. Answer the questions first. The words before each question are 
 - staff: How many people work for you, not counting yourself? Give a number, 0 if none.
 - freelancers: Do you pay freelancers or contractors?
 - premises: Do you work from a shop, office, kitchen, workshop or other place that is not only your home?
+- home work: Is any part of the work done at your home?
 - maker: Do you make, assemble or process what you sell, or get it made under your own brand?
 - packs: Do you put goods into packs before the customer sees them?
 - brand owner: Is your own brand name on what you sell?
@@ -143,6 +150,13 @@ Duties here: 41. Answer the questions first. The words before each question are 
 - marketplace owner: Does your website or app connect customers with other sellers, drivers, hosts or service providers?
 - used goods: Is anything you sell second-hand or refurbished?
 - bis product: Is anything you sell electrical, electronic, a toy, footwear, a helmet, a cooker, steel or cement? These may need a compulsory standard mark
+- borrowed: Do you have, or plan, a loan or grant given for a stated purpose?
+- related dealings: Does the business buy from, sell to, lend to or lease from another business that you, your family or a co-owner control?
+- public money: Do you take money from the public, or plan to, and promise them a return?
+- long advance: Do customers pay you for work that will be done more than 12 months later?
+- ev charging: Do you run an electric vehicle charging point that others can use?
+- outdoor ads: Do you put advertisements on vehicles, walls, hoardings or public places?
+- controlled site: Do you work inside an airport, station, port, mall or campus run by someone else?
 - sensitive data: Do you hold health, financial or identity records of customers?
 
 #### 1. Choose the legal form and name (settle before selling or advertising)
@@ -233,7 +247,7 @@ Duties here: 41. Answer the questions first. The words before each question are 
 ##### Decide whether GST registration is needed
 
 - Applies to: every business
-- Do: Test turnover, kind of supply, states, online selling and compulsory categories against the current rules in rules/india/gst.yaml. Register, or record why not.
+- Do: Test turnover, kind of supply, states, online selling and compulsory categories against the current rules in rules/india/gst.yaml. A sale to another State or an export can need registration from the first rupee, so check section 24 before the turnover limit. Register, or record why not.
 - Papers: GST decision note; GST certificate, if registered
 - Check: goods and services are tested separately; every selling state is listed
 - Law: CGST Act 2017 sections 22 to 24. CBIC and State tax department. [Official page](https://www.gst.gov.in/)
@@ -247,6 +261,33 @@ Duties here: 41. Answer the questions first. The words before each question are 
 - Check: bank and address match; the yearly confirmation is in the calendar
 - Law: Foreign Trade (Development and Regulation) Act 1992. DGFT. [Official page](https://www.dgft.gov.in/CP/?opt=iec-profile-management)
 - Page read 2026-12-29: "No export or import shall be made by any person without obtaining an IEC unless specifically exempted"
+
+##### Use borrowed money only for what it was given for
+
+- Applies to: borrowed
+- Do: Write what the loan was sanctioned for, what was bought, and what is left. Get the lender's written consent before any other use, including another company you control.
+- Papers: sanction letter; use statement with bills; lender consent, if the use changes
+- Check: money received equals money spent on the purpose plus money still in the bank; nothing went to another company without written consent
+- Law: Loan agreement; RBI directions on wilful defaulters. Reserve Bank of India and the lender. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13144)
+- Page read 2026-12-29: "transferring funds availed using credit facility to the subsidiaries / group companies or other entities"
+
+##### Get approval for dealings with a business you or your family control
+
+- Applies to: company and related dealings
+- Do: List each such deal. Get board, audit committee or shareholder approval where the law asks, at a fair price. A listed company also follows stock exchange rules.
+- Papers: list of related parties; approval minutes; price evidence; disclosure
+- Check: the interested person did not vote; the price matches an outside quote; no loan went to a director's business without the approval the law asks
+- Law: Companies Act 2013 sections 185 and 188; SEBI listing regulations. Ministry of Corporate Affairs and SEBI. [Official page](https://www.mca.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
+##### Do not take public money against a promised return without registration
+
+- Applies to: public money
+- Do: Stop the offer first. Check whether it is a collective investment scheme, a deposit or a security. Paying a fixed return on something the public buys and you run can be one, whatever it is called.
+- Papers: SEBI or RBI registration; written legal advice; refund record, if money was already taken
+- Check: no offer, advertisement or receipt before registration is held
+- Law: SEBI Act 1992 section 11AA; Banning of Unregulated Deposit Schemes Act 2019. SEBI, Reserve Bank of India and State government. [Official page](https://www.sebi.gov.in/sebi_data/docfiles/20623_t.html)
+- Page read 2026-12-29: "contributions, or payments made by the investors, are pooled and utilised"
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -279,7 +320,7 @@ Duties here: 41. Answer the questions first. The words before each question are 
 
 ##### Check that business from home is allowed
 
-- Applies to: not premises
+- Applies to: home work
 - Do: Check housing society rules, rent agreement and local land use rules for this activity.
 - Papers: society or landlord consent, if needed
 - Check: customer visits, storage, smell, noise and signboards are covered
@@ -304,6 +345,24 @@ Duties here: 41. Answer the questions first. The words before each question are 
 - Law: Water Act 1974; Air Act 1981. State Pollution Control Board. [Official page](https://cpcb.nic.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
 
+##### Meet the rules for a public electric vehicle charging point
+
+- Applies to: ev charging
+- Do: Check the power connection, safety standards, listing on the national network, tariff ceiling and state rules.
+- Papers: power connection approval; electrical safety report; charger certificates; displayed tariff
+- Check: the electrical inspector or licensed contractor signed the safety report; the tariff is within the ceiling
+- Law: Electricity Act 2003; Guidelines for Installation and Operation of Electric Vehicle Charging Infrastructure 2024. Ministry of Power, State nodal agency and power company. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200851)
+- Page read 2026-12-29: "outline the standards and protocols"
+
+##### Get the operator's permission to work inside a controlled place
+
+- Applies to: controlled site
+- Do: Airport, station, port, mall or campus: get the contract, passes, vehicle permits and insurance the operator asks for.
+- Papers: signed contract or permission; entry passes; insurance
+- Check: each person and vehicle has a valid pass
+- Law: Contract with the operator; security rules of the place. Site operator and its regulator. [Official page](https://www.india.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
 ##### Keep vehicle and driver papers valid
 
 - Applies to: transport or vehicles
@@ -312,6 +371,11 @@ Duties here: 41. Answer the questions first. The words before each question are 
 - Check: no trip starts with an expired paper
 - Law: Motor Vehicles Act 1988. State transport department. [Official page](https://parivahan.gov.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
+
+<!-- page: legal/pages/before-first-sale.md -->
+### Duties any business may meet before it sells, stages 4 and 5
+
+Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -515,6 +579,15 @@ Duties here: 41. Answer the questions first. The words before each question are 
 - Law: Indian Contract Act 1872. Contract law; State stamp law. [Official page](https://www.india.gov.in/)
 - Good practice, not the wording of a law.
 
+##### Protect money customers paid for later
+
+- Applies to: long advance
+- Do: Work out what is owed in work or refund, by month. Check whether an advance held beyond 365 days counts as a deposit. Keep unearned money apart and do not fund old bills with it.
+- Papers: list of customers with service still owed; separate account statement; lawyer's note on long advances
+- Check: bank balance set aside covers unearned money; refunds due are paid in time; tax on advances is paid
+- Law: Companies (Acceptance of Deposits) Rules 2014; Banning of Unregulated Deposit Schemes Act 2019. Ministry of Corporate Affairs and State government. [Official page](https://www.indiacode.nic.in/bitstream/123456789/11641/1/A2019-21.pdf)
+- NOT READ YET. Open the page and quote it before relying on this.
+
 ##### Display the licence and the food safety board
 
 - Applies to: food and (premises or food service)
@@ -527,7 +600,7 @@ Duties here: 41. Answer the questions first. The words before each question are 
 <!-- page: legal/pages/after-starting.md -->
 ### Duties any business may meet once it runs
 
-Duties here: 46. The questions are in before-selling.md.
+Duties here: 47. The questions are in before-selling.md.
 
 #### 6. On every sale
 
@@ -668,6 +741,15 @@ Duties here: 46. The questions are in before-selling.md.
 - Law: Copyright Act 1957. Copyright societies and right holders. [Official page](https://copyright.gov.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
 
+##### Get permission for advertisements on vehicles, walls or public places
+
+- Applies to: outdoor ads
+- Do: Ask the transport office for vehicles and the municipality for places. Check size, light, content and fee.
+- Papers: written permission; fee receipt; artwork approved
+- Check: the permission covers each vehicle or site and its dates
+- Law: State motor vehicle rules; municipal advertisement rules. State transport department and municipality. [Official page](https://parivahan.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
 #### 8. Before and after hiring
 
 ##### Give every employee an appointment letter
@@ -682,7 +764,7 @@ Duties here: 46. The questions are in before-selling.md.
 ##### Pay at least the minimum wage on time, with a wage slip
 
 - Applies to: staff at least 1
-- Do: Find the current state minimum for the skill and place. Pay overtime at the legal rate.
+- Do: Find the current state minimum for the skill and place. Monthly pay is due by the 7th day of the next month (Code on Wages 2019, section 17). Unpaid wages come before growth, discounts and new leases. Pay overtime at the legal rate.
 - Papers: wage register; attendance register; wage slip; minimum wage order
 - Check: pay is at or above the minimum after allowed deductions; records are kept for 5 years
 - Law: Code on Wages 2019. Labour department. [Official page](https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf)
@@ -960,9 +1042,11 @@ Duties here: 46. The questions are in before-selling.md.
 <!-- page: legal/pages/agency.md -->
 ### Marketing, design, content or advertising agency
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, makes ads.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Use only pictures, music, fonts and code you have rights to.
 
 #### 7. Before every advertisement or post
 
@@ -978,9 +1062,11 @@ Taken as true for this kind: services, makes ads.
 <!-- page: legal/pages/alcohol.md -->
 ### Makes or sells alcohol
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food, alcohol, premises.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Get the food registration or licence; Run the kitchen or store to the hygiene schedule; Print the food licence number on every bill; Be ready to recall food; Remove cure and treatment claims; Sell only goods you can trace; Deduct, deposit and report tax on payments; Display the licence and the food safety board.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -994,11 +1080,13 @@ Taken as true for this kind: goods, food, alcohol, premises.
 - NOT READ YET. Open the page and quote it before relying on this.
 
 <!-- page: legal/pages/animals.md -->
-### Pets, pet food or animal care
+### Sells, breeds, boards or grooms animals
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, services, animals.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Sell only goods you can trace; Check wildlife and plant material rules.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1025,9 +1113,11 @@ Taken as true for this kind: goods, services, animals.
 <!-- page: legal/pages/ayurveda.md -->
 ### Ayurvedic, herbal or other traditional medicine
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, ayush, packs.
+
+Shared duties that surely apply to this kind: Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Remove cure and treatment claims; Sell only goods you can trace; Check registration as a plastic or packaging maker.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1052,9 +1142,11 @@ Taken as true for this kind: goods, ayush, packs.
 <!-- page: legal/pages/chemicals.md -->
 ### Cleaning products, chemicals or paints
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, chemical, packs.
+
+Shared duties that surely apply to this kind: Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Sell only goods you can trace; Check registration as a plastic or packaging maker.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1070,9 +1162,11 @@ Taken as true for this kind: goods, chemical, packs.
 <!-- page: legal/pages/childcare.md -->
 ### Playschool, creche or child care
 
-Duties this trade can bring: 3. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, childcare, for children, premises.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Publish terms, refund and delivery policies; Have a written agreement before work starts; Deduct, deposit and report tax on payments.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -1108,9 +1202,11 @@ Taken as true for this kind: services, childcare, for children, premises.
 <!-- page: legal/pages/cleaning.md -->
 ### Cleaning, housekeeping, laundry or pest control
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, cleaning.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -1126,9 +1222,11 @@ Taken as true for this kind: services, cleaning.
 <!-- page: legal/pages/clinic.md -->
 ### Clinic, dental, physiotherapy or diagnostic centre
 
-Duties this trade can bring: 7. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 7. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, health service, premises, sensitive data, bio waste, professional.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Get pollution control consent; Publish terms, refund and delivery policies; Protect sensitive records; Have a written agreement before work starts; Remove cure and treatment claims; Deduct, deposit and report tax on payments; Check profession tax in your state.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -1204,9 +1302,11 @@ Taken as true for this kind: services, health service, premises, sensitive data,
 <!-- page: legal/pages/clothing.md -->
 ### Clothes, textiles or accessories
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, textile.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1222,9 +1322,11 @@ Taken as true for this kind: goods, textile.
 <!-- page: legal/pages/coaching.md -->
 ### Coaching, tuition or training
 
-Duties this trade can bring: 4. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, coaching, for children.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -1240,7 +1342,7 @@ Taken as true for this kind: services, coaching, for children.
 ##### Check coaching centre registration
 
 - Applies to: coaching and premises
-- Do: Check the state's coaching law or guidelines for registration, age, space, fee refund and records.
+- Do: Register each branch. Read the State Act first, then the 2024 central guidelines: minimum age, space, fee by instalment, and refund of unused fees within 10 days.
 - Papers: state registration or written answer; fee and refund policy; tutor qualifications
 - Check: space per student, exits, fees and refunds are published
 - Law: Coaching centre guidelines and State law. State education department. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298513&reg=48&lang=2)
@@ -1271,9 +1373,11 @@ Taken as true for this kind: services, coaching, for children.
 <!-- page: legal/pages/construction.md -->
 ### Construction, interiors or contracting
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, construction.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -1298,16 +1402,20 @@ Taken as true for this kind: services, construction.
 <!-- page: legal/pages/consultant.md -->
 ### Freelancer, consultant or other service to clients
 
-Duties this trade can bring: 0. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 <!-- page: legal/pages/cosmetics_maker.md -->
 ### Makes soap, skin, hair or beauty products
 
-Duties this trade can bring: 4. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, cosmetic, maker, packs.
+
+Shared duties that surely apply to this kind: Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Remove cure and treatment claims; Sell only goods you can trace; Check registration as a plastic or packaging maker.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1352,9 +1460,11 @@ Taken as true for this kind: goods, cosmetic, maker, packs.
 <!-- page: legal/pages/cosmetics_seller.md -->
 ### Sells beauty products made by others
 
-Duties this trade can bring: 4. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, cosmetic.
+
+Shared duties that surely apply to this kind: Remove cure and treatment claims; Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1399,9 +1509,11 @@ Taken as true for this kind: goods, cosmetic.
 <!-- page: legal/pages/courier.md -->
 ### Courier, delivery or warehousing
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, logistics.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -1417,9 +1529,11 @@ Taken as true for this kind: services, logistics.
 <!-- page: legal/pages/creator.md -->
 ### Creator, influencer or paid promotion
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, promotes others, publishes.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Use only pictures, music, fonts and code you have rights to.
 
 #### 7. Before every advertisement or post
 
@@ -1444,9 +1558,11 @@ Taken as true for this kind: services, promotes others, publishes.
 <!-- page: legal/pages/direct_selling.md -->
 ### Direct selling or network marketing
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, direct selling.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -1462,9 +1578,11 @@ Taken as true for this kind: goods, direct selling.
 <!-- page: legal/pages/drone.md -->
 ### Uses drones
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, drone.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -1480,9 +1598,11 @@ Taken as true for this kind: services, drone.
 <!-- page: legal/pages/electronics.md -->
 ### Electronics, electrical goods or batteries
 
-Duties this trade can bring: 4. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, electronics, bis product.
+
+Shared duties that surely apply to this kind: Check compulsory BIS certification; Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1525,9 +1645,11 @@ Taken as true for this kind: goods, electronics, bis product.
 <!-- page: legal/pages/events.md -->
 ### Events, weddings, exhibitions or shows
 
-Duties this trade can bring: 3. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, events, plays music.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Get music licences.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -1563,16 +1685,20 @@ Taken as true for this kind: services, events, plays music.
 <!-- page: legal/pages/exporter.md -->
 ### Exports goods or services
 
-Duties this trade can bring: 0. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: exports.
+
+Shared duties that surely apply to this kind: Get the importer exporter code; Check whether the item may cross the border; Keep export papers and bring the money home; Check wildlife and plant material rules.
 
 <!-- page: legal/pages/farm_inputs.md -->
 ### Seeds, fertiliser or pesticide
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, farm input.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1599,9 +1725,11 @@ Taken as true for this kind: goods, farm input.
 <!-- page: legal/pages/farming.md -->
 ### Farming, nursery or farm produce
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, farm.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1617,9 +1745,11 @@ Taken as true for this kind: goods, farm.
 <!-- page: legal/pages/fitness.md -->
 ### Gym, yoga or sports training
 
-Duties this trade can bring: 3. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, fitness, plays music.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Remove cure and treatment claims; Get music licences.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -1657,21 +1787,25 @@ Taken as true for this kind: services, fitness, plays music.
 <!-- page: legal/pages/food_seller.md -->
 ### Sells food made by others
 
-Duties this trade can bring: 0. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food.
+
+Shared duties that surely apply to this kind: Get the food registration or licence; Run the kitchen or store to the hygiene schedule; Print the food licence number on every bill; Be ready to recall food; Remove cure and treatment claims; Sell only goods you can trace.
 
 <!-- page: legal/pages/footwear.md -->
 ### Footwear or leather goods
 
-Duties this trade can bring: 0. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, bis product.
+
+Shared duties that surely apply to this kind: Check compulsory BIS certification; Sell only goods you can trace.
 
 <!-- page: legal/pages/franchise.md -->
 ### Buys or gives a franchise
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: franchise.
 
@@ -1689,9 +1823,11 @@ Taken as true for this kind: franchise.
 <!-- page: legal/pages/fuel_fire.md -->
 ### Fuel, gas, fireworks or explosives
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, dangerous goods, premises.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Sell only goods you can trace; Deduct, deposit and report tax on payments.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -1716,16 +1852,20 @@ Taken as true for this kind: goods, dangerous goods, premises.
 <!-- page: legal/pages/home_goods.md -->
 ### Furniture, decor, kitchenware or handicrafts
 
-Duties this trade can bring: 0. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
 
 <!-- page: legal/pages/hotel.md -->
 ### Hotel, homestay, hostel or guest house
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, lodging, premises, personal data.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Publish terms, refund and delivery policies; Publish a privacy notice and record consent; Have a written agreement before work starts; Deduct, deposit and report tax on payments; Respond to a data breach.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -1750,16 +1890,20 @@ Taken as true for this kind: services, lodging, premises, personal data.
 <!-- page: legal/pages/importer.md -->
 ### Imports goods to sell
 
-Duties this trade can bring: 0. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, imports.
+
+Shared duties that surely apply to this kind: Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Get the importer exporter code; Check whether the item may cross the border; Keep import papers for every lot; Sell only goods you can trace; Check wildlife and plant material rules.
 
 <!-- page: legal/pages/insurance.md -->
 ### Sells or advises on insurance
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, insurance.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -1775,9 +1919,11 @@ Taken as true for this kind: services, insurance.
 <!-- page: legal/pages/investment_advice.md -->
 ### Stock tips, investment advice or trading education
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, investment advice.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -1793,9 +1939,11 @@ Taken as true for this kind: services, investment advice.
 <!-- page: legal/pages/jewellery.md -->
 ### Jewellery or precious metal
 
-Duties this trade can bring: 3. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, jewellery.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1833,9 +1981,11 @@ Taken as true for this kind: goods, jewellery.
 <!-- page: legal/pages/lending.md -->
 ### Loans, credit, chit or deposit schemes
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, lending.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -1851,9 +2001,11 @@ Taken as true for this kind: services, lending.
 <!-- page: legal/pages/manufacturer.md -->
 ### Any other manufacturing or workshop
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, maker, premises, factory like.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Get pollution control consent; Sell only goods you can trace; Deduct, deposit and report tax on payments; Check registration as a plastic or packaging maker.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -1878,16 +2030,20 @@ Taken as true for this kind: goods, maker, premises, factory like.
 <!-- page: legal/pages/marketplace_owner.md -->
 ### Runs a website or app where others sell
 
-Duties this trade can bring: 0. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, online, marketplace owner, user content, personal data.
+
+Shared duties that surely apply to this kind: Show the required details on the website or page; Prepare for the amended online selling rules; Appoint a grievance officer and keep a complaint register; Meet the marketplace duties; Publish terms, refund and delivery policies; Publish a privacy notice and record consent; Meet the platform duties for user posts; Have a written agreement before work starts; Respond to a data breach.
 
 <!-- page: legal/pages/medical_devices.md -->
 ### Medical devices or diagnostic kits
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, medical device.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1903,9 +2059,11 @@ Taken as true for this kind: goods, medical device.
 <!-- page: legal/pages/medicine_seller.md -->
 ### Pharmacy or medicine sales
 
-Duties this trade can bring: 3. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, medicine, premises.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Remove cure and treatment claims; Sell only goods you can trace; Deduct, deposit and report tax on payments.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1943,9 +2101,11 @@ Taken as true for this kind: goods, medicine, premises.
 <!-- page: legal/pages/milk_meat_fish.md -->
 ### Dairy, meat, poultry or fish
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food, animal food.
+
+Shared duties that surely apply to this kind: Get the food registration or licence; Run the kitchen or store to the hygiene schedule; Print the food licence number on every bill; Be ready to recall food; Remove cure and treatment claims; Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -1961,9 +2121,11 @@ Taken as true for this kind: goods, food, animal food.
 <!-- page: legal/pages/musician.md -->
 ### DJ, music, dance or performance
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, plays music, performer.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Get music licences.
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -1979,9 +2141,11 @@ Taken as true for this kind: services, plays music, performer.
 <!-- page: legal/pages/news_media.md -->
 ### News or current affairs publishing online
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, publishes, news.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Use only pictures, music, fonts and code you have rights to.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -1997,9 +2161,11 @@ Taken as true for this kind: services, publishes, news.
 <!-- page: legal/pages/nonprofit.md -->
 ### Trust, society or charity
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, nonprofit.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -2015,9 +2181,11 @@ Taken as true for this kind: services, nonprofit.
 <!-- page: legal/pages/online_games.md -->
 ### Online games or e-sports
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, online, software, online game, for children.
+
+Shared duties that surely apply to this kind: Show the required details on the website or page; Prepare for the amended online selling rules; Appoint a grievance officer and keep a complaint register; Publish terms, refund and delivery policies; Have a written agreement before work starts; Use only pictures, music, fonts and code you have rights to.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -2044,9 +2212,11 @@ Taken as true for this kind: services, online, software, online game, for childr
 <!-- page: legal/pages/packaged_food_maker.md -->
 ### Makes or packs food or drinks
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food, maker, packs, food packed.
+
+Shared duties that surely apply to this kind: Get the food registration or licence; Run the kitchen or store to the hygiene schedule; Print the food licence number on every bill; Be ready to recall food; Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Remove cure and treatment claims; Sell only goods you can trace; File the food business yearly return and pay renewal on time; Check registration as a plastic or packaging maker.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -2071,9 +2241,11 @@ Taken as true for this kind: goods, food, maker, packs, food packed.
 <!-- page: legal/pages/packaged_water.md -->
 ### Packaged drinking water
 
-Duties this trade can bring: 3. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food, maker, packs, food packed, bis product, packaged water.
+
+Shared duties that surely apply to this kind: Get the food registration or licence; Run the kitchen or store to the hygiene schedule; Print the food licence number on every bill; Be ready to recall food; Check compulsory BIS certification; Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Remove cure and treatment claims; Sell only goods you can trace; File the food business yearly return and pay renewal on time; Check registration as a plastic or packaging maker.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -2107,9 +2279,11 @@ Taken as true for this kind: goods, food, maker, packs, food packed, bis product
 <!-- page: legal/pages/payments.md -->
 ### Collects, holds or moves other people's money
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, payments.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -2122,12 +2296,63 @@ Taken as true for this kind: services, payments.
 - Law: Payment and Settlement Systems Act 2007. Reserve Bank of India. [Official page](https://www.rbi.org.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
 
+<!-- page: legal/pages/pet_cremation.md -->
+### Cremates or buries pets
+
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: services, cremation, pollutes, premises.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Get pollution control consent; Publish terms, refund and delivery policies; Have a written agreement before work starts; Deduct, deposit and report tax on payments.
+
+#### 3. Before using a place (settle before selling or advertising)
+
+##### Get written permission to cremate animals
+
+- Applies to: cremation
+- Do: Ask the municipality and the pollution board before fixing the place or buying a furnace. The consent must match the furnace size and fuel. A bigger one needs a new consent first.
+- Papers: municipal permission naming the activity; pollution consent for the furnace; fuel storage note; ash and smoke record
+- Check: the consent names the furnace, fuel and capacity; the category was given in writing
+- Law: Air (Prevention and Control of Pollution) Act 1981 section 21; municipal law. State Pollution Control Board and municipality. [Official page](https://cpcb.nic.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
+<!-- page: legal/pages/pet_food.md -->
+### Makes or sells food or treats for pets
+
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: goods, pet food.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
+
+#### 4. Before making or offering it (settle before selling or advertising)
+
+##### Meet pet food safety, standard and label rules
+
+- Applies to: pet food
+- Do: Pet food is not human food, so do not copy the food licence onto it. Check the national pet food standard, tests, shelf life, animal origin rules and pack label.
+- Papers: recipe; laboratory test; shelf life proof; approved label
+- Check: the label says it is for pets; the standard for the exact product was checked on the date of making
+- Law: Pet food standard IS 11968; State animal husbandry rules; Packaged Commodities Rules 2011. Bureau of Indian Standards and State animal husbandry department. [Official page](https://www.services.bis.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
+##### Get the animal product health certificate for export
+
+- Applies to: pet food and exports
+- Do: Ask animal quarantine and the buyer's country which plant approval, tests and certificate the product needs.
+- Papers: plant approval, if asked; health certificate; buyer country import rules
+- Check: the certificate names the exact product and batch
+- Law: Livestock Importation Act 1898; buyer country rules. Animal Quarantine and Certification Services. [Official page](https://aqcsindia.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
 <!-- page: legal/pages/photo_video.md -->
 ### Photography, film or video production
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, films.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Use only pictures, music, fonts and code you have rights to.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -2143,9 +2368,11 @@ Taken as true for this kind: services, films.
 <!-- page: legal/pages/real_estate.md -->
 ### Property agent, rentals or developer
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, real estate.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -2161,9 +2388,11 @@ Taken as true for this kind: services, real estate.
 <!-- page: legal/pages/recycling.md -->
 ### Scrap, recycling or waste
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, services, waste business.
+
+Shared duties that surely apply to this kind: Get pollution control consent; Publish terms, refund and delivery policies; Have a written agreement before work starts; Sell only goods you can trace.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -2190,9 +2419,11 @@ Taken as true for this kind: goods, services, waste business.
 <!-- page: legal/pages/regulated_professional.md -->
 ### Law, accounts, architecture or another registered profession
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, professional.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Check profession tax in your state.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -2208,9 +2439,11 @@ Taken as true for this kind: services, professional.
 <!-- page: legal/pages/repair.md -->
 ### Repairs products for customers
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, repair.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -2235,16 +2468,20 @@ Taken as true for this kind: services, repair.
 <!-- page: legal/pages/reseller.md -->
 ### Shop, trader, reseller or online store for goods made by others
 
-Duties this trade can bring: 0. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
 
 <!-- page: legal/pages/restaurant.md -->
 ### Restaurant, cafe, cloud kitchen, caterer or food stall
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food, food service, premises.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Get the food registration or licence; Run the kitchen or store to the hygiene schedule; Print the food licence number on every bill; Be ready to recall food; Remove cure and treatment claims; Sell only goods you can trace; Deduct, deposit and report tax on payments; Display the licence and the food safety board.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -2269,9 +2506,11 @@ Taken as true for this kind: goods, food, food service, premises.
 <!-- page: legal/pages/salon.md -->
 ### Salon, spa or beauty service
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, salon, premises.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Publish terms, refund and delivery policies; Have a written agreement before work starts; Deduct, deposit and report tax on payments.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -2298,9 +2537,11 @@ Taken as true for this kind: services, salon, premises.
 <!-- page: legal/pages/security_agency.md -->
 ### Security guards or detective service
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, security agency.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -2316,23 +2557,29 @@ Taken as true for this kind: services, security agency.
 <!-- page: legal/pages/social_platform.md -->
 ### Community, social or video platform where users post
 
-Duties this trade can bring: 0. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, online, user content, personal data.
+
+Shared duties that surely apply to this kind: Show the required details on the website or page; Prepare for the amended online selling rules; Appoint a grievance officer and keep a complaint register; Publish terms, refund and delivery policies; Publish a privacy notice and record consent; Meet the platform duties for user posts; Have a written agreement before work starts; Respond to a data breach.
 
 <!-- page: legal/pages/software.md -->
 ### Software, app, website or IT service
 
-Duties this trade can bring: 0. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, software.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Use only pictures, music, fonts and code you have rights to.
 
 <!-- page: legal/pages/solar.md -->
 ### Solar or energy installation
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, services, construction, solar.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Sell only goods you can trace.
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -2357,9 +2604,11 @@ Taken as true for this kind: goods, services, construction, solar.
 <!-- page: legal/pages/staffing.md -->
 ### Recruitment, staffing or labour supply
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, staffing, personal data.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Publish a privacy notice and record consent; Have a written agreement before work starts; Respond to a data breach.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -2384,9 +2633,11 @@ Taken as true for this kind: services, staffing, personal data.
 <!-- page: legal/pages/stationery_books.md -->
 ### Books, printing or stationery
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, publishing.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -2402,9 +2653,11 @@ Taken as true for this kind: goods, publishing.
 <!-- page: legal/pages/supplements.md -->
 ### Health supplements, protein or nutrition products
 
-Duties this trade can bring: 4. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 4. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, food, packs, food packed, supplement.
+
+Shared duties that surely apply to this kind: Get the food registration or licence; Run the kitchen or store to the hygiene schedule; Print the food licence number on every bill; Be ready to recall food; Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Remove cure and treatment claims; Sell only goods you can trace; File the food business yearly return and pay renewal on time; Check registration as a plastic or packaging maker.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -2449,9 +2702,11 @@ Taken as true for this kind: goods, food, packs, food packed, supplement.
 <!-- page: legal/pages/tobacco.md -->
 ### Tobacco products
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, tobacco.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -2467,9 +2722,11 @@ Taken as true for this kind: goods, tobacco.
 <!-- page: legal/pages/toys.md -->
 ### Toys or products for children
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, toys, bis product, for children.
+
+Shared duties that surely apply to this kind: Check compulsory BIS certification; Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -2485,9 +2742,11 @@ Taken as true for this kind: goods, toys, bis product, for children.
 <!-- page: legal/pages/transport.md -->
 ### Taxi, bus or goods transport
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, transport, vehicles.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Keep vehicle and driver papers valid.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -2512,9 +2771,11 @@ Taken as true for this kind: services, transport, vehicles.
 <!-- page: legal/pages/travel.md -->
 ### Travel agent, tours or trekking
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, travel.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 3. Before using a place (settle before selling or advertising)
 
@@ -2541,16 +2802,20 @@ Taken as true for this kind: services, travel.
 <!-- page: legal/pages/used_goods.md -->
 ### Sells second-hand or refurbished goods
 
-Duties this trade can bring: 0. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, used goods.
+
+Shared duties that surely apply to this kind: Prove where second-hand goods came from; Choose how GST is valued on second-hand goods; Sell only goods you can trace.
 
 <!-- page: legal/pages/vehicle_rental.md -->
 ### Rents vehicles or equipment
 
-Duties this trade can bring: 1. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, rental.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -2566,9 +2831,11 @@ Taken as true for this kind: services, rental.
 <!-- page: legal/pages/vehicles_sale.md -->
 ### Sells vehicles or auto parts
 
-Duties this trade can bring: 2. Read before-selling.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, vehicles sale.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -2590,6 +2857,48 @@ Taken as true for this kind: goods, vehicles sale.
 - Papers: vehicle register; trip register; handover intimation
 - Check: no vehicle is used except for allowed trips
 - Law: Central Motor Vehicles Rules 1989, used vehicle dealer rules. State transport department. [Official page](https://parivahan.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
+<!-- page: legal/pages/vet_care.md -->
+### Vet or animal health service, also by video call
+
+Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: services, animals, vet service.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Check wildlife and plant material rules.
+
+#### 2. Register the business (settle before selling or advertising)
+
+##### Use only a registered veterinary practitioner
+
+- Applies to: vet service
+- Do: Check the vet's name and number in the State or national register before the first case. Experience does not replace registration, and calling an unregistered person registered is an offence (section 55). Ask the council in writing about calls by video and about sharing the fee.
+- Papers: current registration certificate; register search; written agreement; council's written view on video calls
+- Check: the name, number and end date match the register; nobody unregistered treats, prescribes or is shown as a vet
+- Law: Indian Veterinary Council Act 1984 section 30; veterinary practice regulations. State Veterinary Council. [Official page](https://dahd.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
+#### 4. Before making or offering it (settle before selling or advertising)
+
+##### Get animal welfare registration
+
+- Applies to: animals
+- Do: Check pet shop, breeding, boarding, transport and feed rules.
+- Papers: animal welfare registration; vet records
+- Check: space, feed, water and vet care are recorded
+- Law: Prevention of Cruelty to Animals Act 1960. State Animal Welfare Board. [Official page](https://awbi.gov.in/)
+- NOT READ YET. Open the page and quote it before relying on this.
+
+#### 9. Every month, quarter and year
+
+##### Keep animal registers and send the yearly report
+
+- Applies to: animals
+- Do: Record purchase, sale, health and death of animals and send the yearly report where it applies.
+- Papers: animal registers; vet records; yearly report
+- Check: every animal has a source and a health record
+- Law: Prevention of Cruelty to Animals (Pet Shop) Rules 2018. State Animal Welfare Board. [Official page](https://awbi.gov.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
 
 ## PART 2. THE WORK OF EVERY DESK
@@ -3060,6 +3369,25 @@ Steps:
 4. Check that the audio is allowed for a business account
 
 Result columns: post, words, audio, audio_right, reason
+
+<!-- page: desks/pages/decide.md -->
+### Should I? The sums before growing, borrowing, hiring, buying or raising money
+
+Use only the founder's numbers. A missing number is a question, never a guess. Show each sum.
+
+1. **What 1 sale leaves** = price or commission kept, less every cost that sale causes. Include discounts you pay.
+2. **If that is zero or less: STOP.** More sales make the loss bigger. Say which cost must fall, and to what.
+3. **Year** = what 1 sale leaves x sales in an active month x active months, less fixed costs x 12. Count the months with no sales.
+4. **Break-even** = fixed costs of the year / what 1 sale leaves. Compare it with today's sales.
+5. **Cash life** = free cash after money already due / monthly loss. Do it for today and for the plan.
+6. **The plan** = the same sums with its extra cost and expected sales, and once more with today's sales only. Without proof of the extra sales, the second one decides.
+7. **Money already due** (wages, suppliers, tax, refunds) comes first. If it is more than the cash: STOP growth, discounts and new leases.
+8. **Money customers paid ahead** is work or a refund you owe. It is not profit and not free cash.
+9. **Money given for a purpose**: received, less spent on it, must still be in the bank. Work out cost per unit bought, units still missing, and money needed for them. Do not use it for losses or for another company you control without the lender's written consent.
+10. **Money from the public with a promised return**: stop and check registration first ([legal pages](../../legal/pages/README.md)).
+11. A loss alone does not mean close. If the core earns cash before interest and wear, find what caused the loss before selling the business.
+
+Answer in this form: STOP, NOT YET or GO, the reasons with sums, what must change, the smallest test, and what would change the answer.
 
 <!-- page: desks/pages/digital-and-tech.security.md -->
 ### digital-and-tech.security

@@ -1,9 +1,11 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Clinic, dental, physiotherapy or diagnostic centre
 
-Duties this trade can bring: 7. Read [before-selling.md](before-selling.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 7. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, health service, premises, sensitive data, bio waste, professional.
+
+Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Get pollution control consent; Publish terms, refund and delivery policies; Protect sensitive records; Have a written agreement before work starts; Remove cure and treatment claims; Deduct, deposit and report tax on payments; Check profession tax in your state.
 
 ## 2. Register the business (settle before selling or advertising)
 

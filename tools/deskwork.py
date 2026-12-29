@@ -186,17 +186,23 @@ def personal_spend(t, today, s):
 def cash_forecast(t, today, s):
     cash, floor, rows, problems = Decimal(str(s["opening_cash"])), Decimal(str(s["minimum_cash"])), [], []
     weeks = group(t["cash_plan"], "week_start")
+    empty, short = [], []
     start = today - timedelta(days=today.weekday())
     for n in range(13):
         week = start + timedelta(weeks=n)
         lines = weeks.pop(week, [])
         if not lines:
-            problems.append(f"week of {week}: nothing planned. Confirm it is really empty")
+            empty.append(week)
         low = cash + sum((x["inflow"] for x in lines if x["certain"]), D0) - total(lines, "outflow")
         cash += total(lines, "inflow") - total(lines, "outflow")
         rows.append({"week": week, "in": total(lines, "inflow"), "out": total(lines, "outflow"), "closing": cash, "closing_if_unsure_money_fails": low})
         if low < floor:
-            problems.append(f"week of {week}: cash could fall to {low}, below {floor}")
+            short.append((week, low))
+    if short:
+        worst = min(short, key=lambda x: x[1])
+        problems.append(f"week of {short[0][0]}: cash could fall to {short[0][1]}, below {floor}. {len(short)} of 13 weeks are short. Worst: {worst[1]} in the week of {worst[0]}")
+    if empty:
+        problems.append(f"week of {empty[0]}: nothing planned. Confirm these weeks are really empty: " + ", ".join(map(str, empty)))
     problems += [f"week of {w}: outside the 13 weeks or not a Monday" for w in sorted(weeks) if w >= start]
     return rows, problems
 
