@@ -31,8 +31,8 @@ Synthetic: The FAQ about delivery becomes a captioned reel and carousel. The cal
 Synthetic completed row:
 
 ```text
-Calendar v1 | 2026-11-22 to 2026-12-05 | Asia/Kolkata | chai awareness | pending
-C01 | 2026-11-22 19:00 | Instagram/brand | Pune/Marathi | 30-second chai reel | v1 | Content owner | 2026-11-22 12:00 | 2026-11-22 16:00 | unknown, creator owner | paid INR 2,000 proposed | Ad at caption start and overlay first 10 seconds | immunity wording unverified, Copy and Compliance | none | HOLD for claim review, rights and founder yes
+Calendar v1 | 2026-11-22 to 2026-12-05 | Asia/Kolkata | product awareness | pending
+C01 | 2026-11-22 19:00 | Instagram/brand | Pune/Marathi | 30-second product reel | v1 | Content owner | 2026-11-22 12:00 | 2026-11-22 16:00 | unknown, creator owner | paid INR 2,000 proposed | Ad at caption start and overlay first 10 seconds | immunity wording unverified, Copy and Compliance | none | HOLD for claim review, rights and founder yes
 ```
 
 ## Bad output

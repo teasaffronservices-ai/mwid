@@ -53,7 +53,7 @@ class SimulationTests(unittest.TestCase):
     def test_saved_evidence_reproduces(self):
         for business in ('food-d2c', 'service-freelancer', 'marketplace-reseller'):
             with self.subTest(business=business):
-                path = ROOT / 'tests/sim/evidence/2026-11-28-calendar' / f'{business}.json'
+                path = ROOT / 'tests/sim/evidence/2026-12-12-stock' / f'{business}.json'
                 saved = json.loads(path.read_text())
                 # Preserve historical payloads and their state hashes. Only
                 # the checked date is replayed from the saved provenance.

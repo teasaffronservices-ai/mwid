@@ -643,8 +643,14 @@ Quality bar for every item: a founder's own LLM, asked to judge this repo, must 
   CLAIMED claude 2026-12-13 22:45 IST
   Built 2026-12-13 UTC: tests/safety/cases.json (74 cases), tests/safety/README.md, tests/context/test_safety_cases.py, SAFETY_CASES in tools/heartbeat.py. Offline checks passed locally; hosted CI result recorded in docs/BUILD_LOG.md.
 
+- [ ] [general-only] Faiz 2026-12-29 16:25 IST: the public repository must not carry one trade's rules or examples in its instructions. Accept: playbooks, org, rules, schemas and entry files name no single trade; a test enforces it; code tuned to one past business stays out.
+- [ ] [own-rules] North star E3: MWID finds the rules for each exact business by itself. Accept: a fixed list of general questions, a private file with source, quote and dates, a hold for every unsettled point, onboarding asks what the business does step by step.
+- [ ] [request-states] North star P3 and P4: every founder request ends in one visible state. Accept: done needs proof, needs you needs the decision, not possible yet needs a plan and a date, a passed date is shown first, records are only added.
+- [ ] [routine-engine] North star P1 and P2: repeat means automate, change means approval. Accept: identical approvals are counted by code, only the founder can accept in a terminal, any changed fact returns the task to approval and names the change, outward work never runs alone.
+- [ ] [one-command-start] Faiz 24 Oct and 16 Nov 2026: the company runs by itself with little setup. Accept: one command switches on all desks privately with any supported model, a per-run limit protects tokens, unsafe models stay held unless the founder chooses otherwise.
+
 ## Phase 7: publish and pilot (Faiz)
-- [ ] [public-release] Faiz's Yes: make the repo public.
+- [b] [public-release] Faiz's Yes: make the repo public.
 - [ ] [compressed-simulation] tests/sim/: 30-day compressed simulation for each of the 3 test businesses (each day a scripted batch of real events: leads, orders, invoices, GST and TDS due dates, a complaint, a supplier delay, a scout finding). Zero blocking failures.
   CLAIMED codex 2026-11-29 07:49 IST
   CLAIMED codex 2026-11-28 20:51 IST

@@ -399,6 +399,18 @@
       "source": "internal-design"
     },
     {
+      "id": "activity",
+      "section": "business",
+      "prompt": "Step by step, what exactly do you make, sell or do, who does each step, and whose name does the customer see?",
+      "when": {},
+      "choices": null,
+      "unlocks": [
+        "profile.business.activity"
+      ],
+      "removes": [],
+      "source": "internal-design"
+    },
+    {
       "id": "physical",
       "section": "business",
       "prompt": "Do you sell physical products? Answer yes or no.",

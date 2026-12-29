@@ -12,9 +12,16 @@
 - **Chat assistants:** Run `python tools/bundle.py` from the extracted repository, then attach the generated `dist/MWID_CORE.md` to your chat. The GitHub source ZIP ships the bundle generator.
 - **Explore without setup:** Browse the [organisation chart](org/chart.yaml), [playbooks](playbooks/), and [approval rules](governance/permissions.yaml).
 
-## Example workflow: review stock and sales for a small business
+## Built for any business
 
-Ask your AI to review inventory for a sample chai business using the [Operations playbooks](playbooks/operations/). Give it a sample stock count and a pending order. Ask it to identify a stock shortfall, show which records support its conclusion, and draft the next action for your approval. This gives solo founders a concrete way to evaluate an AI workflow before connecting business data.
+MWID holds what every one-person company needs: 13 departments, 51 desks and the rules many Indian businesses share. It does not guess what is special about yours. When you say what you make, sell or do, it researches the rules for that exact business, with sources, and keeps them in your private copy.
+
+| What you want | How MWID does it |
+|---|---|
+| Nothing gets forgotten | Every request ends as done, in progress, needs you, or not possible yet with a date ([work.py](tools/work.py)) |
+| Less approving | Work you approve 5 times unchanged is offered as automatic. Any change comes back to you ([routines.py](tools/routines.py)) |
+| Rules for your own trade | 14 questions answered from official pages, with a hold on anything unsettled ([own_rules.py](tools/own_rules.py)) |
+| Everything switched on | One command turns on all 51 desks with your own model ([start.py](tools/start.py)) |
 
 ## AI workflows for small businesses in India
 
@@ -33,6 +40,8 @@ The [tax and compliance playbooks](playbooks/tax-and-compliance/) guide record r
 **Who is MWID for?** Solo founders who want an AI assistant to follow repeatable business workflows and surface decisions for approval.
 
 **What can MWID do?** It routes requests to specialised desks, prepares drafts and briefs, and records actions. Its playbooks cover topics such as customer support, inventory, cash flow, GST, and sales.
+
+**Is it proven?** The code is tested on every change. Running a real company for weeks is not proven yet, so review drafts before you use them. See the [build board](BUILD_BOARD.md).
 
 **Does MWID need a specific AI provider?** The startup guide describes conversation, coding agent, and scheduled modes. Scheduled execution requires Python dependencies and a configured model.
 

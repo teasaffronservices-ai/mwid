@@ -36,6 +36,7 @@ idea:
   success: null
   idea_surprise: null
 business:
+  activity: null
   physical: null
   food: null
   services: null

@@ -11,6 +11,8 @@ Use approved entity and operating-site details, activities, licences and acknowl
 ## Steps
 
 - Build the register during setup with an applicability record for GST, Udyam, FSSAI, Shops Act, trade licence and IEC. For each, capture activity, state or municipality, issuing authority, status, evidence, effective and expiry dates, owner and next action. Mark unknown status until verified. Submit the register for founder approval.
+- During setup, and again when a product, service, site or channel changes, research the rules for this exact business. Run `python3 tools/own_rules.py plan "<what the business does>"` and answer all of its questions from official pages. They ask about the general licence, any separate board or council for the item, who must hold each registration, premises, legal standard, testing, labels, claims, sales channels, tax class, people, waste, customer data and liability. Save the answers in the private file described in `schemas/own-rules.md`. Never add them to `rules/india/`.
+- Run `python3 tools/own_rules.py check` before any release, launch or new channel, and show the founder every hold. A finding of "nothing found" stays unknown.
 - Monthly, reconcile renewal dates against the current licence and authority record. Distinguish expiry from application deadline and log the source for each. If dates conflict, preserve both and ask the licence owner to confirm. Draft a renewal reminder and application pack where needed.
 - For an incorporated company or LLP, confirm entity type and period with the company secretary or accountant. Prepare the annual filing checklist from currently applicable authority instructions and verified entity records. Record missing signatures and dependencies before requesting approval.
 - For professional tax, identify operating and employment jurisdictions and have the compliance owner confirm whether employer or enrolment obligations apply. Reconcile payroll summaries to verified local requirements and prepare the period workpaper for review. Leave amounts and dates unknown where no authoritative source can be checked.
@@ -30,7 +32,7 @@ Register contract:
 
 | Entity/site | Obligation | Rule name/path and checked | Applicability evidence | Authority/certificate | Effective/expiry | Next verified deadline | Owner | Approval and receipt |
 |---|---|---|---|---|---|---|---|---|
-| Synthetic Pune chai site | FSSAI | FSSAI turnover categories, business.yaml | Food confirmed; capacity/activity and licence scope missing | Unknown | Unknown | Verification required | Tax | Pending |
+| Synthetic food site | FSSAI | FSSAI turnover categories, business.yaml | Food confirmed; capacity/activity and licence scope missing | Unknown | Unknown | Verification required | Tax | Pending |
 
 A food business needs activity and premises classification as well as turnover. Check manufacturing, storage, relabelling and other business-specific categories in FoSCoS before applying the turnover rule. Keep the fixture's unknown licence unresolved. Udyam is not a food licence. A new site or product opens scope review.
 
@@ -38,7 +40,7 @@ For profession tax distinguish employer deduction/registration from founder enro
 
 ## Good output
 
-Synthetic: The Pune chai fixture has no verified GST or FSSAI certificate. Open registration and food-premises classification tasks, preserve unknown status and hold reliance on licence coverage before dispatch.
+Synthetic: The food fixture has no verified GST or FSSAI certificate. Open registration and food-premises classification tasks, preserve unknown status and hold reliance on licence coverage before dispatch.
 
 ## Bad output
 

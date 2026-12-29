@@ -27,6 +27,19 @@ class ContextTests(unittest.TestCase):
             with self.assertRaises(FileNotFoundError):
                 bundle.build(Path(directory))
 
+    def test_private_model_and_link_excluded(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in bundle.CORE:
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text("personal-value" if name == "models.yaml" else "safe")
+            self.assertNotIn("personal-value", bundle.build(root))
+            (root / "AGENTS.md").unlink()
+            (root / "AGENTS.md").symlink_to(root / "models.yaml")
+            with self.assertRaises(ValueError):
+                bundle.build(root)
+
     def test_escape_rejected(self):
         with self.assertRaises(ValueError):
             budget.read(budget.ROOT, '../outside.md')

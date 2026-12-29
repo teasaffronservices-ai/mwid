@@ -22,7 +22,7 @@ Read founder/profile.md and founder/taste.yaml if available, the approved brief,
 
 ## Good output
 
-Synthetic food-brand example: the original chai narration remains intact. The edit uses authorised kitchen footage and original sound because the requested song lacks advertising rights. Marathi subtitles await language review; the preview is labelled blocked for release.
+Synthetic food-brand example: the original narration remains intact. The edit uses authorised kitchen footage and original sound because the requested song lacks advertising rights. Marathi subtitles await language review; the preview is labelled blocked for release.
 
 ## Bad output
 

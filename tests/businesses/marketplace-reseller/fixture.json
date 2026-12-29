@@ -36,6 +36,8 @@
     {
       "sku": "MUG-01",
       "kind": "physical",
+      "release_verified": true,
+      "expiry_verified": true,
       "opening_units": 30,
       "committed_units": 3,
       "remaining_units": 27

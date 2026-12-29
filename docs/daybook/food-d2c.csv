@@ -1,0 +1,5 @@
+id,type,date,status,link_type,link_id,reference,amount,gross,refund,fee,withholding,bank,taxable,tax
+O1,order,12/12/2026,fulfilled,,,,"1,250.50",,,,,,,
+I1,invoice,12/12/2026,issued,order,O1,,"1,250.50",,,,,,,
+P1,upi,13/12/2026,posted,invoice,I1,REF001,"₹1,200.50",,,,,,,
+R1,return,13/12/2026,quarantined,order,O1,,,,,,,,,

@@ -36,6 +36,8 @@
     {
       "sku": "CHAI-100",
       "kind": "physical",
+      "release_verified": true,
+      "expiry_verified": true,
       "opening_units": 20,
       "committed_units": 4,
       "remaining_units": 16

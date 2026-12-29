@@ -24,7 +24,7 @@ Use approved site and listing references, official business details, Search Cons
 3. Use a comparison table: SKU/variant | declaration | approved label value and evidence | listing value | discrepancy | Compliance reviewer and date | draft correction | release approval. Verify images and structured fields both, mobile display, bundles and each variant. Ask Compliance for FSSAI label/claim clearance on food; use `playbooks/brand-and-creative/design.md` via Chief of Staff. Do not invent a missing licence or manufacturer address from another seller.
 4. MRP is tax-inclusive. Route any price exceeding printed MRP to Pricing and Legal before a live edit. Separate optional service charges for review rather than concealing price components. Keep edits pending exact approval and retain before/after evidence on authorised publication.
 
-Synthetic example: a mug marketplace variant shows 500 g while the approved pack is sold by count. Hold the correction for confirmed net quantity and manufacturer details. For chai, hold an immunity claim and request food compliance review. A service-only design freelancer has no packaged-goods listing, so record not applicable and continue service-page accuracy checks.
+Synthetic example: a mug marketplace variant shows 500 g while the approved pack is sold by count. Hold the correction for confirmed net quantity and manufacturer details. For food, hold an immunity claim and request food compliance review. A service-only design freelancer has no packaged-goods listing, so record not applicable and continue service-page accuracy checks.
 
 ## Good output
 

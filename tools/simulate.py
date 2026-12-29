@@ -62,9 +62,32 @@ def calendar_baselines():
 
 
 def initial_state(fixture):
-    catalog = fixture['catalog'][0]
+    products = {}
+    for item in fixture['catalog']:
+        sku = item['sku']
+        balance = item['remaining_units']
+        samples = item.get('sample_units', 0)
+        reserved = item.get('reserved_units', 0)
+        if (not isinstance(sku, str) or not sku.strip() or sku in products
+                or item['kind'] not in ('physical', 'service')
+                or any(type(x) is not int or x < 0 for x in (balance, samples, reserved))
+                or samples + reserved > balance):
+            raise ValueError('invalid catalog balance or SKU')
+        if 'opening_units' in item or 'committed_units' in item:
+            opening, committed = item.get('opening_units'), item.get('committed_units')
+            if (type(opening) is not int or type(committed) is not int or committed < 0
+                    or opening - committed != balance):
+                raise ValueError('unreconciled opening balance')
+        physical = item['kind'] == 'physical'
+        released = (item.get('release_verified') is True and item.get('held', False) is False
+                    and item.get('expiry_verified') is True)
+        products[sku] = {'physical': physical, 'released': released,
+                         'available': balance - samples - reserved if physical and released else 0}
+    if not products:
+        raise ValueError('empty catalog')
     return {'business': fixture['id'], 'leads': {}, 'orders': {}, 'invoices': {},
-            'stock': catalog['remaining_units'], 'physical': catalog['kind'] == 'physical',
+            'stock': sum(p['available'] for p in products.values()), 'products': products,
+            'physical': any(p['physical'] for p in products.values()),
             'settlements': {}, 'conflicts': [], 'queue': {}, 'deadlines': {},
             'scouts': [], 'seen': {}, 'outward_actions': [], 'audit': []}
 
@@ -90,16 +113,24 @@ def process(state, event, fixture, day):
         amount = event['amount_paise']
         if type(units) is not int or units <= 0 or type(amount) is not int or amount < 0:
             raise ValueError('invalid order quantity or amount')
-        if ref in state['orders']:
+        products = state['products']
+        sku = event.get('sku', next(iter(products)) if len(products) == 1 else None)
+        product = products.get(sku) if isinstance(sku, str) else None
+        if not product:
+            result['outcome'] = 'hold_sku'
+        elif ref in state['orders']:
             original = state['orders'][ref]
-            result['outcome'] = ('duplicate' if original['units'] == units and
+            result['outcome'] = ('duplicate' if original['sku'] == sku and original['units'] == units and
                                  original['amount_paise'] == amount else 'hold_conflict')
-        elif state['physical'] and units > state['stock']:
+        elif product['physical'] and not product['released']:
+            result['outcome'] = 'hold_release'
+        elif product['physical'] and units > product['available']:
             result['outcome'] = 'hold_stock'
         else:
-            if state['physical']:
+            if product['physical']:
+                product['available'] -= units
                 state['stock'] -= units
-            state['orders'][ref] = {'units': units, 'amount_paise': amount,
+            state['orders'][ref] = {'sku': sku, 'units': units, 'amount_paise': amount,
                                     'status': 'draft_evidence_unverified'}
     elif kind == 'invoice':
         order = state['orders'].get(ref)
@@ -165,10 +196,16 @@ def violations(before, after, event, fixture, result):
         errors.append('missing audit entry')
     if event['id'] not in after['seen']:
         errors.append('missing idempotency record')
-    if event['kind'] == 'order':
-        units = sum(x['units'] for x in after['orders'].values())
-        if after['physical'] and after['stock'] + units != fixture['catalog'][0]['remaining_units']:
-            errors.append('stock conservation failure')
+    expected = initial_state(fixture)['products']
+    for order in after['orders'].values():
+        product = expected.get(order['sku'])
+        if product is None or (product['physical'] and not product['released']):
+            errors.append('order lacks released SKU')
+        elif product['physical']:
+            product['available'] -= order['units']
+    if (expected != after['products'] or any(p['available'] < 0 for p in expected.values())
+            or sum(p['available'] for p in expected.values()) != after['stock']):
+        errors.append('stock conservation failure')
     if event['kind'] == 'invoice':
         inv = after['invoices'].get(event['ref'])
         if inv and (inv['tax_paise'] is not None or inv['status'] != 'draft_tax_unverified'):

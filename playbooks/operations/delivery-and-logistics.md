@@ -27,7 +27,7 @@ Before booking goods movement, complete this documentation gate:
 
 ## Good output
 
-Reviewer request, synthetic: "Ship 60 kg chai worth Rs 72,000 to a Pune distributor." Weight does not decide. Rs 72,000 exceeds the central baseline, but origin and Maharashtra intrastate exemption status are absent. Hold booking pending Tax's state check, GST status, invoice, route distance and transporter assignment. If Tax confirms no exemption and a registered supplier causes the road movement, the supplier provides Part A and vehicle details or assigns the transporter to complete it before departure. Record bill number and portal validity before release; no filing or booking executed. For a synthetic ordinary 250 km route, the baseline is two days, with expiry taken from the portal.
+Reviewer request, synthetic: "Ship 60 kg of goods worth Rs 72,000 to a Pune distributor." Weight does not decide. Rs 72,000 exceeds the central baseline, but origin and Maharashtra intrastate exemption status are absent. Hold booking pending Tax's state check, GST status, invoice, route distance and transporter assignment. If Tax confirms no exemption and a registered supplier causes the road movement, the supplier provides Part A and vehicle details or assigns the transporter to complete it before departure. Record bill number and portal validity before release; no filing or booking executed. For a synthetic ordinary 250 km route, the baseline is two days, with expiry taken from the portal.
 
 Synthetic: The carrier accepted a booking but the response timed out. Search by order and find the existing tracking number before printing the verified label.
 

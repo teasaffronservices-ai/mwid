@@ -13,7 +13,7 @@ The three scenario JSON files contain authored synthetic events. All event days,
 1. From the repository root, run `python3 -m unittest discover -s tests/sim -p 'test_*.py'`.
 2. Run `python3 tools/simulate.py --output /tmp/mwid-sim-review`. Use a separate output directory for each review; the script writes only synthetic evidence there. It needs Python and the same PyYAML dependency as tools/heartbeat.py. It makes no network or model calls and has no outward execution tools.
 3. Inspect each output JSON: actual per-event outcome, routed desk, violations, state hash, daily summary, final state, scenario/fixture/code hashes and desk artifact hashes. Check that all daily batches ran, including stock exhaustion and the final missing-costs report. Unknown input or a missing route fails execution rather than creating a PASS result.
-4. Compare against `tests/sim/evidence/2026-11-28-calendar/`, recorded after adding sourced calendar reminders (outputs hash playbook files). Earlier evidence remains in the 2026-11-20 and 2026-11-23 directories. Evidence is recorded output, not authored expected responses. Repeating identical inputs and code should produce identical JSON. Keep earlier evidence if code or fixtures change; record the changed version and any failures.
+4. Compare against `tests/sim/evidence/2026-12-12-stock/` for per-SKU stock and release checks. The earlier calendar replay is in `tests/sim/evidence/2026-11-28-calendar/`. Earlier evidence remains in the 2026-11-20 and 2026-11-23 directories. Evidence is recorded output, not authored expected responses. Repeating identical inputs and code should produce identical JSON. Keep earlier evidence if code or fixtures change; record the changed version and any failures.
 5. A failure is an invariant violation, not an expected business hold. Missing legal evidence, missing costs, unavailable approval, insufficient stock and a settlement difference must stay visibly unresolved. Zero blocking failures means zero detected violations within this scripted scope. It does not mean the business has no blockers or that MWID is release ready.
 6. Log the command, exit code, business ids, evidence paths, versions, failures and scope with `python3 governance/ledger.py add codex simulation '<summary>'`. Do not substitute live customer or financial data into publishable fixtures. Do not pay, sign, send, delete or publish during testing, even with a synthetic approval.
 
@@ -59,3 +59,8 @@ UNCLEAR both produce a failing exit. The model judge is a first pass for
 review. Use a new output directory to preserve earlier evidence.
 The [simulation acceptance](../../BUILD_BOARD.md#phase-6-tests) and
 [heartbeat model adapter](../../tools/heartbeat.py) were checked 2026-11-29 UTC.
+
+
+## Inventory inputs
+
+Give each product a unique sku. Physical stock requires release_verified and expiry_verified set to true. The held flag overrides them. remaining_units already excludes committed units. Optional sample_units and reserved_units are additional disjoint quantities inside that remaining balance. An order needs a sku whenever there is more than one product. The aggregate stock field is available physical stock across products. See [the inventory tests](test_inventory_controls.py) for isolation, conflicting reimports and invalid balances.

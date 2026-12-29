@@ -30,7 +30,7 @@ This ad has many comments, so it must convert well. Multiply the country's popul
 
 ## India specifics
 
-Use MoSPI eSankhyiki's Household Consumption Expenditure Survey (HCES) catalogue. A usable named table is Statement 4U, percentage distribution of monthly per capita consumption expenditure by broad item group, State/UT, urban, without imputation, report 2023-24; use its rural counterpart only for a rural segment. This is an older survey vintage, not current sales demand. Save table identifier, survey period, units, state, rural/urban basis, imputation basis, extraction date and exact row/category. A broad beverages category does not equal chai powder demand.
+Use MoSPI eSankhyiki's Household Consumption Expenditure Survey (HCES) catalogue. A usable named table is Statement 4U, percentage distribution of monthly per capita consumption expenditure by broad item group, State/UT, urban, without imputation, report 2023-24; use its rural counterpart only for a rural segment. This is an older survey vintage, not current sales demand. Save table identifier, survey period, units, state, rural/urban basis, imputation basis, extraction date and exact row/category. A broad beverages category does not equal demand for one product.
 
 The catalogue was reachable on 2026-11-21 but its dynamic page exposed no readable table rows. No values were extracted. If the table download fails, record that limitation and request an approved download from the research owner. Meanwhile use this explicit fallback:
 

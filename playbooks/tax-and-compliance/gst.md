@@ -31,7 +31,7 @@ Composition check: verify activity, preceding PAN-wide turnover, states, interst
 
 ### Dispatch and registration
 
-Use the decision tree in `registrations-and-licences.md` and these exact rules: `E-invoice threshold amendment`, `E-way bill Rule 138 threshold`, `E-way bill ordinary cargo validity`. Record supplier, recipient, origin/destination, consignment value including tax, invoice/challan, reason, transporter and vehicle. Allocate generator responsibility to the registered person causing movement, or the transporter where the rule requires; confirm before release. Search existing IRN or EWB before retrying. Example, synthetic: INR 72000 chai consignment exceeds the central EWB baseline. Tax must check intrastate state exemptions, document, generator and portal validity before Operations releases it; weight alone cannot decide applicability.
+Use the decision tree in `registrations-and-licences.md` and these exact rules: `E-invoice threshold amendment`, `E-way bill Rule 138 threshold`, `E-way bill ordinary cargo validity`. Record supplier, recipient, origin/destination, consignment value including tax, invoice/challan, reason, transporter and vehicle. Allocate generator responsibility to the registered person causing movement, or the transporter where the rule requires; confirm before release. Search existing IRN or EWB before retrying. Example, synthetic: INR 72000 goods consignment exceeds the central EWB baseline. Tax must check intrastate state exemptions, document, generator and portal validity before Operations releases it; weight alone cannot decide applicability.
 
 ### Missed GSTR-3B recovery
 

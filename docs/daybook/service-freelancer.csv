@@ -1,0 +1,5 @@
+id,type,date,status,link_type,link_id,reference,amount,gross,refund,fee,withholding,bank,taxable,tax
+O2,order,2026-12-08,fulfilled,,,,"1,20,000.00",,,,,,,
+I2,invoice,2026-12-09,issued,order,O2,,"1,20,000.00",,,,,,,
+B2,bank,2026-12-11,pending,invoice,I2,REF003,"1,20,000.00",,,,,,,
+D2,project,2026-12-12,disputed,,,,,,,,,,,

@@ -89,6 +89,9 @@
     "profile.idea.idea_surprise": {
       "question": "idea_surprise"
     },
+    "profile.business.activity": {
+      "question": "activity"
+    },
     "profile.business.physical": {
       "question": "physical"
     },

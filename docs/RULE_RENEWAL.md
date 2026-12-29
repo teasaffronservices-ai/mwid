@@ -14,26 +14,7 @@ The HTTP column is printed by `python3 tools/rule_figures.py --runbook`, never t
 
 | File | Rule | HTTP | Why unconfirmed | Confirm at (official source) |
 |---|---|---|---|---|
-| business.yaml | FSSAI turnover categories | 502 | no HTTP 200 from the cloud runner (502); open from a machine with open internet | https://www.fssai.gov.in/upload/advisories/2026/03/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf |
-| business.yaml | Udyam MSME classification | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.udyamregistration.gov.in/Important.aspx |
-| consumer-labelling.yaml | FSSAI food labelling and display | 502 | no HTTP 200 from the cloud runner (502); open from a machine with open internet | https://www.fssai.gov.in/upload/uploadfiles/files/Comp_Labelling%20Display_Version%20VIII_09_09_2025.pdf |
-| gst.yaml | GST registration base thresholds | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://taxinformation.cbic.gov.in/content-page/explore-act/1000291/1000001 |
-| gst.yaml | E-invoice threshold amendment | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://einvoice6.gst.gov.in/content/wp-content/uploads/2023/05/GST-notification-10-central-tax-english-2023.pdf |
-| gst.yaml | E-way bill Rule 138 threshold | 403 | no HTTP 200 from the cloud runner (403); open from a machine with open internet | https://docs.ewaybillgst.gov.in/html/faq_new.html |
-| gst.yaml | E-way bill ordinary cargo validity | 403 | no HTTP 200 from the cloud runner (403); open from a machine with open internet | https://docs.ewaybillgst.gov.in/html/faq_new.html |
-| gst.yaml | GST books retention section 36 | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://taxinformation.cbic.gov.in/content-page/explore-act/1000306/1000001 |
-| gst.yaml | Composition filing calendar | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://nacin.gov.in/Documents/e-Books/GST%20Handbook%203rd%20Edition%20-%20August%202025%20-%20NACIN%20Visakhapatnam.pdf |
-| income-tax.yaml | TDS quarterly statements baseline | 403 | no HTTP 200 from the cloud runner (403); open from a machine with open internet | https://www.incometaxindia.gov.in/documents/20117/43120/Updated-FQAs-on-Interplay%26Transitions.pdf/dda21cfd-28be-d931-ad5c-6459ecbd2ea7?download=true&t=1775128133037&version=2.0 |
-| income-tax.yaml | Resident contractor TDS | 403 | no HTTP 200 from the cloud runner (403); open from a machine with open internet | https://www.incometaxindia.gov.in/documents/20117/42998/Section-393_2026-03-27_10-53-24_00f77b_en.pdf/e3e175fc-b0b9-b1b1-b533-083cff93fcbd?t=1774632229010&version=12.0 |
-| income-tax.yaml | Resident professional TDS | 403 | no HTTP 200 from the cloud runner (403); open from a machine with open internet | https://www.incometaxindia.gov.in/documents/20117/42998/Section-393_2026-03-27_10-53-24_00f77b_en.pdf/e3e175fc-b0b9-b1b1-b533-083cff93fcbd?t=1774632229010&version=12.0 |
-| income-tax.yaml | Resident goods purchase TDS | 403 | no HTTP 200 from the cloud runner (403); open from a machine with open internet | https://www.incometaxindia.gov.in/documents/20117/42998/Section-393_2026-03-27_10-53-24_00f77b_en.pdf/e3e175fc-b0b9-b1b1-b533-083cff93fcbd?t=1774632229010&version=12.0 |
-| income-tax.yaml | Advance tax instalments | 403 | no HTTP 200 from the cloud runner (403); open from a machine with open internet | https://wmstatic-prd.incometaxindia.gov.in/web/guest/w/section-408-6 |
-| income-tax.yaml | ITR category baseline | 403 | no HTTP 200 from the cloud runner (403); open from a machine with open internet | https://www.incometaxindia.gov.in/w/section-263-72 |
-| privacy.yaml | DPDP Act phased commencement | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://egazette.gov.in/WriteReadData/2025/267647.pdf |
-| state.yaml | Maharashtra profession tax schedule | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.mahagst.gov.in/public/uploads/mvatservices/1761635638Schedule%20of%20Rates%20of%20Tax%20on%20Professions%2C%20Trades%2C%20Callings%20and%20Employments.pdf |
 | state.yaml | Uttar Pradesh profession tax repeal routing | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://niveshmitra.up.nic.in/eodbp.aspx |
-| state.yaml | Rajasthan profession tax notification rescission | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf |
-| state.yaml | Mizoram profession tax evidence routing | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf |
 | state.yaml | Jammu and Kashmir profession tax applicability | 0 | no HTTP 200 from the cloud runner (no response); open from a machine with open internet | https://singlewindow.jk.gov.in/assets/pdfs/State_Taxes.pdf |
 
 After updating a rule or the table, run `python tools/validate.py`.
@@ -94,3 +75,15 @@ Puducherry’s local-body screening hold was released on 2026-12-05 UTC after re
 Haryana’s screening hold was released on 2026-12-05 UTC after reading the [department statement citing the Excise and Taxation memo](https://www.skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf#page=1) and checking for later changes. The [State Finance Commission report](https://haryanadp.gov.in/wp-content/uploads/2025/01/6th-State-Finance-Commission-Report.pdf#page=61) was checked on 2026-12-02. The original review was due 2026-12-01. The next check is 2026-12-09 to keep seven-day windows containing it within five reviews. Other workplace jurisdictions require separate verification.
 
 Karnataka’s online-application hold was released on 2026-12-05 UTC after reading the [Finance Department proceedings](https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf#page=2). The original review was due 2026-12-01. The next check is 2026-12-09 to keep seven-day windows containing it within five reviews. Current amounts and filing dates remain separate Tax checks.
+
+2026-12-13 IST. Read the FSSAI turnover order and transition FAQ, MSME amendment and CGST section 36 including its proviso. The three corresponding entries in the previous outage history are historical. See [business](../rules/india/business.yaml) and [GST](../rules/india/gst.yaml) for operative scope, locators and review dates. These source readings do not certify founder eligibility or exhaust later amendments.
+
+2026-12-13 IST. Also read [the e-invoice amendment](../rules/india/gst.yaml) and [the phased commencement notification](../rules/india/privacy.yaml). Scope is limited to those instruments.
+
+2026-12-13 IST. Read the e-way bill portal FAQ for ordinary validity and the central threshold. State and cargo exceptions still need confirmation. See [GST source locators](../rules/india/gst.yaml).
+
+2026-12-13 IST. [Income tax](../rules/india/income-tax.yaml) source review covers statement manuals, contractor, professional and goods withholding, advance tax and the return category table. Verify period-specific amendments, applicability and extensions before use.
+
+2026-12-13 IST. Read CGST section 22, Rule 62 amendment, FSSAI labelling Version IX and Maharashtra Schedule I. The portal welcome kit annual GSTR-4 date predates the amended calendar. Retain its quarterly entry only. Check extensions and state-specific scope before use. See [GST](../rules/india/gst.yaml), [labelling](../rules/india/consumer-labelling.yaml) and [state](../rules/india/state.yaml).
+
+2026-12-13 IST. Reviewed five [state routing entries](../rules/india/state.yaml) for Karnataka, Haryana, Rajasthan, Mizoram and Puducherry. Preserve the Uttar Pradesh authority hold and the conflicting Jammu and Kashmir sources for escalation. No determination of actual payroll liability.

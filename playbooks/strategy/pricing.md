@@ -16,6 +16,8 @@ Operating policy: cadence and decision gates below come from `docs/task_inventor
 - Calculate contribution per unit as matching net revenue less matched variable costs, divided by units on the chosen basis. Show the basis and reconcile the numerator to the input records. Use actual invoices and settlements where available. For no sales, missing costs or incompatible cohorts, label contribution unknown and keep provisional estimates visibly separate.
 - Quarterly, draft a price test with a hypothesis, comparable audience and channel, baseline, test window and measures for contribution, refunds and conversion. Define a founder-approved exposure limit and rollback trigger. Record seasonal or promotion overlap and avoid claiming a causal result when the comparison is compromised.
 - Prepare discount guardrails from the founder-approved minimum contribution, eligible products, stacking rules, validity, budget and approval owner. Verify the combined effect of concurrent offers against the floor, including seller-funded rebates. If costs disagree or the floor is absent, hold the recommendation until Finance and the founder confirm it.
+- For any quantity or volume price list, calculate the invoice total and the contribution at every break and at one unit below it. If buying more costs the customer less in total, or earns less in total, the list has a cliff. Propose prices that apply only to the units inside each band, and hold the list.
+- Compare the proposed cost to win a customer with contribution per order before any campaign. State the break-even figure and a lower working limit that leaves room for returns and failed orders.
 - Queue every live change and spend for the exact approval. If the founder is unavailable, keep the existing terms and flag any expiring proposal.
 
 ## Good output
@@ -38,7 +40,7 @@ Apply this preflight before recommending any packaged retail price change, inclu
 4. Apply the CCPA Guidelines for Prevention and Regulation of Dark Patterns 2023: show mandatory charges upfront, avoid drip pricing and never use invented scarcity or a resetting urgency timer. Compare listing and checkout for the same PIN code, variant and offer. Reject hidden tax additions, preselected extras and unsupported strike-through savings.
 5. Draft the comparison below, with evidence and owner for every unknown. Founder approval covers the exact SKU, price, eligible stock, channel, test window, exposure limit and rollback. Without it hold publication.
 
-Synthetic worked request: "Should I move my 250 g chai from Rs 199 to Rs 229 on Amazon?" If printed MRP is Rs 199, the proposed Rs 229 sale fails. If verified printed MRP is Rs 249, Rs 229 is within the ceiling, but it remains a proposal pending economics and approval. Unknown MRP means blocked. A seller-funded discount must not hide an additional GST charge at checkout.
+Synthetic worked request: "Should I move my 250 g pack from Rs 199 to Rs 229 on Amazon?" If printed MRP is Rs 199, the proposed Rs 229 sale fails. If verified printed MRP is Rs 249, Rs 229 is within the ceiling, but it remains a proposal pending economics and approval. Unknown MRP means blocked. A seller-funded discount must not hide an additional GST charge at checkout.
 
 | Field | Current | Proposed | Evidence or owner |
 |---|---|---|---|

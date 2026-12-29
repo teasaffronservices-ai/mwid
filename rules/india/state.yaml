@@ -1,14 +1,19 @@
 - rule: Maharashtra profession tax schedule
   applies_to: Persons within Maharashtra Profession Tax Act scope
   value: 'Schedule I entry 1 from 2023-04-01: men monthly salary up to INR 7,500 nil; above INR 7,500 through INR 10,000 INR 175 monthly; above INR 10,000 INR 200 monthly except INR 300 in February. Women up to INR 25,000 nil; above INR 25,000 INR 200 monthly except INR 300 in February. Verify section 27A exemptions, amendments and employer registration separately from enrolment before deduction.'
-  source: https://www.mahagst.gov.in/public/uploads/mvatservices/1761635638Schedule%20of%20Rates%20of%20Tax%20on%20Professions%2C%20Trades%2C%20Callings%20and%20Employments.pdf
+  source: https://mahagst.gov.in/public/uploads/menufiles/PT%20Rate%20Schedule%20updated%20upto%2031.03.2025%20%281%29%20%281%29.pdf
   corroborating_source: https://www.mahagst.gov.in/public/uploads/mvatservices/1760346808Maharashtra%20Profession%20Tax%20Act%201975.pdf
-  corroborating_checked: '2026-12-01'
-  corroborating_note: Section 5 of the Act distinguishes registration for liable employers from enrolment. This corroborates the evidence gate. The current salary slabs and later amendments still need rechecking against the operative schedule.
-  checked: '2026-11-21'
-  next_check: "2026-12-01"
+  corroborating_checked: '2026-12-13'
+  corroborating_note: Read the Act section 5 and Schedule I alongside the rate sheet. Verify exemptions and subsequent amendments.
+  checked: '2026-12-13'
+  next_check: '2027-01-27'
   screening_states:
   - Maharashtra
+  confirmed: "2026-12-13 builder-read: Read 2025 schedule and Maharashtra Act Schedule I entry 1 for both salary groups, including February, and section 5. Confirm newer amendments, employment and exemptions separately."
+  confirmed_by: "builder-read"
+  quote: "rupees seven thousand five hundred"
+  locator: "Schedule I, salary and wage earners, entry 1(i)"
+  quote_checked: "2026-12-13"
 - rule: Maharashtra shops registration or intimation
   applies_to: Covered Maharashtra establishments in the official consolidated text as on 2025-12-31
   value: Section 6 sets registration for establishments with at least 10 workers and section 7 sets intimation below 10. Verify later amendments and exemptions before applying to a current site.
@@ -89,13 +94,13 @@
   applies_to: Karnataka registration and enrolment applications
   value: The Karnataka Finance Department proceedings direct profession tax registration and enrolment applications to e-Prerana. Keep employer registration and individual enrolment evidence separately. Refer amounts and filing dates to Tax for current verification.
   source: https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf
-  checked: '2026-12-05'
-  next_check: '2026-12-09'
-  confirmed: Read the official proceedings on e-Prerana applications. The review covers the application channel and evidence only. Verify any later portal directions, current rates and case-specific deadlines separately.
-  confirmed_by: builder-read
-  quote: "Physical applications are not accepted."
-  locator: "Karnataka Finance Department proceedings, PDF page 2, PT On-line Applications"
-  quote_checked: '2026-12-05'
+  checked: "2026-12-13"
+  next_check: "2027-01-27"
+  confirmed: "2026-12-13 builder-read: Read Finance Department proceedings of 4 February 2025 for the e-Prerana channel. Rates and deadlines excluded."
+  confirmed_by: "builder-read"
+  quote: "should be accepted through On-line portal only"
+  locator: "Order dated 04-02-2025, online applications paragraph"
+  quote_checked: "2026-12-13"
 - rule: Chennai profession tax slabs
   applies_to: Chennai local body; do not apply throughout Tamil Nadu
   value: 'Published half-year income bands from second half FY 2024-25: up to INR 21000 nil; INR 21001-30000 tax INR 180; INR 30001-45000 tax INR 425; INR 45001-60000 tax INR 930; INR 60001-75000 tax INR 1025; above INR 75000 tax INR 1250. Verify current assessment and exemptions; this is half-year income, not monthly salary.'
@@ -135,15 +140,15 @@
   - Haryana
   source: https://www.skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf
   corroborating_source: https://haryanadp.gov.in/wp-content/uploads/2025/01/6th-State-Finance-Commission-Report.pdf#page=61
-  corroborating_checked: '2026-12-02'
-  corroborating_note: The Haryana State Finance Commission reports that local bodies did not levy profession tax and industrial and commercial employers were not required to register for it. This is historical corroboration. Current applicability still requires renewal.
-  checked: '2026-12-05'
-  next_check: '2026-12-09'
-  confirmed: Read the published Haryana department statement citing the Excise and Taxation memo. The State Finance Commission independently records historical non-levy. The official sources checked yielded no later levy. Verify later changes and other workplace jurisdictions separately.
-  confirmed_by: builder-read
+  corroborating_checked: "2026-12-13"
+  corroborating_note: "Read the Haryana memo and Sixth Finance Commission report on non-levy. A recommendation is distinct from enactment. Recheck changes and workplace before payroll."
+  checked: "2026-12-13"
+  next_check: "2027-01-28"
+  confirmed: "2026-12-13 builder-read: Read the Haryana memo and Sixth Finance Commission report on non-levy. A recommendation is distinct from enactment. Recheck changes and workplace before payroll."
+  confirmed_by: "builder-read"
   quote: "The State of Haryana does not levy Professional Tax"
-  locator: "Haryana department professional tax statement, PDF page 1, text below the memo reference"
-  quote_checked: '2026-12-05'
+  locator: "Department memo, first page, text below notification link"
+  quote_checked: "2026-12-13"
 - rule: Odisha profession tax repeal
   applies_to: Odisha periods from 2026-04-01, with ordinance continuity verification
   value: Repeal Act gazetted 2026-10-23, notification 14298, section 1(2) deemed effective 2026-04-01. Section 2 replaces Ordinance 02 of 2026 and preserves actions under it, without prejudice to section 5 of the Odisha General Clauses Act 1937. Skip the current-period employer certificate question for periods from 2026-04-01. Preserve pre-repeal arrears, assessments and proceedings; route these to Tax separately. No current-period deduction or payment is authorised by this screening result.
@@ -247,13 +252,13 @@
   corroborating_source: https://mptax.mp.gov.in/mpvatweb/download/home/ptadd_and_notification.pdf#page=5
   corroborating_checked: '2026-12-04'
   corroborating_note: The Gazette amendment identifies the principal Act and revises the schedule for persons in employment.
-  checked: '2026-12-04'
-  next_check: '2026-12-19'
-  confirmed: Read section 8 of the department's Act compilation, the employer certificate form, and the Gazette amendment to the schedule. This check supports evidence collection. Current rates and case-specific obligations require separate review.
+  checked: '2026-12-29'
+  next_check: '2027-02-12'
+  confirmed: 2026-12-29 re-read of section 8(1) and 8(2) through web retrieval. Earlier reading covered section 8 of the department's Act compilation, the employer certificate form, and the Gazette amendment to the schedule. This check supports evidence collection. Current rates and case-specific obligations require separate review.
   confirmed_by: builder-read
   quote: "shall obtain a certificate of registration from the Profession Tax Assessing Authority in such manner and form as may be prescribed."
   locator: "Madhya Pradesh Vritti Kar Adhiniyam, PDF page 4, section 8(1)"
-  quote_checked: '2026-12-04'
+  quote_checked: '2026-12-29'
 - rule: Meghalaya profession tax evidence routing
   applies_to: Employer onboarding evidence screening only; not a payroll calculation
   value: The Meghalaya Professions, Trades, Callings and Employments Taxation Act (Assam Act VI of 1947 as adapted and amended by Meghalaya) applies, and its Rules require employer registration (Form I A application, Form I AA certificate, rule 9). The Meghalaya Gazette of 2 March 2023 Part IIA publishes the Rules amendment of 18 January 2023. Establish the responsible authority and ask the existing employer compliance-evidence question. The routing flag establishes a need to gather evidence, not individual liability, an amount or a filing deadline. No deduction, filing or payment follows from this gate.
@@ -377,32 +382,46 @@
   - Rajasthan
   effective_from: '2004-04-01'
   source: https://www.indiacode.nic.in/bitstream/123456789/18855/1/rtptce%2C_2000.pdf
-  corroborating_source: https://environment.rajasthan.gov.in/content/dam/agriculture/Agriculture%20Department/gram/publications/investor_guide.pdf
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  corroborating_source: "https://www.tourism.rajasthan.gov.in/content/dam/agriculture/Agriculture%20Department/gram/publications/investor_guide.pdf#page=14"
+  checked: "2026-12-13"
+  next_check: "2027-01-29"
+  confirmed: "2026-12-13 builder-read: Read S.O.319 covering notifications 143, 316 and 144 and the investor guide on historical repeal. Check later changes and old arrears separately."
+  confirmed_by: "builder-read"
+  quote: "This notification shall have effect from 1st April, 2004."
+  locator: "S.O. 319, final sentence after item 3"
+  quote_checked: "2026-12-13"
+  corroborating_checked: "2026-12-13"
+  corroborating_note: "Read S.O.319 covering notifications 143, 316 and 144 and the investor guide on historical repeal. Check later changes and old arrears separately."
 - rule: Mizoram profession tax evidence routing
   applies_to: Mizoram employer onboarding
   value: The 1995 Act authorises profession tax and excludes Lai, Mara and Chakma autonomous district council areas from its extent. Gather workplace and employer evidence. For council workplaces verify their separate regulations. Confirm current local scope before withholding.
   screening_states: [Mizoram]
   source: https://www.indiacode.nic.in/bitstream/123456789/11813/1/ex-514_1995.pdf
   corroborating_source: https://dpar.mizoram.gov.in/uploads/qms/83f352e77e1f58e930379d267ce5d5d3/notification-of-public-services-under-mrtps-act-2015.pdf
-  checked: '2026-11-22'
-  next_check: "2026-12-01"
+  checked: "2026-12-13"
+  next_check: "2027-01-30"
+  confirmed: "2026-12-13 builder-read: Read the scope exclusion and the public service list for P-TAN and P-TDN. Use only for workplace evidence routing. Separate council rules require local review."
+  confirmed_by: "builder-read"
+  quote: "excluding the areas Lai, Mara and Chakma"
+  locator: "Mizoram Act 7 of 1995, territorial extent provision"
+  quote_checked: "2026-12-13"
+  corroborating_checked: "2026-12-13"
+  corroborating_note: "Read the scope exclusion and the public service list for P-TAN and P-TDN. Use only for workplace evidence routing. Separate council rules require local review."
 - rule: Puducherry profession tax local-body screening
   applies_to: Puducherry employer onboarding evidence screening only
   value: The published Municipalities Amendment Act provides for assessment on a scale determined by the Municipal Council. Identify the workplace municipality or commune and collect its existing assessment or employer evidence. Verify the applicable local law and current assessment with Tax before advising on withholding.
   local_body_states: [Puducherry]
   source: https://lad.py.gov.in/sites/default/files/profession-tax-municipalities-act-no.5.pdf
-  corroborating_source: https://lad.py.gov.in/sites/default/files/ladprofessionaltaxrules.pdf#page=1
-  corroborating_checked: '2026-12-05'
-  corroborating_note: The Local Administration Department guidance identifies profession tax as municipal and explains the assessment basis.
-  checked: '2026-12-05'
-  next_check: '2026-12-12'
-  confirmed: Read the Gazette amendment and Local Administration Department guidance. The review supports municipal evidence collection. The current municipal resolution, commune rules and individual liability require separate verification.
-  confirmed_by: builder-read
-  quote: "Persons shall be assessed by the Commissioner to Profession tax under the following classes on a scale to be determined by the Municipal Council from time to time."
-  locator: "Puducherry Municipalities Amendment Act 2017, PDF page 2, replacement Schedule IV under section 144(1)(b)"
-  quote_checked: '2026-12-05'
+  corroborating_source: "https://lad.py.gov.in/sites/default/files/citizens-charter-2018.pdf#page=15"
+  corroborating_checked: "2026-12-13"
+  corroborating_note: "Read the municipal amendment and citizens charter section 9. Verify local assessment and resolution separately. No rate inferred."
+  checked: "2026-12-13"
+  next_check: "2027-01-31"
+  confirmed: "2026-12-13 builder-read: Read the municipal amendment and citizens charter section 9. Verify local assessment and resolution separately. No rate inferred."
+  confirmed_by: "builder-read"
+  quote: "on a scale to be determined by the Municipal Council"
+  locator: "Municipal amendment, Schedule IV, profession tax assessment paragraph"
+  quote_checked: "2026-12-13"
 - rule: Chhattisgarh state profession tax exemption
   applies_to: Chhattisgarh current state employer onboarding
   value: Notification F-10/22/2011/CT/V(22) exempts operation of the Vritti Kar Adhiniyam from 2011-04-01. Skip the state certificate question after that date. Check historical periods and any separate local levy independently.
