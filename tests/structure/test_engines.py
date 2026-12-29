@@ -230,14 +230,16 @@ class GeneralOnly(unittest.TestCase):
         words = re.compile(r"\b(chai|tea|masala|coffee board|tea board|spices board)\b", re.I)
         folders = [ROOT / name for name in ("playbooks", "org", "rules", "schemas")]
         files = [p for f in folders for p in f.rglob("*") if p.suffix in (".md", ".yaml", ".json")]
-        files += [ROOT / "tools" / n for n in ("own_rules.py", "work.py", "routines.py", "start.py")]
+        files += [ROOT / "tools" / n for n in ("own_rules.py", "work.py", "routines.py", "start.py", "flow.py", "refresh_rules.py")]
+        files += [ROOT / "mwid.py", ROOT / "onboarding/everyday_words.json", ROOT / "onboarding/rule_scope.json"]
         files += [ROOT / n for n in ("AGENTS.md", "START_HERE.md", "README.md")]
         found = [p.relative_to(ROOT).as_posix() for p in files if words.search(p.read_text(encoding="utf-8"))]
         self.assertEqual(found, [])
 
     def test_private_files_stay_out_of_git(self):
         for path in ("founder/models.yaml", "founder/brief.md", "memory/tax-and-compliance/own-rules.yaml",
-                     "memory/founder-office/work.jsonl", "memory/governance/routines.jsonl"):
+                     "memory/founder-office/work.jsonl", "founder/company.json",
+                     "memory/tax-and-compliance/rules-today.json", "memory/tax-and-compliance/rule-readings.jsonl", "memory/governance/routines.jsonl"):
             result = subprocess.run(["git", "check-ignore", "-q", path], cwd=ROOT)
             self.assertEqual(result.returncode, 0, path)
 

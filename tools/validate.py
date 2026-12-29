@@ -19,12 +19,13 @@ def main():
     files = [f for f in R.rglob("*") if f.is_file() and not (set(f.relative_to(R).parts) & SKIP)]
     schema = json.loads((R / "schemas/agent.json").read_text())
     SECRET = re.compile(r"(sk-[A-Za-z0-9_\-]{20,}|gsk_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{30,}|AIza[0-9A-Za-z_\-]{30,}|xox[abp]-[A-Za-z0-9\-]{20,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
+    # rules-live is a branch written daily by code, so no relative path can reach it.
     # File citations must resolve within the checked-out revision. Hosted run
     # evidence, security settings endpoints and repository identity URLs remain valid.
     OWN_FILE_URL = re.compile(
         r"https?://(?:(?:raw\.githubusercontent\.com|raw\.github\.com)/"
-        r"teasaffronservices-ai/mwid/|(?:www\.)?github\.com/"
-        r"teasaffronservices-ai/mwid/(?:blob|raw|tree)/|api\.github\.com/repos/"
+        r"teasaffronservices-ai/mwid/(?!rules-live/)|(?:www\.)?github\.com/"
+        r"teasaffronservices-ai/mwid/(?:blob|raw|tree)/(?!rules-live\b)|api\.github\.com/repos/"
         r"teasaffronservices-ai/mwid/contents(?:/|[?#]|$))",
         re.IGNORECASE,
     )

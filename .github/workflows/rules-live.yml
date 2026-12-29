@@ -1,0 +1,68 @@
+# Re-reads every shared India rule once a day and publishes what code saw.
+# It writes only to the rules-live branch and never edits rules/india.
+name: rules live
+
+on:
+  schedule:
+    - cron: '41 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [build]
+    paths: ['rules/india/**', 'tools/refresh_rules.py', '.github/workflows/rules-live.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rules-live
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, fetched 2026-11-22
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5, fetched 2026-11-22
+        with:
+          python-version: '3.12'
+      - run: 'python -m pip install --require-hashes --only-binary=:all: -r requirements/heartbeat/requirements.txt'
+      - name: Install the PDF readers
+        run: sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr
+      - name: Read every official page
+        run: python tools/refresh_rules.py public --output "$RUNNER_TEMP/rules-live"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4, fetched 2026-11-23
+        with:
+          name: rules-live
+          path: ${{ runner.temp }}/rules-live/*
+          if-no-files-found: error
+
+  # Only this job can write, and it runs no code from the repository or the pages it read.
+  publish:
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - name: Publish to the rules-live branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --name rules-live --dir page
+          git init -q live && cd live
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch -q --depth 1 origin rules-live; then
+            git checkout -q -b rules-live FETCH_HEAD
+          else
+            git checkout -q --orphan rules-live
+          fi
+          cp ../page/README.md ../page/rules_today.json .
+          git add README.md rules_today.json
+          git commit -q -m "rules re-read $(date -u +%F)" && git push -q origin rules-live

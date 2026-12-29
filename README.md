@@ -9,6 +9,7 @@
 ## Try MWID
 
 - **Coding agents:** Clone or download the repository, open the folder in your agent, and ask it to read [START_HERE.md](START_HERE.md). The guide covers onboarding and runtime setup.
+- **First command, every time:** `python3 mwid.py`. It works for a new idea and for a business already running. Claude Code runs it for you when you open the folder and trust it.
 - **Chat assistants:** Run `python tools/bundle.py` from the extracted repository, then attach the generated `dist/MWID_CORE.md` to your chat. The GitHub source ZIP ships the bundle generator.
 - **Explore without setup:** Browse the [organisation chart](org/chart.yaml), [playbooks](playbooks/), and [approval rules](governance/permissions.yaml).
 
@@ -20,7 +21,9 @@ MWID holds what every one-person company needs: 13 departments, 51 desks and the
 |---|---|
 | Nothing gets forgotten | Every request ends as done, in progress, needs you, or not possible yet with a date ([work.py](tools/work.py)) |
 | Less approving | Work you approve 5 times unchanged is offered as automatic. Any change comes back to you ([routines.py](tools/routines.py)) |
-| Rules for your own trade | 14 questions answered from official pages, with a hold on anything unsettled ([own_rules.py](tools/own_rules.py)) |
+| The newest rules, each time you start | Code opens the official pages behind the rules that touch your business and holds anything it cannot confirm ([mwid.py](mwid.py), [today's page](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md)) |
+| No important step skipped | Each request gets its desk's steps as a checklist. It cannot close while one is open ([flow.py](tools/flow.py)) |
+| Rules for your own trade | 15 questions answered from official pages, with a hold on anything unsettled ([own_rules.py](tools/own_rules.py)) |
 | Everything switched on | One command turns on all 51 desks with your own model ([start.py](tools/start.py)) |
 
 ## AI workflows for small businesses in India
@@ -46,6 +49,8 @@ The [tax and compliance playbooks](playbooks/tax-and-compliance/) guide record r
 **Does MWID need a specific AI provider?** The startup guide describes conversation, coding agent, and scheduled modes. Scheduled execution requires Python dependencies and a configured model.
 
 **Can it act on my behalf?** Founder approval is required for actions such as payments, signing, deletion, and public posting. See the [agent instructions](AGENTS.md) and [security rules](governance/security.md).
+
+**Does opening the link update the rules?** GitHub pages do not run code when someone opens them. The rules are read by code in three places: every day on GitHub, when your AI runs `python3 mwid.py`, and by itself when Claude Code opens the folder. A chat that cannot run code reads the daily page and opens the sources itself. Code confirms that the official page still says the same thing. It does not give legal advice, so a professional should confirm what you file.
 
 **Where can I follow updates?** Watch the [GitHub repository](https://github.com/teasaffronservices-ai/mwid) or read the [changelog](CHANGELOG.md).
 

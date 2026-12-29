@@ -1,5 +1,7 @@
 # Changelog
 
 ## 0.1.0 (unreleased)
+- One front door, `python3 mwid.py`: reads the rules on arrival, prints the next step, routes requests and refuses to close unfinished work.
+- Daily hosted reading of every shared India rule, published on the rules-live branch.
 - Organisation skeleton: 13 departments, 51 desks, 204 tasks, 52 scouts.
 - Universal AGENTS.md entry for any LLM or agent.

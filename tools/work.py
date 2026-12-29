@@ -44,19 +44,28 @@ def append(path, row):
     return row
 
 
-def open_request(path, desk, text):
+def open_steps(item):
+    """Steps of this request that nobody has answered yet."""
+    return [step for step in item.get("steps", []) if step["result"] is None]
+
+
+def open_request(path, desk, text, steps=None):
     if desk not in desks():
         raise ValueError(f"no desk called {desk}. If no desk fits, open it for strategy.direction and "
                          "follow the new capability steps in docs/PLAN.md section 7")
     if not text.strip():
         raise ValueError("write down what the founder asked")
     return append(path, {"id": f"W{len(load(path)) + 1:04d}", "desk": desk,
-                         "request": text.strip(), "state": "in_progress", "note": "", "by": None})
+                         "request": text.strip(), "state": "in_progress", "note": "", "by": None,
+                         **({"steps": steps} if steps else {})})
 
 
-def set_state(path, key, state, note="", by=None, today=None):
-    if key not in load(path):
+def set_state(path, key, state, note="", by=None, today=None, gated=False):
+    item = load(path).get(key)
+    if item is None:
         raise ValueError(f"no request {key}")
+    if state == "done" and item.get("steps") and not gated:
+        raise ValueError(f"{key} has a checklist. Close it with: python3 mwid.py finish {key}")
     if state not in STATES:
         raise ValueError(f"state must be one of {', '.join(STATES)}")
     if state in MEANING and not note.strip():

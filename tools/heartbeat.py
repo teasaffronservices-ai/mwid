@@ -355,7 +355,10 @@ def run_job(kind, item, models, state):
             sys.executable, str(ROOT / "tools/recheck_rules.py"),
             "--state-dir", str(state), "--report-source-outages",
         ], check=True, capture_output=True, text=True)
-        return json.loads(result.stdout)
+        report = json.loads(result.stdout)
+        if (ROOT / "founder/company.json").exists():  # Also re-read the rules of this exact business.
+            subprocess.run([sys.executable, str(ROOT / "mwid.py"), "refresh"], check=True, capture_output=True)
+        return report
     if kind == "rule-source":
         return recheck_rule_source(*item)
     if kind == "scout":

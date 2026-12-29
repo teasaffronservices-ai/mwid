@@ -33,6 +33,7 @@ DIMENSIONS = {
     "people": "Does anyone doing the work need a qualification, a licence or a background check?",
     "waste_and_environment": "Do packaging, waste, emissions or noise create a registration or a duty?",
     "customer_data": "What personal data is collected and which duties follow?",
+    "recent_changes": "What changed in any of these rules in the last 12 months, and what is already notified for a future date?",
     "liability": "What insurance, warranty, recall or refund duty applies if something goes wrong?",
 }
 STATUSES = ("applies", "not_applicable", "unknown")
@@ -99,6 +100,28 @@ def review(pack, today):
         if key not in covered:
             holds.append(f"{key}: not researched yet")
     return errors, holds
+
+
+def record(path, activity, row, today, *, check_quote=None):
+    """Add one answer. Code refuses it unless it has a real source, words and dates."""
+    pack = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else None
+    pack = pack or {"activity": activity, "rules": []}
+    row = {key: value for key, value in row.items() if value not in (None, "")}
+    if row.get("status") != "unknown":
+        row.setdefault("checked", today.isoformat())
+        problems, _ = review({"activity": activity, "rules": [row]}, today)
+        if problems:
+            raise ValueError("; ".join(problems))
+        if check_quote:
+            row["code_checked"] = check_quote(row)
+    # A new answer replaces the open "unknown" and an older answer to the same rule.
+    pack["rules"] = [old for old in pack["rules"]
+                     if old.get("dimension") != row["dimension"]
+                     or (old.get("status") != "unknown" and old.get("rule") != row.get("rule"))]
+    pack["rules"].append(row)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(yaml.safe_dump(pack, sort_keys=False, allow_unicode=True), encoding="utf-8")
+    return row
 
 
 def main(argv=None):
