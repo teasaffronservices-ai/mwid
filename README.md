@@ -1,4 +1,4 @@
-# MWID rules, re-read 2026-12-29 13:38 UTC
+# MWID rules, re-read 2026-12-29 16:54 UTC
 
 Written by code (tools/refresh_rules.py), not by a person or an AI. It opened every official page behind the shared India rules. It does not renew a rule and it is not legal advice.
 
@@ -95,15 +95,28 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 
 ## Duties by kind of business
 
-48 duties in legal/obligations.yaml carry words from an official page. Code saw 38 of them again today. Every other duty must be read at its source before it is relied on.
+82 duties in legal/obligations.yaml carry words from an official page. Code saw 59 of them again today. Every other duty must be read at its source before it is relied on.
 
+- udyam: page did not open (HTTP 503)
+- llp_agreement: page did not open (HTTP 403)
+- company_start: page did not open (HTTP 403)
+- gst: page did not open (HTTP 0)
 - food_licence: page did not open (HTTP 502)
+- food_hygiene: page did not open (HTTP 502)
+- food_label: page did not open (HTTP 502)
 - food_bill: page did not open (HTTP 502)
+- water_bis: page did not open (HTTP 502)
 - cosmetic_make: page did not open (HTTP 0)
 - cosmetic_import: page did not open (HTTP 0)
 - medicine_licence: page did not open (HTTP 0)
 - device_sale: page did not open (HTTP 0)
+- bis: page did not open (HTTP 0)
+- hallmark: page did not open (HTTP 0)
+- animal_rules: page opened with no readable rule text
+- vet_reg: page opened with no readable rule text
 - used_goods_tax: page did not open (HTTP 0)
 - plastic: page did not open (HTTP 0)
-- iec: page did not open (HTTP 403)
+- event_perm: page did not open (HTTP 0)
 - rera: page did not open (HTTP 0)
+- psara: page did not open (HTTP 404)
+- radiation: page did not open (HTTP 404)
