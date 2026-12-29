@@ -642,14 +642,17 @@
   quote: All the manufacturer, producer, refurbisher and recycler are required to register on portal developed by CPCB
   seen: '2026-12-29'
 - id: battery
-  when: electronics & (maker | imports | brand_owner)
+  when: electronics & (maker | imports | brand_owner | repair)
   stage: product
   title: Register for battery waste responsibility
-  do: If the product is or contains a battery, check registration as a battery producer.
+  do: If the product is or contains a battery, check registration as a battery producer with the central board. If used batteries are repaired or rebuilt,
+    check registration as a refurbisher with the state board. Hand waste batteries only to a registered recycler.
   documents:
   - registration certificate, or a note why not
+  - waste battery handover receipts
   checks:
   - batteries inside products are counted
+  - the e-waste size exemption is not assumed to cover batteries
   authority: Central Pollution Control Board
   law: Battery Waste Management Rules 2022
   source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155124&reg=48&lang=2
@@ -782,6 +785,25 @@
   authority: State police and consumer authority
   law: Consumer Protection Act 2019
   source: https://consumeraffairs.gov.in/
+- id: used_goods_tax
+  when: goods & used_goods
+  stage: each_sale
+  title: Choose how GST is valued on second-hand goods
+  do: Check with an accountant whether tax may be worked out on the margin between selling and purchase price. The rule asks for no input tax credit on
+    the purchase and only minor processing.
+  documents:
+  - purchase bill for each item
+  - margin working
+  - accountant note on the method
+  checks:
+  - no input tax credit was taken on items valued this way
+  - repair or rebuilding did not change the nature of the goods
+  authority: GST department
+  law: CGST Rules 2017 rule 32(5)
+  source: https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter4/rule32_v1.00.html
+  quote: used goods as such or after such minor processing which does not change the nature of the goods
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: vehicle_trade
   when: vehicles_sale
   stage: product

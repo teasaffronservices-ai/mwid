@@ -55,7 +55,8 @@ def duty_lines(data, duties):
         if duty.get("practice"):
             read = "Good practice, not the wording of a law."
         elif duty.get("quote"):
-            read = f"Page read {duty['seen']}: \"{duty['quote']}\""
+            how = "Seen in a search extract only, open the page," if duty.get("seen_in") else "Page read"
+            read = f"{how} {duty['seen']}: \"{duty['quote']}\""
         else:
             read = "NOT READ YET. Open the page and quote it before relying on this."
         lines += [f"### {duty['title']}", "", f"- Applies to: {in_words(duty['when'])}", f"- Do: {duty['do']}",

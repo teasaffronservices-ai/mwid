@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Duties any business may meet once it runs
 
-Duties here: 45. The questions are in [before-selling.md](before-selling.md).
+Duties here: 46. The questions are in [before-selling.md](before-selling.md).
 
 ## 6. On every sale
 
@@ -12,7 +12,7 @@ Duties here: 45. The questions are in [before-selling.md](before-selling.md).
 - Papers: bill sample
 - Check: the number on the bill matches the licence
 - Law: FSSAI order on declaring the number on bills. FSSAI. [Official page](https://fssai.gov.in/upload/uploadfiles/files/FAQs_Licensing_Registration_21_12_2022.pdf)
-- Page read 2026-12-29: "it is mandatory to declare 14-digit FSSAI License or Registration number on cash receipts"
+- Seen in a search extract only, open the page, 2026-12-29: "it is mandatory to declare 14-digit FSSAI License or Registration number on cash receipts"
 
 ### Prove where second-hand goods came from
 
@@ -22,6 +22,15 @@ Duties here: 45. The questions are in [before-selling.md](before-selling.md).
 - Check: serial numbers are checked for theft; refurbished is stated
 - Law: Consumer Protection Act 2019. State police and consumer authority. [Official page](https://consumeraffairs.gov.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
+
+### Choose how GST is valued on second-hand goods
+
+- Applies to: goods and used goods
+- Do: Check with an accountant whether tax may be worked out on the margin between selling and purchase price. The rule asks for no input tax credit on the purchase and only minor processing.
+- Papers: purchase bill for each item; margin working; accountant note on the method
+- Check: no input tax credit was taken on items valued this way; repair or rebuilding did not change the nature of the goods
+- Law: CGST Rules 2017 rule 32(5). GST department. [Official page](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter4/rule32_v1.00.html)
+- Seen in a search extract only, open the page, 2026-12-29: "used goods as such or after such minor processing which does not change the nature of the goods"
 
 ### Keep export papers and bring the money home
 

@@ -217,7 +217,7 @@ Duties here: 41. Answer the questions first. The words before each question are 
 - Papers: food registration or licence for each place; food safety declaration; water and layout documents, if asked
 - Check: the number is active on the official site; the kind of business and address match; the end date is in the calendar
 - Law: Food Safety and Standards Act 2006 section 31. FSSAI and State food authority. [Official page](https://fssai.gov.in/business/registration)
-- Page read 2026-12-29: "every Food Business Operator in the country is required to be licensed/registered"
+- Seen in a search extract only, open the page, 2026-12-29: "every Food Business Operator in the country is required to be licensed/registered"
 
 ### Run the kitchen or store to the hygiene schedule
 
@@ -235,7 +235,7 @@ Duties here: 41. Answer the questions first. The words before each question are 
 - Papers: BIS list search; licence or registration number; test report
 - Check: the number is live on the BIS site; the mark is on the product and pack; brand, model and factory match
 - Law: BIS Act 2016; the Quality Control Order for the product. BIS and the ordering ministry. [Official page](https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-i-mark-scheme/?lang=en)
-- Page read 2026-12-29: "Safety of Toys"
+- Seen in a search extract only, open the page, 2026-12-29: "Safety of Toys"
 
 ### Register as packer, maker or importer of packaged goods
 
@@ -262,7 +262,7 @@ Duties here: 41. Answer the questions first. The words before each question are 
 - Papers: registration, or exemption note with Udyam certificate; packaging supplier registration
 - Check: thickness, recycling mark and registration details on the pack are checked
 - Law: Plastic Waste Management Rules 2016. Central or State Pollution Control Board. [Official page](https://eprplastic.cpcb.gov.in/epr-lms/faqs/)
-- Page read 2026-12-29: "The Micro & Small category of Brandowners are exempted from fulfilling EPR obligation"
+- Seen in a search extract only, open the page, 2026-12-29: "The Micro & Small category of Brandowners are exempted from fulfilling EPR obligation"
 
 ### Check whether the item may cross the border
 

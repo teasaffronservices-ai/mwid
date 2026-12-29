@@ -14,4 +14,4 @@ Taken as true for this kind: goods, medical device.
 - Papers: registration certificate in Form MD-42, or licence; device class note
 - Check: the class of every device is recorded
 - Law: Medical Devices Rules 2017. State Licensing Authority and CDSCO. [Official page](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/MDfAq24.pdf)
-- Page read 2026-12-29: "required to obtain Registration certificate in Form MD-42"
+- Seen in a search extract only, open the page, 2026-12-29: "required to obtain Registration certificate in Form MD-42"

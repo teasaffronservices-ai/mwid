@@ -14,7 +14,7 @@ Taken as true for this kind: goods, jewellery.
 - Papers: BIS jeweller registration; hallmark record; purity bill
 - Check: each article's code is checked in the official app; weight and purity are on the bill
 - Law: BIS Act 2016; Hallmarking Regulations 2018. BIS. [Official page](https://www.bis.gov.in/hallmarking-jewellers/?lang=en)
-- Page read 2026-12-29: "has to mandatorily get registered with BIS"
+- Seen in a search extract only, open the page, 2026-12-29: "has to mandatorily get registered with BIS"
 
 ## 5. Before the first sale (settle before selling or advertising)
 

@@ -14,4 +14,4 @@ Taken as true for this kind: services, real estate.
 - Papers: agent or project registration; client agreements
 - Check: each project's registration number is live
 - Law: Real Estate (Regulation and Development) Act 2016 sections 3 and 9. State Real Estate Regulatory Authority. [Official page](https://rera.mohua.gov.in/new-img-rera/FAQs-on-RERA.pdf)
-- Page read 2026-12-29: "the promoter is required to register its project"
+- Seen in a search extract only, open the page, 2026-12-29: "the promoter is required to register its project"

@@ -11,7 +11,7 @@
 - **Coding agents:** Clone or download the repository, open the folder in your agent, and ask it to read [START_HERE.md](START_HERE.md). The guide covers onboarding and runtime setup.
 - **First command, every time:** `python3 mwid.py`. It works for a new idea and for a business already running. Claude Code runs it for you when you open the folder and trust it.
 - **Chat assistants:** Run `python tools/bundle.py` from the extracted repository, then attach the generated `dist/MWID_CORE.md` to your chat. The GitHub source ZIP ships the bundle generator.
-- **Any AI that only has this link:** read [the legal pages](legal/pages/README.md) for this kind of business, and [the desk pages](desks/pages/README.md) for any other work. They are short and need no code.
+- **Any AI that only has this link:** read [the legal pages](legal/pages/README.md) for this kind of business, and [the desk pages](desks/pages/README.md) for any other work. They are short and need no code. Some chat apps keep an old copy of this page, so give yours the direct link to the legal pages.
 - **Explore without setup:** Browse the [organisation chart](org/chart.yaml), [playbooks](playbooks/), and [approval rules](governance/permissions.yaml).
 
 ## Built for any business
@@ -23,7 +23,7 @@ MWID holds what every one-person company needs: 13 departments, 51 desks and the
 | Nothing gets forgotten | Every request ends as done, in progress, needs you, or not possible yet with a date ([work.py](tools/work.py)) |
 | Less approving | Work you approve 5 times unchanged is offered as automatic. Any change comes back to you ([routines.py](tools/routines.py)) |
 | The newest rules, each time you start | Code opens the official pages behind the rules that touch your business and holds anything it cannot confirm ([mwid.py](mwid.py), [today's page](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md)) |
-| Every legal duty for your kind of business | Say what you sell. Code brings up the duties, papers and checks for it in 12 stages, out of 168 across 69 kinds of business, and blocks selling until the first 5 stages are settled ([legal.py](tools/legal.py)) |
+| Every legal duty for your kind of business | Say what you sell. Code brings up the duties, papers and checks for it in 12 stages, out of 169 across 69 kinds of business, and blocks selling until the first 5 stages are settled ([legal.py](tools/legal.py)) |
 | Real work in every department | 204 tasks with exact steps. 92 checked calculations read your tables, find mistakes and refuse a result with gaps ([deskwork.py](tools/deskwork.py), [work.yaml](desks/work.yaml)) |
 | No important step skipped | Each request gets its desk's steps as a checklist. It cannot close while one is open ([flow.py](tools/flow.py)) |
 | Rules for your own trade | 15 questions answered from official pages, with a hold on anything unsettled ([own_rules.py](tools/own_rules.py)) |

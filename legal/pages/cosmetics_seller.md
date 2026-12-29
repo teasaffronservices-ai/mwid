@@ -14,7 +14,7 @@ Taken as true for this kind: goods, cosmetic.
 - Papers: cosmetic manufacturing licence; formula; test report; agreement with the maker, if any
 - Check: the licence covers this product type and address; ingredients meet the standard
 - Law: Drugs and Cosmetics Act 1940; Cosmetics Rules 2020 rule 23. State Licensing Authority and CDSCO. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
-- Page read 2026-12-29: "Application for grant of license or loan license to manufacture"
+- Seen in a search extract only, open the page, 2026-12-29: "Application for grant of license or loan license to manufacture"
 
 ### Register imported cosmetics
 
@@ -23,7 +23,7 @@ Taken as true for this kind: goods, cosmetic.
 - Papers: import registration certificate
 - Check: pack sizes and factory match the certificate
 - Law: Cosmetics Rules 2020. CDSCO. [Official page](https://cdsco.gov.in/opencms/opencms/en/Cosmetics/cosmetics/)
-- Page read 2026-12-29: "No cosmetic shall be imported into India unless the product is registered under the rules"
+- Seen in a search extract only, open the page, 2026-12-29: "No cosmetic shall be imported into India unless the product is registered under the rules"
 
 ### Approve the cosmetic label
 

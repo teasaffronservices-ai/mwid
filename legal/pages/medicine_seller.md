@@ -14,7 +14,7 @@ Taken as true for this kind: goods, medicine, premises.
 - Papers: drug licence; pharmacist registration; purchase and sale registers
 - Check: prescription medicine is sold only against a valid prescription; expired stock is separated
 - Law: Drugs Rules 1945 rule 61. State drugs control department. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf)
-- Page read 2026-12-29: "licences to sell drugs"
+- Seen in a search extract only, open the page, 2026-12-29: "licences to sell drugs"
 
 ## 5. Before the first sale (settle before selling or advertising)
 

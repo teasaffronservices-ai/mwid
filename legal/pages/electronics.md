@@ -36,9 +36,9 @@ Taken as true for this kind: goods, electronics, bis product.
 
 ### Register for battery waste responsibility
 
-- Applies to: electronics and (maker or imports or brand owner)
-- Do: If the product is or contains a battery, check registration as a battery producer.
-- Papers: registration certificate, or a note why not
-- Check: batteries inside products are counted
+- Applies to: electronics and (maker or imports or brand owner or repair)
+- Do: If the product is or contains a battery, check registration as a battery producer with the central board. If used batteries are repaired or rebuilt, check registration as a refurbisher with the state board. Hand waste batteries only to a registered recycler.
+- Papers: registration certificate, or a note why not; waste battery handover receipts
+- Check: batteries inside products are counted; the e-waste size exemption is not assumed to cover batteries
 - Law: Battery Waste Management Rules 2022. Central Pollution Control Board. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155124&reg=48&lang=2)
 - Page read 2026-12-29: "the producers, including importers, have been given mandatory Extended Producer Responsibility (EPR) targets"
