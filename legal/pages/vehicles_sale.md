@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Sells vehicles or auto parts
 
-Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, vehicles sale.
 
@@ -12,11 +12,11 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 ### Get the vehicle dealer authorisation
 
 - Applies to: vehicles sale
-- Do: Check trade certificate and used vehicle dealer authorisation.
+- Do: A dealer in registered vehicles gets the authorisation certificate in Form 29B. A dealer in new vehicles checks the trade certificate. Tell the registering authority each time a vehicle is taken in.
 - Papers: trade certificate or dealer authorisation; transfer records
 - Check: ownership transfer is completed and recorded
-- Law: Motor Vehicles Act 1988. State transport department. [Official page](https://parivahan.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Motor Vehicles Act 1988. State transport department. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1886986&reg=48&lang=2)
+- Page read 2026-12-29: "An authorization certificate for the dealers of registered vehicles has been introduced"
 
 ## 6. On every sale
 
@@ -28,3 +28,12 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Check: no vehicle is used except for allowed trips
 - Law: Central Motor Vehicles Rules 1989, used vehicle dealer rules. State transport department. [Official page](https://parivahan.gov.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
+
+### Follow the used vehicle transfer rules from 1 January 2027
+
+- Applies to: vehicles sale
+- Do: For 10 days after Form 29C the owner can take the vehicle back, so do not pass it on. Report each transfer to another dealer online in Form 29CA. At most 2 such transfers are allowed. After 6 months without a sale the vehicle becomes the dealer's own.
+- Papers: Form 29C and its date for each vehicle; Form 29CA acknowledgement; registration, insurance and pollution papers
+- Check: no vehicle was passed on within the 10 days; no vehicle with an open challan, loan or police case was taken in
+- Law: Central Motor Vehicles Rules 1989, as amended. Ministry of Road Transport and State Transport Authority. [Official page](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350384&reg=48&lang=2)
+- Page read 2026-12-29: "10 days from the submission of Form 29C to take back their vehicles"

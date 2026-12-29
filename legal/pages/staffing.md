@@ -24,5 +24,5 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Sending workers abroad needs separate registration, security, fee limits and online returns.
 - Papers: registration, or a note that no overseas jobs are handled
 - Check: no worker pays more than the legal fee
-- Law: Emigration law. Protector General of Emigrants. [Official page](https://emigrate.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Emigration law. Protector General of Emigrants. [Official page](https://www.mea.gov.in/images/pdf/01-Overview-of-work-of-Overseas-Employment-21-04-2026.pdf)
+- Page read 2026-12-29: "function as a Recruiting Agent without a valid certificate issued by the registering authority"

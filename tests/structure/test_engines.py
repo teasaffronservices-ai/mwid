@@ -230,7 +230,7 @@ class GeneralOnly(unittest.TestCase):
         words = re.compile(r"\b(chai|tea|masala|coffee board|tea board|spices board)\b", re.I)
         folders = [ROOT / name for name in ("playbooks", "org", "rules", "schemas", "legal", "desks")]
         files = [p for f in folders for p in f.rglob("*") if p.suffix in (".md", ".yaml", ".json")]
-        files += [ROOT / "tools" / n for n in ("own_rules.py", "work.py", "routines.py", "start.py", "flow.py", "refresh_rules.py", "legal.py", "desk.py", "deskwork.py", "tables.py", "pages.py", "decide.py")]
+        files += [ROOT / "tools" / n for n in ("own_rules.py", "work.py", "routines.py", "start.py", "flow.py", "plain.py", "refresh_rules.py", "legal.py", "desk.py", "deskwork.py", "tables.py", "pages.py", "decide.py")]
         files += [ROOT / "mwid.py", ROOT / "onboarding/everyday_words.json", ROOT / "onboarding/rule_scope.json"]
         files += [ROOT / n for n in ("AGENTS.md", "START_HERE.md", "README.md")]
         found = [p.relative_to(ROOT).as_posix() for p in files if words.search(p.read_text(encoding="utf-8"))]

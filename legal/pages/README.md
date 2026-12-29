@@ -73,6 +73,8 @@ For an AI that has only this link. Follow these steps in order.
 | Collects, holds or moves other people's money | [payments.md](payments.md) |
 | Property agent, rentals or developer | [real_estate.md](real_estate.md) |
 | Construction, interiors or contracting | [construction.md](construction.md) |
+| Electrical installation or wiring | [electrical_work.md](electrical_work.md) |
+| Street vendor, cart or roadside stall | [street_vendor.md](street_vendor.md) |
 | Solar or energy installation | [solar.md](solar.md) |
 | Hotel, homestay, hostel or guest house | [hotel.md](hotel.md) |
 | Travel agent, tours or trekking | [travel.md](travel.md) |

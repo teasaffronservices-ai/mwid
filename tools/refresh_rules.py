@@ -39,7 +39,7 @@ READINGS = PRIVATE / "rule-readings.jsonl"
 SCOPE = ROOT / "onboarding/rule_scope.json"
 MAX_AGE_DAYS = 1
 READING_DAYS = 30  # A reading by an AI or person holds this long, then it is due again.
-WORKERS = 8
+WORKERS = 32
 MIN_TEXT = 300  # Shorter than this is an empty shell or an error page, not a rule.
 
 # Yes or no facts that decide which rules matter. An unknown fact keeps the rule in.

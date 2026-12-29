@@ -12,8 +12,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ### Use a rental agreement and check papers
 
 - Applies to: rental
-- Do: Check the vehicle rental scheme licence, identity, deposit, damage and insurance terms.
+- Do: Renting out vehicles needs a licence under the rent a cab or rent a motorcycle scheme. The cab scheme asks for 50 cabs today; a lower number is only proposed. For all rentals, write identity, deposit, damage and insurance terms.
 - Papers: rental agreement; identity record; condition photos
 - Check: deposit return time is written
-- Law: Motor Vehicles Act 1988; Indian Contract Act 1872. State transport or local authority. [Official page](https://parivahan.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Motor Vehicles Act 1988; Indian Contract Act 1872. State transport or local authority. [Official page](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1628362)
+- Page read 2026-12-29: "copy of license for renting motor cab"

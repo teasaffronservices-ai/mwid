@@ -21,8 +21,8 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ### Register the lodging and record guests
 
 - Applies to: lodging
-- Do: Check homestay or hotel registration, police registration, guest identity record and foreign guest reporting.
+- Do: Get the state's hotel or homestay registration and any police registration. Keep a guest identity record. Report every foreign guest online in Form III within 24 hours of arrival, and keep the record for 1 year.
 - Papers: registration; guest register; foreign guest reports
 - Check: identity copies are stored safely
-- Law: State tourism and police rules; Immigration and Foreigners Act 2025. State tourism department and police. [Official page](https://tourism.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: State tourism and police rules; Immigration and Foreigners Act 2025. State tourism department and police. [Official page](https://boi.gov.in/boi/contents/registration-authority/obligation-of-hotels-hospitals-educational-institutes)
+- Page read 2026-12-29: "not beyond twenty-four hours"

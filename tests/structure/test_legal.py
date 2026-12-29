@@ -128,17 +128,17 @@ class Gates(unittest.TestCase):
 
     def test_a_duty_needs_its_source_its_papers_and_each_check(self):
         with self.assertRaisesRegex(ValueError, "first read the official page"):
-            self.close("food_label")
+            self.close("food_test")
         with self.assertRaises(ValueError):
-            self.confirm("food_label", "small sellers do not need any licence")
+            self.confirm("food_test", "small sellers do not need any licence")
         with self.assertRaisesRegex(ValueError, "official government"):
-            self.confirm("food_label", source="https://blog.example.com/a")
-        self.assertTrue(self.confirm("food_label")["code_checked"])
+            self.confirm("food_test", source="https://blog.example.com/a")
+        self.assertTrue(self.confirm("food_test")["code_checked"])
         for bad in ({"proof": "yes"}, {"checks": []}, {"checks": ["all is fine now"] * 2}, {"expires": TODAY.isoformat()}):
             with self.assertRaises(ValueError):
-                self.close("food_label", **bad)
-        self.close("food_label", expires=(TODAY + timedelta(days=200)).isoformat())
-        self.assertEqual(status(self.state)["food_label"], "done")
+                self.close("food_test", **bad)
+        self.close("food_test", expires=(TODAY + timedelta(days=200)).isoformat())
+        self.assertEqual(status(self.state)["food_test"], "done")
 
     def test_expiry_renewal_and_old_readings_come_back(self):
         self.confirm("food_label")
@@ -229,7 +229,7 @@ class DeskTasks(unittest.TestCase):
             self.assertTrue(any("no rows" in e for e in errors) and any("problems.csv" in e for e in errors))
             desk.write(out / "W1/output.csv", ["invoice", "message", "next_date", "stop_when"], [{"invoice": "I1", "message": "x", "next_date": TODAY, "stop_when": "paid"}])
             form = desk.read_rows(out / "W1/problems.csv")
-            desk.write(out / "W1/problems.csv", list(form[0]), [dict(form[0], action="find the invoice", owner="founder", by=TODAY)])
+            desk.write(out / "W1/problems.csv", list(form[0]), [dict(row, action="find the invoice", owner="founder", by=TODAY) for row in form])
             self.assertEqual(go(), [])
 
     def test_code_steps_and_repeated_notes_are_refused(self):

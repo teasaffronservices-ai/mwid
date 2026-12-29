@@ -1,0 +1,19 @@
+<!-- Written by tools/pages.py. Edit the data files, not this page. -->
+# Street vendor, cart or roadside stall
+
+Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md) and [after-starting.md](after-starting.md) with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: goods, street vendor.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
+
+## 3. Before using a place (settle before selling or advertising)
+
+### Get the certificate of vending
+
+- Applies to: street vendor
+- Do: Ask the city's Town Vending Committee for the survey, the vending zone and the certificate. Keep the fee receipts.
+- Papers: certificate of vending or letter of recommendation; identity card; fee receipts
+- Check: the place and hours match the certificate
+- Law: Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act 2014. Town Vending Committee of the city. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1986250)
+- Page read 2026-12-29: "may grant a Certificate of Vending"

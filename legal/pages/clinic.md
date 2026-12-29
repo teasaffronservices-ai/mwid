@@ -32,20 +32,20 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ### Register the clinic or laboratory
 
 - Applies to: health service
-- Do: Register under the state clinical establishment law. Check extra licences for X-ray, ultrasound, blood, pharmacy and surgery.
+- Do: Check whether this state uses the central Act or its own law, then register. Check extra licences for X-ray, ultrasound, blood, pharmacy and surgery.
 - Papers: clinic registration; doctor and staff registrations; extra licences
 - Check: every practitioner's registration is valid in this state
-- Law: Clinical Establishments Act 2010 or State law. State health department. [Official page](https://clinicalestablishments.mohfw.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Clinical Establishments Act 2010 or State law. State health department. [Official page](https://clinicalestablishments.mohfw.gov.in/faq)
+- Page read 2026-12-29: "The Clinical Establishments Act provides for registration and regulation of clinical establishments"
 
 ### Get bio-medical waste authorisation
 
 - Applies to: bio waste
-- Do: Get authorisation and a contract with an approved common treatment facility.
+- Do: Every clinic, with beds or without, gets authorisation from the state board. Sign with an approved common treatment facility.
 - Papers: authorisation; waste contract; daily waste record
 - Check: waste is separated by colour and handed over on time
-- Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1602353)
+- Page read 2026-12-29: "is required to take authorization from concerned State Pollution Control Board"
 
 ### Check X-ray and radiation approval
 
@@ -53,8 +53,8 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: If any X-ray, dental X-ray or CT is used, get the approval, layout and safety checks before use.
 - Papers: approval; quality test; safety officer record, or a note that none is used
 - Check: staff wear dose badges where required
-- Law: Atomic Energy (Radiation Protection) Rules 2004. Atomic Energy Regulatory Board. [Official page](https://www.aerb.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Atomic Energy (Radiation Protection) Rules 2004. Atomic Energy Regulatory Board. [Official page](https://www.aerb.gov.in/english/regulatory-requirements-and-guidelines-for-upcoming-radiology-facility)
+- Seen in a search extract only, open the page, 2026-12-29: "No diagnostic X-ray equipment shall be operated for patient diagnosis unless Licence for operation is obtained"
 
 ## 7. Before every advertisement or post
 

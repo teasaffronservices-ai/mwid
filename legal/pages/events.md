@@ -21,11 +21,11 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ### Get permission for each event
 
 - Applies to: events
-- Do: Check police, municipality, fire, sound, traffic, food and entertainment permissions for the venue and date.
+- Do: Check police, municipality, fire, traffic, food and entertainment permissions for the venue and date. Get written permission for any loudspeaker. It may not be used in the open from 10 pm to 6 am, unless the state has allowed that date.
 - Papers: permission list with receipts; venue contract; insurance
 - Check: loudspeaker times are followed; crowd limit and exits are set
-- Law: State police and municipal law; Noise Pollution Rules 2000. Police and municipality. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: State police and municipal law; Noise Pollution Rules 2000. Police and municipality. [Official page](https://www.cpcb.nic.in/noise-pollution-rules/?page_id=noise-pollution-rules)
+- Seen in a search extract only, open the page, 2026-12-29: "shall not be used except after obtaining written permission from the authority"
 
 ## 5. Before the first sale (settle before selling or advertising)
 

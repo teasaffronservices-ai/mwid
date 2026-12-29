@@ -12,8 +12,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ### Register the drone and pilot
 
 - Applies to: drone
-- Do: Check drone class, registration number, remote pilot certificate, airspace map and insurance before flying.
+- Do: Register the drone and get its number. Use a pilot with the certificate. Check type certification, the airspace map on the day, and insurance.
 - Papers: drone registration; pilot certificate; flight permission; insurance
 - Check: the zone colour is checked on the day
-- Law: Drone Rules 2021. DGCA. [Official page](https://digitalsky.dgca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Drone Rules 2021. DGCA. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1776089&reg=48&lang=2)
+- Page read 2026-12-29: "should have a Unique Identification Number"

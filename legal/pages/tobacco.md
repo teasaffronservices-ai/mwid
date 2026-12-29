@@ -15,5 +15,5 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Check pack warnings, the ban on selling to minors and near schools, the advertising ban and e-cigarette ban.
 - Papers: warning label proof; vendor licence, where required
 - Check: distance, age and warning rules are checked
-- Law: Cigarettes and Other Tobacco Products Act 2003. Ministry of Health. [Official page](https://www.mohfw.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Cigarettes and Other Tobacco Products Act 2003. Ministry of Health. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2101735&reg=48&lang=2)
+- Page read 2026-12-29: "selling of tobacco products within 100 yards of any educational institute is prohibited"

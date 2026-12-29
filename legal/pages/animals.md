@@ -12,11 +12,11 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ### Get animal welfare registration
 
 - Applies to: animals
-- Do: Check pet shop, breeding, boarding, transport and feed rules.
+- Do: A pet shop and a dog breeder each register with the State Animal Welfare Board. Then check the municipal licence, boarding, transport and feed rules.
 - Papers: animal welfare registration; vet records
 - Check: space, feed, water and vet care are recorded
-- Law: Prevention of Cruelty to Animals Act 1960. State Animal Welfare Board. [Official page](https://awbi.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Prevention of Cruelty to Animals Act 1960. State Animal Welfare Board. [Official page](https://awbi.gov.in/uploads/regulations/174073563011ULB_HandBook.pdf)
+- Page read 2026-12-29: "Compulsory State Animal Welfare Board registration"
 
 ## 9. Every month, quarter and year
 

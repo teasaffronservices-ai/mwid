@@ -20,8 +20,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Put the cleaning, water, pest, temperature and worker health checks of Schedule 4 on a daily sheet. Train the food handler.
 - Papers: daily hygiene record; worker medical fitness; training certificate, if required
 - Check: no day is blank; a failed check has an action
-- Law: Licensing and Registration Regulations 2011, Schedule 4. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Licensing and Registration Regulations 2011, Schedule 4. FSSAI. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf)
+- Seen in a search extract only, open the page, 2026-12-29: "shall follow the basic hygiene and safety requirements provided in Part I of Schedule 4"
 
 ### Check compulsory BIS certification
 
@@ -154,11 +154,11 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 ### Publish a privacy notice and record consent
 
 - Applies to: personal data
-- Do: List each kind of data, why it is needed, who gets it, how long it is kept, and how to withdraw or complain. Check which data protection rules have started in rules/india/privacy.yaml.
+- Do: List each kind of data, why it is needed, who gets it, how long it is kept, and how to withdraw or complain. The main duties under the data protection law start on 13 May 2027. Older information technology rules apply until then. Check rules/india/privacy.yaml.
 - Papers: privacy notice; consent record; list of data and vendors
 - Check: nothing is collected without a purpose; withdrawal is as easy as consent
-- Law: Digital Personal Data Protection Act 2023. MeitY and the Data Protection Board. [Official page](https://www.meity.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Digital Personal Data Protection Act 2023. MeitY and the Data Protection Board. [Official page](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353332&reg=48&lang=2)
+- Page read 2026-12-29: "are scheduled to take effect from 13 May 2027"
 
 ### Protect sensitive records
 
@@ -175,8 +175,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Check the children's data rules and their start date. No tracking or targeted advertising to children.
 - Papers: parent consent record
 - Check: age is asked before data is taken
-- Law: Digital Personal Data Protection Act 2023 section 9. MeitY. [Official page](https://www.meity.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Digital Personal Data Protection Act 2023 section 9. MeitY. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219070&reg=48&lang=2)
+- Page read 2026-12-29: "verifiable consent from a parent or guardian is required"
 
 ### Set up lawful repeat charges
 

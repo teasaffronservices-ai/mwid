@@ -15,5 +15,5 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Get the agent, point of sales person, broker or web aggregator licence before selling.
 - Papers: IRDAI licence; training certificate
 - Check: the insurer appointment is current
-- Law: Insurance Act 1938. IRDAI. [Official page](https://irdai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Insurance Act 1938. IRDAI. [Official page](https://irdai.gov.in/document-detail?documentId=379902)
+- Page read 2026-12-29: "has undergone training and passed the examination as specified in these guidelines"

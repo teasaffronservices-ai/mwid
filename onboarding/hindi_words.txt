@@ -1,0 +1,74 @@
+# Everyday Hindi, Hinglish and Marathi words and the plain English MWID's code matches on.
+# english: words. This only helps code pick a desk or a kind of business. It is not a translation.
+money: paisa paise paisay rupaye rupaya पैसा पैसे रुपये रुपया पैशे
+unpaid: baki baaki bakaya udhar udhaar udhari बाकी बकाया उधार उधारी थकबाकी
+salary: tankhwah tankha tankhwa vetan pagar तनख्वाह वेतन पगार सैलरी
+employee: naukar ladka ladki kaamgar karmchari majdoor mazdoor kamgar कर्मचारी मजदूर नौकर लड़का कामगार स्टाफ
+hire: rakhna rakhni bharti रखना भर्ती नौकरी
+steal: chori chura churaya चोरी चुराया
+shop: dukan dukaan dukkan दुकान दुकानदार
+customer: grahak graahak ग्राहक कस्टमर गिऱ्हाईक
+supplier: saplayar सप्लायर व्यापारी
+price: daam dam kimat keemat bhav bhaav rate mehenga mahanga mehanga sasta दाम कीमत भाव किंमत महंगा सस्ता महाग स्वस्त
+profit: munafa nafa kamai fayda मुनाफा नफा कमाई फायदा
+loss: nuksan nuksaan ghata नुकसान घाटा तोटा
+loan: karz karza karja कर्ज कर्जा लोन ऋण
+tax: kar टैक्स कर
+gst: जीएसटी
+notice: नोटिस
+file: bharna bharana भरना भरणे
+bill: bil बिल चालान invoice
+stock: maal mal माल स्टॉक
+finish: khatam khatm sampat खत्म समाप्त संपला संपले
+broken: kharab toot tuta toota खराब टूटा तुटले
+late: der deri देर देरी उशीर
+return: wapas vapas वापस परत
+complaint: shikayat takraar शिकायत तक्रार
+rent: kiraya kiraaya bhada bhaada किराया भाड़ा भाडे
+agreement: karar करार समझौता
+landlord: makaan malik मकानमालिक
+website: वेबसाइट
+closed: band bandh बंद
+advertise: vigyapan prachar jahirat विज्ञापन प्रचार जाहिरात
+new: naya nayi nava navin नया नई नवीन नवा
+name: naam naav नाम नाव
+copy: nakal नकल कॉपी
+partner: saajhedar sajhedar bhagidar साझेदार भागीदार
+police: पुलिस पोलीस
+licence: लाइसेंस परवाना
+company: कंपनी
+order: ऑर्डर
+delivery: pahucha pahunch pahuncha पहुंचा डिलीवरी
+clothes: kapda kapde kapdey कपड़ा कपड़े कपडे
+food: khana khaana jevan खाना जेवण नाश्ता nashta
+pickle: achar achaar lonche अचार लोणचे
+papad: पापड़ पापड
+sweets: mithai मिठाई
+spice: masala masale मसाला मसाले
+tiffin: dabba टिफिन डब्बा डबा
+tea: chai chaiwala चाय चहा
+milk: doodh dudh दूध
+chicken: murgi murga मुर्गी कोंबडी
+egg: anda ande अंडा अंडे
+meat: gosht maas मांस गोश्त मटन
+fish: machli machhli मछली मासे
+vegetables: sabzi sabji bhaji सब्जी भाजी
+fruits: phal fal फल फळ
+grocery: kirana किराना
+farming: kheti kisan khet shetkari sheti खेती किसान शेती शेतकरी
+cow: gaay gai gaayein गाय
+jewellery: sona chandi zevar jewar gehne सोना चांदी जेवर गहने दागिने
+shoes: joota joote chappal जूते चप्पल
+furniture: फर्नीचर
+medicine: dawa dawai davai aushadh दवा दवाई औषध
+doctor: डॉक्टर
+teaching: padhana padhati shikvane पढ़ाना पढ़ाती शिकवणे ट्यूशन शिकवणी
+beauty: ब्यूटी पार्लर
+repair: marammat durusti मरम्मत रिपेयर दुरुस्ती
+vehicle: gaadi gadi गाड़ी गाडी
+machine: मशीन
+house: ghar gharse घर घरी
+sell: bechna bechti bechta bechte vikto vikte बेचना बेचती बेचता विकतो विकते
+sew: silai सिलाई शिवणकाम tailoring
+wedding: shaadi shadi vivah lagna शादी विवाह लग्न
+hotel: हॉटेल होटल

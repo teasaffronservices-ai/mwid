@@ -12,11 +12,11 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 ### Get the AYUSH manufacturing licence
 
 - Applies to: ayush
-- Do: Get the state licence for making the product, or keep the licence of the maker. Check the advertising limits.
+- Do: Apply on the e-Aushadhi portal for a licence to make the product, or keep a copy of the maker's licence. File the yearly self-declaration. Check the advertising limits.
 - Papers: AYUSH licence; formula source; test report
 - Check: the formula or book source is named; no banned disease claim
-- Law: Drugs and Cosmetics Act 1940. State AYUSH authority. [Official page](https://ayush.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Drugs and Cosmetics Act 1940. State AYUSH authority. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1762094&reg=48&lang=2)
+- Page read 2026-12-29: "The license of the ASU drugs has been made perpetual"
 
 ### Meet good manufacturing practice for AYUSH products
 
@@ -24,5 +24,5 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 - Do: Meet the Schedule T conditions, use named standards and keep batch records. Check whether the item is really a food.
 - Papers: good manufacturing certificate; batch record; classification note
 - Check: the product is not sold as both a food and a medicine
-- Law: Drugs Rules 1945 Schedule T and rule 161. State AYUSH authority. [Official page](https://ayush.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Drugs Rules 1945 Schedule T and rule 161. State AYUSH authority. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241692&reg=6&lang=1)
+- Page read 2026-12-29: "Good Manufacturing Practices (GMP) as per Schedule T"

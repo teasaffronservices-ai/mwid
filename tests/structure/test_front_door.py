@@ -177,7 +177,7 @@ class Flow(unittest.TestCase):
         (self.root / "ledger/a.jsonl").write_text(json.dumps(dict(row, approval_status="approved")) + "\n")
         self.assertEqual(self.finish(key, ["send"]), "done")
 
-    def test_a_close_call_is_a_choice_and_no_match_is_never_refused(self):
+    def test_a_close_call_is_a_choice_and_no_match_opens_no_desk(self):
         row, choices = flow.start(self.path, "File my GST return")
         self.assertIsNone(row)
         self.assertEqual((choices["desk"], len(choices["tasks"])), ("tax-and-compliance.gst", 6))
@@ -185,7 +185,7 @@ class Flow(unittest.TestCase):
         item, ranked = flow.start(self.path, "Which app should I use for billing")
         self.assertIsNone(item)
         self.assertIn("digital-and-tech.tools-and-data", ranked)
-        self.assertEqual(flow.start(self.path, "zzz qqq")[0]["desk"], flow.FALLBACK)
+        self.assertEqual(flow.start(self.path, "zzz qqq"), (None, []))
 
 
 class FrontDoor(unittest.TestCase):

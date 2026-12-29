@@ -72,7 +72,7 @@ class Money(unittest.TestCase):
         found, problems = run("receivables", invoices=invoices, receipts=rows("receipts", "R1,2026-11-20,I1,300,upi,"),
                               credit_notes=rows("credit_notes", "C1,2026-11-20,I1,damaged,200,0,200"))
         self.assertEqual((found[0]["left"], found[0]["days_late"], found[0]["next"]), (500, 40, "call and new date"))
-        self.assertEqual((found[1]["next"], problems), ("not due", []))
+        self.assertEqual((found[1]["next"], problems), ("not due", ["invoice I1: A owes 500.00, 40 days late: call and new date"]))
 
     def test_small_supplier_limit_comes_before_a_later_due_date(self):
         bills = rows("bills", "L1,Small,1,2026-12-01,2027-03-01,,700,0,0,0,700,,yes,,yes,no", "L2,Big,2,2026-12-01,2027-01-20,,500,0,0,0,500,,yes,,no,no")

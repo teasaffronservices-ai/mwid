@@ -12,8 +12,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ### Get RBI authorisation for handling others' money
 
 - Applies to: payments
-- Do: Check payment system, payment aggregator, wallet and escrow rules. Use a licensed partner if not authorised.
+- Do: Holding or passing on other people's money needs RBI authorisation, with a large minimum net worth. Most businesses should use an authorised payment company instead. Check wallet and escrow rules too.
 - Papers: RBI authorisation or partner agreement
 - Check: customer money never sits in your own account without authority
-- Law: Payment and Settlement Systems Act 2007. Reserve Bank of India. [Official page](https://www.rbi.org.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Payment and Settlement Systems Act 2007. Reserve Bank of India. [Official page](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23813)
+- Page read 2026-12-29: "minimum net worth of ₹15 crore at the time of tendering application for authorisation"

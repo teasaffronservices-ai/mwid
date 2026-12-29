@@ -83,7 +83,10 @@
   - the official site was used
   authority: Ministry of MSME
   law: MSMED Act 2006
-  source: https://udyamregistration.gov.in/
+  source: https://udyamregistration.gov.in/Important.aspx
+  quote: MSME Registration is free, paperless
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: partnership_deed
   when: partnership
   stage: set_up
@@ -102,7 +105,7 @@
   when: llp
   stage: set_up
   title: File the LLP agreement
-  do: Sign the LLP agreement and file it with the registrar within the current time limit.
+  do: Sign the LLP agreement and file it in Form 3 within 30 days of incorporation, and within 30 days of every change.
   documents:
   - LLP agreement
   - filing receipt
@@ -110,12 +113,16 @@
   - partners, shares and duties match what was filed
   authority: Ministry of Corporate Affairs
   law: LLP Act 2008
-  source: https://www.mca.gov.in/
+  source: https://www.mca.gov.in/LLP//llp_eFiling_faq.html
+  quote: within 30 days of incorporation of LLP
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: company_start
   when: company
   stage: set_up
   title: Finish the first company filings
-  do: Declare commencement of business, appoint the first auditor, hold the first board meeting, issue share certificates and open statutory registers.
+  do: File the declaration of commencement (INC-20A) within 180 days of incorporation, before any business or borrowing. The board appoints the first auditor
+    within 30 days. Hold the first board meeting, issue share certificates and open statutory registers.
   documents:
   - certificate of incorporation
   - commencement filing
@@ -127,7 +134,10 @@
   - each first filing has a receipt and was made within its time limit
   authority: Ministry of Corporate Affairs
   law: Companies Act 2013
-  source: https://www.mca.gov.in/
+  source: https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf
+  quote: a declaration is filed by a director within a period of one hundred and eighty days
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: gst
   when: '*'
   stage: set_up
@@ -142,7 +152,10 @@
   - every selling state is listed
   authority: CBIC and State tax department
   law: CGST Act 2017 sections 22 to 24
-  source: https://www.gst.gov.in/
+  source: https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html
+  quote: persons making any inter-State taxable supply
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: shops
   when: premises
   stage: place
@@ -229,7 +242,8 @@
   when: pollutes | factory_like | waste_business | health_service
   stage: place
   title: Get pollution control consent
-  do: Check the category of the activity with the state board. Get consent to establish before set-up and consent to operate before starting.
+  do: Find the activity in the state board's list. A white category activity needs no consent, only what the state asks as intimation. Any other category
+    gets consent to establish before set-up and consent to operate before starting.
   documents:
   - category note
   - consent to establish
@@ -238,12 +252,15 @@
   - the consent covers the real capacity, fuel and discharge
   authority: State Pollution Control Board
   law: Water Act 1974; Air Act 1981
-  source: https://cpcb.nic.in/
+  source: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2073234&reg=48&lang=2
+  quote: non-polluting white category industries will not be required to take CTE or Consent to Operate
+  seen: '2026-12-29'
 - id: factory
-  when: factory_like & staff>=10
+  when: (factory_like | maker) & staff>=10
   stage: place
   title: Check factory registration and plan approval
-  do: Check the worker and power limits for a factory in this state, then get plan approval and licence if covered.
+  do: Count every worker, contract workers too. A factory licence is needed from 20 workers with power or 40 without. From 10 workers the establishment
+    still registers and meets safety rules. Check whether the state has its own limit or rules.
   documents:
   - factory applicability note
   - plan approval
@@ -252,7 +269,9 @@
   - contract workers are counted
   authority: State factories department
   law: Occupational Safety, Health and Working Conditions Code 2020
-  source: https://labour.gov.in/
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192802&reg=48&lang=2
+  quote: The threshold to obtain license for factory has been increased from 10 to 20 with power and 20 to 40 without power
+  seen: '2026-12-29'
 - id: food_licence
   when: food
   stage: product
@@ -287,7 +306,10 @@
   - a failed check has an action
   authority: FSSAI
   law: Licensing and Registration Regulations 2011, Schedule 4
-  source: https://www.fssai.gov.in/
+  source: https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf
+  quote: shall follow the basic hygiene and safety requirements provided in Part I of Schedule 4
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: food_test
   when: food_packed
   stage: product
@@ -316,7 +338,10 @@
   - name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
   authority: FSSAI and Legal Metrology
   law: Labelling and Display Regulations 2020
-  source: https://www.fssai.gov.in/
+  source: https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf
+  quote: Every pre-packaged food shall be labeled with information as required under these regulations
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: food_bill
   when: food
   stage: each_sale
@@ -375,8 +400,9 @@
 - id: water_bis
   when: packaged_water
   stage: product
-  title: Check certification for packaged water
-  do: Confirm the current FSSAI and BIS position for packaged drinking water before making or selling it.
+  title: Meet the testing rules for packaged water
+  do: The BIS mark stopped being compulsory for packaged drinking and mineral water on 17 October 2024. FSSAI treats both as high risk and asks for its
+    own testing scheme from 1 January 2026. Follow that scheme and check which licence applies.
   documents:
   - certification or written position
   - test reports
@@ -384,7 +410,10 @@
   - source water and finished water are both tested
   authority: FSSAI and BIS
   law: Food Safety and Standards Act 2006; BIS Act 2016
-  source: https://www.fssai.gov.in/
+  source: https://fssai.gov.in/docs/whatsnew/advisories-orders/6944f19f64122Scheme%20of%20Testing%20PDW%20MW.pdf
+  quote: no longer required for Packaged Drinking Water
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: alcohol_licence
   when: alcohol
   stage: product
@@ -411,7 +440,9 @@
   - distance, age and warning rules are checked
   authority: Ministry of Health
   law: Cigarettes and Other Tobacco Products Act 2003
-  source: https://www.mohfw.gov.in/
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2101735&reg=48&lang=2
+  quote: selling of tobacco products within 100 yards of any educational institute is prohibited
+  seen: '2026-12-29'
 - id: cosmetic_make
   when: cosmetic & maker
   stage: product
@@ -463,7 +494,8 @@
   when: ayush
   stage: product
   title: Get the AYUSH manufacturing licence
-  do: Get the state licence for making the product, or keep the licence of the maker. Check the advertising limits.
+  do: Apply on the e-Aushadhi portal for a licence to make the product, or keep a copy of the maker's licence. File the yearly self-declaration. Check the
+    advertising limits.
   documents:
   - AYUSH licence
   - formula source
@@ -473,7 +505,9 @@
   - no banned disease claim
   authority: State AYUSH authority
   law: Drugs and Cosmetics Act 1940
-  source: https://ayush.gov.in/
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1762094&reg=48&lang=2
+  quote: The license of the ASU drugs has been made perpetual
+  seen: '2026-12-29'
 - id: medicine_licence
   when: medicine
   stage: product
@@ -524,7 +558,7 @@
   when: health_service
   stage: place
   title: Register the clinic or laboratory
-  do: Register under the state clinical establishment law. Check extra licences for X-ray, ultrasound, blood, pharmacy and surgery.
+  do: Check whether this state uses the central Act or its own law, then register. Check extra licences for X-ray, ultrasound, blood, pharmacy and surgery.
   documents:
   - clinic registration
   - doctor and staff registrations
@@ -533,12 +567,14 @@
   - every practitioner's registration is valid in this state
   authority: State health department
   law: Clinical Establishments Act 2010 or State law
-  source: https://clinicalestablishments.mohfw.gov.in/
+  source: https://clinicalestablishments.mohfw.gov.in/faq
+  quote: The Clinical Establishments Act provides for registration and regulation of clinical establishments
+  seen: '2026-12-29'
 - id: bio_waste
   when: bio_waste
   stage: place
   title: Get bio-medical waste authorisation
-  do: Get authorisation and a contract with an approved common treatment facility.
+  do: Every clinic, with beds or without, gets authorisation from the state board. Sign with an approved common treatment facility.
   documents:
   - authorisation
   - waste contract
@@ -547,7 +583,9 @@
   - waste is separated by colour and handed over on time
   authority: State Pollution Control Board
   law: Bio-Medical Waste Management Rules 2016
-  source: https://cpcb.nic.in/
+  source: https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1602353
+  quote: is required to take authorization from concerned State Pollution Control Board
+  seen: '2026-12-29'
 - id: profession_reg
   when: professional
   stage: set_up
@@ -761,7 +799,7 @@
   when: animals
   stage: product
   title: Get animal welfare registration
-  do: Check pet shop, breeding, boarding, transport and feed rules.
+  do: A pet shop and a dog breeder each register with the State Animal Welfare Board. Then check the municipal licence, boarding, transport and feed rules.
   documents:
   - animal welfare registration
   - vet records
@@ -769,7 +807,9 @@
   - space, feed, water and vet care are recorded
   authority: State Animal Welfare Board
   law: Prevention of Cruelty to Animals Act 1960
-  source: https://awbi.gov.in/
+  source: https://awbi.gov.in/uploads/regulations/174073563011ULB_HandBook.pdf
+  quote: Compulsory State Animal Welfare Board registration
+  seen: '2026-12-29'
 - id: vet_reg
   when: vet_service
   stage: set_up
@@ -786,7 +826,10 @@
   - nobody unregistered treats, prescribes or is shown as a vet
   authority: State Veterinary Council
   law: Indian Veterinary Council Act 1984 section 30; veterinary practice regulations
-  source: https://dahd.gov.in/
+  source: https://www.indiacode.nic.in/bitstream/123456789/4220/1/THE_INDIAN_VETERINARY_COUNCIL_ACT_1984.pdf
+  quote: other than a registered veterinary practitioner
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: pet_food_rules
   when: pet_food
   stage: product
@@ -873,7 +916,8 @@
   when: vehicles_sale
   stage: product
   title: Get the vehicle dealer authorisation
-  do: Check trade certificate and used vehicle dealer authorisation.
+  do: A dealer in registered vehicles gets the authorisation certificate in Form 29B. A dealer in new vehicles checks the trade certificate. Tell the registering
+    authority each time a vehicle is taken in.
   documents:
   - trade certificate or dealer authorisation
   - transfer records
@@ -881,7 +925,9 @@
   - ownership transfer is completed and recorded
   authority: State transport department
   law: Motor Vehicles Act 1988
-  source: https://parivahan.gov.in/
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1886986&reg=48&lang=2
+  quote: An authorization certificate for the dealers of registered vehicles has been introduced
+  seen: '2026-12-29'
 - id: dangerous
   when: dangerous_goods
   stage: place
@@ -1115,8 +1161,8 @@
   when: personal_data
   stage: first_sale
   title: Publish a privacy notice and record consent
-  do: List each kind of data, why it is needed, who gets it, how long it is kept, and how to withdraw or complain. Check which data protection rules have
-    started in rules/india/privacy.yaml.
+  do: List each kind of data, why it is needed, who gets it, how long it is kept, and how to withdraw or complain. The main duties under the data protection
+    law start on 13 May 2027. Older information technology rules apply until then. Check rules/india/privacy.yaml.
   documents:
   - privacy notice
   - consent record
@@ -1126,7 +1172,9 @@
   - withdrawal is as easy as consent
   authority: MeitY and the Data Protection Board
   law: Digital Personal Data Protection Act 2023
-  source: https://www.meity.gov.in/
+  source: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353332&reg=48&lang=2
+  quote: are scheduled to take effect from 13 May 2027
+  seen: '2026-12-29'
 - id: sensitive
   when: sensitive_data
   stage: first_sale
@@ -1152,7 +1200,9 @@
   - age is asked before data is taken
   authority: MeitY
   law: Digital Personal Data Protection Act 2023 section 9
-  source: https://www.meity.gov.in/
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219070&reg=48&lang=2
+  quote: verifiable consent from a parent or guardian is required
+  seen: '2026-12-29'
 - id: subscription
   when: subscriptions
   stage: first_sale
@@ -1458,7 +1508,8 @@
   when: events
   stage: place
   title: Get permission for each event
-  do: Check police, municipality, fire, sound, traffic, food and entertainment permissions for the venue and date.
+  do: Check police, municipality, fire, traffic, food and entertainment permissions for the venue and date. Get written permission for any loudspeaker.
+    It may not be used in the open from 10 pm to 6 am, unless the state has allowed that date.
   documents:
   - permission list with receipts
   - venue contract
@@ -1468,7 +1519,10 @@
   - crowd limit and exits are set
   authority: Police and municipality
   law: State police and municipal law; Noise Pollution Rules 2000
-  source: https://www.india.gov.in/
+  source: https://www.cpcb.nic.in/noise-pollution-rules/?page_id=noise-pollution-rules
+  quote: shall not be used except after obtaining written permission from the authority
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: performer_rules
   when: performer
   stage: first_sale
@@ -1487,7 +1541,7 @@
   when: drone
   stage: place
   title: Register the drone and pilot
-  do: Check drone class, registration number, remote pilot certificate, airspace map and insurance before flying.
+  do: Register the drone and get its number. Use a pilot with the certificate. Check type certification, the airspace map on the day, and insurance.
   documents:
   - drone registration
   - pilot certificate
@@ -1497,7 +1551,9 @@
   - the zone colour is checked on the day
   authority: DGCA
   law: Drone Rules 2021
-  source: https://digitalsky.dgca.gov.in/
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1776089&reg=48&lang=2
+  quote: should have a Unique Identification Number
+  seen: '2026-12-29'
 - id: film_perm
   when: films
   stage: place
@@ -1700,19 +1756,24 @@
   - the insurer appointment is current
   authority: IRDAI
   law: Insurance Act 1938
-  source: https://irdai.gov.in/
+  source: https://irdai.gov.in/document-detail?documentId=379902
+  quote: has undergone training and passed the examination as specified in these guidelines
+  seen: '2026-12-29'
 - id: pay_auth
   when: payments
   stage: set_up
   title: Get RBI authorisation for handling others' money
-  do: Check payment system, payment aggregator, wallet and escrow rules. Use a licensed partner if not authorised.
+  do: Holding or passing on other people's money needs RBI authorisation, with a large minimum net worth. Most businesses should use an authorised payment
+    company instead. Check wallet and escrow rules too.
   documents:
   - RBI authorisation or partner agreement
   checks:
   - customer money never sits in your own account without authority
   authority: Reserve Bank of India
   law: Payment and Settlement Systems Act 2007
-  source: https://www.rbi.org.in/
+  source: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23813
+  quote: minimum net worth of ₹15 crore at the time of tendering application for authorisation
+  seen: '2026-12-29'
 - id: rera
   when: real_estate
   stage: set_up
@@ -1747,7 +1808,7 @@
   quote: 5.1. Registration (Section 3)
   seen: '2026-12-29'
 - id: electrician
-  when: construction & solar
+  when: construction & (solar | electrical_work)
   stage: first_sale
   title: Get electrical and grid approvals
   do: Use licensed electricians. Get the power company's approval before connecting.
@@ -1764,7 +1825,8 @@
   when: lodging
   stage: place
   title: Register the lodging and record guests
-  do: Check homestay or hotel registration, police registration, guest identity record and foreign guest reporting.
+  do: Get the state's hotel or homestay registration and any police registration. Keep a guest identity record. Report every foreign guest online in Form
+    III within 24 hours of arrival, and keep the record for 1 year.
   documents:
   - registration
   - guest register
@@ -1773,7 +1835,9 @@
   - identity copies are stored safely
   authority: State tourism department and police
   law: State tourism and police rules; Immigration and Foreigners Act 2025
-  source: https://tourism.gov.in/
+  source: https://boi.gov.in/boi/contents/registration-authority/obligation-of-hotels-hospitals-educational-institutes
+  quote: not beyond twenty-four hours
+  seen: '2026-12-29'
 - id: travel_rules
   when: travel
   stage: first_sale
@@ -1834,7 +1898,8 @@
   when: rental
   stage: first_sale
   title: Use a rental agreement and check papers
-  do: Check the vehicle rental scheme licence, identity, deposit, damage and insurance terms.
+  do: Renting out vehicles needs a licence under the rent a cab or rent a motorcycle scheme. The cab scheme asks for 50 cabs today; a lower number is only
+    proposed. For all rentals, write identity, deposit, damage and insurance terms.
   documents:
   - rental agreement
   - identity record
@@ -1843,7 +1908,9 @@
   - deposit return time is written
   authority: State transport or local authority
   law: Motor Vehicles Act 1988; Indian Contract Act 1872
-  source: https://parivahan.gov.in/
+  source: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1628362
+  quote: copy of license for renting motor cab
+  seen: '2026-12-29'
 - id: staffing_rules
   when: staffing
   stage: set_up
@@ -1870,7 +1937,10 @@
   - each state of operation is covered
   authority: State Controlling Authority
   law: Private Security Agencies (Regulation) Act 2005
-  source: https://psara.gov.in/
+  source: https://psara.gov.in/statewiseAgency.aspx?id=8
+  quote: Licence mandatory for carrying on
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: cleaning_rules
   when: cleaning
   stage: first_sale
@@ -2485,7 +2555,10 @@
   - staff wear dose badges where required
   authority: Atomic Energy Regulatory Board
   law: Atomic Energy (Radiation Protection) Rules 2004
-  source: https://www.aerb.gov.in/
+  source: https://www.aerb.gov.in/english/regulatory-requirements-and-guidelines-for-upcoming-radiology-facility
+  quote: No diagnostic X-ray equipment shall be operated for patient diagnosis unless Licence for operation is obtained
+  seen: '2026-12-29'
+  seen_in: search extract of the official page, page itself not opened by code
 - id: ayush_gmp
   when: ayush
   stage: product
@@ -2499,7 +2572,9 @@
   - the product is not sold as both a food and a medicine
   authority: State AYUSH authority
   law: Drugs Rules 1945 Schedule T and rule 161
-  source: https://ayush.gov.in/
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241692&reg=6&lang=1
+  quote: Good Manufacturing Practices (GMP) as per Schedule T
+  seen: '2026-12-29'
 - id: plastic_maker
   when: factory_like | packs
   stage: product
@@ -2580,7 +2655,9 @@
   - no worker pays more than the legal fee
   authority: Protector General of Emigrants
   law: Emigration law
-  source: https://emigrate.gov.in/
+  source: https://www.mea.gov.in/images/pdf/01-Overview-of-work-of-Overseas-Employment-21-04-2026.pdf
+  quote: function as a Recruiting Agent without a valid certificate issued by the registering authority
+  seen: '2026-12-29'
 - id: scrap_records
   when: waste_business
   stage: each_sale
@@ -2610,6 +2687,59 @@
   authority: State tourism and forest departments
   law: State adventure tourism rules; Wild Life (Protection) Act 1972
   source: https://tourism.gov.in/
+- id: used_vehicle_rules
+  when: vehicles_sale
+  stage: each_sale
+  title: Follow the used vehicle transfer rules from 1 January 2027
+  do: For 10 days after Form 29C the owner can take the vehicle back, so do not pass it on. Report each transfer to another dealer online in Form 29CA.
+    At most 2 such transfers are allowed. After 6 months without a sale the vehicle becomes the dealer's own.
+  documents:
+  - Form 29C and its date for each vehicle
+  - Form 29CA acknowledgement
+  - registration, insurance and pollution papers
+  checks:
+  - no vehicle was passed on within the 10 days
+  - no vehicle with an open challan, loan or police case was taken in
+  authority: Ministry of Road Transport and State Transport Authority
+  law: Central Motor Vehicles Rules 1989, as amended
+  source: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350384&reg=48&lang=2
+  quote: 10 days from the submission of Form 29C to take back their vehicles
+  seen: '2026-12-29'
+- id: street_vending
+  when: street_vendor
+  stage: place
+  title: Get the certificate of vending
+  do: Ask the city's Town Vending Committee for the survey, the vending zone and the certificate. Keep the fee receipts.
+  documents:
+  - certificate of vending or letter of recommendation
+  - identity card
+  - fee receipts
+  checks:
+  - the place and hours match the certificate
+  authority: Town Vending Committee of the city
+  law: Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act 2014
+  source: https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1986250
+  quote: may grant a Certificate of Vending
+  seen: '2026-12-29'
+- id: electrical_licence
+  when: electrical_work
+  stage: set_up
+  title: Hold the electrical contractor licence
+  do: Get the state's contractor licence. Work only under a supervisor with a certificate of competency and workers with permits. Give a completion report
+    for each job.
+  documents:
+  - contractor licence
+  - supervisor certificate
+  - worker permits
+  - completion report for each job
+  checks:
+  - the supervisor was present
+  - the installation was tested before power was switched on
+  authority: State electrical inspectorate
+  law: Central Electricity Authority (Measures relating to Safety and Electric Supply) Regulations 2023
+  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2041636
+  quote: direct supervision of a person holding a certificate of competency
+  seen: '2026-12-29'
 - id: closing
   when: '*'
   stage: close

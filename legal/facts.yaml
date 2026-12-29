@@ -47,5 +47,5 @@ sector: [food_packed, food_service, animal_food, packaged_water, alcohol, tobacc
   medical_device, health_service, bio_waste, professional, textile, toys, electronics, repair,
   jewellery, publishing, chemical, farm_input, farm, animals, vet_service, pet_food, cremation, vehicles_sale, factory_like, software,
   online_game, promotes_others, publishes, news, makes_ads, films, drone, events, performer, coaching, childcare, fitness,
-  salon, investment_advice, lending, insurance, payments, real_estate, construction, solar, lodging, travel, transport,
+  salon, investment_advice, lending, insurance, payments, real_estate, construction, electrical_work, street_vendor, solar, lodging, travel, transport,
   logistics, rental, staffing, security_agency, cleaning, waste_business, direct_selling, franchise, nonprofit, dangerous_goods]

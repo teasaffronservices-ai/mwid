@@ -20,7 +20,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ### Get electrical and grid approvals
 
-- Applies to: construction and solar
+- Applies to: construction and (solar or electrical work)
 - Do: Use licensed electricians. Get the power company's approval before connecting.
 - Papers: electrical licence; grid approval; test report
 - Check: approved equipment list is checked

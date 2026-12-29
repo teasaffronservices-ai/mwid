@@ -170,7 +170,7 @@ def chat_file(pages):
         names.sort(key=lambda n: (first.index(n[len(folder):]) if n[len(folder):] in first else len(first), n))
         for name in names:
             text = pages[name].replace(MADE + "\n", "")
-            text = re.sub(r"\[([^\]]+)\]\([a-z0-9_.-]+\.md\)", r"\1", text)
+            text = re.sub(r"\[([^\]]+)\]\((?:\.\./)*[A-Za-z0-9_./-]+\.md\)", r"\1", text)
             parts.append(f"<!-- page: {name} -->\n" + re.sub(r"(?m)^#", "###", text).strip())
     return MADE + "\n" + "\n\n".join(parts) + "\n"
 

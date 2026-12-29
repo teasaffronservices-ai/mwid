@@ -6,6 +6,7 @@
 import csv
 from datetime import date, datetime
 from decimal import Decimal, InvalidOperation
+import io
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
@@ -14,6 +15,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT / "founder/data"
+SLASHED = re.compile(r"(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})")
 GSTIN_CHARS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
 
@@ -41,11 +43,35 @@ def gstin_ok(value):
 
 
 def number(text):
-    text = re.sub(r"^(?:Rs\.?|INR|\u20b9)\s*", "", text.strip()).replace(",", "")
+    text = re.sub(r"^(-?)(?:Rs\.?|INR|\u20b9)\s*", r"\1", text.strip(), flags=re.I).replace(",", "").removesuffix("/-").strip()
     value = Decimal(text)
     if not value.is_finite():
         raise InvalidOperation
     return value
+
+
+def heading(text):
+    """Excel and people change case, spaces and dashes in a heading. The word stays the same."""
+    return re.sub(r"[\s-]+", "_", (text or "").strip()).casefold()
+
+
+def read(path):
+    """Return (headings, rows) from a CSV saved by Excel, Sheets or a phone app."""
+    try:
+        text = path.read_text(encoding="utf-8-sig")
+    except UnicodeDecodeError:
+        raise ValueError(f"{path.name} was not saved as plain CSV. In Excel choose Save As, then \"CSV UTF-8 (Comma delimited)\"") from None
+    first = text.partition("\n")[0]
+    mark = max(",;\t", key=first.count)
+    reader = csv.DictReader(io.StringIO(text, newline=""), delimiter=mark)
+    reader.fieldnames = [heading(name) for name in reader.fieldnames or []]
+    return reader.fieldnames, list(reader)
+
+
+def day_first(rows, name):
+    """Excel in India rewrites dates as 31-10-2026. True only when the column itself proves the day comes first."""
+    parts = [m.groups() for m in (SLASHED.fullmatch(str(r.get(name) or "").strip()) for r in rows) if m]
+    return any(int(day) > 12 for day, _, _ in parts) and all(int(month) <= 12 for _, month, _ in parts)
 
 
 def convert(text, spec):
@@ -96,6 +122,7 @@ WANT = {"date": "a date like 2026-12-29", "time": "a time like 2026-12-29T14:30"
 def check_rows(rows, columns, name, others=None):
     """Return (typed rows, problems). Every problem names the row, the column and what is expected."""
     typed, problems, ids = [], [], set()
+    turned = {spec["name"] for spec in columns if spec["type"] == "date" and day_first(rows, spec["name"])}
     for line, row in enumerate(rows, 2):
         if not any(str(v or "").strip() for v in row.values()):
             continue
@@ -108,11 +135,16 @@ def check_rows(rows, columns, name, others=None):
                 if not spec["optional"]:
                     problems.append(f"{where}: empty")
                 continue
+            slashed = SLASHED.fullmatch(text) if spec["type"] == "date" else None
+            if slashed and spec["name"] in turned:
+                text = "{2}-{1:0>2}-{0:0>2}".format(*slashed.groups())
             try:
                 clean[spec["name"]] = convert(text, spec)
             except (ValueError, KeyError, InvalidOperation):
                 clean[spec["name"]] = None
                 want = WANT.get(spec["type"]) or "one of " + ", ".join(spec["choices"])
+                if slashed:
+                    want += ", and it is not clear which number is the day"
                 problems.append(f"{where}: {text!r} is not {want}")
                 continue
             if spec["type"] == "id":
@@ -133,9 +165,13 @@ def load(name, folder=None, schemas=None):
     path = folder / f"{name}.csv"
     if not path.is_file():
         return None, [f"{name}: table missing. Make it with: python3 mwid.py data new {name}"]
-    with path.open(encoding="utf-8-sig", newline="") as stream:
-        reader = csv.DictReader(stream)
-        header, rows = reader.fieldnames or [], list(reader)
+    try:
+        header, rows = read(path)
+    except ValueError as error:
+        return [], [str(error)]
+    twice = sorted({h for h in header if h and header.count(h) > 1})
+    if twice:
+        return [], [f"{name}: heading used twice: {', '.join(twice)}"]
     missing = [c["name"] for c in schemas[name] if c["name"] not in header and not c["optional"]]
     if missing:
         return [], [f"{name}: columns missing: {', '.join(missing)}"]
@@ -148,8 +184,7 @@ def load(name, folder=None, schemas=None):
         if not other.is_file():
             return None
         key = next((c["name"] for c in schemas[target] if c["type"] == "id"), None)
-        with other.open(encoding="utf-8-sig", newline="") as stream:
-            return {(r.get(key) or "").strip() for r in csv.DictReader(stream)}
+        return {(r.get(key) or "").strip() for r in read(other)[1]}
 
     return check_rows(rows, schemas[name], name, ids)
 

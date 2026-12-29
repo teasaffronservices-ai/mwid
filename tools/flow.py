@@ -13,11 +13,12 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import desk as desk_tools  # noqa: E402
+import plain  # noqa: E402
 import work  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-FALLBACK = "strategy.direction"
 CLEAR_LEAD = 2
+SURE = 3  # Below this only a stray word in a task list matched.
 SHORTLIST = 4
 # Asked on every request, whatever the desk.
 CORE = (
@@ -42,7 +43,7 @@ STOP = set("a an and are as at be by can do for from have how i in into is it ma
 
 
 def words(text):
-    found = re.findall(r"[a-z0-9]+", text.casefold())
+    found = re.findall(r"[a-z0-9]+", plain.english(text))
     return {re.sub(r"(ies)$", "y", w) if w.endswith("ies") else re.sub(r"(ing|ed|s)$", "", w) if len(w) > 4 else w
             for w in found if w not in STOP and len(w) > 2}
 
@@ -69,7 +70,8 @@ def desks(root=ROOT):
 def ranking(text, catalogue=None):
     """Score every desk that shares a word with the request."""
     catalogue = catalogue or desks()
-    asked = words(text)
+    known = set().union(*(d["title"] | d["tasks"] | d["purpose"] | d["everyday"] for d in catalogue.values()))
+    asked = {plain.nearest(w, known) or w for w in words(text)}
     spread = {w: sum(w in d["title"] | d["tasks"] | d["purpose"] | d["everyday"] for d in catalogue.values()) for w in asked}
     scores = {}
     for name, desk in catalogue.items():
@@ -88,9 +90,9 @@ def route(text, catalogue=None):
 
 
 def clear_winner(scores):
-    """The first desk, only when it is well ahead. A close call is a choice, not a guess."""
+    """The first desk, only when it is well ahead on words people use for it. Otherwise it is a choice, not a guess."""
     names = list(scores)
-    if not names:
+    if not names or scores[names[0]] < SURE:
         return None
     if len(names) == 1 or scores[names[0]] >= CLEAR_LEAD * scores[names[1]]:
         return names[0]
@@ -137,9 +139,8 @@ def start(path, text, desk=None, task=None):
     catalogue = desks()
     scores = ranking(text, catalogue)
     chosen = desk or clear_winner(scores)
-    if chosen is None and scores:
+    if chosen is None:
         return None, list(scores)[:SHORTLIST]
-    chosen = chosen or FALLBACK
     if chosen not in catalogue:
         raise ValueError(f"no desk called {chosen}. Desks: {', '.join(catalogue)}")
     rows = desk_tools.tasks()[chosen]

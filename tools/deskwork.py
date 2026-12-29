@@ -228,6 +228,8 @@ def receivables(t, today, s):
             stage = ("not due" if not late else "polite reminder" if late <= 7 else "firm reminder" if late <= 30
                      else "call and new date" if late <= 60 else "founder decides next step")
             rows.append({"invoice": r["id"], "customer": r["customer"], "left": left, "days_late": late, "next": stage})
+            if late:
+                problems.append(f"invoice {r['id']}: {r['customer']} owes {left}, {late} days late: {stage}")
     problems += [f"receipt {r['id']}: names invoice {r['invoice']}, which does not exist" for r in t["receipts"] if r["invoice"] and r["invoice"] not in known]
     problems += [f"receipt {r['id']}: not linked to an invoice" for r in t["receipts"] if not r["invoice"]]
     return sorted(rows, key=lambda r: (-r["days_late"], -r["left"])), problems
@@ -1407,4 +1409,6 @@ def run(name, tables, today, settings):
     lacking = [k for k in spec["settings"] if settings.get(k) in (None, "")]
     if lacking:
         raise Missing("the founder must give: " + ", ".join(lacking) + ". Put them in founder/settings.yaml")
-    return spec["run"](tables, today, settings)
+    rows, problems = spec["run"](tables, today, settings)
+    empty = [f"the {n} table is empty, so nothing in it was checked" for n in spec["tables"] if not tables[n]]
+    return rows, empty + problems

@@ -57,7 +57,7 @@ def fetch_text(url, *, page=None, force_ocr=False):
     with tempfile.TemporaryDirectory() as directory:
         target = Path(directory) / "source"
         proc = subprocess.run(
-            ["curl", "-sL", "-m", "25", "-o", str(target), "-w", "%{http_code} %{http_connect}", url],
+            ["curl", "-sL", "--connect-timeout", "8", "-m", "20", "-o", str(target), "-w", "%{http_code} %{http_connect}", url],
             capture_output=True, text=True,
         )
         status, proxy_status = map(int, proc.stdout.split()) if proc.stdout.strip() else (0, 0)

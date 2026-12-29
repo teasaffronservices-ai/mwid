@@ -17,15 +17,18 @@ Code decides the next step here, so an AI cannot forget one.
   python3 mwid.py finish W0001 --proof "..."        close it, if nothing is missing
 """
 import argparse
+import difflib
 import json
 from pathlib import Path
 import subprocess
 import re
+import signal
 import sys
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 try:
+    import yaml
     import decide  # noqa: E402
     import desk
     import deskwork
@@ -49,11 +52,41 @@ STAGES = {"idea": "idea", "running": "sparse"}
 
 
 def load():
-    return json.loads(COMPANY.read_text(encoding="utf-8")) if COMPANY.exists() else None
+    if not COMPANY.exists():
+        return None
+    try:
+        company = json.loads(COMPANY.read_text(encoding="utf-8"))
+        if not isinstance(company, dict) or not {"doing", "stage", "facts", "answers", "deferred"} <= set(company):
+            raise ValueError("parts are missing")
+        return company
+    except ValueError as error:
+        raise ValueError(f"founder/company.json is damaged ({error}). Bring back your last good copy of it, "
+                         "or move it away and run begin again. Your other files are not touched")
 
 
 def save(company):
-    COMPANY.write_text(json.dumps(company, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    """Write beside the file and swap, so a crash cannot leave half a file."""
+    temporary = COMPANY.with_suffix(".tmp")
+    temporary.write_text(json.dumps(company, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    temporary.replace(COMPANY)
+
+
+def places(text):
+    """The states in the founder's words. An unknown place is a question, never a guess."""
+    known = yaml.safe_load((ROOT / "onboarding/places.yaml").read_text(encoding="utf-8"))
+    names = {alias: state for state, others in known.items() for alias in (state.casefold(), *others)}
+    found = []
+    for part in re.split(r",|;|/|\band\b(?! (?:kashmir|nicobar|nagar|daman|diu|haveli))", text.casefold()):
+        part = " ".join(part.split())
+        if not part:
+            continue
+        near = part if part in names else next(iter(difflib.get_close_matches(part, names, n=1, cutoff=0.8)), None)
+        if near is None:
+            raise ValueError(f"\"{part}\" is not a state or a city this code knows. Give the state, for example Maharashtra")
+        found.append(names[near])
+    if not found:
+        raise ValueError("give the state, for example Maharashtra")
+    return ", ".join(dict.fromkeys(found))
 
 
 def newer_copy():
@@ -155,7 +188,13 @@ def show(company, report):
     print(f"Business: {company['doing']} ({company['stage']})")
     print(f"Rules read {report['date']}: {len(report['rules'])} touch this business, {usable} usable, {held} to re-read. "
           f"Trade questions open: {tasks} of {len(own_rules.DIMENSIONS)}.")
-    print(f"Legal duties: {len(duties)}, of which {len(stops)} must be settled before selling or advertising. See: python3 mwid.py legal")
+    if report["rules"] and all(r.get("page") == "unread" for r in report["rules"]):
+        print("NO PAGE OPENED. This looks like no internet, or a tool that blocks websites. No rule here was checked today. "
+              "Connect and run: python3 mwid.py refresh")
+    if legal.load_state()["kinds"]:
+        print(f"Legal duties: {len(duties)}, of which {len(stops)} must be settled before selling or advertising. See: python3 mwid.py legal")
+    else:
+        print(f"Legal duties: not known yet. The full list holds {len(duties)}. Say which kind of business this is and most of them drop out.")
     if held or tasks or stops:
         print("Until these are settled: prepare drafts, but do not file, pay, publish or start selling on them.")
     print(f"\nASK THE FOUNDER: {ask[0]}\n  then: {ask[1]}" if ask else "\nASK THE FOUNDER: nothing now.")
@@ -164,14 +203,33 @@ def show(company, report):
     print("\nWhen the founder asks for something: python3 mwid.py ask \"...\"")
 
 
-def set_fact(company, name, value):
+def change(company, args):
+    """The business itself changed. Old answers stay, but what kind of business it is must be confirmed again."""
+    if not (args.doing or args.stage):
+        raise ValueError("say what changed: --doing \"...\" or --stage running")
+    if args.doing:
+        own_rules.plan(args.doing)
+        company["doing"] = company["answers"]["activity"] = " ".join(args.doing.split())
+        state = legal.load_state()
+        before = state["kinds"]
+        state["kinds"] = []
+        legal.save_state(state)
+        print(f"Changed. The kinds confirmed before were: {', '.join(before) or 'none'}. Confirm them again with the founder, "
+              "with the new ones. Keep an old kind until that part has really ended.")
+    if args.stage:
+        company["stage"], company["answers"]["stage"] = args.stage, STAGES[args.stage]
+    save(company)
+    log("change", company["doing"])
+
+
+def set_fact(company, name, value, ended=None, mistake=False):
     if name == "state":
-        company["facts"]["state"] = company["answers"]["state"] = value.strip()
+        company["facts"]["state"] = company["answers"]["state"] = places(value)
     elif value == "unknown" and name in refresh_rules.FACTS:
         company["facts"][name] = None
     else:
         state = legal.load_state()
-        legal.set_fact(legal.load(), state, name, value)
+        legal.set_fact(legal.load(), state, name, value, ended=ended, mistake=mistake)
         legal.save_state(state)
         sync(company)
 
@@ -188,6 +246,11 @@ def build_parser():
     fact = commands.add_parser("fact")
     fact.add_argument("name")
     fact.add_argument("value")
+    fact.add_argument("--ended", help="the date it really ended, when a yes becomes a no")
+    fact.add_argument("--mistake", action="store_true", help="the earlier yes was wrong")
+    changed = commands.add_parser("change", help="the business itself changed")
+    changed.add_argument("--doing")
+    changed.add_argument("--stage", choices=sorted(STAGES))
     reply = commands.add_parser("answer")
     reply.add_argument("question")
     reply.add_argument("text", nargs="?", default="")
@@ -304,12 +367,14 @@ def run(args, company):
         return run_task(args)
     if args.command == "begin":
         if company:
-            raise ValueError("this copy already has a business. Change facts with: python3 mwid.py fact")
+            raise ValueError("this copy already has a business. Update it with: python3 mwid.py change --doing \"...\"  "
+                             "For a second business, use a second copy of MWID")
         own_rules.plan(args.doing)
+        state = places(args.state) if args.state else None
         company = {"doing": " ".join(args.doing.split()), "stage": args.stage,
-                   "facts": {"state": args.state} if args.state else {},
+                   "facts": {"state": state} if state else {},
                    "answers": {"stage": STAGES[args.stage], "country": "india",
-                               "activity": args.doing, **({"state": args.state} if args.state else {})},
+                               "activity": args.doing, **({"state": state} if state else {})},
                    "deferred": []}
         save(company)
         log("begin", f"{args.stage}: {company['doing']}")
@@ -317,8 +382,10 @@ def run(args, company):
         print("STEP 1. Ask the founder what the business makes, sells or does, whether it is an idea or already running, "
               "and which state it is in.\n  then: python3 mwid.py begin --doing \"...\" --stage idea|running --state \"...\"")
         return 0
-    if args.command == "fact":
-        set_fact(company, args.name, args.value)
+    if args.command == "change":
+        change(company, args)
+    elif args.command == "fact":
+        set_fact(company, args.name, args.value, args.ended, args.mistake)
         save(company)
         data, state = legal.load(), legal.load_state()
         question = legal.next_question(data, legal.assess(data, state)[1]) if state["kinds"] else None
@@ -354,17 +421,22 @@ def run(args, company):
         print(refresh_rules.summary(report))
     elif args.command == "ask":
         item, ranked = flow.start(work.FILE, args.text, args.desk, args.task)
+        for note in flow.cautions(args.text):
+            print(f"CAREFUL {note}")
+        if re.search(r"\bshould (i|we)\b", args.text, re.I):
+            print("First work out whether the money allows it: python3 mwid.py decide")
         if item is None and isinstance(ranked, dict):
             print(f"{ranked['desk']} takes this. Which task is it? Nothing is recorded yet:")
             for n, title in enumerate(ranked["tasks"], 1):
                 print(f"  {n}. {title}")
             print(f"Then: python3 mwid.py ask {json.dumps(args.text, ensure_ascii=False)} --desk {ranked['desk']} --task N   (0 if none fits)")
             return 0
-        for note in flow.cautions(args.text):
-            print(f"CAREFUL {note}")
-        if re.search(r"\bshould (i|we)\b", args.text, re.I):
-            print("First work out whether the money allows it: python3 mwid.py decide")
         if item is None:
+            if not ranked:
+                print("Code does not know these words. Say in plain English what the founder wants and ask again: python3 mwid.py ask \"...\"\n"
+                      "Or pick the desk yourself with --desk. Nothing is recorded yet:")
+                print("\n".join(f"  {name}: {row['meta']['title']}" for name, row in flow.desks().items()))
+                return 0
             print("Pick the desk that fits best, then open it. Nothing is recorded yet:")
             for name in ranked:
                 print(f"  python3 mwid.py ask {json.dumps(args.text, ensure_ascii=False)} --desk {name}")
@@ -372,8 +444,6 @@ def run(args, company):
             return 0
         log("request-opened", f"{item['id']} {item['desk']}")
         print(f"{item['id']} goes to {item['desk']}." + (f" Task: {item['task']}" if item.get("task") else " No standard task, so the whole playbook applies."))
-        if not ranked and not args.desk:
-            print("No desk fits yet. Follow the new capability steps in docs/PLAN.md section 7. Never refuse it.")
         kinds = flow.outward_kinds(args.text)
         if kinds:
             print(f"This sounds like it leaves the company ({', '.join(kinds)}). Prepare it, then the founder says yes.")
@@ -418,15 +488,15 @@ def main(argv=None):
         return refresh_rules.main(argv)
     if argv[:1] == ["decide"]:
         return decide.main(argv[1:])
-    if argv[:1] == ["legal"]:
-        company = load()
-        if company is None:
-            return run(build_parser().parse_args([]), None)
-        code = legal.main(argv[1:])
-        sync(company)
-        return code
-    args = build_parser().parse_args(argv)
+    args = None if argv[:1] == ["legal"] else build_parser().parse_args(argv)
     try:
+        if args is None:
+            company = load()
+            if company is None:
+                return run(build_parser().parse_args([]), None)
+            code = legal.main(argv[1:])
+            sync(company)
+            return code
         return run(args, load())
     except (ValueError, KeyError, OSError) as error:
         print(f"Not done: {error}", file=sys.stderr)
@@ -434,4 +504,6 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
+    if hasattr(signal, "SIGPIPE"):  # Cutting the output short with head is not an error.
+        signal.signal(signal.SIGPIPE, signal.SIG_DFL)
     sys.exit(main())

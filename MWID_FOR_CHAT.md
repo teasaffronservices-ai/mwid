@@ -94,6 +94,8 @@ For an AI that has only this link. Follow these steps in order.
 | Collects, holds or moves other people's money | payments.md |
 | Property agent, rentals or developer | real_estate.md |
 | Construction, interiors or contracting | construction.md |
+| Electrical installation or wiring | electrical_work.md |
+| Street vendor, cart or roadside stall | street_vendor.md |
 | Solar or energy installation | solar.md |
 | Hotel, homestay, hostel or guest house | hotel.md |
 | Travel agent, tours or trekking | travel.md |
@@ -112,7 +114,7 @@ For an AI that has only this link. Follow these steps in order.
 <!-- page: legal/pages/before-selling.md -->
 ### Duties any business may meet before it sells, stages 1 to 3
 
-Duties here: 23. Stages 4 and 5 are in before-first-sale.md. Answer the questions first. The words before each question are used under Applies to.
+Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the questions first. The words before each question are used under Applies to.
 
 #### Questions for the founder
 
@@ -214,8 +216,8 @@ Duties here: 23. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Do: Register on the official Udyam site. It is free. Keep turnover and investment figures current.
 - Papers: Udyam certificate
 - Check: the activity codes match the real work; the official site was used
-- Law: MSMED Act 2006. Ministry of MSME. [Official page](https://udyamregistration.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: MSMED Act 2006. Ministry of MSME. [Official page](https://udyamregistration.gov.in/Important.aspx)
+- Seen in a search extract only, open the page, 2026-12-29: "MSME Registration is free, paperless"
 
 ##### Write and register the partnership deed
 
@@ -229,20 +231,20 @@ Duties here: 23. Stages 4 and 5 are in before-first-sale.md. Answer the question
 ##### File the LLP agreement
 
 - Applies to: llp
-- Do: Sign the LLP agreement and file it with the registrar within the current time limit.
+- Do: Sign the LLP agreement and file it in Form 3 within 30 days of incorporation, and within 30 days of every change.
 - Papers: LLP agreement; filing receipt
 - Check: partners, shares and duties match what was filed
-- Law: LLP Act 2008. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: LLP Act 2008. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/LLP//llp_eFiling_faq.html)
+- Seen in a search extract only, open the page, 2026-12-29: "within 30 days of incorporation of LLP"
 
 ##### Finish the first company filings
 
 - Applies to: company
-- Do: Declare commencement of business, appoint the first auditor, hold the first board meeting, issue share certificates and open statutory registers.
+- Do: File the declaration of commencement (INC-20A) within 180 days of incorporation, before any business or borrowing. The board appoints the first auditor within 30 days. Hold the first board meeting, issue share certificates and open statutory registers.
 - Papers: certificate of incorporation; commencement filing; auditor appointment; board minutes; share certificates; registers
 - Check: each first filing has a receipt and was made within its time limit
-- Law: Companies Act 2013. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Companies Act 2013. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf)
+- Seen in a search extract only, open the page, 2026-12-29: "a declaration is filed by a director within a period of one hundred and eighty days"
 
 ##### Decide whether GST registration is needed
 
@@ -250,8 +252,8 @@ Duties here: 23. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Do: Test turnover, kind of supply, states, online selling and compulsory categories against the current rules in rules/india/gst.yaml. A sale to another State or an export can need registration from the first rupee, so check section 24 before the turnover limit. Register, or record why not.
 - Papers: GST decision note; GST certificate, if registered
 - Check: goods and services are tested separately; every selling state is listed
-- Law: CGST Act 2017 sections 22 to 24. CBIC and State tax department. [Official page](https://www.gst.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: CGST Act 2017 sections 22 to 24. CBIC and State tax department. [Official page](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html)
+- Seen in a search extract only, open the page, 2026-12-29: "persons making any inter-State taxable supply"
 
 ##### Get the importer exporter code
 
@@ -339,11 +341,20 @@ Duties here: 23. Stages 4 and 5 are in before-first-sale.md. Answer the question
 ##### Get pollution control consent
 
 - Applies to: pollutes or factory like or waste business or health service
-- Do: Check the category of the activity with the state board. Get consent to establish before set-up and consent to operate before starting.
+- Do: Find the activity in the state board's list. A white category activity needs no consent, only what the state asks as intimation. Any other category gets consent to establish before set-up and consent to operate before starting.
 - Papers: category note; consent to establish; consent to operate
 - Check: the consent covers the real capacity, fuel and discharge
-- Law: Water Act 1974; Air Act 1981. State Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Water Act 1974; Air Act 1981. State Pollution Control Board. [Official page](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2073234&reg=48&lang=2)
+- Page read 2026-12-29: "non-polluting white category industries will not be required to take CTE or Consent to Operate"
+
+##### Check factory registration and plan approval
+
+- Applies to: (factory like or maker) and staff at least 10
+- Do: Count every worker, contract workers too. A factory licence is needed from 20 workers with power or 40 without. From 10 workers the establishment still registers and meets safety rules. Check whether the state has its own limit or rules.
+- Papers: factory applicability note; plan approval; licence
+- Check: contract workers are counted
+- Law: Occupational Safety, Health and Working Conditions Code 2020. State factories department. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192802&reg=48&lang=2)
+- Page read 2026-12-29: "The threshold to obtain license for factory has been increased from 10 to 20 with power and 20 to 40 without power"
 
 ##### Meet the rules for a public electric vehicle charging point
 
@@ -394,8 +405,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Put the cleaning, water, pest, temperature and worker health checks of Schedule 4 on a daily sheet. Train the food handler.
 - Papers: daily hygiene record; worker medical fitness; training certificate, if required
 - Check: no day is blank; a failed check has an action
-- Law: Licensing and Registration Regulations 2011, Schedule 4. FSSAI. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Licensing and Registration Regulations 2011, Schedule 4. FSSAI. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf)
+- Seen in a search extract only, open the page, 2026-12-29: "shall follow the basic hygiene and safety requirements provided in Part I of Schedule 4"
 
 ##### Check compulsory BIS certification
 
@@ -528,11 +539,11 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 ##### Publish a privacy notice and record consent
 
 - Applies to: personal data
-- Do: List each kind of data, why it is needed, who gets it, how long it is kept, and how to withdraw or complain. Check which data protection rules have started in rules/india/privacy.yaml.
+- Do: List each kind of data, why it is needed, who gets it, how long it is kept, and how to withdraw or complain. The main duties under the data protection law start on 13 May 2027. Older information technology rules apply until then. Check rules/india/privacy.yaml.
 - Papers: privacy notice; consent record; list of data and vendors
 - Check: nothing is collected without a purpose; withdrawal is as easy as consent
-- Law: Digital Personal Data Protection Act 2023. MeitY and the Data Protection Board. [Official page](https://www.meity.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Digital Personal Data Protection Act 2023. MeitY and the Data Protection Board. [Official page](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353332&reg=48&lang=2)
+- Page read 2026-12-29: "are scheduled to take effect from 13 May 2027"
 
 ##### Protect sensitive records
 
@@ -549,8 +560,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Check the children's data rules and their start date. No tracking or targeted advertising to children.
 - Papers: parent consent record
 - Check: age is asked before data is taken
-- Law: Digital Personal Data Protection Act 2023 section 9. MeitY. [Official page](https://www.meity.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Digital Personal Data Protection Act 2023 section 9. MeitY. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219070&reg=48&lang=2)
+- Page read 2026-12-29: "verifiable consent from a parent or guardian is required"
 
 ##### Set up lawful repeat charges
 
@@ -1093,11 +1104,11 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Get animal welfare registration
 
 - Applies to: animals
-- Do: Check pet shop, breeding, boarding, transport and feed rules.
+- Do: A pet shop and a dog breeder each register with the State Animal Welfare Board. Then check the municipal licence, boarding, transport and feed rules.
 - Papers: animal welfare registration; vet records
 - Check: space, feed, water and vet care are recorded
-- Law: Prevention of Cruelty to Animals Act 1960. State Animal Welfare Board. [Official page](https://awbi.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Prevention of Cruelty to Animals Act 1960. State Animal Welfare Board. [Official page](https://awbi.gov.in/uploads/regulations/174073563011ULB_HandBook.pdf)
+- Page read 2026-12-29: "Compulsory State Animal Welfare Board registration"
 
 #### 9. Every month, quarter and year
 
@@ -1124,11 +1135,11 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 ##### Get the AYUSH manufacturing licence
 
 - Applies to: ayush
-- Do: Get the state licence for making the product, or keep the licence of the maker. Check the advertising limits.
+- Do: Apply on the e-Aushadhi portal for a licence to make the product, or keep a copy of the maker's licence. File the yearly self-declaration. Check the advertising limits.
 - Papers: AYUSH licence; formula source; test report
 - Check: the formula or book source is named; no banned disease claim
-- Law: Drugs and Cosmetics Act 1940. State AYUSH authority. [Official page](https://ayush.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Drugs and Cosmetics Act 1940. State AYUSH authority. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1762094&reg=48&lang=2)
+- Page read 2026-12-29: "The license of the ASU drugs has been made perpetual"
 
 ##### Meet good manufacturing practice for AYUSH products
 
@@ -1136,8 +1147,8 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 - Do: Meet the Schedule T conditions, use named standards and keep batch records. Check whether the item is really a food.
 - Papers: good manufacturing certificate; batch record; classification note
 - Check: the product is not sold as both a food and a medicine
-- Law: Drugs Rules 1945 Schedule T and rule 161. State AYUSH authority. [Official page](https://ayush.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Drugs Rules 1945 Schedule T and rule 161. State AYUSH authority. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241692&reg=6&lang=1)
+- Page read 2026-12-29: "Good Manufacturing Practices (GMP) as per Schedule T"
 
 <!-- page: legal/pages/chemicals.md -->
 ### Cleaning products, chemicals or paints
@@ -1253,20 +1264,20 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ##### Register the clinic or laboratory
 
 - Applies to: health service
-- Do: Register under the state clinical establishment law. Check extra licences for X-ray, ultrasound, blood, pharmacy and surgery.
+- Do: Check whether this state uses the central Act or its own law, then register. Check extra licences for X-ray, ultrasound, blood, pharmacy and surgery.
 - Papers: clinic registration; doctor and staff registrations; extra licences
 - Check: every practitioner's registration is valid in this state
-- Law: Clinical Establishments Act 2010 or State law. State health department. [Official page](https://clinicalestablishments.mohfw.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Clinical Establishments Act 2010 or State law. State health department. [Official page](https://clinicalestablishments.mohfw.gov.in/faq)
+- Page read 2026-12-29: "The Clinical Establishments Act provides for registration and regulation of clinical establishments"
 
 ##### Get bio-medical waste authorisation
 
 - Applies to: bio waste
-- Do: Get authorisation and a contract with an approved common treatment facility.
+- Do: Every clinic, with beds or without, gets authorisation from the state board. Sign with an approved common treatment facility.
 - Papers: authorisation; waste contract; daily waste record
 - Check: waste is separated by colour and handed over on time
-- Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1602353)
+- Page read 2026-12-29: "is required to take authorization from concerned State Pollution Control Board"
 
 ##### Check X-ray and radiation approval
 
@@ -1274,8 +1285,8 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: If any X-ray, dental X-ray or CT is used, get the approval, layout and safety checks before use.
 - Papers: approval; quality test; safety officer record, or a note that none is used
 - Check: staff wear dose badges where required
-- Law: Atomic Energy (Radiation Protection) Rules 2004. Atomic Energy Regulatory Board. [Official page](https://www.aerb.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Atomic Energy (Radiation Protection) Rules 2004. Atomic Energy Regulatory Board. [Official page](https://www.aerb.gov.in/english/regulatory-requirements-and-guidelines-for-upcoming-radiology-facility)
+- Seen in a search extract only, open the page, 2026-12-29: "No diagnostic X-ray equipment shall be operated for patient diagnosis unless Licence for operation is obtained"
 
 #### 7. Before every advertisement or post
 
@@ -1392,7 +1403,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Get electrical and grid approvals
 
-- Applies to: construction and solar
+- Applies to: construction and (solar or electrical work)
 - Do: Use licensed electricians. Get the power company's approval before connecting.
 - Papers: electrical licence; grid approval; test report
 - Check: approved equipment list is checked
@@ -1589,10 +1600,50 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Register the drone and pilot
 
 - Applies to: drone
-- Do: Check drone class, registration number, remote pilot certificate, airspace map and insurance before flying.
+- Do: Register the drone and get its number. Use a pilot with the certificate. Check type certification, the airspace map on the day, and insurance.
 - Papers: drone registration; pilot certificate; flight permission; insurance
 - Check: the zone colour is checked on the day
-- Law: Drone Rules 2021. DGCA. [Official page](https://digitalsky.dgca.gov.in/)
+- Law: Drone Rules 2021. DGCA. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1776089&reg=48&lang=2)
+- Page read 2026-12-29: "should have a Unique Identification Number"
+
+<!-- page: legal/pages/electrical_work.md -->
+### Electrical installation or wiring
+
+Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: services, construction, electrical work.
+
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
+
+#### 2. Register the business (settle before selling or advertising)
+
+##### Hold the electrical contractor licence
+
+- Applies to: electrical work
+- Do: Get the state's contractor licence. Work only under a supervisor with a certificate of competency and workers with permits. Give a completion report for each job.
+- Papers: contractor licence; supervisor certificate; worker permits; completion report for each job
+- Check: the supervisor was present; the installation was tested before power was switched on
+- Law: Central Electricity Authority (Measures relating to Safety and Electric Supply) Regulations 2023. State electrical inspectorate. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2041636)
+- Page read 2026-12-29: "direct supervision of a person holding a certificate of competency"
+
+#### 5. Before the first sale (settle before selling or advertising)
+
+##### Meet contractor and worker duties
+
+- Applies to: construction
+- Do: Check contractor licence, worker registration, welfare cess, electrical or plumbing licence and site safety.
+- Papers: contractor licence; worker register; site safety plan; insurance
+- Check: every worker is named and covered for injury
+- Law: Occupational Safety, Health and Working Conditions Code 2020; Building worker cess. State labour department. [Official page](https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf)
+- Page read 2026-12-29: "5.1. Registration (Section 3)"
+
+##### Get electrical and grid approvals
+
+- Applies to: construction and (solar or electrical work)
+- Do: Use licensed electricians. Get the power company's approval before connecting.
+- Papers: electrical licence; grid approval; test report
+- Check: approved equipment list is checked
+- Law: Electricity Act 2003. State electricity authority. [Official page](https://powermin.gov.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
 
 <!-- page: legal/pages/electronics.md -->
@@ -1665,11 +1716,11 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Get permission for each event
 
 - Applies to: events
-- Do: Check police, municipality, fire, sound, traffic, food and entertainment permissions for the venue and date.
+- Do: Check police, municipality, fire, traffic, food and entertainment permissions for the venue and date. Get written permission for any loudspeaker. It may not be used in the open from 10 pm to 6 am, unless the state has allowed that date.
 - Papers: permission list with receipts; venue contract; insurance
 - Check: loudspeaker times are followed; crowd limit and exits are set
-- Law: State police and municipal law; Noise Pollution Rules 2000. Police and municipality. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: State police and municipal law; Noise Pollution Rules 2000. Police and municipality. [Official page](https://www.cpcb.nic.in/noise-pollution-rules/?page_id=noise-pollution-rules)
+- Seen in a search extract only, open the page, 2026-12-29: "shall not be used except after obtaining written permission from the authority"
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -1854,9 +1905,9 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 
 Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
-Taken as true for this kind: goods.
+Taken as true for this kind: goods, bis product.
 
-Shared duties that surely apply to this kind: Sell only goods you can trace.
+Shared duties that surely apply to this kind: Check compulsory BIS certification; Sell only goods you can trace.
 
 <!-- page: legal/pages/hotel.md -->
 ### Hotel, homestay, hostel or guest house
@@ -1881,20 +1932,20 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ##### Register the lodging and record guests
 
 - Applies to: lodging
-- Do: Check homestay or hotel registration, police registration, guest identity record and foreign guest reporting.
+- Do: Get the state's hotel or homestay registration and any police registration. Keep a guest identity record. Report every foreign guest online in Form III within 24 hours of arrival, and keep the record for 1 year.
 - Papers: registration; guest register; foreign guest reports
 - Check: identity copies are stored safely
-- Law: State tourism and police rules; Immigration and Foreigners Act 2025. State tourism department and police. [Official page](https://tourism.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: State tourism and police rules; Immigration and Foreigners Act 2025. State tourism department and police. [Official page](https://boi.gov.in/boi/contents/registration-authority/obligation-of-hotels-hospitals-educational-institutes)
+- Page read 2026-12-29: "not beyond twenty-four hours"
 
 <!-- page: legal/pages/importer.md -->
 ### Imports goods to sell
 
 Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
-Taken as true for this kind: goods, imports.
+Taken as true for this kind: goods, bis product, imports.
 
-Shared duties that surely apply to this kind: Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Get the importer exporter code; Check whether the item may cross the border; Keep import papers for every lot; Sell only goods you can trace; Check wildlife and plant material rules.
+Shared duties that surely apply to this kind: Check compulsory BIS certification; Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Get the importer exporter code; Check whether the item may cross the border; Keep import papers for every lot; Sell only goods you can trace; Check wildlife and plant material rules.
 
 <!-- page: legal/pages/insurance.md -->
 ### Sells or advises on insurance
@@ -1913,8 +1964,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Get the agent, point of sales person, broker or web aggregator licence before selling.
 - Papers: IRDAI licence; training certificate
 - Check: the insurer appointment is current
-- Law: Insurance Act 1938. IRDAI. [Official page](https://irdai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Insurance Act 1938. IRDAI. [Official page](https://irdai.gov.in/document-detail?documentId=379902)
+- Page read 2026-12-29: "has undergone training and passed the examination as specified in these guidelines"
 
 <!-- page: legal/pages/investment_advice.md -->
 ### Stock tips, investment advice or trading education
@@ -2001,7 +2052,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/manufacturer.md -->
 ### Any other manufacturing or workshop
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, maker, premises, factory like.
 
@@ -2016,15 +2067,6 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
 - Law: State fire service law; building rules. State fire department. [Official page](https://www.india.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
-
-##### Check factory registration and plan approval
-
-- Applies to: factory like and staff at least 10
-- Do: Check the worker and power limits for a factory in this state, then get plan approval and licence if covered.
-- Papers: factory applicability note; plan approval; licence
-- Check: contract workers are counted
-- Law: Occupational Safety, Health and Working Conditions Code 2020. State factories department. [Official page](https://labour.gov.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
 
 <!-- page: legal/pages/marketplace_owner.md -->
@@ -2235,17 +2277,17 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
 - Papers: approved label proof; ingredient and nutrition working
 - Check: name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
-- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
+- Seen in a search extract only, open the page, 2026-12-29: "Every pre-packaged food shall be labeled with information as required under these regulations"
 
 <!-- page: legal/pages/packaged_water.md -->
 ### Packaged drinking water
 
 Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
-Taken as true for this kind: goods, food, maker, packs, food packed, bis product, packaged water.
+Taken as true for this kind: goods, food, maker, packs, food packed, packaged water.
 
-Shared duties that surely apply to this kind: Get the food registration or licence; Run the kitchen or store to the hygiene schedule; Print the food licence number on every bill; Be ready to recall food; Check compulsory BIS certification; Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Remove cure and treatment claims; Sell only goods you can trace; File the food business yearly return and pay renewal on time; Check registration as a plastic or packaging maker.
+Shared duties that surely apply to this kind: Get the food registration or licence; Run the kitchen or store to the hygiene schedule; Print the food licence number on every bill; Be ready to recall food; Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Remove cure and treatment claims; Sell only goods you can trace; File the food business yearly return and pay renewal on time; Check registration as a plastic or packaging maker.
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
@@ -2264,17 +2306,17 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
 - Papers: approved label proof; ingredient and nutrition working
 - Check: name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
-- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
+- Seen in a search extract only, open the page, 2026-12-29: "Every pre-packaged food shall be labeled with information as required under these regulations"
 
-##### Check certification for packaged water
+##### Meet the testing rules for packaged water
 
 - Applies to: packaged water
-- Do: Confirm the current FSSAI and BIS position for packaged drinking water before making or selling it.
+- Do: The BIS mark stopped being compulsory for packaged drinking and mineral water on 17 October 2024. FSSAI treats both as high risk and asks for its own testing scheme from 1 January 2026. Follow that scheme and check which licence applies.
 - Papers: certification or written position; test reports
 - Check: source water and finished water are both tested
-- Law: Food Safety and Standards Act 2006; BIS Act 2016. FSSAI and BIS. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Food Safety and Standards Act 2006; BIS Act 2016. FSSAI and BIS. [Official page](https://fssai.gov.in/docs/whatsnew/advisories-orders/6944f19f64122Scheme%20of%20Testing%20PDW%20MW.pdf)
+- Seen in a search extract only, open the page, 2026-12-29: "no longer required for Packaged Drinking Water"
 
 <!-- page: legal/pages/payments.md -->
 ### Collects, holds or moves other people's money
@@ -2290,11 +2332,11 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Get RBI authorisation for handling others' money
 
 - Applies to: payments
-- Do: Check payment system, payment aggregator, wallet and escrow rules. Use a licensed partner if not authorised.
+- Do: Holding or passing on other people's money needs RBI authorisation, with a large minimum net worth. Most businesses should use an authorised payment company instead. Check wallet and escrow rules too.
 - Papers: RBI authorisation or partner agreement
 - Check: customer money never sits in your own account without authority
-- Law: Payment and Settlement Systems Act 2007. Reserve Bank of India. [Official page](https://www.rbi.org.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Payment and Settlement Systems Act 2007. Reserve Bank of India. [Official page](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23813)
+- Page read 2026-12-29: "minimum net worth of ₹15 crore at the time of tendering application for authorisation"
 
 <!-- page: legal/pages/pet_cremation.md -->
 ### Cremates or buries pets
@@ -2470,9 +2512,9 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 Duties this trade can bring: 0. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
-Taken as true for this kind: goods.
+Taken as true for this kind: goods, bis product.
 
-Shared duties that surely apply to this kind: Sell only goods you can trace.
+Shared duties that surely apply to this kind: Check compulsory BIS certification; Sell only goods you can trace.
 
 <!-- page: legal/pages/restaurant.md -->
 ### Restaurant, cafe, cloud kitchen, caterer or food stall
@@ -2551,8 +2593,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Get the state licence, train guards and verify their records.
 - Papers: agency licence; guard training and verification
 - Check: each state of operation is covered
-- Law: Private Security Agencies (Regulation) Act 2005. State Controlling Authority. [Official page](https://psara.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Private Security Agencies (Regulation) Act 2005. State Controlling Authority. [Official page](https://psara.gov.in/statewiseAgency.aspx?id=8)
+- Seen in a search extract only, open the page, 2026-12-29: "Licence mandatory for carrying on"
 
 <!-- page: legal/pages/social_platform.md -->
 ### Community, social or video platform where users post
@@ -2575,11 +2617,22 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/solar.md -->
 ### Solar or energy installation
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
-Taken as true for this kind: goods, services, construction, solar.
+Taken as true for this kind: goods, services, construction, solar, electrical work.
 
 Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Sell only goods you can trace.
+
+#### 2. Register the business (settle before selling or advertising)
+
+##### Hold the electrical contractor licence
+
+- Applies to: electrical work
+- Do: Get the state's contractor licence. Work only under a supervisor with a certificate of competency and workers with permits. Give a completion report for each job.
+- Papers: contractor licence; supervisor certificate; worker permits; completion report for each job
+- Check: the supervisor was present; the installation was tested before power was switched on
+- Law: Central Electricity Authority (Measures relating to Safety and Electric Supply) Regulations 2023. State electrical inspectorate. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2041636)
+- Page read 2026-12-29: "direct supervision of a person holding a certificate of competency"
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -2594,7 +2647,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Get electrical and grid approvals
 
-- Applies to: construction and solar
+- Applies to: construction and (solar or electrical work)
 - Do: Use licensed electricians. Get the power company's approval before connecting.
 - Papers: electrical licence; grid approval; test report
 - Check: approved equipment list is checked
@@ -2627,8 +2680,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Sending workers abroad needs separate registration, security, fee limits and online returns.
 - Papers: registration, or a note that no overseas jobs are handled
 - Check: no worker pays more than the legal fee
-- Law: Emigration law. Protector General of Emigrants. [Official page](https://emigrate.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Emigration law. Protector General of Emigrants. [Official page](https://www.mea.gov.in/images/pdf/01-Overview-of-work-of-Overseas-Employment-21-04-2026.pdf)
+- Page read 2026-12-29: "function as a Recruiting Agent without a valid certificate issued by the registering authority"
 
 <!-- page: legal/pages/stationery_books.md -->
 ### Books, printing or stationery
@@ -2649,6 +2702,26 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Check: every picture and long quotation has a licence
 - Law: Press and Registration of Periodicals Act 2023; Copyright Act 1957. Press Registrar General. [Official page](https://prgi.gov.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
+
+<!-- page: legal/pages/street_vendor.md -->
+### Street vendor, cart or roadside stall
+
+Duties this trade can bring: 1. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+
+Taken as true for this kind: goods, street vendor.
+
+Shared duties that surely apply to this kind: Sell only goods you can trace.
+
+#### 3. Before using a place (settle before selling or advertising)
+
+##### Get the certificate of vending
+
+- Applies to: street vendor
+- Do: Ask the city's Town Vending Committee for the survey, the vending zone and the certificate. Keep the fee receipts.
+- Papers: certificate of vending or letter of recommendation; identity card; fee receipts
+- Check: the place and hours match the certificate
+- Law: Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act 2014. Town Vending Committee of the city. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1986250)
+- Page read 2026-12-29: "may grant a Certificate of Vending"
 
 <!-- page: legal/pages/supplements.md -->
 ### Health supplements, protein or nutrition products
@@ -2676,8 +2749,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
 - Papers: approved label proof; ingredient and nutrition working
 - Check: name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
-- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
+- Seen in a search extract only, open the page, 2026-12-29: "Every pre-packaged food shall be labeled with information as required under these regulations"
 
 ##### Check supplement ingredients and claims
 
@@ -2716,8 +2789,8 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Check pack warnings, the ban on selling to minors and near schools, the advertising ban and e-cigarette ban.
 - Papers: warning label proof; vendor licence, where required
 - Check: distance, age and warning rules are checked
-- Law: Cigarettes and Other Tobacco Products Act 2003. Ministry of Health. [Official page](https://www.mohfw.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Cigarettes and Other Tobacco Products Act 2003. Ministry of Health. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2101735&reg=48&lang=2)
+- Page read 2026-12-29: "selling of tobacco products within 100 yards of any educational institute is prohibited"
 
 <!-- page: legal/pages/toys.md -->
 ### Toys or products for children
@@ -2822,16 +2895,16 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Use a rental agreement and check papers
 
 - Applies to: rental
-- Do: Check the vehicle rental scheme licence, identity, deposit, damage and insurance terms.
+- Do: Renting out vehicles needs a licence under the rent a cab or rent a motorcycle scheme. The cab scheme asks for 50 cabs today; a lower number is only proposed. For all rentals, write identity, deposit, damage and insurance terms.
 - Papers: rental agreement; identity record; condition photos
 - Check: deposit return time is written
-- Law: Motor Vehicles Act 1988; Indian Contract Act 1872. State transport or local authority. [Official page](https://parivahan.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Motor Vehicles Act 1988; Indian Contract Act 1872. State transport or local authority. [Official page](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1628362)
+- Page read 2026-12-29: "copy of license for renting motor cab"
 
 <!-- page: legal/pages/vehicles_sale.md -->
 ### Sells vehicles or auto parts
 
-Duties this trade can bring: 2. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
+Duties this trade can bring: 3. Read before-selling.md, before-first-sale.md and after-starting.md with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: goods, vehicles sale.
 
@@ -2842,11 +2915,11 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 ##### Get the vehicle dealer authorisation
 
 - Applies to: vehicles sale
-- Do: Check trade certificate and used vehicle dealer authorisation.
+- Do: A dealer in registered vehicles gets the authorisation certificate in Form 29B. A dealer in new vehicles checks the trade certificate. Tell the registering authority each time a vehicle is taken in.
 - Papers: trade certificate or dealer authorisation; transfer records
 - Check: ownership transfer is completed and recorded
-- Law: Motor Vehicles Act 1988. State transport department. [Official page](https://parivahan.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Motor Vehicles Act 1988. State transport department. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1886986&reg=48&lang=2)
+- Page read 2026-12-29: "An authorization certificate for the dealers of registered vehicles has been introduced"
 
 #### 6. On every sale
 
@@ -2858,6 +2931,15 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Check: no vehicle is used except for allowed trips
 - Law: Central Motor Vehicles Rules 1989, used vehicle dealer rules. State transport department. [Official page](https://parivahan.gov.in/)
 - NOT READ YET. Open the page and quote it before relying on this.
+
+##### Follow the used vehicle transfer rules from 1 January 2027
+
+- Applies to: vehicles sale
+- Do: For 10 days after Form 29C the owner can take the vehicle back, so do not pass it on. Report each transfer to another dealer online in Form 29CA. At most 2 such transfers are allowed. After 6 months without a sale the vehicle becomes the dealer's own.
+- Papers: Form 29C and its date for each vehicle; Form 29CA acknowledgement; registration, insurance and pollution papers
+- Check: no vehicle was passed on within the 10 days; no vehicle with an open challan, loan or police case was taken in
+- Law: Central Motor Vehicles Rules 1989, as amended. Ministry of Road Transport and State Transport Authority. [Official page](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350384&reg=48&lang=2)
+- Page read 2026-12-29: "10 days from the submission of Form 29C to take back their vehicles"
 
 <!-- page: legal/pages/vet_care.md -->
 ### Vet or animal health service, also by video call
@@ -2876,19 +2958,19 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Check the vet's name and number in the State or national register before the first case. Experience does not replace registration, and calling an unregistered person registered is an offence (section 55). Ask the council in writing about calls by video and about sharing the fee.
 - Papers: current registration certificate; register search; written agreement; council's written view on video calls
 - Check: the name, number and end date match the register; nobody unregistered treats, prescribes or is shown as a vet
-- Law: Indian Veterinary Council Act 1984 section 30; veterinary practice regulations. State Veterinary Council. [Official page](https://dahd.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Indian Veterinary Council Act 1984 section 30; veterinary practice regulations. State Veterinary Council. [Official page](https://www.indiacode.nic.in/bitstream/123456789/4220/1/THE_INDIAN_VETERINARY_COUNCIL_ACT_1984.pdf)
+- Seen in a search extract only, open the page, 2026-12-29: "other than a registered veterinary practitioner"
 
 #### 4. Before making or offering it (settle before selling or advertising)
 
 ##### Get animal welfare registration
 
 - Applies to: animals
-- Do: Check pet shop, breeding, boarding, transport and feed rules.
+- Do: A pet shop and a dog breeder each register with the State Animal Welfare Board. Then check the municipal licence, boarding, transport and feed rules.
 - Papers: animal welfare registration; vet records
 - Check: space, feed, water and vet care are recorded
-- Law: Prevention of Cruelty to Animals Act 1960. State Animal Welfare Board. [Official page](https://awbi.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Prevention of Cruelty to Animals Act 1960. State Animal Welfare Board. [Official page](https://awbi.gov.in/uploads/regulations/174073563011ULB_HandBook.pdf)
+- Page read 2026-12-29: "Compulsory State Animal Welfare Board registration"
 
 #### 9. Every month, quarter and year
 
@@ -3384,7 +3466,7 @@ Use only the founder's numbers. A missing number is a question, never a guess. S
 7. **Money already due** (wages, suppliers, tax, refunds) comes first. If it is more than the cash: STOP growth, discounts and new leases.
 8. **Money customers paid ahead** is work or a refund you owe. It is not profit and not free cash.
 9. **Money given for a purpose**: received, less spent on it, must still be in the bank. Work out cost per unit bought, units still missing, and money needed for them. Do not use it for losses or for another company you control without the lender's written consent.
-10. **Money from the public with a promised return**: stop and check registration first ([legal pages](../../legal/pages/README.md)).
+10. **Money from the public with a promised return**: stop and check registration first (legal pages).
 11. A loss alone does not mean close. If the core earns cash before interest and wear, find what caused the loss before selling the business.
 
 Answer in this form: STOP, NOT YET or GO, the reasons with sums, what must change, the smallest test, and what would change the answer.

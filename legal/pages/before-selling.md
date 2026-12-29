@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Duties any business may meet before it sells, stages 1 to 3
 
-Duties here: 23. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.md). Answer the questions first. The words before each question are used under Applies to.
+Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.md). Answer the questions first. The words before each question are used under Applies to.
 
 ## Questions for the founder
 
@@ -103,8 +103,8 @@ Duties here: 23. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Register on the official Udyam site. It is free. Keep turnover and investment figures current.
 - Papers: Udyam certificate
 - Check: the activity codes match the real work; the official site was used
-- Law: MSMED Act 2006. Ministry of MSME. [Official page](https://udyamregistration.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: MSMED Act 2006. Ministry of MSME. [Official page](https://udyamregistration.gov.in/Important.aspx)
+- Seen in a search extract only, open the page, 2026-12-29: "MSME Registration is free, paperless"
 
 ### Write and register the partnership deed
 
@@ -118,20 +118,20 @@ Duties here: 23. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 ### File the LLP agreement
 
 - Applies to: llp
-- Do: Sign the LLP agreement and file it with the registrar within the current time limit.
+- Do: Sign the LLP agreement and file it in Form 3 within 30 days of incorporation, and within 30 days of every change.
 - Papers: LLP agreement; filing receipt
 - Check: partners, shares and duties match what was filed
-- Law: LLP Act 2008. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: LLP Act 2008. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/LLP//llp_eFiling_faq.html)
+- Seen in a search extract only, open the page, 2026-12-29: "within 30 days of incorporation of LLP"
 
 ### Finish the first company filings
 
 - Applies to: company
-- Do: Declare commencement of business, appoint the first auditor, hold the first board meeting, issue share certificates and open statutory registers.
+- Do: File the declaration of commencement (INC-20A) within 180 days of incorporation, before any business or borrowing. The board appoints the first auditor within 30 days. Hold the first board meeting, issue share certificates and open statutory registers.
 - Papers: certificate of incorporation; commencement filing; auditor appointment; board minutes; share certificates; registers
 - Check: each first filing has a receipt and was made within its time limit
-- Law: Companies Act 2013. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Companies Act 2013. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf)
+- Seen in a search extract only, open the page, 2026-12-29: "a declaration is filed by a director within a period of one hundred and eighty days"
 
 ### Decide whether GST registration is needed
 
@@ -139,8 +139,8 @@ Duties here: 23. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Test turnover, kind of supply, states, online selling and compulsory categories against the current rules in rules/india/gst.yaml. A sale to another State or an export can need registration from the first rupee, so check section 24 before the turnover limit. Register, or record why not.
 - Papers: GST decision note; GST certificate, if registered
 - Check: goods and services are tested separately; every selling state is listed
-- Law: CGST Act 2017 sections 22 to 24. CBIC and State tax department. [Official page](https://www.gst.gov.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: CGST Act 2017 sections 22 to 24. CBIC and State tax department. [Official page](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html)
+- Seen in a search extract only, open the page, 2026-12-29: "persons making any inter-State taxable supply"
 
 ### Get the importer exporter code
 
@@ -228,11 +228,20 @@ Duties here: 23. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 ### Get pollution control consent
 
 - Applies to: pollutes or factory like or waste business or health service
-- Do: Check the category of the activity with the state board. Get consent to establish before set-up and consent to operate before starting.
+- Do: Find the activity in the state board's list. A white category activity needs no consent, only what the state asks as intimation. Any other category gets consent to establish before set-up and consent to operate before starting.
 - Papers: category note; consent to establish; consent to operate
 - Check: the consent covers the real capacity, fuel and discharge
-- Law: Water Act 1974; Air Act 1981. State Pollution Control Board. [Official page](https://cpcb.nic.in/)
-- NOT READ YET. Open the page and quote it before relying on this.
+- Law: Water Act 1974; Air Act 1981. State Pollution Control Board. [Official page](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2073234&reg=48&lang=2)
+- Page read 2026-12-29: "non-polluting white category industries will not be required to take CTE or Consent to Operate"
+
+### Check factory registration and plan approval
+
+- Applies to: (factory like or maker) and staff at least 10
+- Do: Count every worker, contract workers too. A factory licence is needed from 20 workers with power or 40 without. From 10 workers the establishment still registers and meets safety rules. Check whether the state has its own limit or rules.
+- Papers: factory applicability note; plan approval; licence
+- Check: contract workers are counted
+- Law: Occupational Safety, Health and Working Conditions Code 2020. State factories department. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192802&reg=48&lang=2)
+- Page read 2026-12-29: "The threshold to obtain license for factory has been increased from 10 to 20 with power and 20 to 40 without power"
 
 ### Meet the rules for a public electric vehicle charging point
 

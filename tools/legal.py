@@ -26,6 +26,7 @@ import sys
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import plain  # noqa: E402
 import refresh_rules  # noqa: E402
 from rule_validation import india_today  # noqa: E402
 
@@ -54,7 +55,12 @@ def blank():
 
 def load_state(path=None):
     path = path or STATE
-    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else blank()
+    if not path.exists():
+        return blank()
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except ValueError as error:
+        raise ValueError(f"{path.name} is damaged ({error}). Bring back your last good copy of it, or move it away to answer the legal questions again")
 
 
 def save_state(state, path=None):
@@ -67,7 +73,9 @@ def save_state(state, path=None):
 
 def suggest(text, kinds):
     """Every kind that shares a word with the founder's description, best first."""
-    said = set(re.findall(r"[a-z0-9]+", text.casefold()))
+    said = set(re.findall(r"[a-z0-9]+", plain.english(text)))
+    every = set().union(*(k["words"].split() for k in kinds.values()))
+    said |= {plain.nearest(w, every) for w in said} - {None}
     said |= {w[:-1] for w in said if w.endswith("s") and len(w) > 3}
     scores = {}
     for name, kind in kinds.items():
@@ -202,7 +210,15 @@ def next_question(data, questions):
     return name, data["ask"].get(name) or f"Does this describe the business: {name.replace('_', ' ')}?"
 
 
-def set_fact(data, state, name, value):
+def set_fact(data, state, name, value, *, ended=None, mistake=False, today=None):
+    """A yes becomes a no only when it has really ended. A plan to close removes nothing."""
+    if value == "no" and state["facts"].get(name) is True and not mistake:
+        if not ended:
+            raise ValueError(f"{name} was yes. Its duties stay until it has really ended. If it has: --ended YYYY-MM-DD. "
+                             "If the yes was wrong: --mistake. If it is only planned, change nothing yet and see: python3 mwid.py legal show closing")
+        if date.fromisoformat(ended) > (today or india_today()):
+            raise ValueError(f"{ended} is in the future. The duties stay until then")
+        state.setdefault("ended", {})[name] = ended
     if name not in data["ask"] and name not in data["sector"]:
         raise ValueError(f"no fact called {name}")
     if name == "staff":
@@ -337,7 +353,9 @@ def show_path(data, rows, questions):
 def show_duty(row, record):
     print(f"{row['title']}\n  Do: {row['do']}\n  Authority: {row['authority']}\n  Law: {row['law']}\n  Official page: {row['source']}")
     if row.get("quote"):
-        print(f"  Words seen there on {row['seen']}: \"{row['quote']}\"")
+        print(f"  Words seen {'in a search copy of that page' if row.get('seen_in') else 'there'} on {row['seen']}: \"{row['quote']}\"")
+    elif not row.get("practice"):
+        print("  NOT READ YET. This link is where to start. Find the page for this duty, read it and quote it before relying on this.")
     print("  Papers to hold:\n" + "\n".join(f"    - {d}" for d in row["documents"]))
     print("  Checks that must be true:\n" + "\n".join(f"    - {c}" for c in row["checks"]))
     print("  Close it with: python3 mwid.py legal done " + row["id"] + " --proof \"...\"" + " --check \"...\"" * len(row["checks"]))
@@ -376,6 +394,9 @@ def main(argv=None):
     commands.add_parser("questions")
     many = commands.add_parser("facts")
     many.add_argument("pairs", nargs="+")
+    for sub in (fact, many):
+        sub.add_argument("--ended", help="the date it really ended, when a yes becomes a no")
+        sub.add_argument("--mistake", action="store_true", help="the earlier yes was wrong")
     view = commands.add_parser("show")
     view.add_argument("duty")
     for name in ("confirm", "skip"):
@@ -412,11 +433,11 @@ def main(argv=None):
                 raise ValueError(f"no kind called {', '.join(wrong)}")
             state["kinds"] = list(dict.fromkeys(args.kind))
         elif args.command == "fact":
-            set_fact(data, state, args.name, args.value)
+            set_fact(data, state, args.name, args.value, ended=args.ended, mistake=args.mistake)
         elif args.command == "facts":
             for pair in args.pairs:
                 name, _, value = pair.partition("=")
-                set_fact(data, state, name, value)
+                set_fact(data, state, name, value, ended=args.ended, mistake=args.mistake)
         elif args.command == "questions":
             _, questions, _ = assess(data, state)
             for name in sorted(questions, key=lambda n: (-len(questions[n]), n)):

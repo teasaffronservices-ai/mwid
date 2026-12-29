@@ -25,4 +25,4 @@ status: playbook
 Mode: auto = runs alone once the founder approved the pattern; approve = prepared, founder taps yes or no; founder = only the founder can do it.
 
 ## Playbook
-See `playbooks/marketing-and-growth/paid-ads.md` (built in phase 3).
+See `playbooks/marketing-and-growth/paid-ads.md`.
