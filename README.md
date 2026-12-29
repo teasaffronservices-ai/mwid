@@ -1,4 +1,4 @@
-# MWID rules, re-read 2026-12-29 13:09 UTC
+# MWID rules, re-read 2026-12-29 13:38 UTC
 
 Written by code (tools/refresh_rules.py), not by a person or an AI. It opened every official page behind the shared India rules. It does not renew a rule and it is not legal advice.
 
@@ -95,7 +95,7 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 
 ## Duties by kind of business
 
-47 duties in legal/obligations.yaml carry words from an official page. Code saw 38 of them again today. Every other duty must be read at its source before it is relied on.
+48 duties in legal/obligations.yaml carry words from an official page. Code saw 38 of them again today. Every other duty must be read at its source before it is relied on.
 
 - food_licence: page did not open (HTTP 502)
 - food_bill: page did not open (HTTP 502)
@@ -103,6 +103,7 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 - cosmetic_import: page did not open (HTTP 0)
 - medicine_licence: page did not open (HTTP 0)
 - device_sale: page did not open (HTTP 0)
+- used_goods_tax: page did not open (HTTP 0)
 - plastic: page did not open (HTTP 0)
 - iec: page did not open (HTTP 403)
 - rera: page did not open (HTTP 0)
