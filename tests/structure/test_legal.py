@@ -381,17 +381,25 @@ class StateLaw(unittest.TestCase):
         self.assertNotIn("quote", legal.at_home(data, legal.find(data, "eating_house")))
         self.assertIsNone(legal.general_law(data, "eating_house", "Kerala"))
         self.assertIsNone(legal.general_law(data, "shops", "Mizoram"))
+        self.assertIsNone(legal.general_law(data, "eating_house", "Chandigarh"))  # The trade licence sections were left out there.
+
+    def test_a_food_licence_that_replaces_the_city_licence_is_shown(self):
+        for place in ("Bihar", "Jammu and Kashmir", "Delhi", "West Bengal"):
+            for key in ("trade_licence", "eating_house"):
+                self.assertIn("food licence", DATA["state_pages"][key][place]["law"], (key, place))
+        for key, rows in DATA["state_pages"].items():
+            self.assertNotIn("Greater Hyderabad Municipal Corporation Act, 1955", rows.get("Telangana", {}).get("law", ""), key)
 
     def test_a_scanned_law_is_read_from_the_picture_of_its_page(self):
         asked = []
 
         def fetch(source, page=None, force_ocr=False):
             asked.append((page, force_ocr))
-            return 200, DATA["state_pages"]["shops"]["Manipur"]["quote"] + " and more words of the law. " * 20, ""
+            return 200, DATA["state_pages"]["fire"]["Assam"]["quote"] + " and more words of the law. " * 20, ""
 
-        data = dict(DATA, duties=[], state_pages={"shops": {"Manipur": DATA["state_pages"]["shops"]["Manipur"]}})
+        data = dict(DATA, duties=[], state_pages={"fire": {"Assam": DATA["state_pages"]["fire"]["Assam"]}})
         self.assertEqual(legal.recheck(data, None, fetch)[0][1], "reread")
-        self.assertEqual(asked, [(DATA["state_pages"]["shops"]["Manipur"]["page"], True)])
+        self.assertEqual(asked, [(DATA["state_pages"]["fire"]["Assam"]["page"], True)])
 
     def test_every_state_page_is_opened_again_within_7_days(self):
         week = [name for n in range(7) for name, _, _ in legal.readings(DATA, TODAY + timedelta(days=n))]

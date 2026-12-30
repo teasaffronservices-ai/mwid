@@ -20,7 +20,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 ### Check police eating house and local health permission
 
 - Applies to: food service and premises
-- Do: Find out whether the city or State asks for an eating house licence, a police registration, a health licence or permission for outdoor seats. Get each one before opening.
+- Do: Read the line of the founder's own State first: some cities now accept the food licence and have ended the police registration. Then find out whether the city or State still asks for an eating house licence, a police registration, a health licence or permission for outdoor seats or live music. Get each one before opening.
 - Papers: registration or written answer
 - Check: the seating count and hours match the permission
 - Law: made by each State. State police and municipality. Open [state-eating-house.md](state-eating-house.md) and use only the founder's own State. Pages read there: Arunachal Pradesh, Assam, Bihar, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Manipur, Meghalaya, Odisha, Puducherry, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.

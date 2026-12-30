@@ -76,7 +76,7 @@ AMENDED = "An Act can be amended after its file was published. Ask the departmen
 
 
 def also_words(page):
-    return "".join(f"<br>[{more['law']}]({legal.human_link(more['source'])}): \"{more['quote']}\"" for more in page.get("also", []))
+    return "".join(f"<br>[{more['law']}]({legal.human_link(more['source'])}){f' (scan, page {more["page"]})' if more.get("page") else ''}: \"{more['quote']}\"" for more in page.get("also", []))
 
 
 def state_law(data):
@@ -240,8 +240,9 @@ def chat_file(pages):
             text = re.sub(r" Read before-selling\.md[^\n]*? with this page: they hold[^\n]*", "", text)
             if name.startswith("legal/pages/state-"):
                 text = text.replace(AMENDED + "\n\n", "")
-                text = text.replace(" (copy held by PRS Legislative Research)", " (PRS copy)")
+                text = text.replace(" (copy held by PRS Legislative Research)", " (PRS)")
                 text = re.sub(r"\[([^\]]+)\]\(https://[^)]+\)", r"\1", text)  # The page on GitHub holds these links.
+                text = re.sub(r"<br>((?!<br>|\|$).)+?\"(?=<br>| \|)", lambda m: "" if m[0] in told else told.setdefault(m[0], "") or m[0], text)  # The same words of 1 law, once.
             text = re.sub(r" Pages read there: [^.]*\. For any other State: NOT READ YET, find its page and quote it before relying on this\.", " A State missing there is NOT READ YET.", text)
             if folder == "legal/pages/":
                 text = once(text, told)

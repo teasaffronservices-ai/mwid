@@ -92,8 +92,9 @@ BY_CITY = "This may cover only some places. A city corporation, a smaller town a
 
 
 def general_law(data, key, place):
-    """Where no separate order was found: the law to start from. It never settles the duty by itself."""
-    return data["state_pages"]["trade_licence"].get(place) if key in GENERAL and place not in data["state_pages"][key] else None
+    """Where no separate order was found: the law to start from. It never settles the duty by itself. Chandigarh has no trade licence law."""
+    known = data["state_pages"]
+    return known["trade_licence"].get(place) if key in GENERAL and place != "Chandigarh" and place not in known[key] else None
 
 
 def scan(page):

@@ -202,8 +202,9 @@
   when: premises
   stage: place
   title: Get the local trade licence
-  do: Look up this activity in the schedule of the city or town's own law. If it is listed, get the licence for this address before work starts. If it is
-    not listed, keep the municipality or panchayat's written answer. Note the yearly end date.
+  do: 'Read the line of the founder''s own State first: since 2025 several States accept a food licence, or a GST, Udyam or shop registration, in place
+    of a separate trade licence. If a licence is still needed, look up this activity in the schedule of the city or town''s own law and get it for this
+    address before work starts. If none is needed, keep the municipality or panchayat''s written answer. Note the yearly end date, if there is one.'
   documents:
   - trade licence, or the written answer that none is needed
   checks:
@@ -2824,8 +2825,9 @@
   when: food_service & premises
   stage: place
   title: Check police eating house and local health permission
-  do: Find out whether the city or State asks for an eating house licence, a police registration, a health licence or permission for outdoor seats. Get
-    each one before opening.
+  do: 'Read the line of the founder''s own State first: some cities now accept the food licence and have ended the police registration. Then find out whether
+    the city or State still asks for an eating house licence, a police registration, a health licence or permission for outdoor seats or live music. Get
+    each one before opening.'
   documents:
   - registration or written answer
   checks:

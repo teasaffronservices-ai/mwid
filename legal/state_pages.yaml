@@ -68,9 +68,14 @@ shops:
       source: https://prsindia.org/files/bills_acts/bills_states/himachal-pradesh/2025/Bill24of2025HP.pdf
       quote: it is proposed to limit this requirement to the establishments employing ten or more persons
   Jammu and Kashmir:
-    law: Jammu and Kashmir Shops and Establishments (Licensing, Regulation and Registration) Act, 2025
+    law: 'Jammu and Kashmir Shops and Establishments (Licensing, Regulation and Registration) Act, 2025. Since November 2026 a food licence, or a GST, Udyam or labour code registration, stands in for this
+      one: ask the Labour Department'
     source: https://indiacode.gov.in/server/api/core/bitstreams/c79908bc-04a9-47aa-b4d2-b592b170f90f/content
     quote: within a period of sixty days from the date of its commencement of trade or business
+    also:
+    - law: Jammu and Kashmir Ease of Doing Business Act, 2026, section 24. The government gave it effect by a notification of 4 November 2026 (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/acts_states/jammu-and-kashmir/2026/Act11of2026JK.pdf
+      quote: shall not be required to obtain any trade license
   Jharkhand:
     law: Jharkhand Shops and Establishments Act, 1953, section 6 (the State rules carry the form)
     source: https://indiacode.gov.in/server/api/core/bitstreams/55c7d0fe-c17c-46a8-805a-a93c845cc0ab/content
@@ -102,10 +107,9 @@ shops:
       source: https://prsindia.org/files/bills_acts/bills_states/maharashtra/2025/Bill89of2025MH.pdf
       quote: less than 20 workers will no longer need a registration certificate from the Facilitator
   Manipur:
-    law: 'Manipur Shops and Establishment Act, 2023 (10 or more workers). A Bill of 2026 accepts registration under any other law: ask whether it has started (copy held by PRS Legislative Research)'
-    source: https://prsindia.org/files/bills_acts/acts_states/manipur/2023/Act9of2023Manipur.pdf
-    quote: employing ten or more workers, shall make an application for
-    page: 6
+    law: 'Manipur Unified (Trade, Shop and Establishment Licensing) Act, 2026: the same single licence covers the shop and the trade (copy held by PRS Legislative Research)'
+    source: https://prsindia.org/files/bills_acts/acts_states/manipur/2026/Act11of2026MN.pdf
+    quote: obtaining a Unified Trade, Shop and Establishment Licence
   Meghalaya:
     law: Meghalaya Shops and Establishments Act, section 3
     source: https://indiacode.gov.in/server/api/core/items/750e71c6-a6e5-43ff-80d4-30b62942d2b4
@@ -192,15 +196,21 @@ trade_licence:
     source: https://indiacode.gov.in/server/api/core/bitstreams/ec00a564-78bf-4d0a-aa2f-23fd91423714/content
     quote: No person shall use or permit to be used
   Bihar:
-    law: Bihar Municipal Act, 2007, section 342 (copy held by IELRC)
+    law: Bihar Municipal Act, 2007, section 342 (copy held by IELRC). Since 16 September 2026 no separate local trade licence is needed for the same activity and place with a valid food licence, or for
+      a non-food business a GST or Udyam registration. Land use, fire, building, sanitation and sign rules stay
     source: https://www.ielrc.org/content/e0715.pdf
     quote: residential purposes mentioned in the Schedule without or otherwise than in conformity with the terms of a licence
+    also:
+    - law: Bihar Ease of Doing Business Act, 2026, in force since 16 September 2026 (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/acts_states/bihar/2026/Act32of2026BR.pdf
+      quote: be deemed sufficient compliance for the activities, establishments
   Chandigarh:
-    law: Punjab Municipal Corporation Act, 1976, extended to Chandigarh by the 1994 Act
+    law: 'Chandigarh has no general trade licence: sections 343 to 346 of the Punjab Municipal Corporation Act were left out when it was extended there. Licences for a few activities remain: ask the corporation'
     source: https://indiacode.gov.in/server/api/core/bitstreams/daf13293-30a6-48d4-89f2-6355a8300d95/content
-    quote: is hereby extended to, and shall be in force in, the Union territory of Chandigarh
+    quote: Omit sections 343 to 346 (both inclusive)
   Chhattisgarh:
-    law: Chhattisgarh Municipal Corporation Act, 1956
+    law: 'Chhattisgarh Municipal Corporation Act, 1956, with the trade licence Rules of 7 November 2025. A change of 25 June 2026 is reported to free 43 kinds of business that hold their own registration
+      (shops, food, drugs, factory) from the licence and its renewal, with the city registration fee still paid: ask the city for the list'
     source: https://indiacode.gov.in/server/api/core/bitstreams/c215f9bd-c71b-416b-b699-a8864555a159/content
     quote: No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity
   Dadra and Nagar Haveli and Daman and Diu:
@@ -208,37 +218,61 @@ trade_licence:
     source: https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content
     quote: except under and in accordance with the conditions of a licence granted under the provisions of the bye-laws
   Delhi:
-    law: New Delhi Municipal Council Act, 1994 (the city corporation has its own like section 417)
+    law: New Delhi Municipal Council Act, 1994 (the city corporation has its own like section 417). Since 2026 a valid food licence counts as the health trade licence for a food business in both areas,
+      and in the corporation area its fee is still paid. Hotels, gyms, spas, salons and pools still need the full licence
     source: https://indiacode.gov.in/server/api/core/bitstreams/6cf3cc7a-27ec-4ab6-aff7-9729393be945/content
     quote: with the terms of a licence granted by the Chairperson in this behalf
+    also:
+    - law: Order of the Municipal Corporation of Delhi, 29 May 2026
+      source: https://mcdonline.nic.in/portal/downloadFile/deregulation_of_health_trade_licence___fssai_registration_license_to_be_treated_as_deemed_health_trade_licence_for_food_businesses_2610061254491049.pdf
+      quote: registration/license shall be treated as Deemed
+      page: 1
   Goa:
-    law: Goa Municipalities Act, 1968
+    law: 'Goa Municipalities Act, 1968. Villages: the panchayat licence is treated as granted if not decided within 7 days, but a place that trades without applying can be sealed'
     source: https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content
     quote: except under and in accordance with the conditions of a licence granted under the provisions of the bye-laws
+    also:
+    - law: 'Villages: change of the Panchayat Raj Act in the Bill of 2025 (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/bills_states/goa/2025/Bill41of2025GA.pdf
+      quote: Sealing of premises carrying on any trade and or occupation without licence
   Gujarat:
     law: 'Gujarat Municipalities Act, 1963, section 221 (city corporations follow the 1949 Act: ask the city)'
     source: https://indiacode.gov.in/server/api/core/bitstreams/447ab9d1-c532-4995-b5af-7c84cd5971ae/content
     quote: any building or place used or intended by any person to be used
   Haryana:
-    law: Haryana Municipal Corporation Act, 1994
+    law: Haryana Municipal Corporation Act, 1994. Since 26 June 2026 meat shops and slaughterhouses need only the food licence, not this one
     source: https://indiacode.gov.in/server/api/core/bitstreams/d0f2ee69-b3a3-40ae-aa1e-f409aeec7967/content
     quote: following purposes without or otherwise than in conformity with the terms of a
+    also:
+    - law: The 2026 Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/haryana/2026/Bill12of2026HR.pdf
+      quote: removing the requirement of trade licenses for slaughterhouses and meat shops
   Himachal Pradesh:
     law: Himachal Pradesh Municipal Corporation Act, 1994
     source: https://indiacode.gov.in/server/api/core/bitstreams/5a3337d3-27f8-4bf2-ba73-cf1ae0fe00c2/content
     quote: No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity
   Jammu and Kashmir:
-    law: Jammu and Kashmir Municipal Corporation Act, 2000
+    law: Jammu and Kashmir Municipal Corporation Act, 2000. Since November 2026 a business with a food licence, a GST registration, or a Udyam or labour code registration needs no separate trade licence
+      from the city. Ask the city to confirm in writing
     source: https://indiacode.gov.in/server/api/core/bitstreams/74731f72-68ad-4fcd-b94c-56ef85dc0db4/content
     quote: No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity
+    also:
+    - law: Jammu and Kashmir Ease of Doing Business Act, 2026, section 24. The government gave it effect by a notification of 4 November 2026 (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/acts_states/jammu-and-kashmir/2026/Act11of2026JK.pdf
+      quote: shall not be required to obtain any trade license
   Jharkhand:
     law: Jharkhand Municipal Act, 2011
     source: https://indiacode.gov.in/server/api/core/bitstreams/25f56509-8560-4182-80dd-6bbf64c31eea/content
     quote: purposes mentioned in the Schedule without or otherwise than in conformity with the terms of a license granted by the Municipal Commissioner
   Karnataka:
-    law: Karnataka Municipal Corporations Act, 1976
+    law: 'Karnataka Municipal Corporations Act, 1976, section 353. It lists the trades. Registered micro, small and medium enterprises are exempted: ask the city to apply it. Bengaluru has 5 corporations
+      under its own 2024 Act since 2025'
     source: https://indiacode.gov.in/server/api/core/bitstreams/7c409b3e-be77-4431-a3b4-4d0b0e85b749/content
     quote: without a licence obtained from the Commissioner and except in accordance
+    also:
+    - law: The exemption, as printed with the Bill of 2025 (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/karnataka/2025/Bill53of2025KA.pdf
+      quote: all Micro, small and Medium Enterprises registered under the Micro, Small and Medium Enterprises Development Act
   Kerala:
     law: Kerala Panchayat Raj Act, 1994, section 232 (copy held by PRS Legislative Research; towns follow section 447 of the Municipality Act)
     source: https://prsindia.org/files/bills_acts/acts_states/kerala/1994/1994KERALA13.pdf
@@ -260,9 +294,10 @@ trade_licence:
       source: https://cdnbbsr.s3waas.gov.in/s36a4cbdaedcbda0fa8ddc7ea32073c475/uploads/2025/02/2025021039910564.pdf
       quote: Certain things not to be kept, and certain trades and operations not to be carried on, without licence
   Manipur:
-    law: Manipur Municipalities Act, 1994
-    source: https://indiacode.gov.in/server/api/core/bitstreams/2092e4ae-70ba-4a3a-be74-7a9b5e7b0fef/content
-    quote: no place shall be used without a licence
+    law: 'Manipur Unified (Trade, Shop and Establishment Licensing) Act, 2026: 1 licence for trade and shop together. A low-risk business gets it at once online. Holders of an old licence move over within
+      1 year (copy held by PRS Legislative Research)'
+    source: https://prsindia.org/files/bills_acts/acts_states/manipur/2026/Act11of2026MN.pdf
+    quote: obtaining a Unified Trade, Shop and Establishment Licence
   Meghalaya:
     law: Meghalaya Municipal Act, 1957 (district councils also license trade by non-tribal persons) (copy held by PRS Legislative Research)
     source: https://prsindia.org/files/bills_acts/acts_states/meghalaya/1957/Act%2015%20of%201957%20Meghalaya.pdf
@@ -272,13 +307,21 @@ trade_licence:
     source: https://prsindia.org/files/bills_acts/acts_states/mizoram/2007/2007Mizoram6.pdf
     quote: Purposes for which places may not be used without licence
   Odisha:
-    law: Odisha Municipal Act, 1950
+    law: 'Odisha Municipal Act, 1950. An Act of October 2026 frees a registered or licensed factory from a separate licence for the same place: it starts on dates the State notifies, so ask'
     source: https://indiacode.gov.in/server/api/core/bitstreams/477ce538-2c18-469b-ab8d-280a125a71b4/content
     quote: places may not be used without licence
+    also:
+    - law: Odisha Jan Vishwas Act, 2026 (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/acts_states/odisha/2026/Act5of2026OD.pdf
+      quote: shall be required to obtain a separate licence under this Act in respect of the same premises
   Puducherry:
-    law: Puducherry Municipalities Act, 1973, Schedule III
+    law: 'Puducherry Municipalities Act, 1973, Schedule III. A Bill of 2025 asks every business for a trade licence, given for up to 5 years: ask whether it has started'
     source: https://indiacode.gov.in/server/api/core/bitstreams/103bb32a-c1d0-41c5-be3e-a87a63c85266/content
     quote: shall be used for any one or more of the purposes specified in Schedule III without the licence of the Commissioner
+    also:
+    - law: The 2025 Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/puducherry/2025/Bill7of2025PD.pdf
+      quote: No business or trade shall be carried on within the jurisdiction of the Municipality without the trade licence
   Punjab:
     law: Punjab Municipal Corporation Act, 1976
     source: https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content
@@ -292,11 +335,20 @@ trade_licence:
     source: https://prsindia.org/files/bills_acts/acts_states/sikkim/2007/2007SK5.pdf
     quote: premises for any of the non-residential purposes mentioned in the Schedule without or otherwise than in conformity
   Tamil Nadu:
-    law: Tamil Nadu Urban Local Bodies Rules, 2023, rule 289
+    law: Tamil Nadu Urban Local Bodies Rules, 2023, rule 289. Since 3 September 2026 a shop registered under the State shops Act needs no separate licence for the same place and trade, and a licence runs
+      10 years
     source: https://tnurbantree.tn.gov.in/sivagangai/wp-content/uploads/sites/38/2023/07/2023-Service-Rules-404-pages.pdf
     quote: No person shall carry on any trade or business mentioned in Schedules I, II or III
+    also:
+    - law: Change of the Rules, 3 September 2026
+      source: https://www.stationeryprinting.tn.gov.in/extraordinary/2026/374_Ex_III_1a_2026.pdf
+      quote: are exempted from obtaining separate licence under this rule in respect of the same premises
+    - law: 'Villages: section 159 of the Panchayats Act as in the Bill of 2024 (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/bills_states/tamil-nadu/2024/Bill19of2024TN.pdf
+      quote: without a trade licence granted by the executive authority
   Telangana:
-    law: Telangana Municipalities Act, 2019
+    law: 'Telangana Municipalities Act, 2019. In Hyderabad the Core Urban Region Act, 2026 replaced the 1955 city Act on 2 October 2026: read it with the corporation. Its section 60 is reported to ask every
+      business for a trade licence'
     source: https://indiacode.gov.in/server/api/core/bitstreams/0981f9f8-6e27-437b-80fb-fff2017f60c1/content
     quote: no place within the limits of the town shall be used for anyone or more of the purposes specified in the rules
   Tripura:
@@ -312,14 +364,27 @@ trade_licence:
     source: https://indiacode.gov.in/server/api/core/bitstreams/064752d2-7b39-41db-957f-ac0d50c0e464/content
     quote: which may at one time be kept in or upon the same premises without a licence
   West Bengal:
-    law: West Bengal Municipal Corporation Act, 2006, Schedule IV
+    law: 'West Bengal Municipal Corporation Act, 2006, Schedule IV. A Bill passed in December 2026 drops the separate trade licence for a business with a food licence or a GST registration: ask whether
+      it has started'
     source: https://indiacode.gov.in/server/api/core/bitstreams/ab65ef4f-6a89-49dc-bfd3-d03286e9ac8e/content
     quote: No person shall use, or shall permit to be used, any premises for any of
+    also:
+    - law: 'West Bengal Ease of Doing Business Bill, 2026, clause 19, passed on 7 December 2026: ask whether it has started (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/bills_states/west-bengal/2026/Bill35of2026WB.pdf
+      quote: such entities shall not be required to obtain any separate trade license
 fire:
   Andhra Pradesh:
-    law: Andhra Pradesh Fire Service Act, 1999, section 19
+    law: 'Andhra Pradesh Fire Service Act, 1999, sections 13 and 19. Changed since 1 December 2025: listed buildings need a provisional certificate before building and a fire safety certificate before use'
     source: https://indiacode.gov.in/server/api/core/bitstreams/473d8822-8f41-41fb-84a9-5149d6c10eea/content
     quote: shall provide fire safety measures in it and maintain them in good repair and efficient condition at all times
+    also:
+    - law: 'The 2026 Bill: which buildings, and renewal (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/bills_states/andhra-pradesh/2026/Bill12of2026AP.pdf
+      quote: the builder/occupier shall apply for Fire Safety Certificate
+    - law: 'Act 24 of 2026 changes the list and the times again, once notified: ask (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/2026/Act24of2026AP.pdf
+      quote: floor area exceeds 500 square meters on any one or more floors
+      page: 4
   Arunachal Pradesh:
     law: 'Arunachal Pradesh Fire and Emergency Services Act, 2026 (new: ask whether each part has started) (copy held by PRS Legislative Research)'
     source: https://prsindia.org/files/bills_acts/acts_states/arunachal-pradesh/2026/Act12of2026AR.pdf
@@ -330,9 +395,13 @@ fire:
     quote: Assam Fire and Emergency Services for grant of Fire Safety Certificate
     page: 14
   Bihar:
-    law: Bihar Fire Service Act, 2014
+    law: 'Bihar Fire Service Act, 2014. An Ordinance of December 2026 brings fire audits and self-certificates, from dates the State notifies: ask which applies'
     source: https://indiacode.gov.in/server/api/core/bitstreams/6571394f-6a1a-49a1-89fd-0315ad98bad2/content
     quote: the owners and occupiers of certain premises and buildings as specified in this behalf to ensure fire prevention and fire safety measures
+    also:
+    - law: The 2026 Ordinance (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/bihar/2026/Ord6of2026BR.pdf
+      quote: shall furnish a self-certification, in the prescribed form
   Chandigarh:
     law: Haryana Fire and Emergency Services Act, 2022 as it applies in Chandigarh
     source: https://indiacode.gov.in/server/api/core/bitstreams/0292dd59-caa9-4706-adc4-b3d2ca644000/content
@@ -395,9 +464,13 @@ fire:
     quote: for issuance of fire plan approval or fire safety certificate
     page: 22
   Maharashtra:
-    law: Maharashtra Fire Prevention and Life Safety Measures Act, 2006, section 3
+    law: 'Maharashtra Fire Prevention and Life Safety Measures Act, 2006, section 3. A Bill of December 2026 brings its own list of building types: ask whether it has started'
     source: https://indiacode.gov.in/server/api/core/bitstreams/4081d7a7-4a33-4ee7-bf88-ab7661f8c568/content
     quote: Owners or occupiers’ liability to provide for fire prevention and life safety measures
+    also:
+    - law: The 2026 Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/Bill99of2026MH.pdf
+      quote: the type of occupancy of a building shall be determined in accordance with Schedule I-A
   Manipur:
     law: 'Manipur Fire and Emergency Service Act, 2026 (new: ask whether each part has started) (copy held by PRS Legislative Research)'
     source: https://prsindia.org/files/bills_acts/acts_states/manipur/2026/Act9of2026MN.pdf
@@ -430,14 +503,24 @@ fire:
     law: Sikkim Fire and Emergency Services Act, 2023 (copy held by PRS Legislative Research)
     source: https://prsindia.org/files/bills_acts/acts_states/sikkim/2023/ActNo4of2023Sikkim.pdf
     quote: shall provide fire prevention and life safety measures therein
+    also:
+    - law: 'The 2026 Bill: hotels, shops, offices, factories and stores need the certificate, as do buildings above 24 metres. Ask whether it has started (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/bills_states/sikkim/2026/Bill10of2026SK.pdf
+      quote: Special buildings like hotels, educational
+      page: 4
   Tamil Nadu:
     law: Tamil Nadu Fire and Rescue Services Act, 2025, section 24 (copy held by PRS Legislative Research)
     source: https://prsindia.org/files/bills_acts/acts_states/tamil-nadu/2025/Act37of2025TN.pdf
     quote: obtain a fire licence for Category A buildings or a fire safety certificate for Category B buildings
   Telangana:
-    law: Telangana Fire Service Act, 1999, section 19
+    law: 'Telangana Fire Service Act, 1999, section 19. An Ordinance of 19 November 2026 sorts buildings into 3 groups: a no objection certificate, a fire safety certificate, or a self-certificate. Existing
+      buildings in the first 2 groups have 1 year'
     source: https://indiacode.gov.in/server/api/core/bitstreams/c87df5d1-6a72-4053-975d-cea286d2ad89/content
     quote: Owner’s or occupier’s liability to provide for fire prevention and fire safety measures
+    also:
+    - law: The 2026 Ordinance (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/telangana/2026/Ord2of2026TG.pdf
+      quote: being buildings required to submit a Self-Certificate of Fire Safety Compliance
   Tripura:
     law: Tripura Fire and Emergency Services Act, 2022 (copy held by PRS Legislative Research)
     source: https://prsindia.org/files/bills_acts/acts_states/tripura/2022/Act%20No.%207%20of%202022%20Tripura.pdf
@@ -581,9 +664,10 @@ building:
     source: https://www.stationeryprinting.tn.gov.in/extraordinary/2021/48_Ex_III_1a.pdf
     quote: Application for permission for building in Form-B as per
   Telangana:
-    law: Greater Hyderabad Municipal Corporation Act, 1955 (Hyderabad; other towns follow the 2019 Act)
-    source: https://indiacode.gov.in/server/api/core/bitstreams/38c8b6c3-0f36-4ab8-9031-b982a69e4ec4/content
-    quote: Every person who intends to erect a building shall
+    law: 'Telangana Municipalities Act, 2019, sections 174 to 176, for towns outside Hyderabad. In Hyderabad the Core Urban Region Act, 2026 replaced the 1955 city Act on 2 October 2026: read it with the
+      corporation'
+    source: https://indiacode.gov.in/server/api/core/bitstreams/0981f9f8-6e27-437b-80fb-fff2017f60c1/content
+    quote: from the date of issue of the Building permission
   Tripura:
     law: Tripura Building Rules, 2017
     source: https://indiacode.gov.in/server/api/core/bitstreams/cadf9be8-6570-4755-88bb-00379e52b303/content
@@ -614,7 +698,8 @@ alcohol_licence:
     source: https://indiacode.gov.in/server/api/core/bitstreams/82ed1d5d-b356-4897-bf5a-b723c02b9612/content
     quote: shall be sold except under the authority and subject to the terms and conditions of a license granted by the Excise Commissioner
   Assam:
-    law: Assam Excise Act, 2000
+    law: 'Assam Excise Act, 2000. The rules were changed on 9 December 2026. As reported, a restaurant that wants a licence needs at least 50 seats, a permanent building, parking and 2 years of tax returns:
+      ask the Excise office'
     source: https://indiacode.gov.in/server/api/core/bitstreams/50e4607a-2b32-428b-8d1a-5d3349746f8c/content
     quote: No intoxicant shall be sold except under the
   Bihar:
@@ -690,9 +775,13 @@ alcohol_licence:
     source: https://meglaw.gov.in/rules/The_Meghalaya_Excise_Amendment_Rules_1973,1979,1987,1995,2008,2009,2010,2012,2015.pdf
     quote: Licence for the sale of foreign liquor in a
   Mizoram:
-    law: 'Mizoram Liquor (Prohibition) Act, 2019 (changed since: ask what is allowed now) (copy held by PRS Legislative Research)'
+    law: 'Mizoram Liquor (Prohibition) Act, 2019. A Bill of 2025 allows licensed local fruit wine and fruit beer only, and keeps other liquor banned: ask what has started (copy held by PRS Legislative Research)'
     source: https://prsindia.org/files/bills_acts/acts_states/mizoram/2019/Act8of2019Mizoram.pdf
     quote: No person, without licence or permit issued under the provisions of this Act or Rules made thereunder, shall
+    also:
+    - law: The 2025 Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/mizoram/2025/Bill20of2025MZ.pdf
+      quote: produced by licenced winery in Mizoram
   Nagaland:
     law: 'Nagaland Liquor Total Prohibition Act, 1989: sale is BANNED'
     source: https://indiacode.gov.in/server/api/core/bitstreams/426df300-1dd0-4fa6-8fe1-fa1b7a9db4b0/content
@@ -782,6 +871,10 @@ outdoor_ads:
     law: Goa Prevention of Defacement of Property Act, 1988 (the municipality or panchayat gives the permission for a board)
     source: https://indiacode.gov.in/server/api/core/bitstreams/f8d48a3a-6362-465e-8fc6-0809f79b607c/content
     quote: defaces any property in public view by defacing
+    also:
+    - law: 'Goa Hoardings (Regulation and Control) Act, 2025: permission for each hoarding, permanent 5 years, temporary 1 year. Ask whether it has started (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/acts_states/goa/2025/Act29of2025GA.pdf
+      quote: shall erect, construct or place a hoarding, both temporary and permanent, without the written permission
   Gujarat:
     law: 'Gujarat Municipalities Act, 1963 (city corporations follow the 1949 Act: ask the city)'
     source: https://indiacode.gov.in/server/api/core/bitstreams/447ab9d1-c532-4995-b5af-7c84cd5971ae/content
@@ -806,6 +899,14 @@ outdoor_ads:
     law: Karnataka Municipal Corporations Act, 1976, section 135
     source: https://indiacode.gov.in/server/api/core/bitstreams/7c409b3e-be77-4431-a3b4-4d0b0e85b749/content
     quote: Prohibition of advertisements without written permission of Commissioner
+    also:
+    - law: 'Bengaluru: Greater Bengaluru Governance Act, 2024, section 161 (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/acts_states/karnataka/2025/Act36of2025KA.pdf
+      quote: Prohibition of advertisements without permission of the Commissioner
+  Kerala:
+    law: 'Kerala Municipality Act, 1994, as changed by a Bill of 2025: boards, hoardings and banners in or over a public place or street (copy held by PRS Legislative Research)'
+    source: https://prsindia.org/files/bills_acts/bills_states/kerala/2025/Bill275of2025KL.pdf
+    quote: shall obtain permission in writing from the Secretary by remitting the fee
   Ladakh:
     law: Jammu and Kashmir Municipal Act, 2000 as it applies in Ladakh, section 192
     source: https://indiacode.gov.in/server/api/core/bitstreams/585c1a37-ec4f-4303-8c53-cb451e573b8f/content
@@ -835,6 +936,11 @@ outdoor_ads:
     law: Odisha Municipal Act, 1950 (the municipality's own bye-laws set the permission)
     source: https://indiacode.gov.in/server/api/core/bitstreams/477ce538-2c18-469b-ab8d-280a125a71b4/content
     quote: for the prohibition and regulation of advertisements in public roads or parks
+    also:
+    - law: 'City corporations: an Act of October 2026 frees an ordinary name board at your own place, once notified. Hoardings, roof signs and digital screens still need permission (copy held by PRS Legislative
+        Research)'
+      source: https://prsindia.org/files/bills_acts/acts_states/odisha/2026/Act5of2026OD.pdf
+      quote: for erecting or displaying a name board or sign at the premises of their establishment
   Puducherry:
     law: Puducherry Municipalities Act, 1973, section 153
     source: https://indiacode.gov.in/server/api/core/bitstreams/103bb32a-c1d0-41c5-be3e-a87a63c85266/content
@@ -855,10 +961,14 @@ outdoor_ads:
     law: Tamil Nadu Urban Local Bodies Rules, 2023
     source: https://tnurbantree.tn.gov.in/sivagangai/wp-content/uploads/sites/38/2023/07/2023-Service-Rules-404-pages.pdf
     quote: The licence to erect hoardings granted under
+    also:
+    - law: 'Villages: the Panchayats Act as in the Bill of 2025 (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/bills_states/tamil-nadu/2025/Bill15of2025TN.pdf
+      quote: Every person who intends to erect hoarding at any place in a panchayat village shall register his name
   Telangana:
-    law: Greater Hyderabad Municipal Corporation Act, 1955 (Hyderabad; other towns follow the 2019 Act)
-    source: https://indiacode.gov.in/server/api/core/bitstreams/38c8b6c3-0f36-4ab8-9031-b982a69e4ec4/content
-    quote: erect, exhibit, fix or retain any
+    law: 'Telangana Municipalities Act, 2019, for towns outside Hyderabad. In Hyderabad the Core Urban Region Act, 2026 replaced the 1955 city Act on 2 October 2026: read it with the corporation'
+    source: https://indiacode.gov.in/server/api/core/bitstreams/0981f9f8-6e27-437b-80fb-fff2017f60c1/content
+    quote: The Commissioner shall remove unauthorized advertisement hoardings erected, exhibited or fixed or retained upon
   Tripura:
     law: Tripura Municipal Act, 1994
     source: https://indiacode.gov.in/server/api/core/bitstreams/70c19afd-9a6e-4cbb-b00d-153f599ff906/content
@@ -867,6 +977,10 @@ outdoor_ads:
     law: Uttar Pradesh Municipal Corporation Act, 1959, section 193
     source: https://indiacode.gov.in/server/api/core/items/6158ec3d-1a93-4447-b69f-0cf2e7dfe1a6
     quote: erected, exhibited, fixed or retained upon or over any land, building, wall, hoarding or structure within the City
+    also:
+    - law: 'Change of 22 September 2025: a hoarding permission may now run up to 15 years, not 2 (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/bills_states/uttar-pradesh/2025/Bill83-2025UP.pdf
+      quote: fifteen years from the date of such permission or renewal
   Uttarakhand:
     law: Uttar Pradesh Municipal Corporation Act, 1959 as it applies in Uttarakhand, section 193
     source: https://indiacode.gov.in/server/api/core/bitstreams/064752d2-7b39-41db-957f-ac0d50c0e464/content
@@ -885,9 +999,13 @@ eating_house:
     source: https://prsindia.org/files/bills_acts/acts_states/assam/2022/ActNo.8of2022Assam.pdf
     quote: houses, hotels, theatres, cinema-houses and places of public amusement
   Bihar:
-    law: Bihar Municipal Act, 2007 (copy held by IELRC)
+    law: Bihar Municipal Act, 2007 (copy held by IELRC). Since 16 September 2026 a valid food licence stands in for a separate eating house, restaurant or hotel licence from the city
     source: https://www.ielrc.org/content/e0715.pdf
     quote: goods transport depots, eating-houses, lodging
+    also:
+    - law: Bihar Ease of Doing Business Act, 2026, in force since 16 September 2026 (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/acts_states/bihar/2026/Act32of2026BR.pdf
+      quote: be deemed sufficient compliance for the activities, establishments
   Chhattisgarh:
     law: Chhattisgarh Municipalities Act, 1961
     source: https://indiacode.gov.in/server/api/core/bitstreams/8147f360-4eb6-436c-b8d5-d4664c6589cd/content
@@ -897,9 +1015,15 @@ eating_house:
     source: https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content
     quote: restaurant, dining-saloon, refreshment room or for a like purpose
   Delhi:
-    law: Delhi Municipal Corporation Act, 1957
+    law: Delhi Municipal Corporation Act, 1957. The separate police registration of eating houses ended in June 2025. Since 29 May 2026 a valid food licence counts as the city health licence, with the city
+      fee still paid
     source: https://indiacode.gov.in/server/api/core/bitstreams/ea6bbfc6-604c-490c-9395-d5c1c502725a/content
     quote: keep any eating house, lodging house, hotel, boarding house
+    also:
+    - law: Order of the Municipal Corporation of Delhi, 29 May 2026
+      source: https://mcdonline.nic.in/portal/downloadFile/deregulation_of_health_trade_licence___fssai_registration_license_to_be_treated_as_deemed_health_trade_licence_for_food_businesses_2610061254491049.pdf
+      quote: registration/license shall be treated as Deemed
+      page: 1
   Goa:
     law: Goa Municipalities Act, 1968
     source: https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content
@@ -917,9 +1041,13 @@ eating_house:
     source: https://indiacode.gov.in/server/api/core/bitstreams/5a3337d3-27f8-4bf2-ba73-cf1ae0fe00c2/content
     quote: keep any eating house, lodging house, hotel, boarding houses
   Jammu and Kashmir:
-    law: Jammu and Kashmir Municipal Corporation Act, 2000
+    law: Jammu and Kashmir Municipal Corporation Act, 2000. Since November 2026 a food licence stands in for a separate eating house or restaurant licence from the city
     source: https://indiacode.gov.in/server/api/core/bitstreams/74731f72-68ad-4fcd-b94c-56ef85dc0db4/content
     quote: keep any eating house, lodging house, hotel, boarding house
+    also:
+    - law: Jammu and Kashmir Ease of Doing Business Act, 2026, section 24. The government gave it effect by a notification of 4 November 2026 (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/acts_states/jammu-and-kashmir/2026/Act11of2026JK.pdf
+      quote: shall not be required to obtain any trade license
   Jharkhand:
     law: Jharkhand Municipal Act, 2011
     source: https://indiacode.gov.in/server/api/core/bitstreams/25f56509-8560-4182-80dd-6bbf64c31eea/content
@@ -940,6 +1068,10 @@ eating_house:
     law: Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965 (the Police Act adds its own section 131-A)
     source: https://indiacode.gov.in/server/api/core/bitstreams/3b395335-cd21-44aa-ae4c-8b444577229b/content
     quote: restaurant, dining saloon, refreshment room or for a like purpose
+    also:
+    - law: 'Live music in a hotel, restaurant or bar: a Bill of July 2026 moves it under the bar dance law. Ask before any show (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/bills_states/maharashtra/2026/Bill53of2026MH.pdf
+      quote: performance of singing either individually or in a group with or without playing music
   Manipur:
     law: Manipur Municipalities Act, 1994, section 168
     source: https://indiacode.gov.in/server/api/core/bitstreams/2092e4ae-70ba-4a3a-be74-7a9b5e7b0fef/content
@@ -956,6 +1088,10 @@ eating_house:
     law: Puducherry Municipalities Act, 1973, section 355
     source: https://indiacode.gov.in/server/api/core/bitstreams/103bb32a-c1d0-41c5-be3e-a87a63c85266/content
     quote: licence is for keeping hotels, restaurants, eating-houses
+    also:
+    - law: The 2025 Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/puducherry/2025/Bill7of2025PD.pdf
+      quote: No business or trade shall be carried on within the jurisdiction of the Municipality without the trade licence
   Punjab:
     law: Punjab Municipal Corporation Act, 1976
     source: https://indiacode.gov.in/server/api/core/bitstreams/a4bbf4cf-2158-4458-b5b8-5354f9c4e79f/content
@@ -973,13 +1109,17 @@ eating_house:
     source: https://prsindia.org/files/bills_acts/acts_states/tamil-nadu/1888/1888TN3.pdf
     quote: without obtaining a no objection certificate from the Commissioner
   Telangana:
-    law: Greater Hyderabad Municipal Corporation Act, 1955 (Hyderabad)
-    source: https://indiacode.gov.in/server/api/core/bitstreams/38c8b6c3-0f36-4ab8-9031-b982a69e4ec4/content
-    quote: Keeping of eating-houses
+    law: 'Telangana Municipalities Act, 2019, the trade licence. In Hyderabad the Core Urban Region Act, 2026 replaced the 1955 city Act on 2 October 2026: read it with the corporation'
+    source: https://indiacode.gov.in/server/api/core/bitstreams/0981f9f8-6e27-437b-80fb-fff2017f60c1/content
+    quote: no place within the limits of the town shall be used for anyone or more of the purposes specified in the rules
   West Bengal:
-    law: West Bengal Municipal Corporation Act, 2006, section 304
+    law: 'West Bengal Municipal Corporation Act, 2006, section 304. A Bill passed in December 2026 lets a food licence stand in for it: ask whether it has started'
     source: https://indiacode.gov.in/server/api/core/bitstreams/ab65ef4f-6a89-49dc-bfd3-d03286e9ac8e/content
     quote: not to be kept without licence
+    also:
+    - law: 'West Bengal Ease of Doing Business Bill, 2026, clause 19, passed on 7 December 2026: ask whether it has started (copy held by PRS Legislative Research)'
+      source: https://prsindia.org/files/bills_acts/bills_states/west-bengal/2026/Bill35of2026WB.pdf
+      quote: such entities shall not be required to obtain any separate trade license
 spa_rules:
   Delhi:
     law: Delhi Home Department guidelines of 2021 for spa and massage centres

@@ -196,7 +196,7 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 ### Get the local trade licence
 
 - Applies to: premises
-- Do: Look up this activity in the schedule of the city or town's own law. If it is listed, get the licence for this address before work starts. If it is not listed, keep the municipality or panchayat's written answer. Note the yearly end date.
+- Do: Read the line of the founder's own State first: since 2025 several States accept a food licence, or a GST, Udyam or shop registration, in place of a separate trade licence. If a licence is still needed, look up this activity in the schedule of the city or town's own law and get it for this address before work starts. If none is needed, keep the municipality or panchayat's written answer. Note the yearly end date, if there is one.
 - Papers: trade licence, or the written answer that none is needed
 - Check: the licence names this activity and this address
 - Law: made by each State. Municipality or panchayat. Open [state-trade-licence.md](state-trade-licence.md) and use only the founder's own State. Pages read there: Andaman and Nicobar Islands, Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Ladakh, Madhya Pradesh, Maharashtra, Manipur, Meghalaya, Mizoram, Odisha, Puducherry, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
