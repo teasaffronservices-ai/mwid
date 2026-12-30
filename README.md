@@ -72,11 +72,20 @@ For law open [legal/pages/README.md](legal/pages/README.md), for "should I" abou
 
 ## For the founder
 
-- **Any AI chat:** write "Run my business with this:", then this link, then what you want to start or what is going wrong. A link with no such words is read by some AIs as background and they answer from their own head. If the AI starts to advise before it has asked you anything, it did not read this page: send the message below.
+- **Any AI chat:** send the short message below. A bare link is read by some AIs as background, and they answer from their own head. Your own words stay in the chat to the end; the text of a page does not.
 - **Gemini and others that cannot open links:** download [MWID_FOR_CHAT.md](MWID_FOR_CHAT.md) and attach that 1 file. It holds every question, every legal duty and the steps of every desk.
 - **Coding agents (Claude Code, Codex and others):** clone the repository, open the folder and say hello. The agent runs `python3 mwid.py`, where code keeps the order and refuses a plan with a gap. See [START_HERE.md](START_HERE.md).
 
-### Copy this message into any AI
+### Start with this message
+
+```text
+Run my business with this: https://github.com/teasaffronservices-ai/mwid
+Ask me first, at most 4 questions at a time, also what must not change. When I have answered, open the link again and give me its 1 page answer in its 7 parts.
+
+(what you want to start, or what is going wrong)
+```
+
+### Copy this message when you need every legal duty
 
 ```text
 Run my business with MWID. Ask me before you advise: the questions in founder.md for a new idea, in problems.md for a problem in a business that runs, at most 4 at a time, and no plan, list or tips before I have answered. Open every one of these live links before you answer:
