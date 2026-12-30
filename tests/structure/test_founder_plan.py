@@ -204,9 +204,17 @@ class Problems(unittest.TestCase):
     def test_the_desk_page_of_a_problem_carries_its_questions(self):
         for key, row in problem.book()["problems"].items():
             for desk in row.get("desks", "").split():
-                top = (ROOT / f"desks/pages/{desk}.md").read_text(encoding="utf-8")[:1700]
+                top = (ROOT / f"desks/pages/{desk}.md").read_text(encoding="utf-8")[:1900]
                 for ask in row["ask"]:
                     self.assertIn(ask, top, f"{key}: {desk}")
+
+    def test_the_first_reply_carries_the_form_of_the_answer(self):
+        """A chat app drops page text between replies, so what the AI wrote itself must hold the 7 parts."""
+        told = problem.answering()
+        for name in ("README.md", "desks/pages/problems.md", "desks/pages/sales-and-customers.retention.md"):
+            self.assertIn(told["promise"], (ROOT / name).read_text(encoding="utf-8"), name)
+        for name in ("README.md", "desks/pages/founder.md"):
+            self.assertIn(told["promise_new"], (ROOT / name).read_text(encoding="utf-8"), name)
 
     def test_a_problem_cannot_be_closed_before_the_founder_was_heard(self):
         with TemporaryDirectory() as folder:

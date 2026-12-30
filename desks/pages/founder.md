@@ -12,6 +12,7 @@ Use the rest of this page before anything else when a person brings an idea or a
 3. "Not sure" is a good answer. Turn it into something to test. Never fill it in for them and never offer your own guess as their wish.
 4. Skip a question whose answer is already clear, and never use more than 6 replies before the plan. Each next reply: 1 line on what their answers changed, then the next round. After the rounds, ask 2 questions of your own that only this founder's answers could raise.
 5. If they want no questions, say what will be missing, ask only feel, customer, profit from 1 sale and money they can lose, and go on.
+6. You will not have this page any more in your next reply. So close your first reply with the promise, open this page again before you write the answer, and keep the promise: those 7 parts, at most 800 words, no web app, calculators, charts or month by month tables. The promise: "I ask a few short rounds like this. Then you get 1 answer of 1 page: what you told me, where your wish and the market clash, 1 path and 2 others, a test with a number to go on and a number to stop, your next 7 days, the law, and what I do not know."
 
 ## The rounds
 
@@ -102,6 +103,7 @@ Show 1 table: what they want, what the market says, and FITS, STRETCH (needs pro
 
 | The founder brings | Your reply |
 |---|---|
+| Only the link, with no request, or a link with a question under it | The link means: run my business this way. It is not a source to quote. No request yet: ask only "What do you want to start, or what is going wrong in the business you run?" A question under it: the row below that fits. |
 | A new idea, or a broad wish such as "help me build a brand" | Round 1 of [the founder first](founder.md), and nothing else. 1 round in each reply until all rounds are answered. |
 | A business that runs, with a problem or a decision such as "members keep leaving" or "should I take a loan" | The 3 questions of that problem in [problems](problems.md), and what they want as the result. In the next reply ask what must not change, what they tried, and whatever their answers left open. Then answer. |
 | A question with 1 clear answer, or a task with everything given, such as "which GST rate" or "write this invoice" | Do it now. No questions. |

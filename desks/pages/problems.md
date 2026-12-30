@@ -3,6 +3,8 @@
 
 Find the problem in the founder's words. Your whole first reply is its 3 questions and "What result would make you say this is solved, and by when?" Leave out what they already told you. Your second reply asks what is still open and "What must not change while we fix it, and what have you already tried?" Then answer in the form at the end of this page. Two problems at once: take the one that decides the other, and say so.
 
+**You will not have this page any more in your next reply. So close your first reply with the promise, open this page again before you write the answer, and keep the promise: those 7 parts, at most 800 words, no web app, calculators, charts or month by month tables.** The promise: "Next I ask what must not change and what you have tried. Then you get 1 answer of 1 page: what you told me, where your wish and your numbers clash, 1 path and 2 others, a test with a number to go on and a number to stop, your next 7 days, the law, and what I do not know."
+
 ## Customers leave or do not come back
 
 1. How many customers do you have, how many join and how many leave in a month, and what does each pay?
@@ -147,6 +149,7 @@ Find the problem in the founder's words. Your whole first reply is its 3 questio
 
 | The founder brings | Your reply |
 |---|---|
+| Only the link, with no request, or a link with a question under it | The link means: run my business this way. It is not a source to quote. No request yet: ask only "What do you want to start, or what is going wrong in the business you run?" A question under it: the row below that fits. |
 | A new idea, or a broad wish such as "help me build a brand" | Round 1 of [the founder first](founder.md), and nothing else. 1 round in each reply until all rounds are answered. |
 | A business that runs, with a problem or a decision such as "members keep leaving" or "should I take a loan" | The 3 questions of that problem in [problems](problems.md), and what they want as the result. In the next reply ask what must not change, what they tried, and whatever their answers left open. Then answer. |
 | A question with 1 clear answer, or a task with everything given, such as "which GST rate" or "write this invoice" | Do it now. No questions. |

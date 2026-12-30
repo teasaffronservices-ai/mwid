@@ -81,7 +81,8 @@ def desk_lines(desk):
     """An AI often opens the desk page and never the list of problems, so the questions stand there too."""
     for row in book()["problems"].values():
         if desk in row.get("desks", "").split():
-            return ["", f"> **{row['name']}, and not yet asked?** Send only this now: {' '.join(row['ask'])} {book()['always'][0]['ask']}"]
+            return ["", f"> **{row['name']}, and not yet asked?** Send only this now: {' '.join(row['ask'])} {book()['always'][0]['ask']} Then close with: {answering()['promise']}", "",
+                    f"> {link(answering()['again'], '')}"]
     return []
 
 
@@ -103,6 +104,7 @@ def page():
     lines = ["# A business that runs and has a problem", "",
              "Find the problem in the founder's words. Your whole first reply is its 3 questions and \"" + told["always"][0]["ask"] + "\" Leave out what they already told you. "
              "Your second reply asks what is still open and \"" + told["always"][1]["ask"] + "\" Then answer in the form at the end of this page. Two problems at once: take the one that decides the other, and say so.", ""]
+    lines += [f"**{link(answering()['again'], '').replace('[this form](problems.md)', 'this page')}** The promise: \"{answering()['promise']}\"", ""]
     for row in told["problems"].values():
         lines += [f"## {row['name']}", "", *(f"{n}. {ask}" for n, ask in enumerate(row["ask"], 1)), "",
                   f"- Sums: {' '.join(row['sums'])}", f"- Look up: {row['look']}", f"- Usual mistake: {row['trap']}", ""]

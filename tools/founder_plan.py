@@ -485,7 +485,8 @@ def page():
              "2. Put the questions in the words of their business. Leave out what they already told you.",
              "3. \"Not sure\" is a good answer. Turn it into something to test. Never fill it in for them and never offer your own guess as their wish.",
              "4. Skip a question whose answer is already clear, and never use more than 6 replies before the plan. Each next reply: 1 line on what their answers changed, then the next round. After the rounds, ask 2 questions of your own that only this founder's answers could raise.",
-             "5. If they want no questions, say what will be missing, ask only feel, customer, profit from 1 sale and money they can lose, and go on.", "",
+             "5. If they want no questions, say what will be missing, ask only feel, customer, profit from 1 sale and money they can lose, and go on.",
+             f"6. {problem.answering()['again'].replace('[this form](PROBLEMS)', 'this page')} The promise: \"{problem.answering()['promise_new']}\"", "",
              "## The rounds", ""]
     trade_round = ["### This trade", "", "Ask the 3 questions of the first line that fits. The word in brackets is what 1 sale is called.", ""]
     trade_round += [f"- {g['fact'].replace('_', ' ')} ({g['unit']}): " + " ".join(q["ask"] for q in g["questions"]) for g in told["trades"]]
