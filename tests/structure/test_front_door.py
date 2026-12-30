@@ -202,7 +202,7 @@ class FrontDoor(unittest.TestCase):
                 {"rule": "Books", "state": "to_read", "hold": True, "why": "due", "source": OFFICIAL, "file": "x"}]}
             out, err = io.StringIO(), io.StringIO()
             with patch.object(mwid, "COMPANY", folder / "company.json"), patch.object(mwid, "OWN", folder / "own.yaml"), \
-                    patch.object(mwid.legal, "STATE", folder / "legal.json"), \
+                    patch.object(mwid.legal, "STATE", folder / "legal.json"), patch.object(mwid.founder_plan, "FILE", folder / "plan.json"), \
                     patch.object(work, "FILE", folder / "work.jsonl"), patch.object(mwid, "log"), \
                     patch.object(mwid, "newer_copy", return_value=None), \
                     patch.object(refresh_rules, "load_report", return_value=None), \
@@ -213,6 +213,10 @@ class FrontDoor(unittest.TestCase):
                 read.assert_not_called()
                 self.assertIn("STEP 1", out.getvalue())
                 self.assertEqual(mwid.main(["begin", "--doing", "I repair bicycles at home", "--stage", "idea"]), 0)
+                read.assert_not_called()
+                self.assertIn("How should people feel", out.getvalue())
+                self.assertEqual(mwid.main(["plan", "later", "--why", "wants the law first"]), 0)
+                self.assertEqual(mwid.main([]), 0)
                 read.assert_called_once()
                 self.assertEqual(mwid.main(["ask", "File my GST return", "--task", "3"]), 0)
                 self.assertEqual(read.call_count, 2)

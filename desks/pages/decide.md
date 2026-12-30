@@ -8,7 +8,7 @@ Use only the founder's numbers. A missing number is a question, never a guess. S
 3. **Year** = what 1 sale leaves x sales in an active month x active months, less fixed costs x 12. Count the months with no sales.
 4. **Break-even** = fixed costs of the year / what 1 sale leaves. Compare it with today's sales.
 5. **Cash life** = free cash after money already due / monthly loss. Do it for today and for the plan.
-6. **The plan** = the same sums with its extra cost and expected sales, and once more with today's sales only. Without proof of the extra sales, the second one decides.
+6. **The plan** = the same sums with its extra cost, what it saves on each sale and the expected sales, and once more with today's sales only. Without proof of the extra sales, the second one decides.
 7. **Money already due** (wages, suppliers, tax, refunds) comes first. If it is more than the cash: STOP growth, discounts and new leases.
 8. **Money customers paid ahead** is work or a refund you owe. It is not profit and not free cash.
 9. **Money given for a purpose**: received, less spent on it, must still be in the bank. Work out cost per unit bought, units still missing, and money needed for them. Do not use it for losses or for another company you control without the lender's written consent.

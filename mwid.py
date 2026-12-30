@@ -33,6 +33,7 @@ try:
     import desk
     import deskwork
     import flow
+    import founder_plan
     import legal
     import new_laws
     import onboarding
@@ -219,6 +220,9 @@ def show(company, report):
     show_new_laws(duties)
     if held or tasks or stops:
         print("Until these are settled: prepare drafts, but do not file, pay, publish or start selling on them.")
+    wanted = founder_plan.load()
+    print("\nTHE FOUNDER'S PLAN")
+    founder_plan.show(wanted, company)
     print(f"\nASK THE FOUNDER: {ask[0]}\n  then: {ask[1]}" if ask else "\nASK THE FOUNDER: nothing now.")
     print(f"\nDO YOURSELF: {do[0]}\n  then: {do[1]}" if do else "\nDO YOURSELF: every rule is settled for today.")
     print("\nOPEN WORK:\n" + work.brief(work.FILE))
@@ -288,6 +292,7 @@ def build_parser():
     rule.add_argument("status", choices=own_rules.STATUSES)
     for name in ("rule", "source", "quote", "next-check", "evidence"):
         rule.add_argument(f"--{name}")
+    commands.add_parser("plan", add_help=False, help="what the founder wants, the market, and the plan closest to it")
     commands.add_parser("read", add_help=False)
     commands.add_parser("legal", add_help=False)
     commands.add_parser("decide", add_help=False, help="should I grow, borrow, hire, buy or raise money?")
@@ -444,6 +449,12 @@ def run(args, company):
         print(f"Next, step {left[0]['n']}: {left[0]['step']}" if left else
               f"Every step is answered. Close it: python3 mwid.py finish {args.id} --proof \"...\"")
         return 0
+    wanted = founder_plan.load()
+    if args.command in (None, "begin", "fact", "answer") and founder_plan.stage(wanted, company) in ("ask", "own"):
+        print(f"Business: {company['doing']} ({company['stage']})\n")
+        founder_plan.show(wanted, company)
+        print("\nThe rules for this business are read as soon as the founder has been heard, or on any request: python3 mwid.py ask \"...\"")
+        return 0
     report = refresh(company, force=args.command == "refresh")
     if args.command == "rules":
         print(refresh_rules.summary(report))
@@ -516,12 +527,14 @@ def main(argv=None):
         return refresh_rules.main(argv)
     if argv[:1] == ["decide"]:
         return decide.main(argv[1:])
-    args = None if argv[:1] == ["legal"] else build_parser().parse_args(argv)
+    args = None if argv[:1] in (["legal"], ["plan"]) else build_parser().parse_args(argv)
     try:
         if args is None:
             company = load()
             if company is None:
                 return run(build_parser().parse_args([]), None)
+            if argv[0] == "plan":
+                return founder_plan.main(argv[1:], company)
             code = legal.main(argv[1:])
             sync(company)
             return code

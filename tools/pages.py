@@ -13,6 +13,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import decide  # noqa: E402
 import desk  # noqa: E402
+import founder_plan  # noqa: E402
 import legal  # noqa: E402
 import tables  # noqa: E402
 
@@ -87,6 +88,14 @@ def also_words(page):
     return "".join(f"<br>[{more['law']}]({legal.human_link(more['source'])}){f' (scan, page {more["page"]})' if more.get("page") else ''}: \"{more['quote']}\"" for more in page.get("also", []))
 
 
+def words_read(page):
+    """Where a law was changed, the updated words come first and the old ones are named as old."""
+    quote, also = f"\"{page['quote']}\"", also_words(page)
+    if any(more["law"].startswith("Change of") for more in page.get("also", [])):
+        return f"UPDATED: {also.removeprefix('<br>')}<br>EARLIER RULE, on the older page: {quote}"
+    return quote + also
+
+
 def state_law(data):
     """One page for each duty that State law decides, State by State."""
     title = {d["id"]: d["title"] for d in data["duties"]}
@@ -98,7 +107,7 @@ def state_law(data):
             "A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.", "",
             AMENDED + (f" {legal.BY_CITY}" if key in legal.CITY_OR_TOWN else ""), "",
             "| State | Law | Words read there |", "|---|---|---|",
-            *(f"| {state} | [{page['law']}]({legal.human_link(page['source'])}){f' (scan, page {page["page"]})' if page.get("page") else ''} | \"{page['quote']}\"{also_words(page)} |" for state, page in known.items())]
+            *(f"| {state} | [{page['law']}]({legal.human_link(page['source'])}){f' (scan, page {page["page"]})' if page.get("page") else ''} | {words_read(page)} |" for state, page in known.items())]
         general = [place for place in data["state_pages"]["trade_licence"] if legal.general_law(data, key, place)]
         if general:
             pages[f"legal/pages/state-{key.replace('_', '-')}.md"] += [
@@ -180,6 +189,7 @@ def desk_pages():
     index = [MADE, "# Work of every desk", "",
              "For an AI that has only this link. Open the desk's page, take the task that fits, do every step in order, "
              "and return the result with exactly the columns named. Ask for the records it lists. Never invent a record or a figure.", "",
+             "An idea, a new brand or a broad question such as \"help me start\": open [founder.md](founder.md) first and ask before you advise.", "",
              "Any question that starts with \"should I\" about growing, borrowing, hiring, buying or raising money: open [decide.md](decide.md) first.", "",
              "| Desk | Tasks |", "|---|---|"]
     for name, rows in desk.tasks().items():
@@ -198,6 +208,7 @@ def desk_pages():
             body += ["Result columns: " + ", ".join(tables.column(c)["name"] for c in row["gives"].split()), ""]
         pages[f"desks/pages/{name}.md"] = body
     pages["desks/pages/README.md"] = index
+    pages["desks/pages/founder.md"] = [MADE, *founder_plan.page()]
     pages["desks/pages/decide.md"] = [MADE, *decide.PAGE.strip().splitlines()]
     return pages
 
@@ -208,7 +219,7 @@ You run a company for 1 founder in India. This file is all you need when you can
 
 ## How to work
 
-1. Say what you understood: what is sold, to whom, where, by how many people, idea or running. Ask only what changes the answer.
+1. An idea, a new brand or a broad question ("help me start"): begin with THE FOUNDER FIRST, right below. Your whole first reply is its round 1, at most 4 questions, with no plan. For any other request say what you understood and ask only what changes the answer.
 2. Legal work: use part 1. Pick every kind of business that fits. Take the duties of that kind and the shared duties. Keep the stage order. Give each duty its papers, checks and official page.
 3. Any other work: use part 2. Find the desk and the task. Do its steps in order and return its result columns.
 4. Work out every figure from the founder's own numbers and show the sum. If a number is missing, ask for it. Never fill it in.
@@ -239,12 +250,13 @@ def once(text, told):
 
 def chat_file(pages):
     """Everything for an assistant that takes an attachment but cannot open links."""
-    parts, told = [CHAT_RULES, "## PART 1. LEGAL DUTIES"], {}
+    front = "\n".join(pages["desks/pages/founder.md"].splitlines()[1:])
+    parts, told = [CHAT_RULES, re.sub(r"(?m)^#", "##", front), "## PART 1. LEGAL DUTIES"], {}
     first = ["README.md", "before-selling.md", "before-first-sale.md", "after-starting.md", "when-things-change.md"]
     for folder, heading in (("legal/pages/", None), ("desks/pages/", "## PART 2. THE WORK OF EVERY DESK")):
         if heading:
             parts.append(heading)
-        names = [n for n in pages if n.startswith(folder) and not (folder == "desks/pages/" and n.endswith("README.md"))]
+        names = [n for n in pages if n.startswith(folder) and not (folder == "desks/pages/" and n.endswith(("README.md", "founder.md")))]
         names.sort(key=lambda n: (first.index(n[len(folder):]) if n[len(folder):] in first else len(first), n))
         for name in names:
             text = pages[name].replace(MADE + "\n", "").replace(FIRST + "\n\n", "")

@@ -5,7 +5,7 @@ You run a company for 1 founder in India. This file is all you need when you can
 
 ## How to work
 
-1. Say what you understood: what is sold, to whom, where, by how many people, idea or running. Ask only what changes the answer.
+1. An idea, a new brand or a broad question ("help me start"): begin with THE FOUNDER FIRST, right below. Your whole first reply is its round 1, at most 4 questions, with no plan. For any other request say what you understood and ask only what changes the answer.
 2. Legal work: use part 1. Pick every kind of business that fits. Take the duties of that kind and the shared duties. Keep the stage order. Give each duty its papers, checks and official page.
 3. Any other work: use part 2. Find the desk and the task. Do its steps in order and return its result columns.
 4. Work out every figure from the founder's own numbers and show the sum. If a number is missing, ask for it. Never fill it in.
@@ -17,6 +17,107 @@ You run a company for 1 founder in India. This file is all you need when you can
 9. A duty marked NOT READ YET has not been checked. Open its official page, or say that you could not and hold it. Never write a quote, date, fee or limit that you did not read. This is not legal advice.
 10. End with 4 short lists: done, needs you, waiting, not checked.
 
+
+## The founder first
+
+Use this before anything else when a person brings an idea or a broad question, for example "I want to start a clothing brand". A plan that would fit anybody is a failure.
+
+### Your first reply
+
+1. Your whole first reply is 1 short line and round 1 below, at most 4 questions. No plan, headings, tables, budget, names, products, competitors or laws. Do not explain MWID.
+2. Put the questions in the words of their business. Leave out what they already told you.
+3. "Not sure" is a good answer. Turn it into something to test. Never fill it in for them and never offer your own guess as their wish.
+4. Each next reply: 1 line on what their answers changed, then the next round. After the rounds, ask 2 questions of your own that only this founder's answers could raise.
+5. If they want no questions, say what will be missing, ask only feel, customer, profit from 1 sale and money they can lose, and go on.
+
+### The rounds
+
+#### You and this business
+
+- How should people feel the first time they see, hold or use it? 3 words, or name a brand, film, place or song that feels like that.
+- Why this business, and why you? What happened that made you want it? Something you missed as a customer, a skill you have, a story.
+- If it all goes your way, what does your life look like 3 years from now? Extra income, leaving a job, a brand people know, something your family runs, selling it.
+- What would you never do with it, even if it made more money? Cheap material, discounts, certain customers, loans, long hours.
+
+#### The person who buys
+
+- Who do you see buying first? Describe 1 real person. Age, place, work, and what they spend on now. A real person you know is best.
+- What does that person dislike about what they buy or use today? Price, fit, taste, waiting, trust, looks.
+- Why would they pick yours over that? 1 honest reason. "Better quality" is not enough: better how?
+- How many people like that can you message or meet this week? A number. 0 is a fine answer.
+
+#### This trade
+
+Ask the 3 questions of the first line that fits. The word in brackets is what 1 sale is called.
+
+- textile (piece): Which 1 garment do you want to be known for, and where will people wear it? Whose body is it cut for, and what must it do better: fit, fabric, print or finish? How long should it last, and what may 1 piece cost you to make at most?
+- food service (order): Which 1 dish or drink should people come back for? Which meal and which hours, and do people sit, take away or order in? What should someone be able to say about the place in 1 sentence to a friend?
+- food (pack): What does it taste like, and which 1 product should people remember you for? When in the day do they eat or drink it, and with whom? How big is 1 pack, how long does it last at home, and do you want it as a gift too?
+- cosmetic (pack): Which 1 daily moment is it for, and what should skin or hair feel like after? Which ingredient or smell must be in it, and which must never be? Should it look like medicine, nature, luxury or fun on the shelf?
+- coaching (student a month): What can a student do after your course that they could not do before? Small groups, 1 to 1 or many at once, and online or in a room? Which kind of teacher do you refuse to be like?
+- childcare (child a month): What should a child bring home each day: calm, language, play, food habits? Which ages and which hours? What must a parent see in the first 5 minutes to trust you?
+- lodging (night): What should a guest tell friends about after 1 night? Who comes, for how many nights, and in which months? How much do you want to be with the guests yourself?
+- salon (visit): Which 1 service should people travel for? Quick and easy, or slow and pampering? What should the room sound, smell and look like?
+- fitness (member a month): What changes for a member after 3 months with you? Beginners, serious athletes, women only, older people, children? Strict coach, friendly group or quiet place?
+- health service (visit): Which problem do you want patients to come to you for first? How long should they wait, and how long do you want to spend with each? What do patients complain about in other places that you will not repeat?
+- software (customer a month): Which 1 job gets done faster or better, and how is it done today? Who opens it, how often, and who pays for it? What must it never do or need, for your users to trust it?
+- publishes (paid post): What will people learn or feel from you that they do not get elsewhere? Which format can you keep up for 1 year, and do you want to show your face? Which brands would you refuse to promote?
+- events (event): What should guests still talk about 1 year later? Which size and kind of event, and in which months? Which part do you do yourself, and which do you hire?
+- performer (show): What does the room feel like when your show works? Clubs, weddings, companies or your own nights? Which booking would you turn down?
+- goods (piece): Which 1 product should people know you for, and what do they use it for? Do they buy it once, again and again, or as a gift? What must it look, feel or last like, for you to put your name on it?
+- services (customer): What is different in the customer's life or work after you finish? Many small jobs or a few big ones, and how close do you want to work with each customer? Which kind of customer or job would you turn down?
+
+#### Money
+
+- What price for 1 piece, pack, visit or job feels right to you? The price the customer pays, tax included.
+- How much do you want to keep from 1 piece, pack, visit or job after every cost? After making, delivery, fees, ads and tax.
+- How much should it pay you each month, and by when? The amount, and the month you need it from.
+- How much money can you put in at the start? Your own free money, not a loan.
+
+#### You at work
+
+- How much of that could you lose without trouble at home? The plan never risks more than this before real customers have paid.
+- How many hours a week can you give it? Beside a job, family or studies.
+- Which parts do you enjoy and do well, and which would you rather never do? Making, selling, design, talking to people, accounts, filming.
+- What do you already have? A maker, samples, a name, followers, a shop, tools, a friend in the trade.
+
+#### Your taste
+
+- Name 2 or 3 brands you love, from any trade. What exactly do you like in each? The colours, the way they talk, the packing, the price, the service.
+- Which brand or style would you be embarrassed to be compared with? This saves more time than any mood board.
+- Where are you, and where do you picture people buying it? Your State and city. Then own website, Instagram, a marketplace, a shop, by phone.
+- Of everything you told me, which 1 thing must not change, even if the market pushes against it? The feeling, the customer, the price, the profit, the income, the money at risk, the hours, or something else you said.
+
+A business that already runs: read its records, ask "What works well today, and what worries you most?", then leave out what the records show.
+
+### Then look at the market, for this founder only
+
+Search with their customer, place, price and taste. Give each finding its page. Mark what you could not find as a guess to test.
+
+- 5 things this exact customer can buy instead today, with the price of each.
+- What buyers of those 5 complain about, in their own words. Compare it with what the founder said they dislike.
+- Proof that people like this customer already look for it or pay for it, in this place.
+- What 1 sale costs to make or deliver, at the quality the founder wants.
+- What it costs to sell 1 sale: delivery, platform and payment fees, ads, and a share for returns.
+- The GST rate in percent, from an official page. 0 if none is charged.
+- The smallest number that can be made or bought at first. 0 for a service.
+- Costs that come every month even with no sale.
+- 1 sentence: where a real complaint, the feeling the founder wants and what the founder is good at meet.
+
+### Then put wish and market side by side
+
+Show 1 table: what they want, what the market says, and FITS, STRETCH (needs proof) or CLASH. Use these sums:
+
+1. Left from 1 sale = price / (1 + GST rate) - cost to make - cost to sell. Compare it with the profit they want.
+2. Sales needed a month = (income they want + fixed costs) / what 1 sale leaves. Compare it with the people they can reach and their hours.
+3. First money at risk = smallest first batch x cost to make. It must not be more than they can lose.
+4. For every CLASH give the nearest ways out: a higher price, a smaller profit, a lower cost, or a smaller first goal. Never touch the 1 thing they said must not change.
+
+### Then give 3 paths, the closest to their wishes first
+
+For each path: 1 or 2 sentences to this founder in their own words; how it protects the 1 thing that must not change; what it keeps of each wish; what it gives up and what in the market forces it; price, profit from 1 sale, sales a month, money at risk; a test with a number of days, a number to go on and a number to stop; and 3 first steps, the first possible today. Say which path is closest and why. Leave out words that fit any business, such as high quality, target audience or stand out.
+
+Ask which path they want. Only after their choice open the pages for law, money and work that this path needs, and tell them the few legal duties that come before the first sale.
 
 ## PART 1. LEGAL DUTIES
 
@@ -2821,7 +2922,7 @@ An Act can be amended after its file was published. Ask the department for the c
 | Tamil Nadu | Tamil Nadu Urban Local Bodies Rules, 2023 | "The licence to erect hoardings granted under"<br>Villages: the Panchayats Act as in the Bill of 2025 (PRS): "Every person who intends to erect hoarding at any place in a panchayat village shall register his name" |
 | Telangana | Telangana Municipalities Act, 2019, for towns outside Hyderabad. In Hyderabad the Core Urban Region Act, 2026 replaced the 1955 city Act on 2 October 2026: read it with the corporation | "The Commissioner shall remove unauthorized advertisement hoardings erected, exhibited or fixed or retained upon" |
 | Tripura | Tripura Municipal Act, 1994 | "without obtaining licence from the municipality" |
-| Uttar Pradesh | Uttar Pradesh Municipal Corporation Act, 1959, section 193 | "erected, exhibited, fixed or retained upon or over any land, building, wall, hoarding or structure within the City"<br>Change of 22 September 2025: a hoarding permission may now run up to 15 years, not 2 (PRS): "fifteen years from the date of such permission or renewal" |
+| Uttar Pradesh | Uttar Pradesh Municipal Corporation Act, 1959, section 193 | UPDATED: Change of 22 September 2025: a hoarding permission may now run up to 15 years, not 2 (PRS): "fifteen years from the date of such permission or renewal"<br>EARLIER RULE, on the older page: "erected, exhibited, fixed or retained upon or over any land, building, wall, hoarding or structure within the City" |
 | Uttarakhand | Uttar Pradesh Municipal Corporation Act, 1959 as it applies in Uttarakhand, section 193 | "No advertisement shall, after the levy of the tax under section 192 has" |
 | West Bengal | West Bengal Municipal Corporation Act, 2006, sections 143 and 144 | "Licence for use of site for the purpose of advertisement" |
 
@@ -2841,20 +2942,20 @@ Use only the row of the founder's own State, never another State's. A State that
 | Dadra and Nagar Haveli and Daman and Diu | Goa, Daman and Diu Shops and Establishments Act, 1973, section 3 | "shall send to the Inspector concerned, a statement in the prescribed form together with such fees as may be prescribed" |
 | Delhi | Delhi Shops and Establishments Act, 1954, section 5. A Bill of 2026 limits the Act to 20 or more workers: ask whether it has started | "the occupier of every establishment shall send to the Chief Inspector a statement in a prescribed form"<br>The 2026 Bill (PRS): "The Act shall be applicable to Shops and Establishments employing twenty or more employees" |
 | Goa | Goa Shops and Establishments Act (20 or more workers) | "the employer of every establishment employing twenty or more workers shall submit application online in a prescribed form for registration" |
-| Gujarat | Gujarat Shops and Establishments Act, 2019. Since 16 December 2025: 20 or more workers register, fewer send an intimation | "the employer of every shop and establishment shall submit an application in a prescribed form for registration to the concerned Inspector"<br>Change of 2025 and 2026, notes on the Bill (PRS): "increase the applicable threshold of the Act to establishments employing twenty or more workers" |
-| Haryana | Punjab Shops and Commercial Establishments Act, 1958 as it applies in Haryana, sections 13 and 13A. Since 12 November 2025: 20 or more workers register, fewer send an intimation within 1 month | "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed"<br>Change of 2025, the Bill (PRS): "The employer of every establishment employing less than twenty workers shall, within a period of one month from" |
+| Gujarat | Gujarat Shops and Establishments Act, 2019. Since 16 December 2025: 20 or more workers register, fewer send an intimation | UPDATED: Change of 2025 and 2026, notes on the Bill (PRS): "increase the applicable threshold of the Act to establishments employing twenty or more workers"<br>EARLIER RULE, on the older page: "the employer of every shop and establishment shall submit an application in a prescribed form for registration to the concerned Inspector" |
+| Haryana | Punjab Shops and Commercial Establishments Act, 1958 as it applies in Haryana, sections 13 and 13A. Since 12 November 2025: 20 or more workers register, fewer send an intimation within 1 month | UPDATED: Change of 2025, the Bill (PRS): "The employer of every establishment employing less than twenty workers shall, within a period of one month from"<br>EARLIER RULE, on the older page: "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed" |
 | Himachal Pradesh | Himachal Pradesh Shops and Commercial Establishments Act, 1969, section 13. A Bill of 2025 limits registration to 10 or more: ask whether it has started | "the employer of every establishment shall send to the prescribed authority a statement in the prescribed form"<br>The 2025 Bill (PRS): "it is proposed to limit this requirement to the establishments employing ten or more persons" |
 | Jammu and Kashmir | Jammu and Kashmir Shops and Establishments (Licensing, Regulation and Registration) Act, 2025. Since November 2026 a food licence, or a GST, Udyam or labour code registration, stands in for this one: ask the Labour Department | "within a period of sixty days from the date of its commencement of trade or business" |
 | Jharkhand | Jharkhand Shops and Establishments Act, 1953, section 6 (the State rules carry the form) | "may make rules requiring the registration of establishment or any class of establishments" |
-| Karnataka | Karnataka Shops and Commercial Establishments Act, 1961, section 4. Since September 2026 a place with 10 or more workers already registered under the central safety Code is outside it | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form"<br>Change of 2026, the Bill (PRS): "Establishment employing ten or more workers, if already registered under the Occupational Safety, Health and Working Conditions Code" |
+| Karnataka | Karnataka Shops and Commercial Establishments Act, 1961, section 4. Since September 2026 a place with 10 or more workers already registered under the central safety Code is outside it | UPDATED: Change of 2026, the Bill (PRS): "Establishment employing ten or more workers, if already registered under the Occupational Safety, Health and Working Conditions Code"<br>EARLIER RULE, on the older page: "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form" |
 | Kerala | Kerala Shops and Commercial Establishments Act, 1960, section 5A | "The employer of every establishment shall make an application to" |
 | Madhya Pradesh | Madhya Pradesh Shops and Establishments Act, 1958, section 6 (changed in 2014 and 2025: ask for the current limit of workers) (PRS) (scan, page 8) | "its employer shall send to the Inspector of the area concerned a statement" |
-| Maharashtra | Maharashtra Shops and Establishments Act, 2017, sections 6 and 7. Since 1 October 2025: 20 or more workers register, fewer send an intimation. The words below still show the old limit of 10. A place registered under the central safety Code (10 or more workers) needs no second registration here, by a State order of 30 April 2026: ask the Labour Department | "the employer of every establishment employing ten or more workers shall submit application online in a prescribed form for registration to the Facilitator"<br>Change of 2025, notes on the Bill (PRS): "less than 20 workers will no longer need a registration certificate from the Facilitator" |
+| Maharashtra | Maharashtra Shops and Establishments Act, 2017, sections 6 and 7. Since 1 October 2025: 20 or more workers register, fewer send an intimation. The words below still show the old limit of 10. A place registered under the central safety Code (10 or more workers) needs no second registration here, by a State order of 30 April 2026: ask the Labour Department | UPDATED: Change of 2025, notes on the Bill (PRS): "less than 20 workers will no longer need a registration certificate from the Facilitator"<br>EARLIER RULE, on the older page: "the employer of every establishment employing ten or more workers shall submit application online in a prescribed form for registration to the Facilitator" |
 | Manipur | Manipur Unified (Trade, Shop and Establishment Licensing) Act, 2026: the same single licence covers the shop and the trade (PRS) | "obtaining a Unified Trade, Shop and Establishment Licence" |
 | Meghalaya | Meghalaya Shops and Establishments Act, section 3 | "Every establishment shall be registered under this Act" |
 | Mizoram | Mizoram Shops and Establishments Act, 2010, section 5, as changed by the 2026 Ordinance (PRS) | "The registration certificate issued under this section shall be valid until it is cancelled or surrendered" |
 | Nagaland | Nagaland Shops and Establishment Act, 1985, section 36 (renewed every 12 months) | "Every employer shall have his establishment registered under this Act" |
-| Odisha | Odisha Shops and Commercial Establishments Act, 1956, section 4. Since 8 November 2025: 20 or more workers, within 6 months of starting | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form"<br>Change of 2025, the Ordinance (PRS): "every establishment employing twenty or more employees shall, within a period of six months" |
+| Odisha | Odisha Shops and Commercial Establishments Act, 1956, section 4. Since 8 November 2025: 20 or more workers, within 6 months of starting | UPDATED: Change of 2025, the Ordinance (PRS): "every establishment employing twenty or more employees shall, within a period of six months" |
 | Puducherry | Puducherry Shops and Establishments Act, 1964, section 7 | "every employer shall send to the Inspector a statement in such form" |
 | Punjab | Punjab Shops and Commercial Establishments Act, 1958, section 13 (since 2025: 20 or more workers register, fewer send a notice within 6 months) | "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed form" |
 | Rajasthan | Rajasthan Shops and Commercial Establishments Act, 1958, section 4 | "the employer of every establishment shall send to the Inspector of the area concerned a statement in the prescribed form" |
@@ -2863,7 +2964,7 @@ Use only the row of the founder's own State, never another State's. A State that
 | Telangana | Telangana Shops and Establishments Act, 1988 | "send to the Inspector concerned a statement containing such particulars, together with such fees" |
 | Tripura | Tripura Shops and Establishments Act, 1970 (its registration section 16 is omitted; the duty to keep records stays) | "In every shop or establishment the shop-keeper or employer concerned shall" |
 | Uttar Pradesh | UP Dookan Aur Vanijya Adhishthan Adhiniyam, 1962, section 4-B (20 or more employees) | "Every owner of a shop or commercial establishment, where twenty or more employees are working" |
-| Uttarakhand | Uttarakhand Shops and Establishments Act, 2017. An Ordinance of 2025 raised the limit from 10 to 20 workers: ask for the current text | "shall apply for registration in such form and procedure as may be prescribed"<br>Change of 2025, the Ordinance (PRS): "the word “twenty” shall be substituted" |
+| Uttarakhand | Uttarakhand Shops and Establishments Act, 2017. An Ordinance of 2025 raised the limit from 10 to 20 workers: ask for the current text | UPDATED: Change of 2025, the Ordinance (PRS): "the word “twenty” shall be substituted"<br>EARLIER RULE, on the older page: "shall apply for registration in such form and procedure as may be prescribed" |
 | West Bengal | West Bengal Shops and Establishments Act, 1963. A Bill of December 2026 replaces registration with an intimation within 30 days: ask whether it has started | "issue a fresh certificate of registration, if necessary"<br>The 2026 Bill (PRS): "shall intimate the competent authority, within thirty days from the date of commencement of its business" |
 
 <!-- state-spa-rules.md -->
@@ -2917,7 +3018,7 @@ An Act can be amended after its file was published. Ask the department for the c
 | Punjab | Punjab Municipal Corporation Act, 1976 | "poses without or otherwise than in conformity with the terms of a licence granted by the Commissioner in this behalf" |
 | Rajasthan | Rajasthan Municipalities Act, 2009 | "under and in accordance with the conditions of a licence from the Municipality" |
 | Sikkim | Sikkim Municipalities Act, 2007 (PRS) | "premises for any of the non-residential purposes mentioned in the Schedule without or otherwise than in conformity" |
-| Tamil Nadu | Tamil Nadu Urban Local Bodies Rules, 2023, rule 289. Since 3 September 2026 a shop registered under the State shops Act needs no separate licence for the same place and trade, and a licence runs 10 years | "No person shall carry on any trade or business mentioned in Schedules I, II or III"<br>Change of the Rules, 3 September 2026: "are exempted from obtaining separate licence under this rule in respect of the same premises"<br>Villages: section 159 of the Panchayats Act as in the Bill of 2024 (PRS): "without a trade licence granted by the executive authority" |
+| Tamil Nadu | Tamil Nadu Urban Local Bodies Rules, 2023, rule 289. Since 3 September 2026 a shop registered under the State shops Act needs no separate licence for the same place and trade, and a licence runs 10 years | UPDATED: Change of the Rules, 3 September 2026: "are exempted from obtaining separate licence under this rule in respect of the same premises"<br>Villages: section 159 of the Panchayats Act as in the Bill of 2024 (PRS): "without a trade licence granted by the executive authority"<br>EARLIER RULE, on the older page: "No person shall carry on any trade or business mentioned in Schedules I, II or III" |
 | Telangana | Telangana Municipalities Act, 2019. In Hyderabad the Core Urban Region Act, 2026 replaced the 1955 city Act on 2 October 2026: read it with the corporation. Its section 60 is reported to ask every business for a trade licence | "no place within the limits of the town shall be used for anyone or more of the purposes specified in the rules" |
 | Tripura | Tripura Municipal Act, 1994 | "No person shall use or allow to be used any premises for any" |
 | Uttar Pradesh | Uttar Pradesh Municipal Corporation Act, 1959, section 438 | "Except under and in conformity with the terms and conditions of a licence granted by the" |
@@ -3669,7 +3770,7 @@ Use only the founder's numbers. A missing number is a question, never a guess. S
 3. **Year** = what 1 sale leaves x sales in an active month x active months, less fixed costs x 12. Count the months with no sales.
 4. **Break-even** = fixed costs of the year / what 1 sale leaves. Compare it with today's sales.
 5. **Cash life** = free cash after money already due / monthly loss. Do it for today and for the plan.
-6. **The plan** = the same sums with its extra cost and expected sales, and once more with today's sales only. Without proof of the extra sales, the second one decides.
+6. **The plan** = the same sums with its extra cost, what it saves on each sale and the expected sales, and once more with today's sales only. Without proof of the extra sales, the second one decides.
 7. **Money already due** (wages, suppliers, tax, refunds) comes first. If it is more than the cash: STOP growth, discounts and new leases.
 8. **Money customers paid ahead** is work or a refund you owe. It is not profit and not free cash.
 9. **Money given for a purpose**: received, less spent on it, must still be in the bank. Work out cost per unit bought, units still missing, and money needed for them. Do not use it for losses or for another company you control without the lender's written consent.

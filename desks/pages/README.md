@@ -3,6 +3,8 @@
 
 For an AI that has only this link. Open the desk's page, take the task that fits, do every step in order, and return the result with exactly the columns named. Ask for the records it lists. Never invent a record or a figure.
 
+An idea, a new brand or a broad question such as "help me start": open [founder.md](founder.md) first and ask before you advise.
+
 Any question that starts with "should I" about growing, borrowing, hiring, buying or raising money: open [decide.md](decide.md) first.
 
 | Desk | Tasks |

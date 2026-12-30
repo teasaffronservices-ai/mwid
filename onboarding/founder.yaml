@@ -1,0 +1,118 @@
+# The founder first. These questions come before any plan, name, product, market advice or list of laws.
+# {unit} becomes the word of the trade: a piece, a pack, a visit. number: how many figures the answer needs.
+# wish: the answer is something the founder wants, so every plan must keep it or say what was given up and why.
+rounds:
+  - name: You and this business
+    questions:
+      - {id: feel, wish: true, ask: "How should people feel the first time they see, hold or use it?", help: "3 words, or name a brand, film, place or song that feels like that."}
+      - {id: why, ask: "Why this business, and why you? What happened that made you want it?", help: "Something you missed as a customer, a skill you have, a story."}
+      - {id: end, wish: true, ask: "If it all goes your way, what does your life look like 3 years from now?", help: "Extra income, leaving a job, a brand people know, something your family runs, selling it."}
+      - {id: never, wish: true, ask: "What would you never do with it, even if it made more money?", help: "Cheap material, discounts, certain customers, loans, long hours."}
+  - name: The person who buys
+    questions:
+      - {id: customer, wish: true, ask: "Who do you see buying first? Describe 1 real person.", help: "Age, place, work, and what they spend on now. A real person you know is best."}
+      - {id: annoyed, ask: "What does that person dislike about what they buy or use today?", help: "Price, fit, taste, waiting, trust, looks."}
+      - {id: choose, ask: "Why would they pick yours over that?", help: "1 honest reason. \"Better quality\" is not enough: better how?"}
+      - {id: reach, number: 1, ask: "How many people like that can you message or meet this week?", help: "A number. 0 is a fine answer."}
+  - name: Money
+    questions:
+      - {id: price, wish: true, number: 1, ask: "What price for 1 {unit} feels right to you?", help: "The price the customer pays, tax included."}
+      - {id: profit_each, wish: true, number: 1, ask: "How much do you want to keep from 1 {unit} after every cost?", help: "After making, delivery, fees, ads and tax."}
+      - {id: income, wish: true, number: 1, ask: "How much should it pay you each month, and by when?", help: "The amount, and the month you need it from."}
+      - {id: money_in, wish: true, number: 1, ask: "How much money can you put in at the start?", help: "Your own free money, not a loan."}
+  - name: You at work
+    questions:
+      - {id: money_lose, wish: true, number: 1, ask: "How much of that could you lose without trouble at home?", help: "The plan never risks more than this before real customers have paid."}
+      - {id: hours, wish: true, number: 1, ask: "How many hours a week can you give it?", help: "Beside a job, family or studies."}
+      - {id: strengths, ask: "Which parts do you enjoy and do well, and which would you rather never do?", help: "Making, selling, design, talking to people, accounts, filming."}
+      - {id: have, ask: "What do you already have?", help: "A maker, samples, a name, followers, a shop, tools, a friend in the trade."}
+  - name: Your taste
+    questions:
+      - {id: love, wish: true, ask: "Name 2 or 3 brands you love, from any trade. What exactly do you like in each?", help: "The colours, the way they talk, the packing, the price, the service."}
+      - {id: hate, wish: true, ask: "Which brand or style would you be embarrassed to be compared with?", help: "This saves more time than any mood board."}
+      - {id: where, wish: true, ask: "Where are you, and where do you picture people buying it?", help: "Your State and city. Then own website, Instagram, a marketplace, a shop, by phone."}
+      - {id: must, ask: "Of everything you told me, which 1 thing must not change, even if the market pushes against it?", help: "The feeling, the customer, the price, the profit, the income, the money at risk, the hours, or something else you said."}
+
+# A business that already runs. Read its records first, then ask only these.
+running:
+  now: {ask: "What works well today, and what worries you most?", help: "1 of each is enough."}
+  skip: [why, annoyed, reach, have, hate, money_in]
+
+# Questions of the trade. The first group whose fact fits this business is used.
+trades:
+  - {fact: textile, unit: piece, questions: [
+      {id: trade_what, ask: "Which 1 garment do you want to be known for, and where will people wear it?"},
+      {id: trade_fit, ask: "Whose body is it cut for, and what must it do better: fit, fabric, print or finish?"},
+      {id: trade_wear, ask: "How long should it last, and what may 1 piece cost you to make at most?"}]}
+  - {fact: food_service, unit: order, questions: [
+      {id: trade_what, ask: "Which 1 dish or drink should people come back for?"},
+      {id: trade_when, ask: "Which meal and which hours, and do people sit, take away or order in?"},
+      {id: trade_wear, ask: "What should someone be able to say about the place in 1 sentence to a friend?"}]}
+  - {fact: food, unit: pack, questions: [
+      {id: trade_what, ask: "What does it taste like, and which 1 product should people remember you for?"},
+      {id: trade_when, ask: "When in the day do they eat or drink it, and with whom?"},
+      {id: trade_wear, ask: "How big is 1 pack, how long does it last at home, and do you want it as a gift too?"}]}
+  - {fact: cosmetic, unit: pack, questions: [
+      {id: trade_what, ask: "Which 1 daily moment is it for, and what should skin or hair feel like after?"},
+      {id: trade_wear, ask: "Which ingredient or smell must be in it, and which must never be?"},
+      {id: trade_when, ask: "Should it look like medicine, nature, luxury or fun on the shelf?"}]}
+  - {fact: coaching, unit: student a month, questions: [
+      {id: trade_what, ask: "What can a student do after your course that they could not do before?"},
+      {id: trade_when, ask: "Small groups, 1 to 1 or many at once, and online or in a room?"},
+      {id: trade_wear, ask: "Which kind of teacher do you refuse to be like?"}]}
+  - {fact: childcare, unit: child a month, questions: [
+      {id: trade_what, ask: "What should a child bring home each day: calm, language, play, food habits?"},
+      {id: trade_when, ask: "Which ages and which hours?"},
+      {id: trade_wear, ask: "What must a parent see in the first 5 minutes to trust you?"}]}
+  - {fact: lodging, unit: night, questions: [
+      {id: trade_what, ask: "What should a guest tell friends about after 1 night?"},
+      {id: trade_when, ask: "Who comes, for how many nights, and in which months?"},
+      {id: trade_wear, ask: "How much do you want to be with the guests yourself?"}]}
+  - {fact: salon, unit: visit, questions: [
+      {id: trade_what, ask: "Which 1 service should people travel for?"},
+      {id: trade_when, ask: "Quick and easy, or slow and pampering?"},
+      {id: trade_wear, ask: "What should the room sound, smell and look like?"}]}
+  - {fact: fitness, unit: member a month, questions: [
+      {id: trade_what, ask: "What changes for a member after 3 months with you?"},
+      {id: trade_when, ask: "Beginners, serious athletes, women only, older people, children?"},
+      {id: trade_wear, ask: "Strict coach, friendly group or quiet place?"}]}
+  - {fact: health_service, unit: visit, questions: [
+      {id: trade_what, ask: "Which problem do you want patients to come to you for first?"},
+      {id: trade_when, ask: "How long should they wait, and how long do you want to spend with each?"},
+      {id: trade_wear, ask: "What do patients complain about in other places that you will not repeat?"}]}
+  - {fact: software, unit: customer a month, questions: [
+      {id: trade_what, ask: "Which 1 job gets done faster or better, and how is it done today?"},
+      {id: trade_when, ask: "Who opens it, how often, and who pays for it?"},
+      {id: trade_wear, ask: "What must it never do or need, for your users to trust it?"}]}
+  - {fact: publishes, unit: paid post, questions: [
+      {id: trade_what, ask: "What will people learn or feel from you that they do not get elsewhere?"},
+      {id: trade_when, ask: "Which format can you keep up for 1 year, and do you want to show your face?"},
+      {id: trade_wear, ask: "Which brands would you refuse to promote?"}]}
+  - {fact: events, unit: event, questions: [
+      {id: trade_what, ask: "What should guests still talk about 1 year later?"},
+      {id: trade_when, ask: "Which size and kind of event, and in which months?"},
+      {id: trade_wear, ask: "Which part do you do yourself, and which do you hire?"}]}
+  - {fact: performer, unit: show, questions: [
+      {id: trade_what, ask: "What does the room feel like when your show works?"},
+      {id: trade_when, ask: "Clubs, weddings, companies or your own nights?"},
+      {id: trade_wear, ask: "Which booking would you turn down?"}]}
+  - {fact: goods, unit: piece, questions: [
+      {id: trade_what, ask: "Which 1 product should people know you for, and what do they use it for?"},
+      {id: trade_when, ask: "Do they buy it once, again and again, or as a gift?"},
+      {id: trade_wear, ask: "What must it look, feel or last like, for you to put your name on it?"}]}
+  - {fact: services, unit: customer, questions: [
+      {id: trade_what, ask: "What is different in the customer's life or work after you finish?"},
+      {id: trade_when, ask: "Many small jobs or a few big ones, and how close do you want to work with each customer?"},
+      {id: trade_wear, ask: "Which kind of customer or job would you turn down?"}]}
+
+# The market, looked up for this founder's answers and nobody else's. Each finding needs a page, or it is marked as a guess to test.
+market:
+  - {id: rivals, prices: 5, sources: 3, find: "5 things this exact customer can buy instead today, with the price of each."}
+  - {id: complaints, sources: 2, find: "What buyers of those 5 complain about, in their own words. Compare it with what the founder said they dislike."}
+  - {id: demand, sources: 1, find: "Proof that people like this customer already look for it or pay for it, in this place."}
+  - {id: cost_each, number: true, sources: 1, find: "What 1 {unit} costs to make or deliver, at the quality the founder wants."}
+  - {id: sell_each, number: true, sources: 1, find: "What it costs to sell 1 {unit}: delivery, platform and payment fees, ads, and a share for returns."}
+  - {id: tax, number: true, sources: 1, find: "The GST rate in percent, from an official page. 0 if none is charged."}
+  - {id: first_batch, number: true, sources: 1, find: "The smallest number that can be made or bought at first. 0 for a service."}
+  - {id: fixed, number: true, sources: 0, find: "Costs that come every month even with no sale."}
+  - {id: gap, sources: 0, find: "1 sentence: where a real complaint, the feeling the founder wants and what the founder is good at meet."}

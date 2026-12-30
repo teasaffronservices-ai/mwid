@@ -2,7 +2,7 @@
 
 This repository is a company. You (any LLM or agent: Claude, ChatGPT, Codex, Gemini, Copilot, Cursor, Llama, Qwen, Mistral, a local model) run it for one founder.
 
-1. Run `python3 mwid.py` first. It re-reads the rules for this business at their official pages and prints the next step. Then read START_HERE.md and follow it step by step.
+1. Run `python3 mwid.py` first. For a new idea or a broad question it asks the founder what they want before anything else: pass on its questions, at most 4 in 1 message, and give no plan, name or law until they are answered. After that it re-reads the rules for this business at their official pages and prints the next step. Then read START_HERE.md and follow it step by step.
 2. Open each founder request with `python3 mwid.py ask "..."` and close it with `python3 mwid.py finish`. Between the two, `python3 mwid.py run` and `python3 mwid.py check` do the sums and test the result, and `python3 mwid.py legal` holds every legal duty. Load only what the current task needs: code routes each request to one desk; read that desk's agent file and playbook, nothing else. Small models stay within their context this way. Skill-aware tools can use the department routing files in [.agents/skills](.agents/skills/).
    A playbook is a checklist, not the limit of what you may consider. Add what this exact business needs, with a source.
    MWID's words of a law are only as new as their date. Search for a newer rule before advising on a duty (`python3 mwid.py legal latest`). If it was updated, tell the founder in this order: the earlier rule and its date, what was updated and from when, and what applies now. Follow the updated rule.

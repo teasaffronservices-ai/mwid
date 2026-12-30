@@ -9,7 +9,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import decide  # noqa: E402
 
 BASE = {"question": "Should I?", "sales_per_active_month": 0, "price": 0, "costs_per_sale": {}, "other_profit_per_active_month": 0, "active_months": 12, "fixed_per_month": 0,
-        "cash": 0, "owed_now": {}, "customers_paid_ahead": 0, "plan_extra_fixed": 0, "plan_sales_times": 1, "plan_sales_proof": "",
+        "cash": 0, "owed_now": {}, "customers_paid_ahead": 0, "plan_extra_fixed": 0, "plan_saves_per_sale": 0, "plan_sales_times": 1, "plan_sales_proof": "",
         "purpose_money": 0, "purpose_spent": 0, "purpose_units_planned": 0, "purpose_units_bought": 0}
 
 
@@ -36,11 +36,22 @@ class Decide(unittest.TestCase):
     def test_a_loan_that_loses_money_is_a_stop_before_the_bank_balance_is_known(self):
         """Live test, 30 Dec 2026: 23,200 a month and an instalment of 28,000."""
         plan = dict(question="Loan?", sales_per_active_month=22, price=3100, costs_per_sale={}, other_profit_per_active_month=33000, active_months=12,
-                    fixed_per_month=78000, plan_extra_fixed=28000, plan_sales_times=1)
+                    fixed_per_month=78000, plan_saves_per_sale=0, plan_extra_fixed=28000, plan_sales_times=1)
         sums, stop = self.early(**plan)
         self.assertEqual(sums["active month"], 23200)
         self.assertIn("loses 57,600", stop)
         self.assertEqual(self.early(**{**plan, "plan_extra_fixed": 10000})[1], "")
+
+    def test_a_machine_that_saves_less_than_its_instalment(self):
+        """Live test, 30 Dec 2026: 5 saved on each of 4,000 pieces against an instalment of 26,000."""
+        given = dict(sales_per_active_month=4000, price=200, costs_per_sale={"material": 70, "courier": 60, "fees": 40}, fixed_per_month=210000, cash=630000,
+                     plan_extra_fixed=26000, plan_saves_per_sale=5)
+        answer, sums, _ = run(**given)
+        self.assertEqual((answer, sums["saved in an active month"], sums["year after the plan, today's sales"] / 12), ("STOP", 20000, -96000))
+        self.assertEqual(sums["sales in a year for the saving to pay the plan's extra cost"] / 12, 5200)
+        self.assertEqual(round(sums["months the cash lasts, plan with today's sales"], 2), 6.56)
+        with self.assertRaisesRegex(ValueError, "cannot save more"):
+            run(**{**given, "plan_saves_per_sale": 171})
 
     def test_half_the_answers_never_give_a_go(self):
         self.assertEqual(self.early(question="Grow?", price=100), ({}, ""))
