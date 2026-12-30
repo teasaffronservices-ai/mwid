@@ -169,6 +169,29 @@ def work_out(v):
     return ("STOP" if stop else "NOT YET" if wait else "GO"), sums, stop + wait
 
 
+REST = {"cash": Decimal(0), "owed_now": {}, "customers_paid_ahead": Decimal(0), "purpose_money": Decimal(0), "purpose_spent": Decimal(0),
+        "purpose_units_planned": Decimal(0), "purpose_units_bought": Decimal(0)}
+
+
+def so_far(v):
+    """With answers still missing: the sums already possible, and every reason to stop that no missing answer can remove."""
+    sums, stop = [], []
+    if "cash" in v and "owed_now" in v:
+        due = sum(v["owed_now"].values())
+        sums.append(("cash after money already due", v["cash"] - due))
+        if due > v["cash"]:
+            stop.append(f"Money already due is {money(due)} and the cash is {money(v['cash'])}: short by {money(due - v['cash'])}. Pay what is due before growth, discounts or new leases.")
+    if "price" in v and "costs_per_sale" in v:
+        left = v["price"] - sum(v["costs_per_sale"].values())
+        if left <= 0:
+            stop.append(f"Each sale loses {money(-left)}. More sales make the loss bigger.")
+    if all(name in v for name in FIELDS if name not in TEXT and name not in REST):
+        _, all_sums, reasons = work_out({**REST, **{k: x for k, x in v.items() if k not in REST}})
+        sums += [row for row in all_sums if "cash" not in row[0]]
+        stop += [r for r in reasons if r.startswith(("Even with", "At this size"))]
+    return sums, stop
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--from", dest="form", type=Path)
@@ -185,7 +208,11 @@ def main(argv=None):
             return 0
         values, missing = read(json.loads(path.read_text(encoding="utf-8")))
         if missing:
-            print("NOT YET. Still to ask the founder, never to guess:\n" + "\n".join(f"  - {q}" for q in missing))
+            sums, stop = so_far(values)
+            print("STOP. No missing answer can change this:\n" + "\n".join(f"  - {r}" for r in stop) + "\n" if stop else "NOT YET.")
+            if sums:
+                print("Sums already possible:\n" + "\n".join(f"  {name}: {money(value)}" for name, value in sums) + "\n")
+            print("Still to ask the founder, never to guess:\n" + "\n".join(f"  - {q}" for q in missing))
             return 1
         answer, sums, reasons = work_out(values)
     except (ValueError, OSError) as error:

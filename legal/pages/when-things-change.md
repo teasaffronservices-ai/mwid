@@ -1,7 +1,7 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Duties any business may meet when it changes, has trouble or closes, stages 10 to 12
 
-Duties here: 8. Stages 6 to 9 are in [after-starting.md](after-starting.md).
+Duties here: 10. Stages 6 to 9 are in [after-starting.md](after-starting.md).
 
 ## 10. When something changes or grows
 
@@ -70,6 +70,15 @@ Duties here: 8. Stages 6 to 9 are in [after-starting.md](after-starting.md).
 - Law: CERT-In Directions of 28 April 2022; Digital Personal Data Protection Act 2023 section 8. CERT-In and the Data Protection Board. [Official page](https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf)
 - Page read 2026-12-30: "to CERT-In within 6 hours of noticing such incidents"
 
+### Act early when the business cannot pay what is due
+
+- Applies to: company or llp
+- Do: When money due is more than the cash, stop new advances, discounts and payments to owners, family and related companies. List who is owed what and since when, and see an insolvency lawyer the same week. A director or partner who saw that failure could not be avoided and did not limit the loss can be made to pay in person.
+- Papers: list of money due with dates; 13 week cash sheet; lawyer's written advice
+- Check: no new customer money is used for old bills; no record is changed or destroyed
+- Law: Insolvency and Bankruptcy Code 2016 section 66. National Company Law Tribunal. [Official page](https://indiacode.gov.in/items/74dc9d2a-ef1f-4bd0-9c3a-06c49c33541b) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/74dc9d2a-ef1f-4bd0-9c3a-06c49c33541b))
+- Page read 2026-12-30: "no reasonable prospect of avoiding the commencement of a corporate insolvency resolution process"
+
 ## 12. When closing or handing over
 
 ### Close or hand over properly
@@ -80,3 +89,13 @@ Duties here: 8. Stages 6 to 9 are in [after-starting.md](after-starting.md).
 - Check: no registration is left running; records have a keeper
 - Law: Each registration's own closing rules. Each issuing authority. [Official page](https://www.india.gov.in/)
 - Good practice, not the wording of a law.
+
+### Give staff and the government notice before closing
+
+- Applies to: staff at least 1
+- Do: Count every worker, contract workers included. With 50 or more in the last 12 months, give the government at least 60 days notice before closing. A worker with 1 year of service gets 1 month notice or pay, and 15 days average pay for each year. Pay every leaver within 2 working days. Large factories need permission first: ask a labour lawyer before a date is told to anyone.
+- Papers: worker list with service; closing notice with receipt; final settlement for each worker
+- Check: the closing date is later than the end of the notice period; every worker is paid before the money goes elsewhere
+- Law: Industrial Relations Code 2020, notice of closure. Labour department. [Official page](https://indiacode.gov.in/items/af0fa07b-18fe-4d3b-b097-6ef2d5c25dd8) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/af0fa07b-18fe-4d3b-b097-6ef2d5c25dd8))
+- Page read 2026-12-30: "at least sixty days before the date on which the intended closure is to become effective"
+- Also: Industrial Relations Code 2020, conditions before retrenchment. [Official page](https://indiacode.gov.in/items/6c1cac45-1cf0-4a1b-b01d-4f99bced04f0) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/6c1cac45-1cf0-4a1b-b01d-4f99bced04f0)): "the worker has been given one month's notice in writing"

@@ -249,7 +249,7 @@
   source: https://www.india.gov.in/
   practice: true
 - id: fire
-  when: food_service | lodging | coaching | childcare | health_service | factory_like | dangerous_goods | events | fitness
+  when: food_service | lodging | coaching | childcare | health_service | factory_like | dangerous_goods | events | fitness | cremation
   stage: place
   title: Get fire safety clearance
   do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work
@@ -643,10 +643,11 @@
   quote: The Clinical Establishments Act provides for registration and regulation of clinical establishments
   seen: '2026-12-29'
 - id: bio_waste
-  when: bio_waste
+  when: bio_waste | vet_service
   stage: place
   title: Get bio-medical waste authorisation
-  do: Every clinic, with beds or without, gets authorisation from the state board. Sign with an approved common treatment facility.
+  do: Every clinic, with beds or without, and every vet service gets authorisation from the state board, or its written answer. Sign with an approved common
+    treatment facility.
   documents:
   - authorisation
   - waste contract
@@ -658,6 +659,10 @@
   source: https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1602353
   quote: is required to take authorization from concerned State Pollution Control Board
   seen: '2026-12-29'
+  also:
+  - law: Bio-Medical Waste Management Rules 2016
+    source: https://indiacode.gov.in/server/api/core/bitstreams/16f4115e-fc14-42d6-a466-b4ed26bc052e/content
+    quote: veterinary institutions, animal houses, pathological laboratories
 - id: profession_reg
   when: professional
   stage: set_up
@@ -1147,7 +1152,9 @@
   when: exports | imports
   stage: product
   title: Check whether the item may cross the border
-  do: Check the tariff code, import or export policy, destination rules, sanctions and quality certificates.
+  do: Check the tariff code, import or export policy, destination rules, sanctions and quality certificates. Food, animal and plant products often need
+    a quarantine or health certificate for each shipment and an approved unit, and a home kitchen may not qualify. Get the importer to send the exact certificate
+    and label words before a batch is made.
   documents:
   - tariff code note
   - permission or certificate, if needed
@@ -1356,7 +1363,8 @@
   stage: first_sale
   title: Set up lawful repeat charges
   do: Take a clear yes and an extra approval step from the customer's bank for the first charge. The bank tells the customer at least 24 hours before each
-    charge. Let the customer change or cancel at any time.
+    charge. Let the customer change or cancel at any time. Above Rs 15,000 most charges need a fresh approval every time. Never charge again for something
+    already paid in advance.
   documents:
   - mandate record
   - reminder message
@@ -1368,6 +1376,10 @@
   source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374
   quote: at least 24 hours prior to the actual charge / debit
   seen: '2026-12-30'
+  also:
+  - law: The same framework, the limit for a charge without a fresh approval
+    source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374
+    quote: per transaction. Transactions above this amount shall be subject to AFA
 - id: user_content
   when: user_content
   stage: first_sale
@@ -1588,8 +1600,9 @@
   when: coaching & premises
   stage: place
   title: Check coaching centre registration
-  do: 'Register each branch. Read the State Act first, then the 2024 central guidelines: minimum age, space, fee by instalment, and refund of unused fees
-    within 10 days.'
+  do: 'Register each branch. Read the State Act first: some are linked here, and several States made new rules in 2026 (Madhya Pradesh gave existing centres
+    90 days from 23 October 2026, as reported in the press). Where the State has none, the 2024 central guidelines are the model: no student below 16 or
+    before the secondary exam, set space and tutor rules, and a pro-rata refund within 10 days.'
   documents:
   - state registration or written answer
   - fee and refund policy
@@ -1597,10 +1610,23 @@
   checks:
   - space per student, exits, fees and refunds are published
   authority: State education department
-  law: Coaching centre guidelines and State law
-  source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298513&reg=48&lang=2
-  quote: specifying conditions and necessary documents for registration
-  seen: '2026-12-29'
+  law: Guidelines for Registration and Regulation of Coaching Centre 2024, and State law
+  source: https://dohe-education.gov.in/static/uploads/2026/07/bfa0f6e58701e2cc628a7abfb74191a6.pdf
+  quote: enroll student below 16 years of age or the student enrolment should be only after secondary school examination
+  seen: '2026-12-30'
+  also:
+  - law: Uttar Pradesh Regulation of Coaching Act 2002 section 7
+    source: https://indiacode.gov.in/server/api/core/items/49f0e1c4-b8df-4dae-9093-99d465c7ce65
+    quote: unless he holds a valid certificate or registration issued under section
+  - law: Rajasthan Coaching Centers (Control and Regulation) Act 2025
+    source: https://indiacode.gov.in/server/api/core/bitstreams/f56a85cd-82f9-4457-bda9-38388f5b8f0f/content
+    quote: no coaching centre shall be established or run without obtaining valid registration certificate
+  - law: Bihar Coaching Institute (Control and Regulation) Act 2010
+    source: https://indiacode.gov.in/server/api/core/bitstreams/88c870f4-1594-4444-8e91-cac13e8c5972/content
+    quote: The tenure of registration shall be for 3 years
+  - law: Meghalaya Registration of Private Coaching Centre Rules 2026
+    source: https://megpns.gov.in/gazette/2026/03/26-03-26-IIA.pdf
+    quote: only with prior registration of such coaching center
 - id: childcare_rules
   when: childcare
   stage: place
@@ -1727,13 +1753,16 @@
   when: drone
   stage: place
   title: Register the drone and pilot
-  do: Register the drone and get its number. Use a pilot with the certificate. Check type certification, the airspace map on the day, and insurance.
+  do: 'Buy only a type-certified model that can still be registered: the aviation regulator has paused registration of models without a type certificate,
+    so ask it before paying for a used one. Register the drone and get its number before any flight. Use a pilot with the certificate. Check the airspace
+    map on the day, and insurance.'
   documents:
   - drone registration
   - pilot certificate
   - flight permission
   - insurance
   checks:
+  - the number is on the drone and on the register before the first flight
   - the zone colour is checked on the day
   authority: DGCA
   law: Drone Rules 2021
@@ -1820,9 +1849,10 @@
   when: borrowed
   stage: set_up
   title: Use borrowed money only for what it was given for
-  do: Write what the loan was sanctioned for, what was bought, and what is left. Get the lender's written consent before any other use, including another
-    company you control.
+  do: Before signing, get the Key Facts Statement with the yearly rate, every charge and the repayment table. Write what the loan was sanctioned for, what
+    was bought, and what is left. Get the lender's written consent before any other use, including another company you control.
   documents:
+  - Key Facts Statement
   - sanction letter
   - use statement with bills
   - lender consent, if the use changes
@@ -1834,6 +1864,10 @@
   source: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13144
   quote: transferring funds availed using credit facility to the subsidiaries / group companies or other entities
   seen: '2026-12-29'
+  also:
+  - law: RBI circular on the Key Facts Statement for loans
+    source: https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0
+    quote: The KFS shall be written in a language understood by such borrowers
 - id: own_dealings
   when: company & related_dealings
   stage: set_up
@@ -1879,8 +1913,9 @@
   when: long_advance
   stage: first_sale
   title: Protect money customers paid for later
-  do: Work out what is owed in work or refund, by month. Check whether an advance held beyond 365 days counts as a deposit. Keep unearned money apart and
-    do not fund old bills with it.
+  do: Work out what is owed in work or refund, by month. For a company, a customer's advance that is not used up within 365 days can become a deposit, which
+    the public may not give without the deposit rules being met. Take fees for the current term only until a lawyer clears more. Keep unearned money apart
+    and do not fund old bills with it.
   documents:
   - list of customers with service still owed
   - separate account statement
@@ -1898,6 +1933,9 @@
   - law: Banning of Unregulated Deposit Schemes Act 2019 section 3
     source: https://indiacode.gov.in/server/api/core/items/909a8c1e-b2d1-44ce-bc0c-29634ada3d1c
     quote: the Unregulated Deposit Schemes shall be banned
+  - law: Companies Act 2013 section 76A, the penalty for the company and its officers
+    source: https://indiacode.gov.in/server/api/core/items/5f0674db-0874-4fa2-b68b-1cfe0e440b78
+    quote: one crore rupees or twice the amount of deposit accepted by the company, whichever is lower
 - id: ev_charging
   when: ev_charging
   stage: place
@@ -2311,6 +2349,10 @@
   source: https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf
   quote: Employers must issue wage slips in prescribed form to all employees
   seen: '2026-12-29'
+  also:
+  - law: Code on Wages 2019, claims for unpaid wages
+    source: https://indiacode.gov.in/server/api/core/items/8e663893-07ab-4bcc-8958-e312e97bf59b
+    quote: which may extend to ten times of the claim determined
 - id: injury
   when: staff>=1
   stage: hire
@@ -2730,6 +2772,25 @@
   source: https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf
   quote: to CERT-In within 6 hours of noticing such incidents
   seen: '2026-12-30'
+- id: cannot_pay
+  when: company | llp
+  stage: trouble
+  title: Act early when the business cannot pay what is due
+  do: When money due is more than the cash, stop new advances, discounts and payments to owners, family and related companies. List who is owed what and
+    since when, and see an insolvency lawyer the same week. A director or partner who saw that failure could not be avoided and did not limit the loss can
+    be made to pay in person.
+  documents:
+  - list of money due with dates
+  - 13 week cash sheet
+  - lawyer's written advice
+  checks:
+  - no new customer money is used for old bills
+  - no record is changed or destroyed
+  authority: National Company Law Tribunal
+  law: Insolvency and Bankruptcy Code 2016 section 66
+  source: https://indiacode.gov.in/server/api/core/items/74dc9d2a-ef1f-4bd0-9c3a-06c49c33541b
+  quote: no reasonable prospect of avoiding the commencement of a corporate insolvency resolution process
+  seen: '2026-12-30'
 - id: food_return
   when: food & (maker | imports | food_packed)
   stage: regular
@@ -3099,3 +3160,26 @@
   law: Each registration's own closing rules
   source: https://www.india.gov.in/
   practice: true
+- id: closing_staff
+  when: staff>=1
+  stage: close
+  title: Give staff and the government notice before closing
+  do: 'Count every worker, contract workers included. With 50 or more in the last 12 months, give the government at least 60 days notice before closing.
+    A worker with 1 year of service gets 1 month notice or pay, and 15 days average pay for each year. Pay every leaver within 2 working days. Large factories
+    need permission first: ask a labour lawyer before a date is told to anyone.'
+  documents:
+  - worker list with service
+  - closing notice with receipt
+  - final settlement for each worker
+  checks:
+  - the closing date is later than the end of the notice period
+  - every worker is paid before the money goes elsewhere
+  authority: Labour department
+  law: Industrial Relations Code 2020, notice of closure
+  source: https://indiacode.gov.in/server/api/core/items/af0fa07b-18fe-4d3b-b097-6ef2d5c25dd8
+  quote: at least sixty days before the date on which the intended closure is to become effective
+  seen: '2026-12-30'
+  also:
+  - law: Industrial Relations Code 2020, conditions before retrenchment
+    source: https://indiacode.gov.in/server/api/core/items/6c1cac45-1cf0-4a1b-b01d-4f99bced04f0
+    quote: the worker has been given one month's notice in writing

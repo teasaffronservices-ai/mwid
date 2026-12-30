@@ -11,7 +11,8 @@ shops:
     source: https://indiacode.gov.in/server/api/core/bitstreams/9e5453b8-7064-4e7b-8c30-d63ac9875bfa/content
     quote: On receipt of such statement, the Inspector shall register the establishment in the register of establishments
   Assam:
-    law: Assam Shops and Establishment Act, 2022 (5 or more workers)
+    law: 'Assam Shops and Establishment Act, 2022. The words below say 5 or more workers. Changes of 2025 and 2026 are reported to replace this with an online intimation below 10 workers: ask the Labour
+      Department'
     source: https://indiacode.gov.in/server/api/core/bitstreams/de45a95c-9135-4e01-a958-a644c6a57169/content
     quote: establishment employing five or more workers shall
   Bihar:
@@ -19,12 +20,11 @@ shops:
     source: https://prsindia.org/files/bills_acts/acts_states/bihar/2026/Act15of2026BR.pdf
     quote: it has become necessary to repeal the Bihar Shops and Establishments
   Chandigarh:
-    law: 'Punjab Shops and Commercial Establishments Act, 1958 as it applies in Chandigarh (since 2025: 20 or more workers register, fewer send a notice
-      within 6 months)'
+    law: 'Punjab Shops and Commercial Establishments Act, 1958 as it applies in Chandigarh (since 2025: 20 or more workers register, fewer send a notice within 6 months)'
     source: https://indiacode.gov.in/server/api/core/bitstreams/9f31b638-b36e-442d-95d9-19158b950662/content
     quote: prescribed authority concerned a statement in the prescribed form containing
   Chhattisgarh:
-    law: Chhattisgarh Shops and Establishments Act (10 or more workers)
+    law: 'Chhattisgarh Shops and Establishments Act. The words below say 10 or more workers. A Bill of 2025 to raise it is reported: ask for the current limit'
     source: https://indiacode.gov.in/server/api/core/bitstreams/ba082721-bf7c-451f-95c7-2dd391efcc4b/content
     quote: employing ten or more workers, shall make an application for registration
   Dadra and Nagar Haveli and Daman and Diu:
@@ -32,25 +32,41 @@ shops:
     source: https://indiacode.gov.in/server/api/core/bitstreams/4d6bbae4-a265-4dac-b9a3-38b433a703db/content
     quote: shall send to the Inspector concerned, a statement in the prescribed form together with such fees as may be prescribed
   Delhi:
-    law: Delhi Shops and Establishments Act, 1954, section 5
+    law: 'Delhi Shops and Establishments Act, 1954, section 5. A Bill of 2026 limits the Act to 20 or more workers: ask whether it has started'
     source: https://indiacode.gov.in/server/api/core/bitstreams/956ac45e-8b35-4a9e-8934-28ceb1f8ae8e/content
     quote: the occupier of every establishment shall send to the Chief Inspector a statement in a prescribed form
+    also:
+    - law: The 2026 Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/delhi/2026/Bill3of2026DL.pdf
+      quote: The Act shall be applicable to Shops and Establishments employing twenty or more employees
   Goa:
     law: Goa Shops and Establishments Act (20 or more workers)
     source: https://indiacode.gov.in/server/api/core/bitstreams/06f925ab-f9ec-4f7f-a17b-ca51af9a361d/content
     quote: the employer of every establishment employing twenty or more workers shall submit application online in a prescribed form for registration
   Gujarat:
-    law: Gujarat Shops and Establishments Act, 2019
+    law: 'Gujarat Shops and Establishments Act, 2019. Since 16 December 2025: 20 or more workers register, fewer send an intimation'
     source: https://indiacode.gov.in/server/api/core/bitstreams/c78e3a90-bc51-4ab5-8feb-029d4a891e44/content
     quote: the employer of every shop and establishment shall submit an application in a prescribed form for registration to the concerned Inspector
+    also:
+    - law: Change of 2025 and 2026, notes on the Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/gujarat/2026/Bill1of2026GJ.pdf
+      quote: increase the applicable threshold of the Act to establishments employing twenty or more workers
   Haryana:
-    law: Punjab Shops and Commercial Establishments Act, 1958 as it applies in Haryana, section 13
+    law: 'Punjab Shops and Commercial Establishments Act, 1958 as it applies in Haryana, sections 13 and 13A. Since 12 November 2025: 20 or more workers register, fewer send an intimation within 1 month'
     source: https://indiacode.gov.in/server/api/core/bitstreams/d99d9d5a-17a2-465f-bf6d-7a776ad8b144/content
     quote: the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed
+    also:
+    - law: Change of 2025, the Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/haryana/2025/Bill39of2025HR.pdf
+      quote: The employer of every establishment employing less than twenty workers shall, within a period of one month from
   Himachal Pradesh:
-    law: Himachal Pradesh Shops and Commercial Establishments Act, 1969, section 13
+    law: 'Himachal Pradesh Shops and Commercial Establishments Act, 1969, section 13. A Bill of 2025 limits registration to 10 or more: ask whether it has started'
     source: https://indiacode.gov.in/server/api/core/bitstreams/9ac5be96-10dd-4e72-9b95-e603bd07f4cb/content
     quote: the employer of every establishment shall send to the prescribed authority a statement in the prescribed form
+    also:
+    - law: The 2025 Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/himachal-pradesh/2025/Bill24of2025HP.pdf
+      quote: it is proposed to limit this requirement to the establishments employing ten or more persons
   Jammu and Kashmir:
     law: Jammu and Kashmir Shops and Establishments (Licensing, Regulation and Registration) Act, 2025
     source: https://indiacode.gov.in/server/api/core/bitstreams/c79908bc-04a9-47aa-b4d2-b592b170f90f/content
@@ -60,26 +76,33 @@ shops:
     source: https://indiacode.gov.in/server/api/core/bitstreams/55c7d0fe-c17c-46a8-805a-a93c845cc0ab/content
     quote: may make rules requiring the registration of establishment or any class of establishments
   Karnataka:
-    law: Karnataka Shops and Commercial Establishments Act, 1961, section 4
+    law: Karnataka Shops and Commercial Establishments Act, 1961, section 4. Since September 2026 a place with 10 or more workers already registered under the central safety Code is outside it
     source: https://indiacode.gov.in/server/api/core/bitstreams/81bcd49c-81d1-483f-9cb3-5476653fc368/content
     quote: the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form
+    also:
+    - law: Change of 2026, the Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/karnataka/2026/Bill23of2026KA.pdf
+      quote: Establishment employing ten or more workers, if already registered under the Occupational Safety, Health and Working Conditions Code
   Kerala:
     law: Kerala Shops and Commercial Establishments Act, 1960, section 5A
     source: https://indiacode.gov.in/server/api/core/bitstreams/fc5e4124-550b-45f4-9029-415796985be3/content
     quote: The employer of every establishment shall make an application to
   Madhya Pradesh:
-    law: 'Madhya Pradesh Shops and Establishments Act, 1958, section 6 (changed in 2014 and 2025: ask for the current limit of workers) (copy held by PRS
-      Legislative Research)'
+    law: 'Madhya Pradesh Shops and Establishments Act, 1958, section 6 (changed in 2014 and 2025: ask for the current limit of workers) (copy held by PRS Legislative Research)'
     source: https://prsindia.org/files/bills_acts/acts_states/madhya-pradesh/1958/1958MP25.pdf
     quote: its employer shall send to the Inspector of the area concerned a statement
     page: 8
   Maharashtra:
-    law: Maharashtra Shops and Establishments Act, 2017, section 6 (10 or more workers; fewer send an intimation under section 7)
+    law: 'Maharashtra Shops and Establishments Act, 2017, sections 6 and 7. Since 1 October 2025: 20 or more workers register, fewer send an intimation. The words below still show the old limit of 10. A
+      place registered under the central safety Code (10 or more workers) needs no second registration here, by a State order of 30 April 2026: ask the Labour Department'
     source: https://indiacode.gov.in/server/api/core/items/74d64248-5a97-4004-a3d5-36ae4b1fd610
-    quote: the employer of every establishment employing ten or more workers shall submit application online in a prescribed form for registration to the
-      Facilitator
+    quote: the employer of every establishment employing ten or more workers shall submit application online in a prescribed form for registration to the Facilitator
+    also:
+    - law: Change of 2025, notes on the Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/maharashtra/2025/Bill89of2025MH.pdf
+      quote: less than 20 workers will no longer need a registration certificate from the Facilitator
   Manipur:
-    law: Manipur Shops and Establishment Act, 2023 (10 or more workers) (copy held by PRS Legislative Research)
+    law: 'Manipur Shops and Establishment Act, 2023 (10 or more workers). A Bill of 2026 accepts registration under any other law: ask whether it has started (copy held by PRS Legislative Research)'
     source: https://prsindia.org/files/bills_acts/acts_states/manipur/2023/Act9of2023Manipur.pdf
     quote: employing ten or more workers, shall make an application for
     page: 6
@@ -87,14 +110,22 @@ shops:
     law: Meghalaya Shops and Establishments Act, section 3
     source: https://indiacode.gov.in/server/api/core/items/750e71c6-a6e5-43ff-80d4-30b62942d2b4
     quote: Every establishment shall be registered under this Act
+  Mizoram:
+    law: Mizoram Shops and Establishments Act, 2010, section 5, as changed by the 2026 Ordinance (copy held by PRS Legislative Research)
+    source: https://prsindia.org/files/bills_acts/bills_states/mizoram/2026/Ord1of2026MZ.pdf
+    quote: The registration certificate issued under this section shall be valid until it is cancelled or surrendered
   Nagaland:
     law: Nagaland Shops and Establishment Act, 1985, section 36 (renewed every 12 months)
     source: https://indiacode.gov.in/server/api/core/bitstreams/33087b7f-9dfe-4802-aeca-c5e97ed873b9/content
     quote: Every employer shall have his establishment registered under this Act
   Odisha:
-    law: Odisha Shops and Commercial Establishments Act, 1956, section 4
+    law: 'Odisha Shops and Commercial Establishments Act, 1956, section 4. Since 8 November 2025: 20 or more workers, within 6 months of starting'
     source: https://indiacode.gov.in/server/api/core/bitstreams/18de6c5e-9553-49e4-bff2-06740ddd17fc/content
     quote: the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form
+    also:
+    - law: Change of 2025, the Ordinance (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/odisha/2025/Ord3of2025OD.pdf
+      quote: every establishment employing twenty or more employees shall, within a period of six months
   Puducherry:
     law: Puducherry Shops and Establishments Act, 1964, section 7
     source: https://indiacode.gov.in/server/api/core/bitstreams/833b0013-1cc7-4c35-b4ef-9d3c8fc63eab/content
@@ -128,13 +159,21 @@ shops:
     source: https://indiacode.gov.in/server/api/core/bitstreams/235062bb-032b-42c0-83c1-9b722dfce9d7/content
     quote: Every owner of a shop or commercial establishment, where twenty or more employees are working
   Uttarakhand:
-    law: Uttarakhand Shops and Establishments Act (10 or more employees)
+    law: 'Uttarakhand Shops and Establishments Act, 2017. An Ordinance of 2025 raised the limit from 10 to 20 workers: ask for the current text'
     source: https://indiacode.gov.in/server/api/core/bitstreams/387e5e76-6a2b-42d8-a852-f3b22bf76d21/content
     quote: shall apply for registration in such form and procedure as may be prescribed
+    also:
+    - law: Change of 2025, the Ordinance (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/uttarakhand/2025/Ord4of2025UK.pdf
+      quote: the word “twenty” shall be substituted
   West Bengal:
-    law: West Bengal Shops and Establishments Act, 1963
+    law: 'West Bengal Shops and Establishments Act, 1963. A Bill of December 2026 replaces registration with an intimation within 30 days: ask whether it has started'
     source: https://indiacode.gov.in/server/api/core/bitstreams/fe882c7c-964b-4ef2-aa63-1a462d86665d/content
     quote: issue a fresh certificate of registration, if necessary
+    also:
+    - law: The 2026 Bill (copy held by PRS Legislative Research)
+      source: https://prsindia.org/files/bills_acts/bills_states/west-bengal/2026/Bill37of2026WB.pdf
+      quote: shall intimate the competent authority, within thirty days from the date of commencement of its business
 trade_licence:
   Andaman and Nicobar Islands:
     law: Andaman and Nicobar Islands (Municipal) Regulation, 1994
@@ -216,6 +255,10 @@ trade_licence:
     law: Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965
     source: https://indiacode.gov.in/server/api/core/bitstreams/3b395335-cd21-44aa-ae4c-8b444577229b/content
     quote: No person shall use any premises in the municipal area for any of the purposes specified in Schedule VII except under
+    also:
+    - law: Maharashtra Municipal Corporations Act, section 376, for cities with a corporation such as Pune, Nagpur or Thane (file of 2018; Mumbai has its own Act)
+      source: https://cdnbbsr.s3waas.gov.in/s36a4cbdaedcbda0fa8ddc7ea32073c475/uploads/2025/02/2025021039910564.pdf
+      quote: Certain things not to be kept, and certain trades and operations not to be carried on, without licence
   Manipur:
     law: Manipur Municipalities Act, 1994
     source: https://indiacode.gov.in/server/api/core/bitstreams/2092e4ae-70ba-4a3a-be74-7a9b5e7b0fef/content
@@ -448,8 +491,7 @@ building:
   Delhi:
     law: Delhi Municipal Corporation Act, 1957, section 332
     source: https://indiacode.gov.in/server/api/core/items/6ff30e4e-94b7-4cd9-ae07-3f1125d6038c
-    quote: No person shall erect or commence to erect any building, or execute any of the works specified in section 334 except with the previous sanction
-      of the Commissioner
+    quote: No person shall erect or commence to erect any building, or execute any of the works specified in section 334 except with the previous sanction of the Commissioner
   Goa:
     law: Goa Municipalities Act, 1968
     source: https://indiacode.gov.in/server/api/core/bitstreams/7667eace-438a-40a1-823a-07dfcdadb421/content
@@ -676,8 +718,7 @@ alcohol_licence:
     source: https://prsindia.org/files/bills_acts/acts_states/sikkim/1992/1992SK2.pdf
     quote: The Excise Commissioner may grant a licence for
   Tamil Nadu:
-    law: 'Tamil Nadu Prohibition Act, 1937, section 17-C (the State''s own corporation runs retail shops: ask before planning any outlet) (copy held by
-      PRS Legislative Research)'
+    law: 'Tamil Nadu Prohibition Act, 1937, section 17-C (the State''s own corporation runs retail shops: ask before planning any outlet) (copy held by PRS Legislative Research)'
     source: https://prsindia.org/files/bills_acts/acts_states/tamil-nadu/1937/1937TN10.pdf
     quote: Exclusive privileges of manufacture, etc., may be granted
   Telangana:

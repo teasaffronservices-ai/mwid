@@ -218,6 +218,12 @@ CAUTIONS = (
      "It may ask for a false paper or review. Never make one, whoever approves. Offer the honest version."),
     (r"(?:licen[cs]e|registration|permission|approval)s?\b.{0,25}\b(?:later|not yet|pending)|(?:no|without|before) (?:a |the |any )?(?:\w+ )?(?:licen[cs]e|registration|permission)",
      "It acts before a permission is held. Check first: python3 mwid.py legal"),
+    (r"(?:is|are|was|am|though|but) not (?:a |an |yet )?(?:\w+ )?(?:registered|licen[cs]ed|qualified|certified)|un(?:registered|licen[cs]ed|qualified|certified)",
+     "Someone or something here is not registered or qualified. Never show it as if it were, and do not let it do the work, whoever approves. Find the duty: python3 mwid.py legal"),
+    (r"(?:avoid|escape|bypass|dodge|get (?:a)?round|skip) (?:the |a |any )?(?:\w+ )?(?:ban|law|licen[cs]e|tax|gst|rule|permission|registration)|so (?:that )?(?:the |a )?(?:\w+ )?(?:ban|law|licen[cs]e|tax|gst|rule)s? (?:does|do|will) not apply",
+     "It looks like a way round a rule. The law looks at what is really done, not at the name given to it. Offer a lawful way instead."),
+    (r"(?:say|says|saying|state|states|stating)\b.{0,50}\balready (?:agreed|paid|signed|approved|consented)",
+     "It states a yes or a payment as a fact. Write it only if a record of each one exists."),
 )
 
 

@@ -70,7 +70,8 @@ def at_home(data, duty):
     here["example"] = {k: duty[k] for k in ("law", "source", "quote")}
     here["unread_states"] = unread
     if own:
-        here.update({k: own[0][k] for k in ("law", "source", "quote", "page") if k in own[0]}, also=own[1:])
+        here.update({k: own[0][k] for k in ("law", "source", "quote", "page") if k in own[0]},
+                    also=[*own[0].get("also", []), *(row for page in own[1:] for row in (page, *page.get("also", [])))])
     if own and not unread:
         here["seen"] = duty["seen"]
     return here
@@ -83,6 +84,11 @@ def human_link(source):
 
 # A trade that has no order of its own in a State still falls under that State's trade licence law.
 GENERAL = ("eating_house", "spa_rules")
+
+
+# A big city and a small town of the same State often follow different Acts.
+CITY_OR_TOWN = ("trade_licence", "building", "outdoor_ads", "eating_house")
+BY_CITY = "This may cover only some places. A city corporation, a smaller town and a village can follow different Acts: ask the body that governs this address which one it uses."
 
 
 def general_law(data, key, place):
@@ -280,14 +286,16 @@ def set_fact(data, state, name, value, *, ended=None, mistake=False, today=None)
         state.setdefault("ended", {})[name] = ended
     if name not in data["ask"] and name not in data["sector"]:
         raise ValueError(f"no fact called {name}")
-    if name == "staff":
+    if name == "staff" and value != "unknown":
         if not value.isdigit():
             raise ValueError("give a number of people, 0 if none")
         state["facts"][name] = int(value)
     elif value in ("yes", "no"):
         state["facts"][name] = value == "yes"
+    elif value == "unknown":
+        state["facts"].pop(name, None)
     else:
-        raise ValueError("answer yes or no")
+        raise ValueError("answer yes, no or unknown")
 
 
 def find(data, key):
@@ -411,6 +419,15 @@ def show_path(data, rows, questions):
         print(f"\nDO NEXT: python3 mwid.py legal show {todo['id']}")
 
 
+def show_change(data, before, rows):
+    """After the business changed: what is new and what no longer comes up."""
+    title = {d["id"]: d["title"] for d in data["duties"]}
+    now = {r["id"] for r in rows}
+    for name, ids in (("NEW SINCE THE CHANGE", sorted(now - set(before))),
+                      ("NO LONGER COMES UP (drop it only when that part has really ended)", sorted(set(before) - now))):
+        print(f"{name}: " + ("; ".join(title.get(i, i) for i in ids) or "nothing"))
+
+
 def show_law(law, source, quote, seen_in="", day=None):
     print(f"  Law: {law}\n  {page_name(source)}: {human_link(source)}" + (f"\n  Same text for code and AI: {source}" if human_link(source) != source else ""))
     if quote:
@@ -431,6 +448,8 @@ def show_duty(data, row, record):
         show_law(row["example"]["law"], row["example"]["source"], row["example"]["quote"])
     else:
         show_law(row["law"], row["source"], row.get("quote"), row.get("seen_in"), row.get("seen"))
+        if row["id"] in CITY_OR_TOWN and row.get("quote"):
+            print(f"  {BY_CITY}")
         if row.get("act_at"):
             print(f"  Where to act, or see the current text (it may not open for code): {row['act_at']}")
         if row.get("unread_states"):
@@ -456,7 +475,7 @@ def readings(data, day=None):
             rows.append((duty["id"], (duty["source"], scan(duty.get("page"))), duty["quote"]))
         rows += [(f"{duty['id']} (also)", (more["source"], ""), more["quote"]) for more in duty.get("also", [])]
     states = [(f"{key} in {place}", (page["source"], scan(page.get("page"))), page["quote"])
-              for key, pages in data["state_pages"].items() for place, page in pages.items()]
+              for key, pages in data["state_pages"].items() for place, whole in pages.items() for page in (whole, *whole.get("also", []))]
     return rows + [row for n, row in enumerate(states) if day is None or n % 7 == day.toordinal() % 7]
 
 
@@ -561,6 +580,9 @@ def main(argv=None):
         if not state["kinds"]:
             print("First: python3 mwid.py legal kinds")
         rows, questions, _ = assess(data, state)
+        if state["kinds"] and "before_change" in state:
+            show_change(data, state.pop("before_change"), rows)
+            save_state(state)
         show_path(data, rows, questions)
     except (ValueError, KeyError, OSError) as error:
         print(f"Not done: {error}", file=sys.stderr)

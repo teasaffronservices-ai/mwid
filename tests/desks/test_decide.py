@@ -21,6 +21,30 @@ def run(**given):
 
 
 class Decide(unittest.TestCase):
+    def early(self, **given):
+        values, missing = decide.read(given)
+        self.assertTrue(missing)
+        sums, stop = decide.so_far(values)
+        return {k: float(v) for k, v in sums}, " ".join(stop)
+
+    def test_a_clear_stop_does_not_wait_for_other_answers(self):
+        """Live test, 30 Dec 2026: pay due of 24 crore against 18 crore in the bank only said NOT YET."""
+        sums, stop = self.early(question="New centres?", cash=180000000, owed_now={"teachers": 240000000})
+        self.assertIn("short by 60,000,000", stop)
+        self.assertEqual(sums["cash after money already due"], -60000000)
+
+    def test_a_loan_that_loses_money_is_a_stop_before_the_bank_balance_is_known(self):
+        """Live test, 30 Dec 2026: 23,200 a month and an instalment of 28,000."""
+        plan = dict(question="Loan?", sales_per_active_month=22, price=3100, costs_per_sale={}, other_profit_per_active_month=33000, active_months=12,
+                    fixed_per_month=78000, plan_extra_fixed=28000, plan_sales_times=1)
+        sums, stop = self.early(**plan)
+        self.assertEqual(sums["active month"], 23200)
+        self.assertIn("loses 57,600", stop)
+        self.assertEqual(self.early(**{**plan, "plan_extra_fixed": 10000})[1], "")
+
+    def test_half_the_answers_never_give_a_go(self):
+        self.assertEqual(self.early(question="Grow?", price=100), ({}, ""))
+
     def test_growth_that_loses_on_every_order(self):
         """Real: a delivery app in 17 cities that later closed. Discount, fixed cost and cash are assumed."""
         answer, sums, why = run(sales_per_active_month=600000, price=80, costs_per_sale={"delivery": 68, "discount": 40},

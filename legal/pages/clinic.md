@@ -25,7 +25,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 
 ### Get fire safety clearance
 
-- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
+- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness or cremation
 - Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
@@ -42,12 +42,13 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 
 ### Get bio-medical waste authorisation
 
-- Applies to: bio waste
-- Do: Every clinic, with beds or without, gets authorisation from the state board. Sign with an approved common treatment facility.
+- Applies to: bio waste or vet service
+- Do: Every clinic, with beds or without, and every vet service gets authorisation from the state board, or its written answer. Sign with an approved common treatment facility.
 - Papers: authorisation; waste contract; daily waste record
 - Check: waste is separated by colour and handed over on time
 - Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1602353)
 - Page read 2026-12-29: "is required to take authorization from concerned State Pollution Control Board"
+- Also: Bio-Medical Waste Management Rules 2016. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/16f4115e-fc14-42d6-a466-b4ed26bc052e/content): "veterinary institutions, animal houses, pathological laboratories"
 
 ### Check X-ray and radiation approval
 

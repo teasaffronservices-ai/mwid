@@ -1,13 +1,21 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Cremates or buries pets
 
-Duties this trade can bring: 1. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
 Taken as true for this kind: services, cremation, pollutes, premises.
 
 Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Get pollution control consent; Publish terms, refund and delivery policies; Have a written agreement before work starts; Deduct, deposit and report tax on payments.
 
 ## 3. Before using a place (settle before selling or advertising)
+
+### Get fire safety clearance
+
+- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness or cremation
+- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
+- Papers: fire safety certificate or written answer; extinguisher service record
+- Check: exits are clear; extinguishers are in date; staff know what to do
+- Law: made by each State. State fire department. Open [state-fire.md](state-fire.md) and use only the founder's own State. Pages read there: Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Ladakh, Lakshadweep, Madhya Pradesh, Maharashtra, Manipur, Meghalaya, Mizoram, Nagaland, Odisha, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Get written permission to cremate animals
 

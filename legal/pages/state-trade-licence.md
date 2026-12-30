@@ -3,7 +3,7 @@
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
 
-An Act can be amended after its file was published. Ask the department for the current text before filing.
+An Act can be amended after its file was published. Ask the department for the current text before filing. This may cover only some places. A city corporation, a smaller town and a village can follow different Acts: ask the body that governs this address which one it uses.
 
 | State | Law | Words read there |
 |---|---|---|
@@ -26,7 +26,7 @@ An Act can be amended after its file was published. Ask the department for the c
 | Kerala | [Kerala Panchayat Raj Act, 1994, section 232 (copy held by PRS Legislative Research; towns follow section 447 of the Municipality Act)](https://prsindia.org/files/bills_acts/acts_states/kerala/1994/1994KERALA13.pdf) | "Purpose for which places may not be used without a license" |
 | Ladakh | [Jammu and Kashmir Municipal Act, 2000 as it applies in Ladakh (listed trades)](https://indiacode.gov.in/server/api/core/bitstreams/585c1a37-ec4f-4303-8c53-cb451e573b8f/content) | "except under a licence, obtained by the owner or occupier from the municipality which shall be renewable annually" |
 | Madhya Pradesh | [Madhya Pradesh Municipal Corporation Act, 1956](https://indiacode.gov.in/server/api/core/bitstreams/e13cb633-ab82-4ce4-a65e-bece32c1b051/content) | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
-| Maharashtra | [Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965](https://indiacode.gov.in/server/api/core/bitstreams/3b395335-cd21-44aa-ae4c-8b444577229b/content) | "No person shall use any premises in the municipal area for any of the purposes specified in Schedule VII except under" |
+| Maharashtra | [Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965](https://indiacode.gov.in/server/api/core/bitstreams/3b395335-cd21-44aa-ae4c-8b444577229b/content) | "No person shall use any premises in the municipal area for any of the purposes specified in Schedule VII except under"<br>[Maharashtra Municipal Corporations Act, section 376, for cities with a corporation such as Pune, Nagpur or Thane (file of 2018; Mumbai has its own Act)](https://cdnbbsr.s3waas.gov.in/s36a4cbdaedcbda0fa8ddc7ea32073c475/uploads/2025/02/2025021039910564.pdf): "Certain things not to be kept, and certain trades and operations not to be carried on, without licence" |
 | Manipur | [Manipur Municipalities Act, 1994](https://indiacode.gov.in/server/api/core/bitstreams/2092e4ae-70ba-4a3a-be74-7a9b5e7b0fef/content) | "no place shall be used without a licence" |
 | Meghalaya | [Meghalaya Municipal Act, 1957 (district councils also license trade by non-tribal persons) (copy held by PRS Legislative Research)](https://prsindia.org/files/bills_acts/acts_states/meghalaya/1957/Act%2015%20of%201957%20Meghalaya.pdf) | "which shall be renewable annually, for any of the following purposes" |
 | Mizoram | [Mizoram Municipalities Act, 2007, section 181 (copy held by PRS Legislative Research)](https://prsindia.org/files/bills_acts/acts_states/mizoram/2007/2007Mizoram6.pdf) | "Purposes for which places may not be used without licence" |

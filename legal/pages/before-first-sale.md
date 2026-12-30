@@ -62,7 +62,7 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 ### Check whether the item may cross the border
 
 - Applies to: exports or imports
-- Do: Check the tariff code, import or export policy, destination rules, sanctions and quality certificates.
+- Do: Check the tariff code, import or export policy, destination rules, sanctions and quality certificates. Food, animal and plant products often need a quarantine or health certificate for each shipment and an approved unit, and a home kitchen may not qualify. Get the importer to send the exact certificate and label words before a batch is made.
 - Papers: tariff code note; permission or certificate, if needed; buyer country label rules
 - Check: the exact tariff code is checked on the date of shipment
 - Law: Foreign Trade (Development and Regulation) Act 1992 section 11; Customs Act 1962. DGFT and Customs. [Official page](https://indiacode.gov.in/items/898b1361-04ca-4109-89c7-45348f310bbb) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/898b1361-04ca-4109-89c7-45348f310bbb))
@@ -183,11 +183,12 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 ### Set up lawful repeat charges
 
 - Applies to: subscriptions
-- Do: Take a clear yes and an extra approval step from the customer's bank for the first charge. The bank tells the customer at least 24 hours before each charge. Let the customer change or cancel at any time.
+- Do: Take a clear yes and an extra approval step from the customer's bank for the first charge. The bank tells the customer at least 24 hours before each charge. Let the customer change or cancel at any time. Above Rs 15,000 most charges need a fresh approval every time. Never charge again for something already paid in advance.
 - Papers: mandate record; reminder message; cancellation steps
 - Check: cancelling is as easy as joining
 - Law: RBI Digital Payments E-mandate Framework 2026. Reserve Bank of India. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374)
 - Page read 2026-12-30: "at least 24 hours prior to the actual charge / debit"
+- Also: The same framework, the limit for a charge without a fresh approval. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374): "per transaction. Transactions above this amount shall be subject to AFA"
 
 ### Meet the platform duties for user posts
 
@@ -210,12 +211,13 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 ### Protect money customers paid for later
 
 - Applies to: long advance
-- Do: Work out what is owed in work or refund, by month. Check whether an advance held beyond 365 days counts as a deposit. Keep unearned money apart and do not fund old bills with it.
+- Do: Work out what is owed in work or refund, by month. For a company, a customer's advance that is not used up within 365 days can become a deposit, which the public may not give without the deposit rules being met. Take fees for the current term only until a lawyer clears more. Keep unearned money apart and do not fund old bills with it.
 - Papers: list of customers with service still owed; separate account statement; lawyer's note on long advances
 - Check: bank balance set aside covers unearned money; refunds due are paid in time; tax on advances is paid
 - Law: Companies Act 2013 section 73; Banning of Unregulated Deposit Schemes Act 2019 section 3. Ministry of Corporate Affairs and State government. [Official page](https://indiacode.gov.in/items/dfd516bb-8c7c-49f0-8f60-8a7a54396b3e) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/dfd516bb-8c7c-49f0-8f60-8a7a54396b3e))
 - Page read 2026-12-30: "no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter"
 - Also: Banning of Unregulated Deposit Schemes Act 2019 section 3. [Official page](https://indiacode.gov.in/items/909a8c1e-b2d1-44ce-bc0c-29634ada3d1c) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/909a8c1e-b2d1-44ce-bc0c-29634ada3d1c)): "the Unregulated Deposit Schemes shall be banned"
+- Also: Companies Act 2013 section 76A, the penalty for the company and its officers. [Official page](https://indiacode.gov.in/items/5f0674db-0874-4fa2-b68b-1cfe0e440b78) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/5f0674db-0874-4fa2-b68b-1cfe0e440b78)): "one crore rupees or twice the amount of deposit accepted by the company, whichever is lower"
 
 ### Display the licence and the food safety board
 

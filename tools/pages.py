@@ -75,6 +75,10 @@ def law_lines(data, duty):
 AMENDED = "An Act can be amended after its file was published. Ask the department for the current text before filing."
 
 
+def also_words(page):
+    return "".join(f"<br>[{more['law']}]({legal.human_link(more['source'])}): \"{more['quote']}\"" for more in page.get("also", []))
+
+
 def state_law(data):
     """One page for each duty that State law decides, State by State."""
     title = {d["id"]: d["title"] for d in data["duties"]}
@@ -84,9 +88,9 @@ def state_law(data):
             MADE, f"# {title[key]}: the law of each State", "",
             "Use only the row of the founder's own State, never another State's. "
             "A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.", "",
-            AMENDED, "",
+            AMENDED + (f" {legal.BY_CITY}" if key in legal.CITY_OR_TOWN else ""), "",
             "| State | Law | Words read there |", "|---|---|---|",
-            *(f"| {state} | [{page['law']}]({legal.human_link(page['source'])}){f' (scan, page {page["page"]})' if page.get("page") else ''} | \"{page['quote']}\" |" for state, page in known.items())]
+            *(f"| {state} | [{page['law']}]({legal.human_link(page['source'])}){f' (scan, page {page["page"]})' if page.get("page") else ''} | \"{page['quote']}\"{also_words(page)} |" for state, page in known.items())]
         general = [place for place in data["state_pages"]["trade_licence"] if legal.general_law(data, key, place)]
         if general:
             pages[f"legal/pages/state-{key.replace('_', '-')}.md"] += [
@@ -208,9 +212,21 @@ You run a company for 1 founder in India. This file is all you need when you can
 """
 
 
+def once(text, told):
+    """Write a duty in full the first time only. Later pages name the page that holds it."""
+    here = re.search(r"(?m)^# (.+)$", text)[1]
+    blocks = re.split(r"(?m)^(?=#{1,3} )", text)
+    for n, block in enumerate(blocks):
+        if block.startswith("### "):
+            first = told.setdefault(block.strip(), here)
+            if first != here:
+                blocks[n] = f"{block.splitlines()[0]}\n\n- The same duty is written in full under \"{first}\". Use it from there.\n\n"
+    return "".join(blocks)
+
+
 def chat_file(pages):
     """Everything for an assistant that takes an attachment but cannot open links."""
-    parts = [CHAT_RULES, "## PART 1. LEGAL DUTIES"]
+    parts, told = [CHAT_RULES, "## PART 1. LEGAL DUTIES"], {}
     first = ["README.md", "before-selling.md", "before-first-sale.md", "after-starting.md", "when-things-change.md"]
     for folder, heading in (("legal/pages/", None), ("desks/pages/", "## PART 2. THE WORK OF EVERY DESK")):
         if heading:
@@ -227,6 +243,8 @@ def chat_file(pages):
                 text = text.replace(" (copy held by PRS Legislative Research)", " (PRS copy)")
                 text = re.sub(r"\[([^\]]+)\]\(https://[^)]+\)", r"\1", text)  # The page on GitHub holds these links.
             text = re.sub(r" Pages read there: [^.]*\. For any other State: NOT READ YET, find its page and quote it before relying on this\.", " A State missing there is NOT READ YET.", text)
+            if folder == "legal/pages/":
+                text = once(text, told)
             parts.append(f"<!-- page: {name} -->\n" + re.sub(r"(?m)^#", "###", text).strip())
     return MADE + "\n" + "\n\n".join(parts) + "\n"
 

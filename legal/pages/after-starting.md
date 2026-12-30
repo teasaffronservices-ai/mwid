@@ -172,6 +172,7 @@ Duties here: 39, stages 6 to 9. Stages 10 to 12 are in [when-things-change.md](w
 - Check: pay is at or above the minimum after allowed deductions; records are kept for 5 years
 - Law: Code on Wages 2019. Labour department. [Official page](https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf)
 - Page read 2026-12-29: "Employers must issue wage slips in prescribed form to all employees"
+- Also: Code on Wages 2019, claims for unpaid wages. [Official page](https://indiacode.gov.in/items/8e663893-07ab-4bcc-8958-e312e97bf59b) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/8e663893-07ab-4bcc-8958-e312e97bf59b)): "which may extend to ten times of the claim determined"
 
 ### Cover workers for injury
 

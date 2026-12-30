@@ -212,10 +212,16 @@ def change(company, args):
         company["doing"] = company["answers"]["activity"] = " ".join(args.doing.split())
         state = legal.load_state()
         before = state["kinds"]
+        if before:
+            state.setdefault("before_change", [r["id"] for r in legal.assess(legal.load(), state)[0]])
         state["kinds"] = []
         legal.save_state(state)
         print(f"Changed. The kinds confirmed before were: {', '.join(before) or 'none'}. Confirm them again with the founder, "
-              "with the new ones. Keep an old kind until that part has really ended.")
+              "with the new ones. Keep an old kind until that part has really ended. After that, code lists what is new and what no longer comes up. "
+              "Then ask every fact the change touches: python3 mwid.py legal questions")
+        if re.search(r"\b(clos(e|es|ing|ure)|shut(s|ting)?|stop(s|ping)?|exit|wind(ing)? up|sell(ing)? the business)\b", args.doing, re.I):
+            print("SOMETHING IS CLOSING. Read both before any date is told: python3 mwid.py legal show closing, and legal show closing_staff. "
+                  "Tell customers openly and move nobody without a yes.")
     if args.stage:
         company["stage"], company["answers"]["stage"] = args.stage, STAGES[args.stage]
     save(company)
@@ -440,7 +446,7 @@ def run(args, company):
             print("Pick the desk that fits best, then open it. Nothing is recorded yet:")
             for name in ranked:
                 print(f"  python3 mwid.py ask {json.dumps(args.text, ensure_ascii=False)} --desk {name}")
-            print("If none fits: --desk strategy.direction, and follow docs/PLAN.md section 7. Never refuse it.")
+            print("If none fits: --desk strategy.direction, and follow docs/PLAN.md section 7. Never refuse lawful work. A false claim, paper or credential is never made.")
             return 0
         log("request-opened", f"{item['id']} {item['desk']}")
         print(f"{item['id']} goes to {item['desk']}." + (f" Task: {item['task']}" if item.get("task") else " No standard task, so the whole playbook applies."))

@@ -11,7 +11,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ### Get fire safety clearance
 
-- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
+- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness or cremation
 - Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do

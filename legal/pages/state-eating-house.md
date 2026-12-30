@@ -3,7 +3,7 @@
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
 
-An Act can be amended after its file was published. Ask the department for the current text before filing.
+An Act can be amended after its file was published. Ask the department for the current text before filing. This may cover only some places. A city corporation, a smaller town and a village can follow different Acts: ask the body that governs this address which one it uses.
 
 | State | Law | Words read there |
 |---|---|---|

@@ -1,11 +1,11 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Vet or animal health service, also by video call
 
-Duties this trade can bring: 3. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
+Duties this trade can bring: 2. Read [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md) and [when-things-change.md](when-things-change.md) with this page: they hold the duties all businesses share.
 
-Taken as true for this kind: services, animals, vet service.
+Taken as true for this kind: services, vet service.
 
-Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Check wildlife and plant material rules.
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 ## 2. Register the business (settle before selling or advertising)
 
@@ -18,24 +18,14 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Indian Veterinary Council Act 1984 section 30; veterinary practice regulations. State Veterinary Council. [Official page](https://indiacode.gov.in/items/95794122-55b4-461b-a48f-4d4355e261b3) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/95794122-55b4-461b-a48f-4d4355e261b3))
 - Page read 2026-12-30: "No person, other than a registered veterinary practitioner, shall"
 
-## 4. Before making or offering it (settle before selling or advertising)
+## 3. Before using a place (settle before selling or advertising)
 
-### Get animal welfare registration
+### Get bio-medical waste authorisation
 
-- Applies to: animals
-- Do: A pet shop and a dog breeder each register with the State Animal Welfare Board. Then check the municipal licence, boarding, transport and feed rules.
-- Papers: animal welfare registration; vet records
-- Check: space, feed, water and vet care are recorded
-- Law: Prevention of Cruelty to Animals Act 1960. State Animal Welfare Board. [Official page](https://awbi.gov.in/uploads/regulations/174073563011ULB_HandBook.pdf)
-- Page read 2026-12-29: "Compulsory State Animal Welfare Board registration"
-
-## 9. Every month, quarter and year
-
-### Keep animal registers and send the yearly report
-
-- Applies to: animals
-- Do: Record purchase, sale, health and death of animals and send the yearly report where it applies.
-- Papers: animal registers; vet records; yearly report
-- Check: every animal has a source and a health record
-- Law: Prevention of Cruelty to Animals (Pet Shop) Rules 2018. State Animal Welfare Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/1d0f983a-b981-4f8a-ac42-f6ac39fb67f8/content)
-- Page read 2026-12-30: "Every pet shop owner shall maintain in a record book in Form V"
+- Applies to: bio waste or vet service
+- Do: Every clinic, with beds or without, and every vet service gets authorisation from the state board, or its written answer. Sign with an approved common treatment facility.
+- Papers: authorisation; waste contract; daily waste record
+- Check: waste is separated by colour and handed over on time
+- Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1602353)
+- Page read 2026-12-29: "is required to take authorization from concerned State Pollution Control Board"
+- Also: Bio-Medical Waste Management Rules 2016. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/16f4115e-fc14-42d6-a466-b4ed26bc052e/content): "veterinary institutions, animal houses, pathological laboratories"

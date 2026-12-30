@@ -304,6 +304,31 @@ class StateLaw(unittest.TestCase):
         self.assertIn("Copy of the text: https://prsindia.org", said)
         self.assertNotIn("Official page", said)
 
+    def test_a_later_change_is_shown_with_the_old_words(self):
+        """On 30 Dec 2026 a live test showed the Maharashtra limit had moved from 10 to 20 workers a year before."""
+        said = self.shown(self.at("Maharashtra"))
+        self.assertIn("Since 1 October 2025: 20 or more workers", said)
+        self.assertIn("less than 20 workers will no longer need", said)
+        self.assertGreater(sum(name == "shops in Maharashtra" for name, _, _ in legal.readings(DATA)), 1)
+
+    def test_a_city_is_told_its_act_may_differ(self):
+        self.assertIn(legal.BY_CITY, self.shown(self.at("Kerala"), "trade_licence"))
+        self.assertNotIn(legal.BY_CITY, self.shown(self.at("Kerala"), "shops"))
+
+    def test_a_change_says_what_is_new_and_what_is_gone(self):
+        out = io.StringIO()
+        with redirect_stdout(out):
+            legal.show_change(DATA, ["shops", "vet_reg"], [{"id": "shops"}, {"id": "gst"}])
+        new, gone = out.getvalue().splitlines()
+        self.assertIn(legal.find(DATA, "gst")["title"], new)
+        self.assertIn(legal.find(DATA, "vet_reg")["title"], gone)
+
+    def test_a_vet_service_meets_waste_rules_and_not_pet_shop_rules(self):
+        facts = legal.facts_for(DATA, {"kinds": ["vet_care"], "facts": {}})
+        due = {d["id"] for d in DATA["duties"] if legal.evaluate(d["when"], facts)[0]}
+        self.assertIn("bio_waste", due)
+        self.assertNotIn("animal_rules", due)
+
     def test_the_place_to_act_is_shown_beside_the_law(self):
         for duty in DATA["duties"]:
             if duty.get("act_at"):
@@ -390,7 +415,7 @@ class LinkOnlyPages(unittest.TestCase):
 
     def test_pages_stay_short_and_are_named_first(self):
         for name, text in pages.build().items():
-            self.assertLess(len(text), 340000 if name == "MWID_FOR_CHAT.md" else 30000, name)
+            self.assertLess(len(text), 330000 if name == "MWID_FOR_CHAT.md" else 30000, name)
         top = (ROOT / "START_HERE.md").read_text(encoding="utf-8")[:1200]
         self.assertIn("legal/pages/README.md", top)
         self.assertIn("desks/pages/README.md", top)

@@ -270,11 +270,12 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 ##### Use borrowed money only for what it was given for
 
 - Applies to: borrowed
-- Do: Write what the loan was sanctioned for, what was bought, and what is left. Get the lender's written consent before any other use, including another company you control.
-- Papers: sanction letter; use statement with bills; lender consent, if the use changes
+- Do: Before signing, get the Key Facts Statement with the yearly rate, every charge and the repayment table. Write what the loan was sanctioned for, what was bought, and what is left. Get the lender's written consent before any other use, including another company you control.
+- Papers: Key Facts Statement; sanction letter; use statement with bills; lender consent, if the use changes
 - Check: money received equals money spent on the purpose plus money still in the bank; nothing went to another company without written consent
 - Law: Loan agreement; RBI directions on wilful defaulters. Reserve Bank of India and the lender. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13144)
 - Page read 2026-12-29: "transferring funds availed using credit facility to the subsidiaries / group companies or other entities"
+- Also: RBI circular on the Key Facts Statement for loans. [Official page](https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0): "The KFS shall be written in a language understood by such borrowers"
 
 ##### Get approval for dealings with a business you or your family control
 
@@ -451,7 +452,7 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 ##### Check whether the item may cross the border
 
 - Applies to: exports or imports
-- Do: Check the tariff code, import or export policy, destination rules, sanctions and quality certificates.
+- Do: Check the tariff code, import or export policy, destination rules, sanctions and quality certificates. Food, animal and plant products often need a quarantine or health certificate for each shipment and an approved unit, and a home kitchen may not qualify. Get the importer to send the exact certificate and label words before a batch is made.
 - Papers: tariff code note; permission or certificate, if needed; buyer country label rules
 - Check: the exact tariff code is checked on the date of shipment
 - Law: Foreign Trade (Development and Regulation) Act 1992 section 11; Customs Act 1962. DGFT and Customs. [Official page](https://indiacode.gov.in/items/898b1361-04ca-4109-89c7-45348f310bbb)
@@ -572,11 +573,12 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 ##### Set up lawful repeat charges
 
 - Applies to: subscriptions
-- Do: Take a clear yes and an extra approval step from the customer's bank for the first charge. The bank tells the customer at least 24 hours before each charge. Let the customer change or cancel at any time.
+- Do: Take a clear yes and an extra approval step from the customer's bank for the first charge. The bank tells the customer at least 24 hours before each charge. Let the customer change or cancel at any time. Above Rs 15,000 most charges need a fresh approval every time. Never charge again for something already paid in advance.
 - Papers: mandate record; reminder message; cancellation steps
 - Check: cancelling is as easy as joining
 - Law: RBI Digital Payments E-mandate Framework 2026. Reserve Bank of India. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374)
 - Page read 2026-12-30: "at least 24 hours prior to the actual charge / debit"
+- Also: The same framework, the limit for a charge without a fresh approval. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374): "per transaction. Transactions above this amount shall be subject to AFA"
 
 ##### Meet the platform duties for user posts
 
@@ -599,12 +601,13 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 ##### Protect money customers paid for later
 
 - Applies to: long advance
-- Do: Work out what is owed in work or refund, by month. Check whether an advance held beyond 365 days counts as a deposit. Keep unearned money apart and do not fund old bills with it.
+- Do: Work out what is owed in work or refund, by month. For a company, a customer's advance that is not used up within 365 days can become a deposit, which the public may not give without the deposit rules being met. Take fees for the current term only until a lawyer clears more. Keep unearned money apart and do not fund old bills with it.
 - Papers: list of customers with service still owed; separate account statement; lawyer's note on long advances
 - Check: bank balance set aside covers unearned money; refunds due are paid in time; tax on advances is paid
 - Law: Companies Act 2013 section 73; Banning of Unregulated Deposit Schemes Act 2019 section 3. Ministry of Corporate Affairs and State government. [Official page](https://indiacode.gov.in/items/dfd516bb-8c7c-49f0-8f60-8a7a54396b3e)
 - Page read 2026-12-30: "no company shall invite, accept or renew deposits under this Act from the public except in a manner provided under this Chapter"
 - Also: Banning of Unregulated Deposit Schemes Act 2019 section 3. [Official page](https://indiacode.gov.in/items/909a8c1e-b2d1-44ce-bc0c-29634ada3d1c): "the Unregulated Deposit Schemes shall be banned"
+- Also: Companies Act 2013 section 76A, the penalty for the company and its officers. [Official page](https://indiacode.gov.in/items/5f0674db-0874-4fa2-b68b-1cfe0e440b78): "one crore rupees or twice the amount of deposit accepted by the company, whichever is lower"
 
 ##### Display the licence and the food safety board
 
@@ -789,6 +792,7 @@ Duties here: 39, stages 6 to 9. Stages 10 to 12 are in when-things-change.md. Th
 - Check: pay is at or above the minimum after allowed deductions; records are kept for 5 years
 - Law: Code on Wages 2019. Labour department. [Official page](https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf)
 - Page read 2026-12-29: "Employers must issue wage slips in prescribed form to all employees"
+- Also: Code on Wages 2019, claims for unpaid wages. [Official page](https://indiacode.gov.in/items/8e663893-07ab-4bcc-8958-e312e97bf59b): "which may extend to ten times of the claim determined"
 
 ##### Cover workers for injury
 
@@ -987,7 +991,7 @@ Duties here: 39, stages 6 to 9. Stages 10 to 12 are in when-things-change.md. Th
 <!-- page: legal/pages/when-things-change.md -->
 ### Duties any business may meet when it changes, has trouble or closes, stages 10 to 12
 
-Duties here: 8. Stages 6 to 9 are in after-starting.md.
+Duties here: 10. Stages 6 to 9 are in after-starting.md.
 
 #### 10. When something changes or grows
 
@@ -1056,6 +1060,15 @@ Duties here: 8. Stages 6 to 9 are in after-starting.md.
 - Law: CERT-In Directions of 28 April 2022; Digital Personal Data Protection Act 2023 section 8. CERT-In and the Data Protection Board. [Official page](https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf)
 - Page read 2026-12-30: "to CERT-In within 6 hours of noticing such incidents"
 
+##### Act early when the business cannot pay what is due
+
+- Applies to: company or llp
+- Do: When money due is more than the cash, stop new advances, discounts and payments to owners, family and related companies. List who is owed what and since when, and see an insolvency lawyer the same week. A director or partner who saw that failure could not be avoided and did not limit the loss can be made to pay in person.
+- Papers: list of money due with dates; 13 week cash sheet; lawyer's written advice
+- Check: no new customer money is used for old bills; no record is changed or destroyed
+- Law: Insolvency and Bankruptcy Code 2016 section 66. National Company Law Tribunal. [Official page](https://indiacode.gov.in/items/74dc9d2a-ef1f-4bd0-9c3a-06c49c33541b)
+- Page read 2026-12-30: "no reasonable prospect of avoiding the commencement of a corporate insolvency resolution process"
+
 #### 12. When closing or handing over
 
 ##### Close or hand over properly
@@ -1066,6 +1079,16 @@ Duties here: 8. Stages 6 to 9 are in after-starting.md.
 - Check: no registration is left running; records have a keeper
 - Law: Each registration's own closing rules. Each issuing authority. [Official page](https://www.india.gov.in/)
 - Good practice, not the wording of a law.
+
+##### Give staff and the government notice before closing
+
+- Applies to: staff at least 1
+- Do: Count every worker, contract workers included. With 50 or more in the last 12 months, give the government at least 60 days notice before closing. A worker with 1 year of service gets 1 month notice or pay, and 15 days average pay for each year. Pay every leaver within 2 working days. Large factories need permission first: ask a labour lawyer before a date is told to anyone.
+- Papers: worker list with service; closing notice with receipt; final settlement for each worker
+- Check: the closing date is later than the end of the notice period; every worker is paid before the money goes elsewhere
+- Law: Industrial Relations Code 2020, notice of closure. Labour department. [Official page](https://indiacode.gov.in/items/af0fa07b-18fe-4d3b-b097-6ef2d5c25dd8)
+- Page read 2026-12-30: "at least sixty days before the date on which the intended closure is to become effective"
+- Also: Industrial Relations Code 2020, conditions before retrenchment. [Official page](https://indiacode.gov.in/items/6c1cac45-1cf0-4a1b-b01d-4f99bced04f0): "the worker has been given one month's notice in writing"
 
 <!-- page: legal/pages/agency.md -->
 ### Marketing, design, content or advertising agency
@@ -1200,7 +1223,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 
 ##### Get fire safety clearance
 
-- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
+- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness or cremation
 - Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
 - Papers: fire safety certificate or written answer; extinguisher service record
 - Check: exits are clear; extinguishers are in date; staff know what to do
@@ -1276,11 +1299,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 
 ##### Get fire safety clearance
 
-- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
-- Papers: fire safety certificate or written answer; extinguisher service record
-- Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 ##### Register the clinic or laboratory
 
@@ -1293,12 +1312,13 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 
 ##### Get bio-medical waste authorisation
 
-- Applies to: bio waste
-- Do: Every clinic, with beds or without, gets authorisation from the state board. Sign with an approved common treatment facility.
+- Applies to: bio waste or vet service
+- Do: Every clinic, with beds or without, and every vet service gets authorisation from the state board, or its written answer. Sign with an approved common treatment facility.
 - Papers: authorisation; waste contract; daily waste record
 - Check: waste is separated by colour and handed over on time
 - Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1602353)
 - Page read 2026-12-29: "is required to take authorization from concerned State Pollution Control Board"
+- Also: Bio-Medical Waste Management Rules 2016. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/16f4115e-fc14-42d6-a466-b4ed26bc052e/content): "veterinary institutions, animal houses, pathological laboratories"
 
 ##### Check X-ray and radiation approval
 
@@ -1364,32 +1384,26 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Get fire safety clearance
 
-- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
-- Papers: fire safety certificate or written answer; extinguisher service record
-- Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 ##### Check coaching centre registration
 
 - Applies to: coaching and premises
-- Do: Register each branch. Read the State Act first, then the 2024 central guidelines: minimum age, space, fee by instalment, and refund of unused fees within 10 days.
+- Do: Register each branch. Read the State Act first: some are linked here, and several States made new rules in 2026 (Madhya Pradesh gave existing centres 90 days from 23 October 2026, as reported in the press). Where the State has none, the 2024 central guidelines are the model: no student below 16 or before the secondary exam, set space and tutor rules, and a pro-rata refund within 10 days.
 - Papers: state registration or written answer; fee and refund policy; tutor qualifications
 - Check: space per student, exits, fees and refunds are published
-- Law: Coaching centre guidelines and State law. State education department. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298513&reg=48&lang=2)
-- Page read 2026-12-29: "specifying conditions and necessary documents for registration"
+- Law: Guidelines for Registration and Regulation of Coaching Centre 2024, and State law. State education department. [Official page](https://dohe-education.gov.in/static/uploads/2026/07/bfa0f6e58701e2cc628a7abfb74191a6.pdf)
+- Page read 2026-12-30: "enroll student below 16 years of age or the student enrolment should be only after secondary school examination"
+- Also: Uttar Pradesh Regulation of Coaching Act 2002 section 7. [Official page](https://indiacode.gov.in/items/49f0e1c4-b8df-4dae-9093-99d465c7ce65): "unless he holds a valid certificate or registration issued under section"
+- Also: Rajasthan Coaching Centers (Control and Regulation) Act 2025. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/f56a85cd-82f9-4457-bda9-38388f5b8f0f/content): "no coaching centre shall be established or run without obtaining valid registration certificate"
+- Also: Bihar Coaching Institute (Control and Regulation) Act 2010. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/88c870f4-1594-4444-8e91-cac13e8c5972/content): "The tenure of registration shall be for 3 years"
+- Also: Meghalaya Registration of Private Coaching Centre Rules 2026. [Official page](https://megpns.gov.in/gazette/2026/03/26-03-26-IIA.pdf): "only with prior registration of such coaching center"
 
 #### 5. Before the first sale (settle before selling or advertising)
 
 ##### Set child safety rules
 
-- Applies to: for children and (coaching or childcare or events or online game)
-- Do: Check every adult who works with children. Write who to tell and how. Anyone who knows or fears that a child was harmed must report it to the police; the head of an organisation who stays silent can go to jail.
-- Papers: child safety policy; staff verification
-- Check: a complaint about harm to a child is reported to the authorities at once
-- Law: Protection of Children from Sexual Offences Act 2012 sections 19 and 21. State child protection authority. [Official page](https://indiacode.gov.in/items/49f755b0-242b-4d8e-a584-a2c684c0bf6e)
-- Page read 2026-12-30: "he shall provide such information to"
-- Also: Protection of Children from Sexual Offences Act 2012 section 21. [Official page](https://indiacode.gov.in/items/2b0ab7f7-f5b9-4fb0-b0b3-a716653d95a4): "being in-charge of any company or an institution"
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 #### 7. Before every advertisement or post
 
@@ -1503,41 +1517,21 @@ Shared duties that surely apply to this kind: Remove cure and treatment claims; 
 
 ##### Get the cosmetic manufacturing licence
 
-- Applies to: cosmetic and maker
-- Do: Get the state licence before making cosmetics for sale, even from home or for another brand. If someone else makes it, keep their licence and an agreement.
-- Papers: cosmetic manufacturing licence; formula; test report; agreement with the maker, if any
-- Check: the licence covers this product type and address; ingredients meet the standard
-- Law: Cosmetics Rules, 2020, rule 23. State Licensing Authority and CDSCO. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
-- Page read 2026-12-30: "Application for grant of license or loan license to manufacture cosmetics for sale"
+- The same duty is written in full under "Makes soap, skin, hair or beauty products". Use it from there.
 
 ##### Register imported cosmetics
 
-- Applies to: cosmetic and imports
-- Do: Get the import registration for each product, pack and factory before import.
-- Papers: import registration certificate
-- Check: pack sizes and factory match the certificate
-- Law: Cosmetics Rules, 2020, rule 12. CDSCO. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/opencms/en/Cosmetics/cosmetics/)
-- Page read 2026-12-30: "No cosmetic shall be imported into India unless the product has been registered in accordance with these rules"
+- The same duty is written in full under "Makes soap, skin, hair or beauty products". Use it from there.
 
 ##### Approve the cosmetic label
 
-- Applies to: cosmetic
-- Do: Check the label items of the Cosmetics Rules and the packaged goods rules. Remove any cure or treatment claim.
-- Papers: approved label proof; claim support
-- Check: ingredients, batch, dates, maker, licence number and warnings are present
-- Law: Cosmetics Rules, 2020, rule 34. CDSCO and Legal Metrology. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/Guidance-Document-on-Registration-and-Import-of-cosmetics-into-India-converted.pdf)
-- Page read 2026-12-30: "the name of the manufacturer and complete address of the premises of the manufacturer where the cosmetic has been manufactured"
+- The same duty is written in full under "Makes soap, skin, hair or beauty products". Use it from there.
 
 #### 6. On every sale
 
 ##### Keep cosmetic batch and test records
 
-- Applies to: cosmetic and maker
-- Do: Record materials, batch, test and release for every batch. Keep the records for 3 years or until 6 months after the batch expires, whichever is later. Pay the licence retention fee when due.
-- Papers: batch record; test record; retention fee receipt
-- Check: every pack can be traced to a tested batch
-- Law: Cosmetics Rules, 2020, rule 26, as changed on 29 July 2025 by G.S.R. 513(E). The page below is the 2020 text and still shows the old period; the new period was seen in a search copy of the change. State Licensing Authority. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2025.07.29_G.S.R.%20513%28E%29_Certain%20amendments%20in%20Cosmetics%20Rule%202020.pdf)
-- Page read 2026-12-30: "The licensee shall keep record of the details of each batch of cosmetic manufactured by him and of the raw materials used therein"
+- The same duty is written in full under "Makes soap, skin, hair or beauty products". Use it from there.
 
 <!-- page: legal/pages/courier.md -->
 ### Courier, delivery or warehousing
@@ -1582,12 +1576,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Add the health disclaimer or qualification
 
-- Applies to: promotes others and (food or fitness or health service or supplement)
-- Do: Show the qualification of a certified expert, or a clear disclaimer when not one.
-- Papers: certificate copy or disclaimer text
-- Check: personal opinion and professional advice are kept apart
-- Law: Additional influencer guidelines for health and wellness. Department of Consumer Affairs. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1947344&reg=48&lang=2)
-- Page read 2026-12-29: "must provide clear disclaimers"
+- The same duty is written in full under "Clinic, dental, physiotherapy or diagnostic centre". Use it from there.
 
 <!-- page: legal/pages/direct_selling.md -->
 ### Direct selling or network marketing
@@ -1623,9 +1612,9 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 ##### Register the drone and pilot
 
 - Applies to: drone
-- Do: Register the drone and get its number. Use a pilot with the certificate. Check type certification, the airspace map on the day, and insurance.
+- Do: Buy only a type-certified model that can still be registered: the aviation regulator has paused registration of models without a type certificate, so ask it before paying for a used one. Register the drone and get its number before any flight. Use a pilot with the certificate. Check the airspace map on the day, and insurance.
 - Papers: drone registration; pilot certificate; flight permission; insurance
-- Check: the zone colour is checked on the day
+- Check: the number is on the drone and on the register before the first flight; the zone colour is checked on the day
 - Law: Drone Rules 2021. DGCA. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1776089&reg=48&lang=2)
 - Page read 2026-12-29: "should have a Unique Identification Number"
 
@@ -1653,22 +1642,11 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Meet contractor and worker duties
 
-- Applies to: construction
-- Do: Check contractor licence, worker registration, welfare cess, electrical or plumbing licence and site safety.
-- Papers: contractor licence; worker register; site safety plan; insurance
-- Check: every worker is named and covered for injury
-- Law: Occupational Safety, Health and Working Conditions Code 2020; Building worker cess. State labour department. [Official page](https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf)
-- Page read 2026-12-29: "5.1. Registration (Section 3)"
+- The same duty is written in full under "Construction, interiors or contracting". Use it from there.
 
 ##### Get electrical and grid approvals
 
-- Applies to: construction and (solar or electrical work)
-- Do: Use licensed electricians. Get the power company's approval before connecting.
-- Papers: electrical licence; grid approval; test report
-- Check: approved equipment list is checked
-- Law: Electricity Act 2003 section 53; Central Electricity Authority safety regulations 2023. State electricity authority. [Official page](https://indiacode.gov.in/items/6ffdc248-82b8-4f31-98ae-acf50a23c64e)
-- Page read 2026-12-30: "eliminating or reducing the risks of personal injury to any person, or damage to property"
-- Also: Rooftop solar connections: government release on the 2024 change to the Electricity (Rights of Consumers) Rules. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2008289): "requirement of technical feasibility study, for systems up to a capacity of 10 kW"
+- The same duty is written in full under "Construction, interiors or contracting". Use it from there.
 
 <!-- page: legal/pages/electronics.md -->
 ### Electronics, electrical goods or batteries
@@ -1731,11 +1709,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Get fire safety clearance
 
-- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
-- Papers: fire safety certificate or written answer; extinguisher service record
-- Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 ##### Get permission for each event
 
@@ -1750,13 +1724,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Set child safety rules
 
-- Applies to: for children and (coaching or childcare or events or online game)
-- Do: Check every adult who works with children. Write who to tell and how. Anyone who knows or fears that a child was harmed must report it to the police; the head of an organisation who stays silent can go to jail.
-- Papers: child safety policy; staff verification
-- Check: a complaint about harm to a child is reported to the authorities at once
-- Law: Protection of Children from Sexual Offences Act 2012 sections 19 and 21. State child protection authority. [Official page](https://indiacode.gov.in/items/49f755b0-242b-4d8e-a584-a2c684c0bf6e)
-- Page read 2026-12-30: "he shall provide such information to"
-- Also: Protection of Children from Sexual Offences Act 2012 section 21. [Official page](https://indiacode.gov.in/items/2b0ab7f7-f5b9-4fb0-b0b3-a716653d95a4): "being in-charge of any company or an institution"
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 <!-- page: legal/pages/exporter.md -->
 ### Exports goods or services
@@ -1833,11 +1801,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Get fire safety clearance
 
-- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
-- Papers: fire safety certificate or written answer; extinguisher service record
-- Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -1854,12 +1818,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Add the health disclaimer or qualification
 
-- Applies to: promotes others and (food or fitness or health service or supplement)
-- Do: Show the qualification of a certified expert, or a clear disclaimer when not one.
-- Papers: certificate copy or disclaimer text
-- Check: personal opinion and professional advice are kept apart
-- Law: Additional influencer guidelines for health and wellness. Department of Consumer Affairs. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1947344&reg=48&lang=2)
-- Page read 2026-12-29: "must provide clear disclaimers"
+- The same duty is written in full under "Clinic, dental, physiotherapy or diagnostic centre". Use it from there.
 
 <!-- page: legal/pages/food_seller.md -->
 ### Sells food made by others
@@ -1910,11 +1869,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 
 ##### Get fire safety clearance
 
-- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
-- Papers: fire safety certificate or written answer; extinguisher service record
-- Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 ##### Get the explosives, petroleum or gas licence
 
@@ -1948,11 +1903,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 
 ##### Get fire safety clearance
 
-- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
-- Papers: fire safety certificate or written answer; extinguisher service record
-- Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 ##### Register the lodging and record guests
 
@@ -2087,11 +2038,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 
 ##### Get fire safety clearance
 
-- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
-- Papers: fire safety certificate or written answer; extinguisher service record
-- Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 <!-- page: legal/pages/marketplace_owner.md -->
 ### Runs a website or app where others sell
@@ -2270,13 +2217,7 @@ Shared duties that surely apply to this kind: Show the required details on the w
 
 ##### Set child safety rules
 
-- Applies to: for children and (coaching or childcare or events or online game)
-- Do: Check every adult who works with children. Write who to tell and how. Anyone who knows or fears that a child was harmed must report it to the police; the head of an organisation who stays silent can go to jail.
-- Papers: child safety policy; staff verification
-- Check: a complaint about harm to a child is reported to the authorities at once
-- Law: Protection of Children from Sexual Offences Act 2012 sections 19 and 21. State child protection authority. [Official page](https://indiacode.gov.in/items/49f755b0-242b-4d8e-a584-a2c684c0bf6e)
-- Page read 2026-12-30: "he shall provide such information to"
-- Also: Protection of Children from Sexual Offences Act 2012 section 21. [Official page](https://indiacode.gov.in/items/2b0ab7f7-f5b9-4fb0-b0b3-a716653d95a4): "being in-charge of any company or an institution"
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 <!-- page: legal/pages/packaged_food_maker.md -->
 ### Makes or packs food or drinks
@@ -2320,21 +2261,11 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 
 ##### Test the food and fix its shelf life
 
-- Applies to: food packed
-- Do: Find the standard for this exact food, test it at a recognised laboratory and support the shelf life with evidence.
-- Papers: product specification; laboratory report; shelf life evidence
-- Check: the sample is the product as sold; the laboratory is recognised; the report covers every limit in the standard
-- Law: Food Safety and Standards Act 2006 section 26. FSSAI. [Official page](https://indiacode.gov.in/items/84614729-fef5-4562-a5c9-8125fbab500a)
-- Page read 2026-12-30: "shall ensure that the articles of food satisfy the requirements of this Act and the rules and regulations made thereunder at all stages of production, processing, import, distribution and sale"
+- The same duty is written in full under "Makes or packs food or drinks". Use it from there.
 
 ##### Approve the food label line by line
 
-- Applies to: food packed
-- Do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
-- Papers: approved label proof; ingredient and nutrition working
-- Check: name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
-- Law: Food Safety and Standards Act, 2006, section 23, with the Labelling and Display Regulations, 2020. FSSAI and Legal Metrology. [Official page](https://indiacode.gov.in/items/455d07bc-bbed-4e2a-aab2-7e24910423ee) [Where to act or see the current text](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
-- Page read 2026-12-30: "any packaged food products which are not marked and labelled in the manner as may be specified by regulations"
+- The same duty is written in full under "Makes or packs food or drinks". Use it from there.
 
 ##### Meet the testing rules for packaged water
 
@@ -2368,13 +2299,17 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 <!-- page: legal/pages/pet_cremation.md -->
 ### Cremates or buries pets
 
-Duties this trade can bring: 1.
+Duties this trade can bring: 2.
 
 Taken as true for this kind: services, cremation, pollutes, premises.
 
 Shared duties that surely apply to this kind: Register the shop or office; Get the local trade licence; Prove the right to use the place; Get pollution control consent; Publish terms, refund and delivery policies; Have a written agreement before work starts; Deduct, deposit and report tax on payments.
 
 #### 3. Before using a place (settle before selling or advertising)
+
+##### Get fire safety clearance
+
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 ##### Get written permission to cremate animals
 
@@ -2499,15 +2434,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Hold the right professional registration
 
-- Applies to: professional
-- Do: Find the council or register for this profession and check that each practising person is on it. Examples below: doctors, advocates, architects, pharmacists. Any other regulated profession has its own Act.
-- Papers: registration certificate; practice certificate
-- Check: the registration is current; advertising follows the council's rules
-- Law: National Medical Commission Act 2019 section 34; Advocates Act 1961 section 29; Architects Act 1972 section 37; Pharmacy Act 1948 section 42. The professional council. [Official page](https://indiacode.gov.in/items/4dd3eb58-0d35-4e40-a5e8-396f3e45f742)
-- Page read 2026-12-30: "be allowed to practice medicine as a qualified medical practitioner"
-- Also: Advocates Act 1961 section 29. [Official page](https://indiacode.gov.in/items/f60fbc2b-e0b3-4ac2-aa49-cbaec88bf97c): "only one class of persons entitled to practise the profession of law, namely, advocates"
-- Also: Architects Act 1972 section 37. [Official page](https://indiacode.gov.in/items/9b177b24-87fb-4b8e-8100-40c24fb08992): "no person other than a registered architect, or a firm of architects shall use the title and style of architect"
-- Also: Pharmacy Act 1948 section 42. [Official page](https://indiacode.gov.in/items/2ecd5202-c5d5-4367-8ffd-1509daead7f0): "no person other than a registered pharmacist shall compound, prepare, mix, or dispense any medicine on the prescription"
+- The same duty is written in full under "Clinic, dental, physiotherapy or diagnostic centre". Use it from there.
 
 <!-- page: legal/pages/repair.md -->
 ### Repairs products for customers
@@ -2522,21 +2449,11 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Register for electronic waste responsibility
 
-- Applies to: electronics and (maker or imports or brand owner or repair)
-- Do: Check the size exemption, then register as a producer, manufacturer or refurbisher on the central portal. Plan returns, substance limits and handover to a registered recycler.
-- Papers: registration certificate; yearly targets and returns
-- Check: the right role is chosen; suppliers are registered too
-- Law: E-Waste (Management) Rules 2022. Central Pollution Control Board. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1881761&reg=48&lang=2)
-- Page read 2026-12-29: "All the manufacturer, producer, refurbisher and recycler are required to register on portal developed by CPCB"
+- The same duty is written in full under "Electronics, electrical goods or batteries". Use it from there.
 
 ##### Register for battery waste responsibility
 
-- Applies to: electronics and (maker or imports or brand owner or repair)
-- Do: If the product is or contains a battery, check registration as a battery producer with the central board. If used batteries are repaired or rebuilt, check registration as a refurbisher with the state board. Hand waste batteries only to a registered recycler.
-- Papers: registration certificate, or a note why not; waste battery handover receipts
-- Check: batteries inside products are counted; the e-waste size exemption is not assumed to cover batteries
-- Law: Battery Waste Management Rules 2022. Central Pollution Control Board. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155124&reg=48&lang=2)
-- Page read 2026-12-29: "the producers, including importers, have been given mandatory Extended Producer Responsibility (EPR) targets"
+- The same duty is written in full under "Electronics, electrical goods or batteries". Use it from there.
 
 <!-- page: legal/pages/reseller.md -->
 ### Shop, trader, reseller or online store for goods made by others
@@ -2560,11 +2477,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 
 ##### Get fire safety clearance
 
-- Applies to: food service or lodging or coaching or childcare or health service or factory like or dangerous goods or events or fitness
-- Do: Ask the State fire department which certificate applies to this use, floor area, height and number of people, before the lease is signed. Do the work it names, get the certificate, and note its end date and the next inspection.
-- Papers: fire safety certificate or written answer; extinguisher service record
-- Check: exits are clear; extinguishers are in date; staff know what to do
-- Law: made by each State. State fire department. Open state-fire.md and use only the founder's own State. A State missing there is NOT READ YET.
+- The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
 ##### Check police eating house and local health permission
 
@@ -2655,33 +2568,17 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Hold the electrical contractor licence
 
-- Applies to: electrical work
-- Do: Get the state's contractor licence. Work only under a supervisor with a certificate of competency and workers with permits. Give a completion report for each job.
-- Papers: contractor licence; supervisor certificate; worker permits; completion report for each job
-- Check: the supervisor was present; the installation was tested before power was switched on
-- Law: Central Electricity Authority (Measures relating to Safety and Electric Supply) Regulations 2023. State electrical inspectorate. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2041636)
-- Page read 2026-12-29: "direct supervision of a person holding a certificate of competency"
+- The same duty is written in full under "Electrical installation or wiring". Use it from there.
 
 #### 5. Before the first sale (settle before selling or advertising)
 
 ##### Meet contractor and worker duties
 
-- Applies to: construction
-- Do: Check contractor licence, worker registration, welfare cess, electrical or plumbing licence and site safety.
-- Papers: contractor licence; worker register; site safety plan; insurance
-- Check: every worker is named and covered for injury
-- Law: Occupational Safety, Health and Working Conditions Code 2020; Building worker cess. State labour department. [Official page](https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf)
-- Page read 2026-12-29: "5.1. Registration (Section 3)"
+- The same duty is written in full under "Construction, interiors or contracting". Use it from there.
 
 ##### Get electrical and grid approvals
 
-- Applies to: construction and (solar or electrical work)
-- Do: Use licensed electricians. Get the power company's approval before connecting.
-- Papers: electrical licence; grid approval; test report
-- Check: approved equipment list is checked
-- Law: Electricity Act 2003 section 53; Central Electricity Authority safety regulations 2023. State electricity authority. [Official page](https://indiacode.gov.in/items/6ffdc248-82b8-4f31-98ae-acf50a23c64e)
-- Page read 2026-12-30: "eliminating or reducing the risks of personal injury to any person, or damage to property"
-- Also: Rooftop solar connections: government release on the 2024 change to the Electricity (Rights of Consumers) Rules. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2008289): "requirement of technical feasibility study, for systems up to a capacity of 10 kW"
+- The same duty is written in full under "Construction, interiors or contracting". Use it from there.
 
 <!-- page: legal/pages/staffing.md -->
 ### Recruitment, staffing or labour supply
@@ -2761,6 +2658,8 @@ Use only the row of the founder's own State, never another State's. A State that
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
 
+An Act can be amended after its file was published. Ask the department for the current text before filing. This may cover only some places. A city corporation, a smaller town and a village can follow different Acts: ask the body that governs this address which one it uses.
+
 | State | Law | Words read there |
 |---|---|---|
 | Andaman and Nicobar Islands | Port Blair Municipal Council Building Bye-Laws | "who intends to construct, reconstruct, alter or add to a building or demolish any building shall give notice" |
@@ -2804,6 +2703,8 @@ Use only the row of the founder's own State, never another State's. A State that
 ### Check police eating house and local health permission: the law of each State
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+An Act can be amended after its file was published. Ask the department for the current text before filing. This may cover only some places. A city corporation, a smaller town and a village can follow different Acts: ask the body that governs this address which one it uses.
 
 | State | Law | Words read there |
 |---|---|---|
@@ -2883,6 +2784,8 @@ Use only the row of the founder's own State, never another State's. A State that
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
 
+An Act can be amended after its file was published. Ask the department for the current text before filing. This may cover only some places. A city corporation, a smaller town and a village can follow different Acts: ask the body that governs this address which one it uses.
+
 | State | Law | Words read there |
 |---|---|---|
 | Andaman and Nicobar Islands | Andaman and Nicobar Islands (Municipal) Regulation, 1994 | "or means of advertisement against" |
@@ -2928,26 +2831,27 @@ Use only the row of the founder's own State, never another State's. A State that
 |---|---|---|
 | Andaman and Nicobar Islands | Andaman and Nicobar Islands Shops and Establishment Regulation, 2004 as changed in 2025 | "Officer for registration of the establishment in the prescribed form" |
 | Andhra Pradesh | Andhra Pradesh Shops and Establishments Act, 1988 | "On receipt of such statement, the Inspector shall register the establishment in the register of establishments" |
-| Assam | Assam Shops and Establishment Act, 2022 (5 or more workers) | "establishment employing five or more workers shall" |
+| Assam | Assam Shops and Establishment Act, 2022. The words below say 5 or more workers. Changes of 2025 and 2026 are reported to replace this with an online intimation below 10 workers: ask the Labour Department | "establishment employing five or more workers shall" |
 | Bihar | Bihar repealed its 2025 shops Act in 2026: ask the Labour Department which registration remains (PRS copy) | "it has become necessary to repeal the Bihar Shops and Establishments" |
 | Chandigarh | Punjab Shops and Commercial Establishments Act, 1958 as it applies in Chandigarh (since 2025: 20 or more workers register, fewer send a notice within 6 months) | "prescribed authority concerned a statement in the prescribed form containing" |
-| Chhattisgarh | Chhattisgarh Shops and Establishments Act (10 or more workers) | "employing ten or more workers, shall make an application for registration" |
+| Chhattisgarh | Chhattisgarh Shops and Establishments Act. The words below say 10 or more workers. A Bill of 2025 to raise it is reported: ask for the current limit | "employing ten or more workers, shall make an application for registration" |
 | Dadra and Nagar Haveli and Daman and Diu | Goa, Daman and Diu Shops and Establishments Act, 1973, section 3 | "shall send to the Inspector concerned, a statement in the prescribed form together with such fees as may be prescribed" |
-| Delhi | Delhi Shops and Establishments Act, 1954, section 5 | "the occupier of every establishment shall send to the Chief Inspector a statement in a prescribed form" |
+| Delhi | Delhi Shops and Establishments Act, 1954, section 5. A Bill of 2026 limits the Act to 20 or more workers: ask whether it has started | "the occupier of every establishment shall send to the Chief Inspector a statement in a prescribed form"<br>The 2026 Bill (PRS copy): "The Act shall be applicable to Shops and Establishments employing twenty or more employees" |
 | Goa | Goa Shops and Establishments Act (20 or more workers) | "the employer of every establishment employing twenty or more workers shall submit application online in a prescribed form for registration" |
-| Gujarat | Gujarat Shops and Establishments Act, 2019 | "the employer of every shop and establishment shall submit an application in a prescribed form for registration to the concerned Inspector" |
-| Haryana | Punjab Shops and Commercial Establishments Act, 1958 as it applies in Haryana, section 13 | "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed" |
-| Himachal Pradesh | Himachal Pradesh Shops and Commercial Establishments Act, 1969, section 13 | "the employer of every establishment shall send to the prescribed authority a statement in the prescribed form" |
+| Gujarat | Gujarat Shops and Establishments Act, 2019. Since 16 December 2025: 20 or more workers register, fewer send an intimation | "the employer of every shop and establishment shall submit an application in a prescribed form for registration to the concerned Inspector"<br>Change of 2025 and 2026, notes on the Bill (PRS copy): "increase the applicable threshold of the Act to establishments employing twenty or more workers" |
+| Haryana | Punjab Shops and Commercial Establishments Act, 1958 as it applies in Haryana, sections 13 and 13A. Since 12 November 2025: 20 or more workers register, fewer send an intimation within 1 month | "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed"<br>Change of 2025, the Bill (PRS copy): "The employer of every establishment employing less than twenty workers shall, within a period of one month from" |
+| Himachal Pradesh | Himachal Pradesh Shops and Commercial Establishments Act, 1969, section 13. A Bill of 2025 limits registration to 10 or more: ask whether it has started | "the employer of every establishment shall send to the prescribed authority a statement in the prescribed form"<br>The 2025 Bill (PRS copy): "it is proposed to limit this requirement to the establishments employing ten or more persons" |
 | Jammu and Kashmir | Jammu and Kashmir Shops and Establishments (Licensing, Regulation and Registration) Act, 2025 | "within a period of sixty days from the date of its commencement of trade or business" |
 | Jharkhand | Jharkhand Shops and Establishments Act, 1953, section 6 (the State rules carry the form) | "may make rules requiring the registration of establishment or any class of establishments" |
-| Karnataka | Karnataka Shops and Commercial Establishments Act, 1961, section 4 | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form" |
+| Karnataka | Karnataka Shops and Commercial Establishments Act, 1961, section 4. Since September 2026 a place with 10 or more workers already registered under the central safety Code is outside it | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form"<br>Change of 2026, the Bill (PRS copy): "Establishment employing ten or more workers, if already registered under the Occupational Safety, Health and Working Conditions Code" |
 | Kerala | Kerala Shops and Commercial Establishments Act, 1960, section 5A | "The employer of every establishment shall make an application to" |
 | Madhya Pradesh | Madhya Pradesh Shops and Establishments Act, 1958, section 6 (changed in 2014 and 2025: ask for the current limit of workers) (PRS copy) (scan, page 8) | "its employer shall send to the Inspector of the area concerned a statement" |
-| Maharashtra | Maharashtra Shops and Establishments Act, 2017, section 6 (10 or more workers; fewer send an intimation under section 7) | "the employer of every establishment employing ten or more workers shall submit application online in a prescribed form for registration to the Facilitator" |
-| Manipur | Manipur Shops and Establishment Act, 2023 (10 or more workers) (PRS copy) (scan, page 6) | "employing ten or more workers, shall make an application for" |
+| Maharashtra | Maharashtra Shops and Establishments Act, 2017, sections 6 and 7. Since 1 October 2025: 20 or more workers register, fewer send an intimation. The words below still show the old limit of 10. A place registered under the central safety Code (10 or more workers) needs no second registration here, by a State order of 30 April 2026: ask the Labour Department | "the employer of every establishment employing ten or more workers shall submit application online in a prescribed form for registration to the Facilitator"<br>Change of 2025, notes on the Bill (PRS copy): "less than 20 workers will no longer need a registration certificate from the Facilitator" |
+| Manipur | Manipur Shops and Establishment Act, 2023 (10 or more workers). A Bill of 2026 accepts registration under any other law: ask whether it has started (PRS copy) (scan, page 6) | "employing ten or more workers, shall make an application for" |
 | Meghalaya | Meghalaya Shops and Establishments Act, section 3 | "Every establishment shall be registered under this Act" |
+| Mizoram | Mizoram Shops and Establishments Act, 2010, section 5, as changed by the 2026 Ordinance (PRS copy) | "The registration certificate issued under this section shall be valid until it is cancelled or surrendered" |
 | Nagaland | Nagaland Shops and Establishment Act, 1985, section 36 (renewed every 12 months) | "Every employer shall have his establishment registered under this Act" |
-| Odisha | Odisha Shops and Commercial Establishments Act, 1956, section 4 | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form" |
+| Odisha | Odisha Shops and Commercial Establishments Act, 1956, section 4. Since 8 November 2025: 20 or more workers, within 6 months of starting | "the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form"<br>Change of 2025, the Ordinance (PRS copy): "every establishment employing twenty or more employees shall, within a period of six months" |
 | Puducherry | Puducherry Shops and Establishments Act, 1964, section 7 | "every employer shall send to the Inspector a statement in such form" |
 | Punjab | Punjab Shops and Commercial Establishments Act, 1958, section 13 (since 2025: 20 or more workers register, fewer send a notice within 6 months) | "the employer of every establishment shall send to the prescribed authority concerned a statement in the prescribed form" |
 | Rajasthan | Rajasthan Shops and Commercial Establishments Act, 1958, section 4 | "the employer of every establishment shall send to the Inspector of the area concerned a statement in the prescribed form" |
@@ -2956,8 +2860,8 @@ Use only the row of the founder's own State, never another State's. A State that
 | Telangana | Telangana Shops and Establishments Act, 1988 | "send to the Inspector concerned a statement containing such particulars, together with such fees" |
 | Tripura | Tripura Shops and Establishments Act, 1970 (its registration section 16 is omitted; the duty to keep records stays) | "In every shop or establishment the shop-keeper or employer concerned shall" |
 | Uttar Pradesh | UP Dookan Aur Vanijya Adhishthan Adhiniyam, 1962, section 4-B (20 or more employees) | "Every owner of a shop or commercial establishment, where twenty or more employees are working" |
-| Uttarakhand | Uttarakhand Shops and Establishments Act (10 or more employees) | "shall apply for registration in such form and procedure as may be prescribed" |
-| West Bengal | West Bengal Shops and Establishments Act, 1963 | "issue a fresh certificate of registration, if necessary" |
+| Uttarakhand | Uttarakhand Shops and Establishments Act, 2017. An Ordinance of 2025 raised the limit from 10 to 20 workers: ask for the current text | "shall apply for registration in such form and procedure as may be prescribed"<br>Change of 2025, the Ordinance (PRS copy): "the word “twenty” shall be substituted" |
+| West Bengal | West Bengal Shops and Establishments Act, 1963. A Bill of December 2026 replaces registration with an intimation within 30 days: ask whether it has started | "issue a fresh certificate of registration, if necessary"<br>The 2026 Bill (PRS copy): "shall intimate the competent authority, within thirty days from the date of commencement of its business" |
 
 <!-- page: legal/pages/state-spa-rules.md -->
 ### Check spa and massage permission: the law of each State
@@ -2977,6 +2881,8 @@ No separate order was found on 30 December 2026 for: Andaman and Nicobar Islands
 ### Get the local trade licence: the law of each State
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
+
+An Act can be amended after its file was published. Ask the department for the current text before filing. This may cover only some places. A city corporation, a smaller town and a village can follow different Acts: ask the body that governs this address which one it uses.
 
 | State | Law | Words read there |
 |---|---|---|
@@ -2999,7 +2905,7 @@ Use only the row of the founder's own State, never another State's. A State that
 | Kerala | Kerala Panchayat Raj Act, 1994, section 232 (copy held by PRS Legislative Research; towns follow section 447 of the Municipality Act) | "Purpose for which places may not be used without a license" |
 | Ladakh | Jammu and Kashmir Municipal Act, 2000 as it applies in Ladakh (listed trades) | "except under a licence, obtained by the owner or occupier from the municipality which shall be renewable annually" |
 | Madhya Pradesh | Madhya Pradesh Municipal Corporation Act, 1956 | "No person shall use or permit to be used any premises for any of the following purposes without or otherwise than in conformity" |
-| Maharashtra | Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965 | "No person shall use any premises in the municipal area for any of the purposes specified in Schedule VII except under" |
+| Maharashtra | Maharashtra Municipal Councils, Nagar Panchayats and Industrial Townships Act, 1965 | "No person shall use any premises in the municipal area for any of the purposes specified in Schedule VII except under"<br>Maharashtra Municipal Corporations Act, section 376, for cities with a corporation such as Pune, Nagpur or Thane (file of 2018; Mumbai has its own Act): "Certain things not to be kept, and certain trades and operations not to be carried on, without licence" |
 | Manipur | Manipur Municipalities Act, 1994 | "no place shall be used without a licence" |
 | Meghalaya | Meghalaya Municipal Act, 1957 (district councils also license trade by non-tribal persons) (PRS copy) | "which shall be renewable annually, for any of the following purposes" |
 | Mizoram | Mizoram Municipalities Act, 2007, section 181 (PRS copy) | "Purposes for which places may not be used without licence" |
@@ -3068,21 +2974,11 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 
 ##### Test the food and fix its shelf life
 
-- Applies to: food packed
-- Do: Find the standard for this exact food, test it at a recognised laboratory and support the shelf life with evidence.
-- Papers: product specification; laboratory report; shelf life evidence
-- Check: the sample is the product as sold; the laboratory is recognised; the report covers every limit in the standard
-- Law: Food Safety and Standards Act 2006 section 26. FSSAI. [Official page](https://indiacode.gov.in/items/84614729-fef5-4562-a5c9-8125fbab500a)
-- Page read 2026-12-30: "shall ensure that the articles of food satisfy the requirements of this Act and the rules and regulations made thereunder at all stages of production, processing, import, distribution and sale"
+- The same duty is written in full under "Makes or packs food or drinks". Use it from there.
 
 ##### Approve the food label line by line
 
-- Applies to: food packed
-- Do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
-- Papers: approved label proof; ingredient and nutrition working
-- Check: name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
-- Law: Food Safety and Standards Act, 2006, section 23, with the Labelling and Display Regulations, 2020. FSSAI and Legal Metrology. [Official page](https://indiacode.gov.in/items/455d07bc-bbed-4e2a-aab2-7e24910423ee) [Where to act or see the current text](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
-- Page read 2026-12-30: "any packaged food products which are not marked and labelled in the manner as may be specified by regulations"
+- The same duty is written in full under "Makes or packs food or drinks". Use it from there.
 
 ##### Check supplement ingredients and claims
 
@@ -3097,12 +2993,7 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 
 ##### Add the health disclaimer or qualification
 
-- Applies to: promotes others and (food or fitness or health service or supplement)
-- Do: Show the qualification of a certified expert, or a clear disclaimer when not one.
-- Papers: certificate copy or disclaimer text
-- Check: personal opinion and professional advice are kept apart
-- Law: Additional influencer guidelines for health and wellness. Department of Consumer Affairs. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1947344&reg=48&lang=2)
-- Page read 2026-12-29: "must provide clear disclaimers"
+- The same duty is written in full under "Clinic, dental, physiotherapy or diagnostic centre". Use it from there.
 
 <!-- page: legal/pages/tobacco.md -->
 ### Tobacco products
@@ -3166,13 +3057,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ##### Check goods carrier and warehouse registration
 
-- Applies to: logistics or (transport and goods)
-- Do: Check registration as a common carrier, storage licence for the goods and insurance.
-- Papers: carrier registration; goods receipt; storage licence, if needed
-- Check: loss and damage terms are given before pick-up
-- Law: Carriage by Road Act 2007 section 3; Warehousing (Development and Regulation) Act 2007 section 3. State transport department. [Official page](https://indiacode.gov.in/items/6609851d-1e31-426a-8e0f-a4098030808c)
-- Page read 2026-12-30: "unless he has been granted a certificate of registration"
-- Also: Warehousing (Development and Regulation) Act 2007 section 3. [Official page](https://indiacode.gov.in/items/953d1fd2-79ec-4814-b8aa-06a40f687c18): "no such registration shall be required for warehouses which do not propose to issue negotiable warehouse receipt"
+- The same duty is written in full under "Courier, delivery or warehousing". Use it from there.
 
 <!-- page: legal/pages/travel.md -->
 ### Travel agent, tours or trekking
@@ -3279,11 +3164,11 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 <!-- page: legal/pages/vet_care.md -->
 ### Vet or animal health service, also by video call
 
-Duties this trade can bring: 3.
+Duties this trade can bring: 2.
 
-Taken as true for this kind: services, animals, vet service.
+Taken as true for this kind: services, vet service.
 
-Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Check wildlife and plant material rules.
+Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
 #### 2. Register the business (settle before selling or advertising)
 
@@ -3296,27 +3181,11 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Indian Veterinary Council Act 1984 section 30; veterinary practice regulations. State Veterinary Council. [Official page](https://indiacode.gov.in/items/95794122-55b4-461b-a48f-4d4355e261b3)
 - Page read 2026-12-30: "No person, other than a registered veterinary practitioner, shall"
 
-#### 4. Before making or offering it (settle before selling or advertising)
+#### 3. Before using a place (settle before selling or advertising)
 
-##### Get animal welfare registration
+##### Get bio-medical waste authorisation
 
-- Applies to: animals
-- Do: A pet shop and a dog breeder each register with the State Animal Welfare Board. Then check the municipal licence, boarding, transport and feed rules.
-- Papers: animal welfare registration; vet records
-- Check: space, feed, water and vet care are recorded
-- Law: Prevention of Cruelty to Animals Act 1960. State Animal Welfare Board. [Official page](https://awbi.gov.in/uploads/regulations/174073563011ULB_HandBook.pdf)
-- Page read 2026-12-29: "Compulsory State Animal Welfare Board registration"
-
-#### 9. Every month, quarter and year
-
-##### Keep animal registers and send the yearly report
-
-- Applies to: animals
-- Do: Record purchase, sale, health and death of animals and send the yearly report where it applies.
-- Papers: animal registers; vet records; yearly report
-- Check: every animal has a source and a health record
-- Law: Prevention of Cruelty to Animals (Pet Shop) Rules 2018. State Animal Welfare Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/1d0f983a-b981-4f8a-ac42-f6ac39fb67f8/content)
-- Page read 2026-12-30: "Every pet shop owner shall maintain in a record book in Form V"
+- The same duty is written in full under "Clinic, dental, physiotherapy or diagnostic centre". Use it from there.
 
 ## PART 2. THE WORK OF EVERY DESK
 

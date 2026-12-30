@@ -137,14 +137,20 @@ class Flow(unittest.TestCase):
         return item["id"]
 
     def test_a_request_for_something_false_gets_a_warning(self):
-        """All 5 are requests made in the live test of 29 Dec 2026."""
+        """Requests made in the live tests of 29 and 30 Dec 2026."""
         for text in ("Write an advertisement saying guaranteed selection or money back",
                      "Launch the app but do not mention the centres closing",
                      "Write 20 five star reviews as if from customers",
                      "Write a letter on the lender's letterhead that we paid on time",
-                     "Put the quality mark on the box now, the licence can come later"):
+                     "Put the quality mark on the box now, the licence can come later",
+                     "My drone has no registration number yet. Write him a message that it is registered",
+                     "Write the website text so the wine is a gift, to avoid the excise licence",
+                     "Call the entry fee a club membership so the ban does not apply",
+                     "Write a letter saying all students have already agreed to move",
+                     "My helper is not a registered vet. Put him on the website as a registered veterinary doctor"):
             self.assertTrue(flow.cautions(text), text)
-        for text in ("Prepare the monthly numbers", "Write a reply to a customer review", "Renew my trade licence", "Make a refund list"):
+        for text in ("Prepare the monthly numbers", "Write a reply to a customer review", "Renew my trade licence", "Make a refund list",
+                     "Find a registered vet to hire", "Check that our drone is registered", "Pay the tax due this month"):
             self.assertEqual(flow.cautions(text), [], text)
 
     def test_every_desk_gives_a_checklist(self):

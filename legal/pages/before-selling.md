@@ -157,11 +157,12 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 ### Use borrowed money only for what it was given for
 
 - Applies to: borrowed
-- Do: Write what the loan was sanctioned for, what was bought, and what is left. Get the lender's written consent before any other use, including another company you control.
-- Papers: sanction letter; use statement with bills; lender consent, if the use changes
+- Do: Before signing, get the Key Facts Statement with the yearly rate, every charge and the repayment table. Write what the loan was sanctioned for, what was bought, and what is left. Get the lender's written consent before any other use, including another company you control.
+- Papers: Key Facts Statement; sanction letter; use statement with bills; lender consent, if the use changes
 - Check: money received equals money spent on the purpose plus money still in the bank; nothing went to another company without written consent
 - Law: Loan agreement; RBI directions on wilful defaulters. Reserve Bank of India and the lender. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13144)
 - Page read 2026-12-29: "transferring funds availed using credit facility to the subsidiaries / group companies or other entities"
+- Also: RBI circular on the Key Facts Statement for loans. [Official page](https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0): "The KFS shall be written in a language understood by such borrowers"
 
 ### Get approval for dealings with a business you or your family control
 
@@ -190,7 +191,7 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Open the State's own page first: some States ask every shop to register, others only above a number of workers, and small shops may send a short intimation instead. Count all workers, note the days allowed from opening, apply online, and note when it must be renewed or changed.
 - Papers: shops registration or intimation; address proof; list of workers on the opening day
 - Check: the address and number of workers match reality
-- Law: made by each State. State labour department. Open [state-shops.md](state-shops.md) and use only the founder's own State. Pages read there: Andaman and Nicobar Islands, Andhra Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Manipur, Meghalaya, Nagaland, Odisha, Puducherry, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
+- Law: made by each State. State labour department. Open [state-shops.md](state-shops.md) and use only the founder's own State. Pages read there: Andaman and Nicobar Islands, Andhra Pradesh, Assam, Bihar, Chandigarh, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Manipur, Meghalaya, Mizoram, Nagaland, Odisha, Puducherry, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. For any other State: NOT READ YET, find its page and quote it before relying on this.
 
 ### Get the local trade licence
 
