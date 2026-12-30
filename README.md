@@ -1,4 +1,4 @@
-# MWID rules, re-read 2026-12-29 20:27 UTC
+# MWID rules, re-read 2026-12-30 05:43 UTC
 
 Written by code (tools/refresh_rules.py), not by a person or an AI. It opened every official page behind the shared India rules. It does not renew a rule and it is not legal advice.
 
@@ -93,34 +93,14 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Rajasthan profession tax notification rescission | Rajasthan current employer onboarding; historical periods require separate review | 2027-01-29 | https://indiacode.gov.in/server/api/core/bitstreams/d961681a-f41c-4e11-9f30-74e8540905da/content |
 | Mizoram profession tax evidence routing | Mizoram employer onboarding | 2027-01-30 | https://indiacode.gov.in/server/api/core/bitstreams/94855ff4-16ca-4c14-9807-3fe1243a0d7b/content |
 
+## New laws since MWID last compared its duties (2026-12-30)
+
+Names from the lists of PRS Legislative Research, read by code. A name says that something may have changed, not what the law now says. Read the ones of the founder's State and of India before advising on a duty they may change. Rules, circulars and city orders are not in these lists: search for those too.
+
+- No new Act, Bill or Ordinance is listed since 2026-12-30.
+
 ## Duties by kind of business
 
-221 recorded readings of official pages were due today, from legal/obligations.yaml and 1 in 7 of the State pages. Code saw 194 of them again. The rest are listed here: read each at its source before relying on it.
+251 recorded readings of official pages were due today, from legal/obligations.yaml and 1 in 7 of the State pages. Code saw 250 of them again. The rest are listed here: read each at its source before relying on it.
 
-- pan: page did not open (HTTP 403)
-- udyam: page did not open (HTTP 403)
-- llp_agreement: page did not open (HTTP 403)
-- company_start: page did not open (HTTP 403)
-- gst: page did not open (HTTP 0)
-- food_licence: page did not open (HTTP 502)
-- food_hygiene: page did not open (HTTP 502)
-- food_label: page did not open (HTTP 502)
 - food_bill: page did not open (HTTP 502)
-- water_bis: page did not open (HTTP 502)
-- cosmetic_make: page did not open (HTTP 0)
-- cosmetic_import: page did not open (HTTP 0)
-- cosmetic_label: page did not open (HTTP 0)
-- medicine_licence: page did not open (HTTP 0)
-- device_sale: page did not open (HTTP 0)
-- bis: page did not open (HTTP 0)
-- used_goods_tax: page did not open (HTTP 0)
-- plastic: page did not open (HTTP 0)
-- iec: page did not open (HTTP 403)
-- cash_limit: page did not open (HTTP 403)
-- event_perm: page did not open (HTTP 0)
-- rera: page did not open (HTTP 0)
-- psara: page did not open (HTTP 404)
-- cosmetic_records: page did not open (HTTP 0)
-- radiation: page did not open (HTTP 404)
-- overseas_jobs: page did not open (HTTP 403)
-- trade_licence in Haryana: page did not open (HTTP 0)
