@@ -1,7 +1,9 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # content-and-social.performance
 
-> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. The questions: [ask the founder first](founder.md).
+> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. Advice first and questions at the end is the mistake this page stops, even when you know the usual causes. The questions: [ask the founder first](founder.md).
+
+> **Advertising, reels or posts bring nothing, and not yet asked?** Send only this now: What did you spend or post in the last 30 days, and how many asked and bought because of it? Which 3 brought the most buyers, not the most views, and what was in them? Who should stop and watch, and what should they do next? What result would make you say this is solved, and by when?
 
 ## Post-level stats: reach, retention, saves, shares, follows
 

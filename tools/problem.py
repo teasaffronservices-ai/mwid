@@ -15,6 +15,9 @@ import plain  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 MAIN = 5  # The first words of a problem name it. The later ones only support them.
+BUYERS = {"customer", "customers", "clients", "client", "members", "member", "students", "patients", "guests"}  # Who left decides what the problem is.
+NOT = {"nahi", "nahin", "nai"}  # The Hindi no turns coming and giving into leaving and not paying.
+GONE = {"leave", "leaving", "left", "stopped", "stopping", "stop", "quit", "cancel"}
 
 
 @lru_cache
@@ -30,11 +33,19 @@ def answering():
 def find(text):
     """The problem in the founder's words, or None. A stray word is not a problem."""
     said = set(re.findall(r"[a-z]+", plain.english(text)))
+    if said & NOT and said & BUYERS and said & {"aate", "aata", "aati", "aa"}:
+        return "customers_leave"
+    if said & NOT and said & {"money", "payment", "unpaid"} and said & {"de", "dete", "deta", "deti", "mil", "milte", "milta"}:
+        return "cash_short"
     scores = {}
     for key, row in book()["problems"].items():
         known = row["words"].split()
         hits = [w for w in known if w in said]
         score = sum(2 if known.index(w) < MAIN else 1 for w in hits)
+        if key == "customers_leave" and not said & BUYERS and said & {"employee", "employees", "worker", "workers", "staff", "team", "manager"}:
+            score = 0
+        elif key == "customers_leave":
+            score = score + 2 if said & BUYERS and said & GONE else 0 if not said & BUYERS and said & {"left", "stopped", "stopping"} else score
         if score >= 2:
             scores[key] = score
     return max(scores, key=lambda k: (scores[k], -list(book()["problems"]).index(k))) if scores else None
@@ -64,6 +75,14 @@ def show(key):
 def gate(base):
     """The line that stands at the top of every page an AI can land on."""
     return answering()["gate"].replace("FOUNDER", f"{base}founder.md")
+
+
+def desk_lines(desk):
+    """An AI often opens the desk page and never the list of problems, so the questions stand there too."""
+    for row in book()["problems"].values():
+        if desk in row.get("desks", "").split():
+            return ["", f"> **{row['name']}, and not yet asked?** Send only this now: {' '.join(row['ask'])} {book()['always'][0]['ask']}"]
+    return []
 
 
 def link(text, base):

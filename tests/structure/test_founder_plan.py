@@ -194,10 +194,19 @@ class Problems(unittest.TestCase):
     def test_a_problem_is_known_by_the_words_people_use(self):
         for said, key in (("members keep leaving after 2 or 3 months", "customers_leave"), ("should I take a loan for a new machine", "borrow_invest"),
                           ("my reels get no views", "ads_content"), ("nothing is left at the end of the month", "no_profit"), ("I got a GST notice", "notice"),
-                          ("my worker resigned", "people"), ("should I raise my price", "price"), ("I need more customers", "too_few_customers")):
+                          ("my worker resigned", "people"), ("should I raise my price", "price"), ("I need more customers", "too_few_customers"),
+                          ("customer paise nahi de raha", "cash_short"), ("students left my coaching class", "customers_leave"), ("patients stopped coming", "customers_leave"),
+                          ("members gym chod rahe hai", "customers_leave"), ("grahak wapas nahi aate", "customers_leave"), ("mera staff chala gaya", "people")):
             self.assertEqual(problem.find(said), key, said)
-        for said in ("file my GST return", "write an invoice for Ravi", "Which app should I use for billing", "zzz qqq"):
+        for said in ("file my GST return", "write an invoice for Ravi", "Which app should I use for billing", "I left my job to start a bakery", "I want to start a clothing brand", "zzz qqq"):
             self.assertIsNone(problem.find(said), said)
+
+    def test_the_desk_page_of_a_problem_carries_its_questions(self):
+        for key, row in problem.book()["problems"].items():
+            for desk in row.get("desks", "").split():
+                top = (ROOT / f"desks/pages/{desk}.md").read_text(encoding="utf-8")[:1700]
+                for ask in row["ask"]:
+                    self.assertIn(ask, top, f"{key}: {desk}")
 
     def test_a_problem_cannot_be_closed_before_the_founder_was_heard(self):
         with TemporaryDirectory() as folder:

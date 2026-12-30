@@ -1,7 +1,9 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # finance.banking-and-credit
 
-> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. The questions: [ask the founder first](founder.md).
+> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. Advice first and questions at the end is the mistake this page stops, even when you know the usual causes. The questions: [ask the founder first](founder.md).
+
+> **Loan, machine, new branch or other large spending, and not yet asked?** Send only this now: What will it cost at once and every month, and what will it save or bring on each sale? How many sales in a month today, what is left from 1, and what are the fixed costs? What is in the bank, what is already owed, and what proves the extra sales? What result would make you say this is solved, and by when?
 
 ## Loan and credit card dues
 

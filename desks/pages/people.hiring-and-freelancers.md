@@ -1,7 +1,9 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # people.hiring-and-freelancers
 
-> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. The questions: [ask the founder first](founder.md).
+> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. Advice first and questions at the end is the mistake this page stops, even when you know the usual causes. The questions: [ask the founder first](founder.md).
+
+> **Hiring, a worker who struggles or one who leaves, and not yet asked?** Send only this now: Which work takes your time or goes wrong, how many hours a week, and what does it cost you now? How many people are there, what does each do and earn, and what was agreed in writing? What would the new or struggling person have to finish in 30 days for you to be glad? What result would make you say this is solved, and by when?
 
 ## Decide hire vs freelancer vs agent for a task
 

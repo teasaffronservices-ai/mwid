@@ -6,7 +6,8 @@ always:
 problems:
   customers_leave:
     name: Customers leave or do not come back
-    words: leave leaving leaver churn cancel quit cancelling retain retention renew renewal repeat dropping members member clients students customers
+    desks: sales-and-customers.retention marketing-and-growth.email-and-whatsapp operations.service-delivery content-and-social.community
+    words: leave leaving stopped stopping left leaver churn cancel quit cancelling retain retention renew renewal repeat dropping members member clients students patients guests customer customers
     ask:
       - "How many customers do you have, how many join and how many leave in a month, and what does each pay?"
       - "What did the last 10 who left say, or what did they stop doing first? Which kind of customer leaves most?"
@@ -16,6 +17,7 @@ problems:
     trap: "Do not answer with discounts or more advertising before the reason for leaving is known. New customers poured into a leak are lost money."
   too_few_customers:
     name: Not enough new customers or falling sales
+    desks: sales-and-customers.pipeline marketing-and-growth.search-and-listings marketing-and-growth.partnerships-and-pr strategy.market-and-competitors
     words: sales leads enquiries footfall bookings customers customer orders falling slow growth grow more new members
     ask:
       - "How many people hear of you, ask and buy in a month, and what does 1 buyer pay?"
@@ -26,6 +28,7 @@ problems:
     trap: "Do not add channels. Repair the weakest step of the 1 channel that already brought buyers."
   no_profit:
     name: Sales are there but no money is left
+    desks: finance.reporting finance.bookkeeping
     words: profit margin loss losing nothing profits earning earn costs expensive money left
     ask:
       - "What does 1 sale bring, and what does it cost: material, delivery, fees, ads, returns, wages by the job?"
@@ -36,6 +39,7 @@ problems:
     trap: "Do not say sell more while 1 sale loses money. Name the 1 product or customer to stop."
   cash_short:
     name: Cash is short or customers pay late
+    desks: finance.cash-and-payments
     words: cash late unpaid overdue dues payment payments owe owed salary salaries bank tight credit collect outstanding pay paying paid give customer customers
     ask:
       - "What is in the bank today, what must be paid in the next 30 days and to whom, by date?"
@@ -46,6 +50,7 @@ problems:
     trap: "Wages, tax and safety come before growth. No new loan for old gaps before the leak is known."
   price:
     name: Which price to ask, or whether to raise it
+    desks: strategy.pricing
     words: price prices pricing charge raise increase rate rates discount cheap costly quote
     ask:
       - "What do you charge now, what does 1 sale cost you, and how many do you sell in a month?"
@@ -56,6 +61,7 @@ problems:
     trap: "Do not copy the cheapest rival. Test the new price on new customers first."
   borrow_invest:
     name: Loan, machine, new branch or other large spending
+    desks: finance.banking-and-credit strategy.funding
     words: loan borrow emi machine invest investment investor branch outlet expand expansion buy equipment funding franchise
     ask:
       - "What will it cost at once and every month, and what will it save or bring on each sale?"
@@ -66,6 +72,7 @@ problems:
     trap: "Without proof of the extra sales, today's sales decide."
   people:
     name: Hiring, a worker who struggles or one who leaves
+    desks: people.hiring-and-freelancers people.team-running
     words: hire hiring resign resigned fire staff employee employees worker workers team manager salary leave leaving absent
     ask:
       - "Which work takes your time or goes wrong, how many hours a week, and what does it cost you now?"
@@ -76,6 +83,7 @@ problems:
     trap: "First remove or simplify the work, then buy hours, then hire. Never end employment without the law of the place."
   supply:
     name: Stock, supplier or production trouble
+    desks: operations.sourcing-and-suppliers operations.inventory-and-production operations.delivery-and-logistics
     words: stock supplier suppliers supply inventory vendor delay delayed shortage material raw production wastage waste manufacturer
     ask:
       - "What do you hold, how many days does it last, and how long does a new delivery take?"
@@ -86,6 +94,7 @@ problems:
     trap: "Do not change supplier on price alone. Test a small lot first."
   complaints:
     name: Returns, complaints or bad reviews
+    desks: sales-and-customers.support sales-and-customers.orders
     words: complaint complaints complain returns refund refunds review reviews rating ratings bad angry broken damaged defect
     ask:
       - "How many of the last 100 orders came back or brought a complaint, and what did each cost?"
@@ -96,6 +105,7 @@ problems:
     trap: "Never answer with invented reviews or by hiding real ones. Repair the promise or the product."
   ads_content:
     name: Advertising, reels or posts bring nothing
+    desks: marketing-and-growth.paid-ads marketing-and-growth.analytics content-and-social.planning content-and-social.performance content-and-social.publishing
     words: ads ad advertising campaign reels reel instagram posts content followers views marketing facebook google youtube
     ask:
       - "What did you spend or post in the last 30 days, and how many asked and bought because of it?"
@@ -106,6 +116,7 @@ problems:
     trap: "Do not count views as success. Change 1 thing at a time: the opening, the offer, the audience or the page."
   too_busy:
     name: The founder is buried in work
+    desks: operations.process founder-office.calendar-and-inbox founder-office.founder-growth
     words: time busy hours overworked tired exhausted alone everything myself overwhelmed burnout
     ask:
       - "What did you do yesterday, hour by hour, and which parts only you can do?"
@@ -116,6 +127,7 @@ problems:
     trap: "Stop work before you automate it, and automate before you hire."
   new_offer:
     name: A new product, service or market
+    desks: strategy.direction
     words: launch new product service line add introduce diversify export market online
     ask:
       - "Who asked for it, in which words, and who has already paid?"
@@ -126,6 +138,7 @@ problems:
     trap: "Sell it to 5 present customers before it is made in number."
   notice:
     name: A notice, penalty, inspection or dispute
+    desks: legal-and-risk.risk
     words: notice penalty fine legal court inspection raid summons police dispute sue case tax department
     ask:
       - "Who sent it, under which law and number, on which date, and by when must you answer? Copy the exact words."

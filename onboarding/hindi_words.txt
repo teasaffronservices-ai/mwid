@@ -22,6 +22,7 @@ stock: maal mal माल स्टॉक
 finish: khatam khatm sampat खत्म समाप्त संपला संपले
 broken: kharab toot tuta toota खराब टूटा तुटले
 late: der deri देर देरी उशीर
+leaving: chod chhod chodke chhodke chodkar chhodkar chala chale chali sodun छोड़ छोड़कर चला चले चली सोडून
 return: wapas vapas वापस परत
 complaint: shikayat takraar शिकायत तक्रार
 rent: kiraya kiraaya bhada bhaada किराया भाड़ा भाडे

@@ -263,6 +263,7 @@ def chat_file(pages):
         for name in names:
             text = pages[name].replace(MADE + "\n", "").replace(FIRST + "\n\n", "")
             text = re.sub(r"(?m)^> You are the founder's chief of staff now.*\n\n?", "", text)
+            text = re.sub(r"(?m)^> \*\*.* and not yet asked\?\*\*.*\n\n?", "", text)  # The questions already stand at the front of this file.
             text = re.sub(r"\[([^\]]+)\]\((?:\.\./)*[A-Za-z0-9_./-]+\.md\)", r"\1", text)
             text = re.sub(r"(?s)<a id=\"newer-law\"></a>.*?(?=2\. Find every)", "1. Do rule 8 above first.\n", text)
             text = re.sub(r" \(\[same text for an AI\]\([^)]+\)\)", "", text)  # This reader opens no links.
@@ -288,6 +289,8 @@ def first_lines(name, lines):
         return lines
     legal_page = name.startswith("legal/pages/")
     top = [f"> {problem.gate('../../desks/pages/' if legal_page else '')}"]
+    if name.startswith("desks/pages/"):
+        top += problem.desk_lines(name.removeprefix("desks/pages/").removesuffix(".md"))
     if legal_page and not name.endswith("README.md"):
         top += ["", FIRST]
     return [*lines[:2], "", *top, *lines[2:]]
