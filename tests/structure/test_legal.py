@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import desk  # noqa: E402
 import flow  # noqa: E402
 import legal  # noqa: E402
+import new_laws  # noqa: E402
 import pages  # noqa: E402
 import refresh_rules  # noqa: E402
 import work  # noqa: E402
@@ -130,7 +131,11 @@ class Gates(unittest.TestCase):
     def close(self, key, checks=None, proof="Certificate in the licence folder", **more):
         duty = legal.find(DATA, key)
         notes = [f"check number {n} seen on paper" for n, _ in enumerate(duty["checks"])] if checks is None else checks
+        self.look(key)
         legal.done(DATA, self.state, key, proof, notes, today=TODAY, **more)
+
+    def look(self, key, day=TODAY, **change):
+        return legal.latest(DATA, self.state, key, "searched the authority's site and found nothing newer", OFFICIAL, today=day, fetch=page(), **change)
 
     def test_a_duty_needs_its_source_its_papers_and_each_check(self):
         with self.assertRaisesRegex(ValueError, "first read the official page"):
@@ -166,9 +171,68 @@ class Gates(unittest.TestCase):
         legal.refresh(DATA, self.state, tomorrow, page("", 503))
         self.assertEqual(status(self.state, tomorrow)["food_label"], "done", "a page that is down is not a change")
 
+    def test_nothing_is_closed_before_a_search_for_a_newer_law(self):
+        self.confirm("food_label")
+        checks = [f"check number {n} seen on paper" for n, _ in enumerate(legal.find(DATA, "food_label")["checks"])]
+        with self.assertRaisesRegex(ValueError, "first look for a newer law"):
+            legal.done(DATA, self.state, "food_label", "Label proof in the folder", checks, today=TODAY)
+        self.look("food_label", TODAY - timedelta(days=legal.LATEST_DAYS + 1))
+        with self.assertRaisesRegex(ValueError, "first look for a newer law"):
+            legal.done(DATA, self.state, "food_label", "Label proof in the folder", checks, today=TODAY)
+        self.close("food_label")
+        later = TODAY + timedelta(days=legal.RELOOK_DAYS + 1)
+        self.assertEqual(status(self.state, later)["food_label"], "confirm", "a closed duty asks again")
+        with self.assertRaisesRegex(ValueError, "official government"):
+            legal.latest(DATA, self.state, "food_label", "searched the web and found nothing", "https://blog.example.com/a", today=TODAY)
+
+    def test_an_updated_rule_is_told_as_earlier_then_updated(self):
+        self.confirm("food_label")
+        self.close("food_label")
+        words = "shall start this trade without a licence"
+        with self.assertRaisesRegex(ValueError, "for a change give all"):
+            self.look("food_label", now="A new licence is needed")
+        day = TODAY + timedelta(days=5)
+        self.look("food_label", day, now="A new licence is needed", quote=words, starts=day.isoformat())
+        self.assertEqual(status(self.state, day)["food_label"], "open", "it was settled under the earlier rule")
+        said = "\n".join(legal.told(self.state["duties"]["food_label"], day))
+        self.assertLess(said.index("EARLIER RULE"), said.index("UPDATED RULE"))
+        for part in (legal.find(DATA, "food_label")["quote"], "A new licence is needed", day.isoformat(), "existed earlier, it has since been updated", OFFICIAL):
+            self.assertIn(part, said)
+        self.assertNotIn("record was behind", said)
+        self.look("food_label", day)
+        self.assertIn("UPDATED RULE", "\n".join(legal.told(self.state["duties"]["food_label"], day)), "a later search does not erase the change")
+
+    def test_a_change_older_than_the_record_is_owned_and_a_proposal_is_not_followed_yet(self):
+        words = "shall start this trade without a licence"
+        self.look("food_label", now="A new licence is needed", quote=words, starts="2025-01-01")
+        self.assertIn("MWID's record was behind", "\n".join(legal.told(self.state["duties"]["food_label"], TODAY)))
+        self.confirm("food_test")
+        self.look("food_test", now="Tests twice a year", quote=words, proposed=True)
+        said = "\n".join(legal.told(self.state["duties"]["food_test"], TODAY))
+        self.assertIn("not law yet", said)
+        self.assertNotIn("UPDATED RULE", said)
+        start = TODAY + timedelta(days=3)
+        self.look("food_test", now="Tests twice a year", quote=words, starts=start.isoformat())
+        self.assertIn("A CHANGE IS COMING", "\n".join(legal.told(self.state["duties"]["food_test"], TODAY)))
+        self.assertEqual(status(self.state, start)["food_test"], "confirm", "it asks again on the day the change starts")
+
+    def test_a_new_law_in_the_lists_reopens_a_closed_duty_until_it_is_read(self):
+        self.confirm("food_label")
+        self.close("food_label")
+        self.state["new_laws"] = {"since": "2026-12-30", "unread": [], "laws": [
+            {"title": "The Food Label Act, 2027", "place": "India", "source": "https://prsindia.org/x.pdf", "passed": True, "touches": ["food_label"]}]}
+        row = next(r for r in legal.assess(DATA, self.state, TODAY)[0] if r["id"] == "food_label")
+        self.assertEqual(row["status"], "confirm")
+        self.assertIn("The Food Label Act, 2027", row["why"])
+        self.look("food_label")
+        self.assertEqual(status(self.state)["food_label"], "done")
+
     def test_skipping_needs_a_reason_and_official_words(self):
         with self.assertRaises(ValueError):
             legal.skip(DATA, self.state, "food_test", "not needed", "shall start this trade without a licence", OFFICIAL, TODAY, page())
+        with self.assertRaisesRegex(ValueError, "newer law"):
+            legal.skip(DATA, self.state, "food_test", "The rule covers other kinds of food only", "shall start this trade without a licence", OFFICIAL, TODAY, page())
+        self.look("food_test")
         legal.skip(DATA, self.state, "food_test", "The rule covers other kinds of food only", "shall start this trade without a licence", OFFICIAL, TODAY, page())
         self.assertEqual(status(self.state)["food_test"], "not_needed")
 
@@ -195,6 +259,45 @@ class Gates(unittest.TestCase):
                     legal.draft(DATA, name, dict(full, **{must: " "}), folder)
             with self.assertRaisesRegex(ValueError, "not part"):
                 legal.draft(DATA, "nda", {"colour": "red"}, folder)
+
+
+def law_list(*rows):
+    return "PRS " + "".join(f'<td><a href="files/bills_acts/{key}">{title}</a></td>' for key, title in rows)
+
+
+class NewLaws(unittest.TestCase):
+    def scan(self, pages, places=("Maharashtra",), known=frozenset()):
+        def fetch(url):
+            return next((body for part, body in pages.items() if part in url), law_list())
+        return new_laws.scan(list(places), DATA["duties"], TODAY, fetch, set(known))
+
+    def test_a_new_name_points_to_the_duties_it_may_change(self):
+        fire = "bills_states/maharashtra/2027/Bill1.pdf"
+        found = self.scan({"bills/states": law_list((fire, "The Maharashtra Fire Prevention (Amendment) Bill, 2027"), ("bills_states/goa/2027/Bill1.pdf", "The Goa Fire Bill, 2027")),
+                           "acts/parliament": law_list(("acts_parliament/2027/MSME.pdf", "The Micro, Small and Medium Enterprises Development (Amendment) Act, 2027"))})
+        self.assertEqual({law["title"][:12]: law["touches"] for law in found["laws"]}, {"The Maharash": ["fire"], "The Micro, S": ["udyam"]})
+        self.assertEqual([law["passed"] for law in found["laws"] if law["touches"] == ["fire"]], [False])
+        again = self.scan({"bills/states": law_list((fire, "The Maharashtra Fire Prevention (Amendment) Bill, 2027"))}, known={fire})
+        self.assertEqual((again["laws"], again["unread"]), ([], []))
+        self.assertIn("No new Act", new_laws.lines(again, {})[0])
+
+    def test_a_wide_law_touches_every_state_duty_and_a_money_law_none(self):
+        self.assertEqual(set(new_laws.touches("The Bihar Ease of Doing Business Act, 2026", "Bihar", DATA["duties"])), set(DATA["state_pages"]))
+        self.assertEqual(new_laws.touches("The Protection of Interest of Depositors (in Financial Establishments) Bill, 2026", "Goa", DATA["duties"]), [])
+
+    def test_a_list_that_did_not_open_is_never_nothing_new(self):
+        found = self.scan({"prsindia.org": None})
+        self.assertEqual(len(found["unread"]), 6)
+        self.assertIn("NOT READ", "\n".join(new_laws.lines(found, {})))
+        self.assertIn("lists did not open", "\n".join(new_laws.lines(found, {})))
+
+    def test_every_legal_page_sends_the_reader_to_look_for_a_newer_law(self):
+        made = pages.build()
+        for name, text in made.items():
+            if name.startswith("legal/pages/") and not name.endswith("README.md"):
+                self.assertIn(pages.FIRST, text, name)
+        for name in ("legal/pages/README.md", "MWID_FOR_CHAT.md"):
+            self.assertIn(pages.NEWER, made[name], name)
 
 
 class DeskTasks(unittest.TestCase):

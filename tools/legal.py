@@ -26,6 +26,7 @@ import sys
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import new_laws  # noqa: E402
 import plain  # noqa: E402
 import refresh_rules  # noqa: E402
 from rule_validation import india_today  # noqa: E402
@@ -34,6 +35,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "legal"
 STATE = ROOT / "memory/tax-and-compliance/legal.json"
 DRAFTS = ROOT / "drafts/legal"
+LATEST_DAYS = 7  # A search for a newer law holds this long before a duty is closed on it.
+RELOOK_DAYS = 30  # A duty that is done asks for the search again after this long.
 CONFIRM_DAYS = 90  # A reading of a source is due again after this long.
 RENEW_DAYS = 60
 
@@ -223,6 +226,84 @@ def seen(duty, record, today, page=None):
     return bool(day) and (today - date.fromisoformat(str(day))).days <= CONFIRM_DAYS
 
 
+LATEST_COMMAND = "python3 mwid.py legal latest {} --searched \"what you searched and found\" --source https://..."
+
+
+def newer_names(state, key, record):
+    """New laws whose name points to this duty and that nobody has read yet for it."""
+    looked = (record.get("latest") or {}).get("saw", [])
+    return [law for law in state.get("new_laws", {}).get("laws", []) if key in law["touches"] and law["source"] not in looked]
+
+
+def looked_lately(record, today, days=LATEST_DAYS):
+    day = (record.get("latest") or {}).get("date")
+    return bool(day) and 0 <= (today - date.fromisoformat(day)).days <= days
+
+
+def just_started(record, today):
+    """A change recorded while it was still ahead has now begun."""
+    known = record.get("latest") or {}
+    change = known.get("change")
+    return bool(change and not change["proposed"]) and known["date"] < change["from"] <= today.isoformat()
+
+
+def latest(data, state, key, searched, source, *, now=None, quote=None, starts=None, proposed=False, today=None, fetch=refresh_rules.fetch_text):
+    """Record a search for a newer law. A change keeps MWID's earlier rule beside the updated one."""
+    today = today or india_today()
+    duty = at_home(data, find(data, key))
+    if len(searched.split()) < 4:
+        raise ValueError("say in one line what you searched for, where, and what you found")
+    if not source.startswith("https://prsindia.org/"):  # A copy of the text of an Act or Bill. Everything else comes from the authority.
+        official(source)
+    record = state["duties"].setdefault(key, {})
+    names = [law["source"] for law in newer_names(state, key, record)]
+    entry = {"date": today.isoformat(), "searched": " ".join(searched.split()), "source": source,
+             "saw": [*(record.get("latest") or {}).get("saw", []), *names]}
+    if now or quote or starts or proposed:
+        if not (now and quote) or not (starts or proposed):
+            raise ValueError("for a change give all of these: --now \"what the rule says now\", --quote \"exact words\", and --from YYYY-MM-DD, or --proposed if it is not law yet")
+        read_now = reading(duty, quote, source, today, fetch, copy=source.startswith("https://prsindia.org/"))
+        entry["code_checked"] = read_now["code_checked"]
+        starts = date.fromisoformat(starts).isoformat() if starts else None
+        # The first record stays the earlier rule, however often the law changes after it.
+        entry["change"] = {"now": " ".join(now.split()), "quote": read_now["quote"], "source": source, "from": starts, "proposed": proposed,
+                           "earlier": {"law": duty["law"], "quote": duty.get("quote"), "source": duty["source"], "read": str(duty.get("seen") or "")}}
+        if not proposed and starts <= today.isoformat():
+            record["confirmed"] = dict(read_now, note=entry["change"]["now"])
+            if record.get("status") in ("done", "skipped"):
+                record.pop("status")  # It was settled under the earlier rule.
+    elif (record.get("latest") or {}).get("change"):
+        entry["change"] = record["latest"]["change"]
+    record["latest"] = entry
+    return entry
+
+
+def told(record, today=None):
+    """The words for the founder when the law moved on: the earlier rule, then the updated one."""
+    change = (record.get("latest") or {}).get("change")
+    if not change:
+        return []
+    today, old = (today or india_today()).isoformat(), change["earlier"]
+    before = f"{old['law']}" + (f": \"{old['quote']}\"" if old.get("quote") else "")
+    lines = [f"  EARLIER RULE{f', as MWID read it on ' + old['read'] if old['read'] else ''}: {before}"]
+    if change["proposed"] or change["from"] > today:
+        when = "It is proposed and not law yet" if change["proposed"] else f"It starts on {change['from']}"
+        return [*lines, f"  A CHANGE IS COMING. {when}: {change['now']}", f"  Words read: \"{change['quote']}\" {change['source']}",
+                "  Tell the founder both. Follow the earlier rule until the change starts, and prepare for it now."]
+    lines += [f"  UPDATED RULE, since {change['from']}: {change['now']}", f"  Words read: \"{change['quote']}\" {change['source']}"]
+    if old["read"] and change["from"] <= old["read"]:
+        lines.append("  The law had changed before MWID's last reading, so MWID's record was behind. Say that plainly.")
+    return [*lines, "  Tell the founder: this rule existed earlier, it has since been updated, and this is what applies now. "
+            "Follow the updated rule. The steps below were written for the earlier one: where they differ, change them and have a professional confirm before filing."]
+
+
+def search_words(data, duty, today):
+    """Ready searches, so a newer law is looked for in the same way every time."""
+    name = re.match(r"(.*?\b(?:19|20)\d\d\b)?", duty["law"])[0] or duty["law"].split(",")[0].split(":")[0]
+    place = " ".join(data["places"][:1]) if duty.get("states") else "India"
+    return [f"{name} amendment {today.year}", f"{duty['title']} new rule notification {today.year} {place}".replace("  ", " ")]
+
+
 def assess(data, state, today=None):
     """Return every duty with its status, plus the questions still open."""
     today = today or india_today()
@@ -241,10 +322,16 @@ def assess(data, state, today=None):
         expires = record.get("expires")
         if applies is None:
             status, why = "ask", "depends on: " + ", ".join(sorted(missing))
-        elif record.get("status") == "skipped" and current:
+        elif names := newer_names(state, duty["id"], record):
+            status, why = "confirm", "a newer law may change this, read it first: " + "; ".join(law["title"] for law in names[:3]) + (f" and {len(names) - 3} more" if len(names) > 3 else "")
+        elif just_started(record, today):
+            status, why = "confirm", f"the updated rule has started on {record['latest']['change']['from']}: read it and record it"
+        elif record.get("status") == "skipped" and current and looked_lately(record, today, RELOOK_DAYS):
             status, why = "not_needed", record["reason"]
         elif record.get("status") == "done" and expires and date.fromisoformat(expires) < today:
             status, why = "expired", f"ended on {expires}"
+        elif record.get("status") in ("done", "skipped") and not duty.get("practice") and not looked_lately(record, today, RELOOK_DAYS):
+            status, why = "confirm", "look again for a newer law"
         elif not current:
             where = duty.get("unread_states") if duty.get("states") == "all" else None
             status, why = "confirm", ("read the official page before relying on this" if where is None else
@@ -313,8 +400,9 @@ def official(url):
         raise ValueError(f"{url}: use the official government or regulator page")
 
 
-def reading(duty, quote, source, today, fetch):
-    official(source)
+def reading(duty, quote, source, today, fetch, copy=False):
+    if not copy:
+        official(source)
     return {"date": today.isoformat(), "quote": " ".join(quote.split()), "source": source,
             "code_checked": refresh_rules.check_quote({"value": "", "source": source}, quote, source, fetch)}
 
@@ -334,6 +422,8 @@ def done(data, state, key, proof, checks, expires=None, today=None):
     record = state["duties"].setdefault(key, {})
     if not seen(duty, record, today, state.get("pages", {}).get(key)):
         raise ValueError(f"first read the official page: python3 mwid.py legal confirm {key} --quote \"exact words\"")
+    if not duty.get("practice") and (newer_names(state, key, record) or not looked_lately(record, today)):
+        raise ValueError(f"first look for a newer law, then record it: {LATEST_COMMAND.format(key)}")
     if len(proof.split()) < 2:
         raise ValueError("say which paper proves it and where it is kept: " + "; ".join(duty["documents"]))
     notes = [" ".join(note.split()) for note in checks]
@@ -348,6 +438,8 @@ def skip(data, state, key, reason, quote, source, today=None, fetch=refresh_rule
     if len(reason.split()) < 4:
         raise ValueError("say in one line which fact takes this business outside the rule")
     today = today or india_today()
+    if not find(data, key).get("practice") and (newer_names(state, key, state["duties"].get(key, {})) or not looked_lately(state["duties"].get(key, {}), today)):
+        raise ValueError(f"first look for a newer law, then record it: {LATEST_COMMAND.format(key)}")
     checked = confirm(data, state, key, quote, source, reason, today, fetch)
     state["duties"][key].update(status="skipped", reason=reason.strip(), on=today.isoformat())
     return checked
@@ -435,8 +527,23 @@ def show_law(law, source, quote, seen_in="", day=None):
         print(f"  Words seen {f'({seen_in})' if seen_in else 'there'}{f' on {day}' if day else ''}: \"{quote}\"")
 
 
-def show_duty(data, row, record):
-    print(f"{row['title']}\n  Do: {row['do']}\n  Authority: {row['authority']}")
+def show_newer(data, row, record, state, today):
+    """Before the steps: what has changed, or how to find out."""
+    print("\n".join(told(record, today)) or f"  MWID's record of this rule was read on {row.get('seen') or 'no date yet'}. A government can change it on any day.")
+    for law in newer_names(state, row["id"], record):
+        print(f"  NEW NAME IN THE LISTS, read it: {law['title']} ({'passed' if law['passed'] else 'Bill or Ordinance, ask whether it has started'}) {law['source']}")
+    if not looked_lately(record, today) or newer_names(state, row["id"], record):
+        print("  LOOK FOR A NEWER LAW BEFORE YOU ADVISE ON THIS. Search the web, the authority's own site first:")
+        print("\n".join(f"    - {words}" for words in search_words(data, row, today)))
+        print(f"  Nothing newer: {LATEST_COMMAND.format(row['id'])}\n  It changed: the same command with --now \"what it says now\" --quote \"exact words\" --from YYYY-MM-DD (or --proposed if it is not law yet)")
+        print("  Cannot search? Tell the founder the date above and that later changes were not checked. Do not file, pay or sell on it.")
+
+
+def show_duty(data, row, record, state=None, today=None):
+    print(row["title"])
+    if not row.get("practice"):
+        show_newer(data, row, record, state or {}, today or india_today())
+    print(f"  Do: {row['do']}\n  Authority: {row['authority']}")
     if row.get("states") == "all" and not row.get("quote"):
         place = ", ".join(row["unread_states"]) or "the founder's State (not named yet)"
         print(f"  NOT READ YET for {place}. State law decides this. Find that State's page, read it and quote it before relying on this.")
@@ -497,6 +604,15 @@ def public_section(results):
     return "\n".join(lines) + "\n"
 
 
+def show_updates(data, state, today=None):
+    """Every rule that moved on, ready to send back so that the next founder gets it from the start."""
+    changed = [(key, record) for key, record in state["duties"].items() if (record.get("latest") or {}).get("change")]
+    for key, record in changed:
+        print("\n".join([f"{key}: {find(data, key)['title']}", *told(record, today)]))
+    print(f"{len(changed)} updated since MWID's record." + (" Check that these lines hold nothing private. With the founder's yes, send them to "
+          "https://github.com/teasaffronservices-ai/mwid/issues so that MWID itself is updated." if changed else ""))
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest="command")
@@ -515,6 +631,15 @@ def main(argv=None):
         sub.add_argument("--mistake", action="store_true", help="the earlier yes was wrong")
     view = commands.add_parser("show")
     view.add_argument("duty")
+    newest = commands.add_parser("latest", help="record a search for a newer law, and what changed")
+    newest.add_argument("duty")
+    newest.add_argument("--searched", required=True)
+    newest.add_argument("--source", required=True)
+    newest.add_argument("--now")
+    newest.add_argument("--quote")
+    newest.add_argument("--from", dest="starts")
+    newest.add_argument("--proposed", action="store_true")
+    commands.add_parser("updates", help="every rule found to be updated since MWID's record")
     for name in ("confirm", "skip"):
         sub = commands.add_parser(name)
         sub.add_argument("duty")
@@ -561,7 +686,16 @@ def main(argv=None):
             print("Then: python3 mwid.py legal facts NAME=yes NAME=no staff=NUMBER ...")
             return 0
         elif args.command == "show":
-            show_duty(data, at_home(data, find(data, args.duty)), state["duties"].get(args.duty, {}))
+            show_duty(data, at_home(data, find(data, args.duty)), state["duties"].get(args.duty, {}), state)
+            return 0
+        elif args.command == "latest":
+            entry = latest(data, state, args.duty, args.searched, args.source, now=args.now, quote=args.quote, starts=args.starts, proposed=args.proposed)
+            if entry.get("code_checked") is False:
+                print("Recorded as read by you. Code could not open the page, so tell the founder that.")
+            if entry.get("change"):
+                print("\n".join([find(data, args.duty)["title"], *told(state["duties"][args.duty])]))
+        elif args.command == "updates":
+            show_updates(data, state)
             return 0
         elif args.command == "confirm":
             if not confirm(data, state, args.duty, args.quote, args.source, args.note)["code_checked"]:

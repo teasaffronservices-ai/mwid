@@ -1,6 +1,8 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Get fire safety clearance: the law of each State
 
+**Look for a newer law before you advise on any duty here:** the steps are in point 1 of [README.md](README.md#newer-law). [New laws found today](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md).
+
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
 
 An Act can be amended after its file was published. Ask the department for the current text before filing.

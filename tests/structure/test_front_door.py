@@ -207,6 +207,7 @@ class FrontDoor(unittest.TestCase):
                     patch.object(mwid, "newer_copy", return_value=None), \
                     patch.object(refresh_rules, "load_report", return_value=None), \
                     patch.object(refresh_rules, "run", return_value=report) as read, \
+                    patch.object(mwid.new_laws, "scan", return_value={"date": TODAY.isoformat(), "places": [], "since": "2026-12-30", "laws": [], "unread": ["Goa, bills of 2027"]}), \
                     redirect_stdout(out), redirect_stderr(err):
                 self.assertEqual(mwid.main([]), 0)
                 read.assert_not_called()

@@ -1,6 +1,8 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Duties any business may meet once it runs
 
+**Look for a newer law before you advise on any duty here:** the steps are in point 1 of [README.md](README.md#newer-law). [New laws found today](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md).
+
 Duties here: 39, stages 6 to 9. Stages 10 to 12 are in [when-things-change.md](when-things-change.md). The questions are in [before-selling.md](before-selling.md).
 
 ## 6. On every sale

@@ -28,6 +28,7 @@ https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/desks/pages/d
 https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/desks/pages/README.md
 Then open the page of each kind of business and desk that fits me, and the State page of every duty that State law decides. If you cannot open a page by yourself, write its full link and I will send it to you.
 MWID's lists are the minimum. Add every other duty my plan brings, with its official source.
+Laws change after MWID reads them. Search for a newer rule on each duty you advise on. If one was updated, tell me the earlier rule, what changed and from when, and what applies now.
 My business: (what you sell or want to sell, where, how many people, idea or running, and your numbers)
 My question:
 ```
@@ -42,7 +43,7 @@ MWID holds what every one-person company needs: 13 departments, 51 desks and the
 |---|---|
 | Nothing gets forgotten | Every request ends as done, in progress, needs you, or not possible yet with a date ([work.py](tools/work.py)) |
 | Less approving | Work you approve 5 times unchanged is offered as automatic. Any change comes back to you ([routines.py](tools/routines.py)) |
-| The newest rules, each time you start | Code opens the official pages behind the rules that touch your business and holds anything it cannot confirm ([mwid.py](mwid.py), [today's page](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md)) |
+| The newest rules, each time you start | Code opens the official pages behind the rules that touch your business and holds anything it cannot confirm. It also lists new State and central laws, and no legal duty closes until the AI has searched for a newer rule. If one is found, you hear the earlier rule, what was updated and what applies now ([mwid.py](mwid.py), [today's page](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md)) |
 | Every legal duty for your kind of business | Say what you sell. Code brings up the duties, papers and checks for it in 12 stages, out of 185 across 74 kinds of business, and blocks selling until the first 5 stages are settled. 171 carry words of the law: 170 were read by code at a page it can open again, 1 comes from a stored copy of a page that did not open; 14 are good practice, not law. 8 are decided by State law, 288 State pages in all: 236 are read. For the other 52 MWID holds the duty: 36 name the State's general licence law because no separate order was found, 16 have no page yet ([legal.py](tools/legal.py), [State pages](legal/state_pages.yaml)) |
 | A straight answer to "should I?" | Code works out what 1 sale leaves, how long the cash lasts, what is owed and what the money was promised for, and says stop, not yet or go ([decide.py](tools/decide.py)) |
 | Real work in every department | 204 tasks with exact steps. 92 checked calculations read your tables, find mistakes and refuse a result with gaps ([deskwork.py](tools/deskwork.py), [work.yaml](desks/work.yaml)) |

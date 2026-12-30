@@ -147,8 +147,8 @@ def settle(entry, rule, reading, today):
         entry.update(state="changed_since" if reading["changed"] else "current", reading=reading["date"],
                      proof="code found the words" if reading["code_checked"] else "read by the AI, code could not open the page")
         if reading["changed"]:
-            entry.update(hold=True, why=f"the rule now differs from this copy: {reading['now']}. "
-                                        "Use the new text with a professional's yes, never the old value")
+            entry.update(hold=True, why=f"this rule existed earlier and has been updated. Earlier, as MWID read it on {rule['checked']}: {rule['value']} "
+                                        f"Now: {reading['now']}. Tell the founder both, and use the new text with a professional's yes, never the old value")
         else:
             entry.update(hold=False, why=reading["amendments"])
         return entry
@@ -320,7 +320,12 @@ def main(argv=None):
             (args.output / "rules_today.json").write_text(
                 json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
             import legal
-            (args.output / "README.md").write_text(public_page(report) + legal.public_section(legal.recheck(legal.load(), india_today())), encoding="utf-8")
+            import new_laws
+            data = legal.load()
+            found = new_laws.scan(new_laws.everywhere(), data["duties"])
+            (args.output / "README.md").write_text(
+                public_page(report) + new_laws.public_section(found, {d["id"]: d["title"] for d in data["duties"]})
+                + legal.public_section(legal.recheck(data, india_today())), encoding="utf-8")
             print(public_page(report).splitlines()[4])
         elif args.command == "read":
             row = record_reading(args.rule, args.quote, args.amendments, args.amendments_source,

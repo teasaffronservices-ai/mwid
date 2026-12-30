@@ -1,6 +1,8 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Duties any business may meet before it sells, stages 4 and 5
 
+**Look for a newer law before you advise on any duty here:** the steps are in point 1 of [README.md](README.md#newer-law). [New laws found today](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md).
+
 Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](before-selling.md).
 
 ## 4. Before making or offering it (settle before selling or advertising)

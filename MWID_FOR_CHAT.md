@@ -13,26 +13,28 @@ You run a company for 1 founder in India. This file is all you need when you can
 6. When the business changes, go through parts 1 and 2 again and say what is new, what changed and what no longer applies.
 7. Money, signing, deleting, filing and posting wait for the founder's typed yes. Refuse what the law forbids and say what can be done instead. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.
    These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.
-8. A duty marked NOT READ YET has not been checked. Open its official page, or say that you could not and hold it. Never write a quote, date, fee or limit that you did not read. This is not legal advice.
-9. End with 4 short lists: done, needs you, waiting, not checked.
+8. A government can change a rule on any day, and the words here were read on the date shown. Before you advise on a duty, search the web for a newer law, notification or order, the authority's own site first. If the rule moved on, tell the founder in this order: the earlier rule and its date, what was updated and from when, what applies now, and the official source. Follow the updated rule. If it changed before MWID read it, say that MWID's record was behind. If it is only proposed, follow the earlier rule and say that a change is coming. If you cannot search, give the date of the words and say that later changes were not checked.
+9. A duty marked NOT READ YET has not been checked. Open its official page, or say that you could not and hold it. Never write a quote, date, fee or limit that you did not read. This is not legal advice.
+10. End with 4 short lists: done, needs you, waiting, not checked.
 
 
 ## PART 1. LEGAL DUTIES
 
-<!-- page: legal/pages/README.md -->
+<!-- README.md -->
 ### Legal duties by kind of business
 
 For an AI that has only this link. Follow these steps in order.
 
-1. Find every kind below that fits. One business is often several kinds: a repair shop that also sells online is at least 2.
-2. Open before-selling.md, before-first-sale.md, after-starting.md, when-things-change.md and the page of each kind. Together they hold every duty MWID knows for that business.
-3. Ask the founder the questions in before-selling.md. Until a question is answered, keep the duty and mark it as a question.
-4. Give the duties in the order of the numbered stages, each with its papers, checks and official page.
-5. Where State law decides, open the State page named there and use the founder's own State only. Where it says NOT READ YET, find and open the official page. If it will not open, say so and hold that duty.
-6. Nothing is sold or advertised while a duty of stages 1 to 5 is open. This is not legal advice: a professional confirms what is filed.
-7. These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.
-8. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.
-9. Name the pages you used and those that would not open.
+1. Do rule 8 above first.
+2. Find every kind below that fits. One business is often several kinds: a repair shop that also sells online is at least 2.
+3. Open before-selling.md, before-first-sale.md, after-starting.md, when-things-change.md and the page of each kind. Together they hold every duty MWID knows for that business.
+4. Ask the founder the questions in before-selling.md. Until a question is answered, keep the duty and mark it as a question.
+5. Give the duties in the order of the numbered stages, each with its papers, checks and official page.
+6. Where State law decides, open the State page named there and use the founder's own State only. Where it says NOT READ YET, find and open the official page. If it will not open, say so and hold that duty.
+7. Nothing is sold or advertised while a duty of stages 1 to 5 is open. This is not legal advice: a professional confirms what is filed.
+8. These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.
+9. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.
+10. Name the pages you used and those that would not open.
 
 | Kind of business | Page |
 |---|---|
@@ -111,7 +113,7 @@ For an AI that has only this link. Follow these steps in order.
 | Trust, society or charity | nonprofit.md |
 | Fuel, gas, fireworks or explosives | fuel_fire.md |
 
-<!-- page: legal/pages/before-selling.md -->
+<!-- before-selling.md -->
 ### Duties any business may meet before it sells, stages 1 to 3
 
 Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the questions first. The words before each question are used under Applies to.
@@ -388,7 +390,7 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Also: Motor Vehicles Act 1988 section 56. [Official page](https://indiacode.gov.in/items/465d2706-54cb-4e49-ba6a-03c246685c9c): "unless it carries a certificate of fitness"
 - Also: Motor Vehicles Act 1988 section 3. [Official page](https://indiacode.gov.in/items/9ee73621-a1e9-450f-a444-b5ca74bd87bf): "unless his driving licence specifically entitles him so to do"
 
-<!-- page: legal/pages/before-first-sale.md -->
+<!-- before-first-sale.md -->
 ### Duties any business may meet before it sells, stages 4 and 5
 
 Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
@@ -618,7 +620,7 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Law: Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations 2011. FSSAI. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/271c8fca-57c4-4d05-b0fb-b23dbee0102e/content)
 - Page read 2026-12-30: "shall be displayed at a prominent place at all times within the premises"
 
-<!-- page: legal/pages/after-starting.md -->
+<!-- after-starting.md -->
 ### Duties any business may meet once it runs
 
 Duties here: 39, stages 6 to 9. Stages 10 to 12 are in when-things-change.md. The questions are in before-selling.md.
@@ -988,7 +990,7 @@ Duties here: 39, stages 6 to 9. Stages 10 to 12 are in when-things-change.md. Th
 - Law: Licensing and Registration of Food Businesses Regulations 2011 regulation 2.1.13. FSSAI. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/271c8fca-57c4-4d05-b0fb-b23dbee0102e/content)
 - Page read 2026-12-30: "Every licensee shall on or before 31st May of each year, submit a return electronically or in physical form"
 
-<!-- page: legal/pages/when-things-change.md -->
+<!-- when-things-change.md -->
 ### Duties any business may meet when it changes, has trouble or closes, stages 10 to 12
 
 Duties here: 10. Stages 6 to 9 are in after-starting.md.
@@ -1090,7 +1092,7 @@ Duties here: 10. Stages 6 to 9 are in after-starting.md.
 - Page read 2026-12-30: "at least sixty days before the date on which the intended closure is to become effective"
 - Also: Industrial Relations Code 2020, conditions before retrenchment. [Official page](https://indiacode.gov.in/items/6c1cac45-1cf0-4a1b-b01d-4f99bced04f0): "the worker has been given one month's notice in writing"
 
-<!-- page: legal/pages/agency.md -->
+<!-- agency.md -->
 ### Marketing, design, content or advertising agency
 
 Duties this trade can bring: 1.
@@ -1110,7 +1112,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Guidelines for Prevention of Misleading Advertisements 2022. Central Consumer Protection Authority. [Official page](https://consumeraffairs.gov.in/)
 - Good practice, not the wording of a law.
 
-<!-- page: legal/pages/alcohol.md -->
+<!-- alcohol.md -->
 ### Makes or sells alcohol
 
 Duties this trade can bring: 1.
@@ -1129,7 +1131,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Check: the buyer's age is checked; no public advertising without legal advice
 - Law: made by each State. State excise department. Open state-alcohol-licence.md and use only the founder's own State. A State missing there is NOT READ YET.
 
-<!-- page: legal/pages/animals.md -->
+<!-- animals.md -->
 ### Sells, breeds, boards or grooms animals
 
 Duties this trade can bring: 2.
@@ -1160,7 +1162,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Prevention of Cruelty to Animals (Pet Shop) Rules 2018. State Animal Welfare Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/1d0f983a-b981-4f8a-ac42-f6ac39fb67f8/content)
 - Page read 2026-12-30: "Every pet shop owner shall maintain in a record book in Form V"
 
-<!-- page: legal/pages/ayurveda.md -->
+<!-- ayurveda.md -->
 ### Ayurvedic, herbal or other traditional medicine
 
 Duties this trade can bring: 2.
@@ -1189,7 +1191,7 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 - Law: Drugs Rules 1945 Schedule T and rule 161. State AYUSH authority. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241692&reg=6&lang=1)
 - Page read 2026-12-29: "Good Manufacturing Practices (GMP) as per Schedule T"
 
-<!-- page: legal/pages/chemicals.md -->
+<!-- chemicals.md -->
 ### Cleaning products, chemicals or paints
 
 Duties this trade can bring: 1.
@@ -1210,7 +1212,7 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 - Page read 2026-12-30: "No person shall handle or cause to be handled any hazardous substance except in accordance with such procedure"
 - Also: Insecticides Act 1968 section 13. [Official page](https://indiacode.gov.in/items/90fb1117-cca6-4885-b30f-30b554f75ca6): "may make an application to the licensing officer for the grant of a licence"
 
-<!-- page: legal/pages/childcare.md -->
+<!-- childcare.md -->
 ### Playschool, creche or child care
 
 Duties this trade can bring: 3.
@@ -1251,7 +1253,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Page read 2026-12-30: "he shall provide such information to"
 - Also: Protection of Children from Sexual Offences Act 2012 section 21. [Official page](https://indiacode.gov.in/items/2b0ab7f7-f5b9-4fb0-b0b3-a716653d95a4): "being in-charge of any company or an institution"
 
-<!-- page: legal/pages/cleaning.md -->
+<!-- cleaning.md -->
 ### Cleaning, housekeeping, laundry or pest control
 
 Duties this trade can bring: 1.
@@ -1272,7 +1274,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Page read 2026-12-30: "to undertake commercial pest control operations with the use of any insecticide"
 - Also: Prohibition of Employment as Manual Scavengers Act 2013 section 7. [Official page](https://indiacode.gov.in/items/a600e8d5-abda-4b73-ba8a-0f59c80427b8): "engage or employ, either directly or indirectly, any person for hazardous"
 
-<!-- page: legal/pages/clinic.md -->
+<!-- clinic.md -->
 ### Clinic, dental, physiotherapy or diagnostic centre
 
 Duties this trade can bring: 7.
@@ -1351,7 +1353,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Law: Bio-Medical Waste Management Rules 2016. State Pollution Control Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/370cdd92-f445-4eb2-88b2-f7599ca19acd/content)
 - Page read 2026-12-30: "shall submit an annual report to the prescribed authority in Form-IV, on or before the 30th June of every year"
 
-<!-- page: legal/pages/clothing.md -->
+<!-- clothing.md -->
 ### Clothes, textiles or accessories
 
 Duties this trade can bring: 1.
@@ -1371,7 +1373,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Law: Textiles (Consumer Protection) Regulation 1988; Packaged Commodities Rules 2011. Ministry of Textiles and Legal Metrology. [Official page](https://www.txcindia.gov.in/html/notification%20tcpr1988%20Mar06.htm)
 - Page read 2026-12-30: "No fake or misleading marking shall be made on tops, yarn and piece of cloth"
 
-<!-- page: legal/pages/coaching.md -->
+<!-- coaching.md -->
 ### Coaching, tuition or training
 
 Duties this trade can bring: 4.
@@ -1416,7 +1418,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Guidelines for Prevention of Misleading Advertisement in Coaching Sector 2024. Central Consumer Protection Authority. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2073013&reg=48&lang=2)
 - Page read 2026-12-29: "without their written consent"
 
-<!-- page: legal/pages/construction.md -->
+<!-- construction.md -->
 ### Construction, interiors or contracting
 
 Duties this trade can bring: 2.
@@ -1446,7 +1448,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Page read 2026-12-30: "eliminating or reducing the risks of personal injury to any person, or damage to property"
 - Also: Rooftop solar connections: government release on the 2024 change to the Electricity (Rights of Consumers) Rules. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2008289): "requirement of technical feasibility study, for systems up to a capacity of 10 kW"
 
-<!-- page: legal/pages/consultant.md -->
+<!-- consultant.md -->
 ### Freelancer, consultant or other service to clients
 
 Duties this trade can bring: 0.
@@ -1455,7 +1457,7 @@ Taken as true for this kind: services.
 
 Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts.
 
-<!-- page: legal/pages/cosmetics_maker.md -->
+<!-- cosmetics_maker.md -->
 ### Makes soap, skin, hair or beauty products
 
 Duties this trade can bring: 4.
@@ -1504,7 +1506,7 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 - Law: Cosmetics Rules, 2020, rule 26, as changed on 29 July 2025 by G.S.R. 513(E). The page below is the 2020 text and still shows the old period; the new period was seen in a search copy of the change. State Licensing Authority. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2025.07.29_G.S.R.%20513%28E%29_Certain%20amendments%20in%20Cosmetics%20Rule%202020.pdf)
 - Page read 2026-12-30: "The licensee shall keep record of the details of each batch of cosmetic manufactured by him and of the raw materials used therein"
 
-<!-- page: legal/pages/cosmetics_seller.md -->
+<!-- cosmetics_seller.md -->
 ### Sells beauty products made by others
 
 Duties this trade can bring: 4.
@@ -1533,7 +1535,7 @@ Shared duties that surely apply to this kind: Remove cure and treatment claims; 
 
 - The same duty is written in full under "Makes soap, skin, hair or beauty products". Use it from there.
 
-<!-- page: legal/pages/courier.md -->
+<!-- courier.md -->
 ### Courier, delivery or warehousing
 
 Duties this trade can bring: 1.
@@ -1554,7 +1556,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Page read 2026-12-30: "unless he has been granted a certificate of registration"
 - Also: Warehousing (Development and Regulation) Act 2007 section 3. [Official page](https://indiacode.gov.in/items/953d1fd2-79ec-4814-b8aa-06a40f687c18): "no such registration shall be required for warehouses which do not propose to issue negotiable warehouse receipt"
 
-<!-- page: legal/pages/creator.md -->
+<!-- creator.md -->
 ### Creator, influencer or paid promotion
 
 Duties this trade can bring: 2.
@@ -1578,7 +1580,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 - The same duty is written in full under "Clinic, dental, physiotherapy or diagnostic centre". Use it from there.
 
-<!-- page: legal/pages/direct_selling.md -->
+<!-- direct_selling.md -->
 ### Direct selling or network marketing
 
 Duties this trade can bring: 1.
@@ -1598,7 +1600,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Law: Consumer Protection (Direct Selling) Rules 2021. Department of Consumer Affairs. [Official page](https://consumeraffairs.gov.in/public/upload/files/232214_1732704293.pdf)
 - Page read 2026-12-29: "adequate grievance redressal mechanism"
 
-<!-- page: legal/pages/drone.md -->
+<!-- drone.md -->
 ### Uses drones
 
 Duties this trade can bring: 1.
@@ -1618,7 +1620,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Drone Rules 2021. DGCA. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1776089&reg=48&lang=2)
 - Page read 2026-12-29: "should have a Unique Identification Number"
 
-<!-- page: legal/pages/electrical_work.md -->
+<!-- electrical_work.md -->
 ### Electrical installation or wiring
 
 Duties this trade can bring: 3.
@@ -1648,7 +1650,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 - The same duty is written in full under "Construction, interiors or contracting". Use it from there.
 
-<!-- page: legal/pages/electronics.md -->
+<!-- electronics.md -->
 ### Electronics, electrical goods or batteries
 
 Duties this trade can bring: 4.
@@ -1696,7 +1698,7 @@ Shared duties that surely apply to this kind: Check compulsory BIS certification
 - Law: Battery Waste Management Rules 2022. Central Pollution Control Board. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155124&reg=48&lang=2)
 - Page read 2026-12-29: "the producers, including importers, have been given mandatory Extended Producer Responsibility (EPR) targets"
 
-<!-- page: legal/pages/events.md -->
+<!-- events.md -->
 ### Events, weddings, exhibitions or shows
 
 Duties this trade can bring: 3.
@@ -1726,7 +1728,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 - The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
-<!-- page: legal/pages/exporter.md -->
+<!-- exporter.md -->
 ### Exports goods or services
 
 Duties this trade can bring: 0.
@@ -1735,7 +1737,7 @@ Taken as true for this kind: exports.
 
 Shared duties that surely apply to this kind: Get the importer exporter code; Check whether the item may cross the border; Keep export papers and bring the money home; Check wildlife and plant material rules.
 
-<!-- page: legal/pages/farm_inputs.md -->
+<!-- farm_inputs.md -->
 ### Seeds, fertiliser or pesticide
 
 Duties this trade can bring: 2.
@@ -1768,7 +1770,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Page read 2026-12-30: "Every dealer shall issue a cash or credit memorandum to a purchaser of a fertiliser"
 - Also: Insecticides Rules 1971 rule 15. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/0c672a08-a30c-409d-946c-a4b679230f16/content): "All sales of insecticides shall be made by a bill or cash memo"
 
-<!-- page: legal/pages/farming.md -->
+<!-- farming.md -->
 ### Farming, nursery or farm produce
 
 Duties this trade can bring: 1.
@@ -1788,7 +1790,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Law: Food Safety and Standards Act 2006 section 22; Organic Foods Regulations 2017; State nursery law. State agriculture department. [Official page](https://indiacode.gov.in/items/29085729-5eaf-4036-81d9-768a0521995d)
 - Page read 2026-12-30: "irradiated food, organic foods, foods for special dietary uses"
 
-<!-- page: legal/pages/fitness.md -->
+<!-- fitness.md -->
 ### Gym, yoga or sports training
 
 Duties this trade can bring: 3.
@@ -1820,7 +1822,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 - The same duty is written in full under "Clinic, dental, physiotherapy or diagnostic centre". Use it from there.
 
-<!-- page: legal/pages/food_seller.md -->
+<!-- food_seller.md -->
 ### Sells food made by others
 
 Duties this trade can bring: 0.
@@ -1829,7 +1831,7 @@ Taken as true for this kind: goods, food.
 
 Shared duties that surely apply to this kind: Get the food registration or licence; Run the kitchen or store to the hygiene schedule; Print the food licence number on every bill; Be ready to recall food; Remove cure and treatment claims; Sell only goods you can trace.
 
-<!-- page: legal/pages/footwear.md -->
+<!-- footwear.md -->
 ### Footwear or leather goods
 
 Duties this trade can bring: 0.
@@ -1838,7 +1840,7 @@ Taken as true for this kind: goods, bis product.
 
 Shared duties that surely apply to this kind: Check compulsory BIS certification; Sell only goods you can trace.
 
-<!-- page: legal/pages/franchise.md -->
+<!-- franchise.md -->
 ### Buys or gives a franchise
 
 Duties this trade can bring: 1.
@@ -1856,7 +1858,7 @@ Taken as true for this kind: franchise.
 - Law: Trade Marks Act 1999 section 49; Indian Contract Act 1872 section 10. Contract law; Trade Marks Registry. [Official page](https://indiacode.gov.in/items/d23c29eb-4745-4bd0-aece-aab7d50369bf)
 - Page read 2026-12-30: "the degree of control by the proprietor over the permitted use"
 
-<!-- page: legal/pages/fuel_fire.md -->
+<!-- fuel_fire.md -->
 ### Fuel, gas, fireworks or explosives
 
 Duties this trade can bring: 2.
@@ -1881,7 +1883,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Page read 2026-12-30: "No one shall import, transport or store any petroleum save in accordance with the rules made under section 4"
 - Also: Explosives Act 1884 section 5. [Official page](https://indiacode.gov.in/items/1aa32237-7f69-4960-bd35-61a018f8eb1d): "except under and in accordance with the conditions of a licence granted as provided by those rules"
 
-<!-- page: legal/pages/home_goods.md -->
+<!-- home_goods.md -->
 ### Furniture, decor, kitchenware or handicrafts
 
 Duties this trade can bring: 0.
@@ -1890,7 +1892,7 @@ Taken as true for this kind: goods, bis product.
 
 Shared duties that surely apply to this kind: Check compulsory BIS certification; Sell only goods you can trace.
 
-<!-- page: legal/pages/hotel.md -->
+<!-- hotel.md -->
 ### Hotel, homestay, hostel or guest house
 
 Duties this trade can bring: 2.
@@ -1914,7 +1916,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Law: State tourism and police rules; Immigration and Foreigners Act 2025. State tourism department and police. [Official page](https://boi.gov.in/boi/contents/registration-authority/obligation-of-hotels-hospitals-educational-institutes)
 - Page read 2026-12-29: "not beyond twenty-four hours"
 
-<!-- page: legal/pages/importer.md -->
+<!-- importer.md -->
 ### Imports goods to sell
 
 Duties this trade can bring: 0.
@@ -1923,7 +1925,7 @@ Taken as true for this kind: goods, bis product, imports.
 
 Shared duties that surely apply to this kind: Check compulsory BIS certification; Register as packer, maker or importer of packaged goods; Print every packaged goods declaration; Get the importer exporter code; Check whether the item may cross the border; Keep import papers for every lot; Sell only goods you can trace; Check wildlife and plant material rules.
 
-<!-- page: legal/pages/insurance.md -->
+<!-- insurance.md -->
 ### Sells or advises on insurance
 
 Duties this trade can bring: 1.
@@ -1943,7 +1945,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Insurance Act 1938. IRDAI. [Official page](https://irdai.gov.in/document-detail?documentId=379902)
 - Page read 2026-12-29: "has undergone training and passed the examination as specified in these guidelines"
 
-<!-- page: legal/pages/investment_advice.md -->
+<!-- investment_advice.md -->
 ### Stock tips, investment advice or trading education
 
 Duties this trade can bring: 1.
@@ -1963,7 +1965,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: SEBI Act 1992; Investment Advisers Regulations 2013; Research Analysts Regulations 2014. SEBI. [Official page](https://www.sebi.gov.in/sebi_data/docfiles/34058_t.html)
 - Page read 2026-12-29: "no person shall act as an investment adviser or a research analyst unless he has obtained a certificate of registration"
 
-<!-- page: legal/pages/jewellery.md -->
+<!-- jewellery.md -->
 ### Jewellery or precious metal
 
 Duties this trade can bring: 3.
@@ -2005,7 +2007,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Law: Prevention of Money-Laundering Act 2002 section 12; Income-tax Act 2025 section 186. Financial Intelligence Unit and Income Tax Department. [Official page](https://indiacode.gov.in/items/dfa02389-70c0-4095-b909-13b214fb6ed2)
 - Page read 2026-12-30: "maintain a record of all transactions"
 
-<!-- page: legal/pages/lending.md -->
+<!-- lending.md -->
 ### Loans, credit, chit or deposit schemes
 
 Duties this trade can bring: 1.
@@ -2025,7 +2027,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: RBI Act 1934; Banning of Unregulated Deposit Schemes Act 2019; State money lending law. Reserve Bank of India and State government. [Official page](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12934)
 - Page read 2026-12-29: "without obtaining a Certificate of Registration"
 
-<!-- page: legal/pages/manufacturer.md -->
+<!-- manufacturer.md -->
 ### Any other manufacturing or workshop
 
 Duties this trade can bring: 1.
@@ -2040,7 +2042,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 
 - The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
-<!-- page: legal/pages/marketplace_owner.md -->
+<!-- marketplace_owner.md -->
 ### Runs a website or app where others sell
 
 Duties this trade can bring: 0.
@@ -2049,7 +2051,7 @@ Taken as true for this kind: services, online, marketplace owner, user content, 
 
 Shared duties that surely apply to this kind: Show the required details on the website or page; Prepare for the amended online selling rules; Appoint a grievance officer and keep a complaint register; Meet the marketplace duties; Publish terms, refund and delivery policies; Publish a privacy notice and record consent; Meet the platform duties for user posts; Have a written agreement before work starts; Respond to a data breach.
 
-<!-- page: legal/pages/medical_devices.md -->
+<!-- medical_devices.md -->
 ### Medical devices or diagnostic kits
 
 Duties this trade can bring: 1.
@@ -2069,7 +2071,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Law: Medical Devices Rules, 2017, rule 87A: the application form of the Goa drugs department. State Licensing Authority and CDSCO. [Official page](https://dfda.goa.gov.in/images/2022/FORM_-MD-41.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/MDfAq24.pdf)
 - Page read 2026-12-30: "registration certificate to sell, stock, exhibit or offer for sale or distribute a medical device"
 
-<!-- page: legal/pages/medicine_seller.md -->
+<!-- medicine_seller.md -->
 ### Pharmacy or medicine sales
 
 Duties this trade can bring: 3.
@@ -2112,7 +2114,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Law: Drugs Rules 1945 rule 65; Drugs and Cosmetics Act 1940 section 18. State drugs control department. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/82292d45-cace-443e-9e74-68b7b807db98/content)
 - Page read 2026-12-30: "in a prescription register specially maintained for the purpose"
 
-<!-- page: legal/pages/milk_meat_fish.md -->
+<!-- milk_meat_fish.md -->
 ### Dairy, meat, poultry or fish
 
 Duties this trade can bring: 1.
@@ -2132,7 +2134,7 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Law: Food Safety and Standards Act 2006 section 26; Licensing and Registration Regulations 2011 Schedule 4. FSSAI and municipality. [Official page](https://indiacode.gov.in/items/84614729-fef5-4562-a5c9-8125fbab500a)
 - Page read 2026-12-30: "for which a licence is required, except in accord"
 
-<!-- page: legal/pages/musician.md -->
+<!-- musician.md -->
 ### DJ, music, dance or performance
 
 Duties this trade can bring: 1.
@@ -2152,7 +2154,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Indian Contract Act 1872. Contract law. [Official page](https://www.india.gov.in/)
 - Good practice, not the wording of a law.
 
-<!-- page: legal/pages/news_media.md -->
+<!-- news_media.md -->
 ### News or current affairs publishing online
 
 Duties this trade can bring: 1.
@@ -2172,7 +2174,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: IT Rules 2021 Part III. Ministry of Information and Broadcasting. [Official page](https://www.meity.gov.in/static/uploads/2026/03/0b576f2071694b52e4cd6bb1b6dfab1e.pdf)
 - Page read 2026-12-29: "Digital Media Ethics Code"
 
-<!-- page: legal/pages/nonprofit.md -->
+<!-- nonprofit.md -->
 ### Trust, society or charity
 
 Duties this trade can bring: 1.
@@ -2193,7 +2195,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Page read 2026-12-30: "the applicant is required to file Form 105 electronically"
 - Also: Foreign Contribution (Regulation) Act 2010 section 11. [Official page](https://indiacode.gov.in/items/f82e1b5f-eb61-400b-8146-e88f01f0b9e7): "shall accept foreign contribution unless such person obtains a certificate of registration from the Central Government"
 
-<!-- page: legal/pages/online_games.md -->
+<!-- online_games.md -->
 ### Online games or e-sports
 
 Duties this trade can bring: 2.
@@ -2219,7 +2221,7 @@ Shared duties that surely apply to this kind: Show the required details on the w
 
 - The same duty is written in full under "Playschool, creche or child care". Use it from there.
 
-<!-- page: legal/pages/packaged_food_maker.md -->
+<!-- packaged_food_maker.md -->
 ### Makes or packs food or drinks
 
 Duties this trade can bring: 2.
@@ -2248,7 +2250,7 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Law: Food Safety and Standards Act, 2006, section 23, with the Labelling and Display Regulations, 2020. FSSAI and Legal Metrology. [Official page](https://indiacode.gov.in/items/455d07bc-bbed-4e2a-aab2-7e24910423ee) [Where to act or see the current text](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
 - Page read 2026-12-30: "any packaged food products which are not marked and labelled in the manner as may be specified by regulations"
 
-<!-- page: legal/pages/packaged_water.md -->
+<!-- packaged_water.md -->
 ### Packaged drinking water
 
 Duties this trade can bring: 3.
@@ -2276,7 +2278,7 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Law: Food Safety and Standards Act, 2006: Nagaland health department notice on the change of 17 October 2024. FSSAI and BIS. [Official page](https://ipr.nagaland.gov.in/node/16030) [Where to act or see the current text](https://fssai.gov.in/docs/whatsnew/advisories-orders/6944f19f64122Scheme%20of%20Testing%20PDW%20MW.pdf)
 - Page read 2026-12-30: "Food Business Operators manufacturing water does not need to obtain BIS Certification Mark"
 
-<!-- page: legal/pages/payments.md -->
+<!-- payments.md -->
 ### Collects, holds or moves other people's money
 
 Duties this trade can bring: 1.
@@ -2296,7 +2298,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Payment and Settlement Systems Act 2007. Reserve Bank of India. [Official page](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23813)
 - Page read 2026-12-29: "minimum net worth of ₹15 crore at the time of tendering application for authorisation"
 
-<!-- page: legal/pages/pet_cremation.md -->
+<!-- pet_cremation.md -->
 ### Cremates or buries pets
 
 Duties this trade can bring: 2.
@@ -2320,7 +2322,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Law: Air (Prevention and Control of Pollution) Act 1981 section 21; municipal law. State Pollution Control Board and municipality. [Official page](https://indiacode.gov.in/items/31dde54d-191c-40ae-af5f-215df7b93a1d)
 - Page read 2026-12-30: "unless the previous consent of the State Board has been obtained"
 
-<!-- page: legal/pages/pet_food.md -->
+<!-- pet_food.md -->
 ### Makes or sells food or treats for pets
 
 Duties this trade can bring: 2.
@@ -2349,7 +2351,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Law: Animal Quarantine and Certification Service export procedure; buyer country rules. Animal Quarantine and Certification Services. [Official page](https://aqcsindia.gov.in/pdfs/export-procedure-and-documents.pdf)
 - Page read 2026-12-30: "Export Quarantine Certificate will be issued after physical examination"
 
-<!-- page: legal/pages/photo_video.md -->
+<!-- photo_video.md -->
 ### Photography, film or video production
 
 Duties this trade can bring: 1.
@@ -2369,7 +2371,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Wild Life (Protection) Act 1972 section 28; Copyright Act 1957; local permissions. Local authority. [Official page](https://indiacode.gov.in/items/7ded296a-944b-4c46-a38a-da1f998e0dcb)
 - Page read 2026-12-30: "without making any change in the habitat or causing any adverse impact to the habitat or wild life"
 
-<!-- page: legal/pages/real_estate.md -->
+<!-- real_estate.md -->
 ### Property agent, rentals or developer
 
 Duties this trade can bring: 1.
@@ -2389,7 +2391,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Real Estate (Regulation and Development) Act, 2016, sections 3 and 9. State Real Estate Regulatory Authority. [Official page](https://indiacode.gov.in/items/57f8a0e3-5dbf-4bec-b1ca-7b423be488a8) [Where to act or see the current text](https://rera.mohua.gov.in/new-img-rera/FAQs-on-RERA.pdf)
 - Page read 2026-12-30: "without obtaining registration under this section"
 
-<!-- page: legal/pages/recycling.md -->
+<!-- recycling.md -->
 ### Scrap, recycling or waste
 
 Duties this trade can bring: 2.
@@ -2421,7 +2423,7 @@ Shared duties that surely apply to this kind: Get pollution control consent; Pub
 - Page read 2026-12-30: "shall maintain a record of hazardous and other wastes managed by him in Form 3"
 - A State may add its own rule. Ask its department and read that page too.
 
-<!-- page: legal/pages/regulated_professional.md -->
+<!-- regulated_professional.md -->
 ### Law, accounts, architecture or another registered profession
 
 Duties this trade can bring: 1.
@@ -2436,7 +2438,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 - The same duty is written in full under "Clinic, dental, physiotherapy or diagnostic centre". Use it from there.
 
-<!-- page: legal/pages/repair.md -->
+<!-- repair.md -->
 ### Repairs products for customers
 
 Duties this trade can bring: 2.
@@ -2455,7 +2457,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 - The same duty is written in full under "Electronics, electrical goods or batteries". Use it from there.
 
-<!-- page: legal/pages/reseller.md -->
+<!-- reseller.md -->
 ### Shop, trader, reseller or online store for goods made by others
 
 Duties this trade can bring: 0.
@@ -2464,7 +2466,7 @@ Taken as true for this kind: goods, bis product.
 
 Shared duties that surely apply to this kind: Check compulsory BIS certification; Sell only goods you can trace.
 
-<!-- page: legal/pages/restaurant.md -->
+<!-- restaurant.md -->
 ### Restaurant, cafe, cloud kitchen, caterer or food stall
 
 Duties this trade can bring: 2.
@@ -2487,7 +2489,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Check: the seating count and hours match the permission
 - Law: made by each State. State police and municipality. Open state-eating-house.md and use only the founder's own State. A State missing there is NOT READ YET.
 
-<!-- page: legal/pages/salon.md -->
+<!-- salon.md -->
 ### Salon, spa or beauty service
 
 Duties this trade can bring: 2.
@@ -2517,7 +2519,7 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Law: Consumer Protection Act 2019 section 85; local licence rules. Municipality and State health department. [Official page](https://indiacode.gov.in/items/6221bb36-7551-46ef-9b13-fda3a82c734b)
 - Page read 2026-12-30: "faulty or imperfect or deficient or inadequate in quality, nature or manner of performance"
 
-<!-- page: legal/pages/security_agency.md -->
+<!-- security_agency.md -->
 ### Security guards or detective service
 
 Duties this trade can bring: 1.
@@ -2537,7 +2539,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Private Security Agencies (Regulation) Act, 2005, section 4. State Controlling Authority. [Official page](https://indiacode.gov.in/items/49b31a60-5559-435e-9112-7e962edbc8b5)
 - Page read 2026-12-30: "unless he holds a licence issued under this Act"
 
-<!-- page: legal/pages/social_platform.md -->
+<!-- social_platform.md -->
 ### Community, social or video platform where users post
 
 Duties this trade can bring: 0.
@@ -2546,7 +2548,7 @@ Taken as true for this kind: services, online, user content, personal data.
 
 Shared duties that surely apply to this kind: Show the required details on the website or page; Prepare for the amended online selling rules; Appoint a grievance officer and keep a complaint register; Publish terms, refund and delivery policies; Publish a privacy notice and record consent; Meet the platform duties for user posts; Have a written agreement before work starts; Respond to a data breach.
 
-<!-- page: legal/pages/software.md -->
+<!-- software.md -->
 ### Software, app, website or IT service
 
 Duties this trade can bring: 0.
@@ -2555,7 +2557,7 @@ Taken as true for this kind: services, software.
 
 Shared duties that surely apply to this kind: Publish terms, refund and delivery policies; Have a written agreement before work starts; Use only pictures, music, fonts and code you have rights to.
 
-<!-- page: legal/pages/solar.md -->
+<!-- solar.md -->
 ### Solar or energy installation
 
 Duties this trade can bring: 3.
@@ -2580,7 +2582,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 - The same duty is written in full under "Construction, interiors or contracting". Use it from there.
 
-<!-- page: legal/pages/staffing.md -->
+<!-- staffing.md -->
 ### Recruitment, staffing or labour supply
 
 Duties this trade can bring: 2.
@@ -2610,7 +2612,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Emigration law. Protector General of Emigrants. [Official page](https://www.mea.gov.in/images/pdf/01-Overview-of-work-of-Overseas-Employment-21-04-2026.pdf)
 - Page read 2026-12-29: "function as a Recruiting Agent without a valid certificate issued by the registering authority"
 
-<!-- page: legal/pages/state-alcohol-licence.md -->
+<!-- state-alcohol-licence.md -->
 ### Get the state excise licence: the law of each State
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
@@ -2653,7 +2655,7 @@ Use only the row of the founder's own State, never another State's. A State that
 | Uttarakhand | United Provinces Excise Act, 1910 as it applies in Uttarakhand, section 21 | "shall be sold without a licence from the Collector" |
 | West Bengal | Bengal Excise Act, 1909 (PRS) | "shall be sold except under the authority and" |
 
-<!-- page: legal/pages/state-building.md -->
+<!-- state-building.md -->
 ### Get building and land use approval: the law of each State
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
@@ -2699,7 +2701,7 @@ An Act can be amended after its file was published. Ask the department for the c
 | Uttarakhand | Uttarakhand Urban and Country Planning and Development Act, 1973 | "carried out or continued in that area unless" |
 | West Bengal | West Bengal Municipal Corporation Act, 2006 | "except with the previous sanction of the Commissioner and in accordance with the provisions" |
 
-<!-- page: legal/pages/state-eating-house.md -->
+<!-- state-eating-house.md -->
 ### Check police eating house and local health permission: the law of each State
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
@@ -2737,7 +2739,7 @@ An Act can be amended after its file was published. Ask the department for the c
 
 No separate order was found on 30 December 2026 for: Andaman and Nicobar Islands, Andhra Pradesh, Ladakh, Mizoram, Tripura, Uttar Pradesh, Uttarakhand. The State's trade licence law still covers the place: see state-trade-licence.md. Hold this duty until the municipality and the police say in writing which rule they use.
 
-<!-- page: legal/pages/state-fire.md -->
+<!-- state-fire.md -->
 ### Get fire safety clearance: the law of each State
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
@@ -2779,7 +2781,7 @@ Use only the row of the founder's own State, never another State's. A State that
 | Uttarakhand | Uttarakhand Fire and Emergency Service, Fire Prevention and Fire Safety Act, 2016 | "appoint a fire-safety officer, who shall ensure the compliance" |
 | West Bengal | West Bengal Fire Services Act, 1950, section 12 (warehouse licence) | "unless the owner or occupier thereof shall have previously" |
 
-<!-- page: legal/pages/state-outdoor-ads.md -->
+<!-- state-outdoor-ads.md -->
 ### Get permission for advertisements on vehicles, walls or public places: the law of each State
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
@@ -2823,7 +2825,7 @@ An Act can be amended after its file was published. Ask the department for the c
 | Uttarakhand | Uttar Pradesh Municipal Corporation Act, 1959 as it applies in Uttarakhand, section 193 | "No advertisement shall, after the levy of the tax under section 192 has" |
 | West Bengal | West Bengal Municipal Corporation Act, 2006, sections 143 and 144 | "Licence for use of site for the purpose of advertisement" |
 
-<!-- page: legal/pages/state-shops.md -->
+<!-- state-shops.md -->
 ### Register the shop or office: the law of each State
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
@@ -2864,7 +2866,7 @@ Use only the row of the founder's own State, never another State's. A State that
 | Uttarakhand | Uttarakhand Shops and Establishments Act, 2017. An Ordinance of 2025 raised the limit from 10 to 20 workers: ask for the current text | "shall apply for registration in such form and procedure as may be prescribed"<br>Change of 2025, the Ordinance (PRS): "the word “twenty” shall be substituted" |
 | West Bengal | West Bengal Shops and Establishments Act, 1963. A Bill of December 2026 replaces registration with an intimation within 30 days: ask whether it has started | "issue a fresh certificate of registration, if necessary"<br>The 2026 Bill (PRS): "shall intimate the competent authority, within thirty days from the date of commencement of its business" |
 
-<!-- page: legal/pages/state-spa-rules.md -->
+<!-- state-spa-rules.md -->
 ### Check spa and massage permission: the law of each State
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
@@ -2878,7 +2880,7 @@ Use only the row of the founder's own State, never another State's. A State that
 
 No separate order was found on 30 December 2026 for: Andaman and Nicobar Islands, Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Jharkhand, Karnataka, Kerala, Ladakh, Madhya Pradesh, Manipur, Meghalaya, Mizoram, Odisha, Puducherry, Punjab, Rajasthan, Sikkim, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal. The State's trade licence law still covers the place: see state-trade-licence.md. Hold this duty until the municipality and the police say in writing which rule they use.
 
-<!-- page: legal/pages/state-trade-licence.md -->
+<!-- state-trade-licence.md -->
 ### Get the local trade licence: the law of each State
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.
@@ -2922,7 +2924,7 @@ An Act can be amended after its file was published. Ask the department for the c
 | Uttarakhand | Uttar Pradesh Municipal Corporation Act, 1959 as it applies in Uttarakhand, section 438 | "which may at one time be kept in or upon the same premises without a licence" |
 | West Bengal | West Bengal Municipal Corporation Act, 2006, Schedule IV. A Bill passed in December 2026 drops the separate trade licence for a business with a food licence or a GST registration: ask whether it has started | "No person shall use, or shall permit to be used, any premises for any of" |
 
-<!-- page: legal/pages/stationery_books.md -->
+<!-- stationery_books.md -->
 ### Books, printing or stationery
 
 Duties this trade can bring: 1.
@@ -2942,7 +2944,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Law: Press and Registration of Periodicals Act 2023 section 7; Copyright Act 1957. Press Registrar General. [Official page](https://indiacode.gov.in/items/7f579a8d-75d9-46a5-a743-448e7baaa6fc)
 - Page read 2026-12-30: "obtain a certificate of registration from the Press Registrar General by making an online application"
 
-<!-- page: legal/pages/street_vendor.md -->
+<!-- street_vendor.md -->
 ### Street vendor, cart or roadside stall
 
 Duties this trade can bring: 1.
@@ -2962,7 +2964,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Law: Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act 2014. Town Vending Committee of the city. [Official page](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1986250)
 - Page read 2026-12-29: "may grant a Certificate of Vending"
 
-<!-- page: legal/pages/supplements.md -->
+<!-- supplements.md -->
 ### Health supplements, protein or nutrition products
 
 Duties this trade can bring: 4.
@@ -2996,7 +2998,7 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 
 - The same duty is written in full under "Clinic, dental, physiotherapy or diagnostic centre". Use it from there.
 
-<!-- page: legal/pages/tobacco.md -->
+<!-- tobacco.md -->
 ### Tobacco products
 
 Duties this trade can bring: 1.
@@ -3016,7 +3018,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Law: Cigarettes and Other Tobacco Products Act 2003. Ministry of Health. [Official page](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2101735&reg=48&lang=2)
 - Page read 2026-12-29: "selling of tobacco products within 100 yards of any educational institute is prohibited"
 
-<!-- page: legal/pages/toys.md -->
+<!-- toys.md -->
 ### Toys or products for children
 
 Duties this trade can bring: 1.
@@ -3036,7 +3038,7 @@ Shared duties that surely apply to this kind: Check compulsory BIS certification
 - Law: Toys (Quality Control) Order 2020. BIS and DPIIT. [Official page](https://www.dpiit.gov.in/static/uploads/2026/07/ba1d31cfe37145dfd7d1c6887882dc6f.pdf)
 - Page read 2026-12-29: "Product certification for toys is mandatory in India due to the Quality Control Order"
 
-<!-- page: legal/pages/transport.md -->
+<!-- transport.md -->
 ### Taxi, bus or goods transport
 
 Duties this trade can bring: 2.
@@ -3060,7 +3062,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 - The same duty is written in full under "Courier, delivery or warehousing". Use it from there.
 
-<!-- page: legal/pages/travel.md -->
+<!-- travel.md -->
 ### Travel agent, tours or trekking
 
 Duties this trade can bring: 2.
@@ -3093,7 +3095,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Page read 2026-12-30: "save in accordance with the conditions of a permit granted or countersigned"
 - A State may add its own rule. Ask its department and read that page too.
 
-<!-- page: legal/pages/used_goods.md -->
+<!-- used_goods.md -->
 ### Sells second-hand or refurbished goods
 
 Duties this trade can bring: 0.
@@ -3102,7 +3104,7 @@ Taken as true for this kind: goods, used goods.
 
 Shared duties that surely apply to this kind: Prove where second-hand goods came from; Choose how GST is valued on second-hand goods; Sell only goods you can trace.
 
-<!-- page: legal/pages/vehicle_rental.md -->
+<!-- vehicle_rental.md -->
 ### Rents vehicles or equipment
 
 Duties this trade can bring: 1.
@@ -3122,7 +3124,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Law: Motor Vehicles Act 1988; Indian Contract Act 1872. State transport or local authority. [Official page](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1628362)
 - Page read 2026-12-29: "copy of license for renting motor cab"
 
-<!-- page: legal/pages/vehicles_sale.md -->
+<!-- vehicles_sale.md -->
 ### Sells vehicles or auto parts
 
 Duties this trade can bring: 3.
@@ -3162,7 +3164,7 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Law: Central Motor Vehicles Rules 1989, as amended. Ministry of Road Transport and State Transport Authority. [Official page](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350384&reg=48&lang=2)
 - Page read 2026-12-29: "10 days from the submission of Form 29C to take back their vehicles"
 
-<!-- page: legal/pages/vet_care.md -->
+<!-- vet_care.md -->
 ### Vet or animal health service, also by video call
 
 Duties this trade can bring: 2.
@@ -3190,7 +3192,7 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 
 ## PART 2. THE WORK OF EVERY DESK
 
-<!-- page: desks/pages/brand-and-creative.brand-identity.md -->
+<!-- brand-and-creative.brand-identity.md -->
 ### brand-and-creative.brand-identity
 
 #### Brand book: voice, colours, fonts, logo rules from founder taste test
@@ -3231,7 +3233,7 @@ Steps:
 
 Result columns: change, reason, cost, keep, risk
 
-<!-- page: desks/pages/brand-and-creative.copy.md -->
+<!-- brand-and-creative.copy.md -->
 ### brand-and-creative.copy
 
 #### Product descriptions and listings
@@ -3278,7 +3280,7 @@ Steps:
 
 Result columns: option, idea, meaning_checked, taken, risk
 
-<!-- page: desks/pages/brand-and-creative.design.md -->
+<!-- brand-and-creative.design.md -->
 ### brand-and-creative.design
 
 #### Social graphics and carousels
@@ -3353,7 +3355,7 @@ Steps:
 
 Result columns: file, placement, width, height, claim, proof, first_line
 
-<!-- page: desks/pages/brand-and-creative.video-and-audio.md -->
+<!-- brand-and-creative.video-and-audio.md -->
 ### brand-and-creative.video-and-audio
 
 #### Reel and short video scripts
@@ -3418,7 +3420,7 @@ Steps:
 
 Result columns: frame_time, text, readable_small, matches_video
 
-<!-- page: desks/pages/content-and-social.community.md -->
+<!-- content-and-social.community.md -->
 ### content-and-social.community
 
 #### Reply to comments and DMs (safe ones auto, rest to founder)
@@ -3493,7 +3495,7 @@ Steps:
 
 Result columns: content, creator, permission_file, where_used, until
 
-<!-- page: desks/pages/content-and-social.performance.md -->
+<!-- content-and-social.performance.md -->
 ### content-and-social.performance
 
 #### Post-level stats: reach, retention, saves, shares, follows
@@ -3553,7 +3555,7 @@ Steps:
 
 Result columns: part, text, number
 
-<!-- page: desks/pages/content-and-social.planning.md -->
+<!-- content-and-social.planning.md -->
 ### content-and-social.planning
 
 #### Content calendar for next 2 weeks
@@ -3604,7 +3606,7 @@ Steps:
 
 Result columns: format, change, first_line, length, rights_ok
 
-<!-- page: desks/pages/content-and-social.publishing.md -->
+<!-- content-and-social.publishing.md -->
 ### content-and-social.publishing
 
 #### Schedule and publish approved posts
@@ -3657,7 +3659,7 @@ Steps:
 
 Result columns: post, words, audio, audio_right, reason
 
-<!-- page: desks/pages/decide.md -->
+<!-- decide.md -->
 ### Should I? The sums before growing, borrowing, hiring, buying or raising money
 
 Use only the founder's numbers. A missing number is a question, never a guess. Show each sum.
@@ -3676,7 +3678,7 @@ Use only the founder's numbers. A missing number is a question, never a guess. S
 
 Answer in this form: STOP, NOT YET or GO, the reasons with sums, what must change, the smallest test, and what would change the answer.
 
-<!-- page: desks/pages/digital-and-tech.security.md -->
+<!-- digital-and-tech.security.md -->
 ### digital-and-tech.security
 
 #### Password, 2-factor and access review
@@ -3738,7 +3740,7 @@ Steps:
 
 Result columns: person, tool, removed, removed_at, proof
 
-<!-- page: desks/pages/digital-and-tech.tools-and-data.md -->
+<!-- digital-and-tech.tools-and-data.md -->
 ### digital-and-tech.tools-and-data
 
 #### Tool stack register: what is used, cost, overlap
@@ -3822,7 +3824,7 @@ Steps:
 
 Result columns: number, source, refreshed_at, matches_source
 
-<!-- page: desks/pages/digital-and-tech.website-and-apps.md -->
+<!-- digital-and-tech.website-and-apps.md -->
 ### digital-and-tech.website-and-apps
 
 #### Build or update website, store or landing pages
@@ -3893,7 +3895,7 @@ Steps:
 
 Result columns: item, ends, cost, action, owner
 
-<!-- page: desks/pages/finance.banking-and-credit.md -->
+<!-- finance.banking-and-credit.md -->
 ### finance.banking-and-credit
 
 #### Loan and credit card dues
@@ -3957,7 +3959,7 @@ Steps:
 
 Result columns: cover, gap, quote, action, by
 
-<!-- page: desks/pages/finance.bookkeeping.md -->
+<!-- finance.bookkeeping.md -->
 ### finance.bookkeeping
 
 #### Record every sale, expense and receipt
@@ -4043,7 +4045,7 @@ Steps:
 
 Result columns: expense, verdict, reason, proof
 
-<!-- page: desks/pages/finance.cash-and-payments.md -->
+<!-- finance.cash-and-payments.md -->
 ### finance.cash-and-payments
 
 #### Cash position and 13-week cash forecast
@@ -4140,7 +4142,7 @@ Steps:
 
 Result columns: settlement, finding, amount, action
 
-<!-- page: desks/pages/finance.reporting.md -->
+<!-- finance.reporting.md -->
 ### finance.reporting
 
 #### Profit and loss, balance sheet
@@ -4220,7 +4222,7 @@ Steps:
 
 Result columns: paper, ready, missing, owner
 
-<!-- page: desks/pages/founder-office.calendar-and-inbox.md -->
+<!-- founder-office.calendar-and-inbox.md -->
 ### founder-office.calendar-and-inbox
 
 #### Triage email and messages into act / reply / ignore
@@ -4303,7 +4305,7 @@ Steps:
 
 Result columns: promise, who, by, proof
 
-<!-- page: desks/pages/founder-office.chief-of-staff.md -->
+<!-- founder-office.chief-of-staff.md -->
 ### founder-office.chief-of-staff
 
 #### Morning brief: what happened, what needs a yes, what is due
@@ -4407,7 +4409,7 @@ Steps:
 
 Result columns: part, text, proof
 
-<!-- page: desks/pages/founder-office.founder-growth.md -->
+<!-- founder-office.founder-growth.md -->
 ### founder-office.founder-growth
 
 #### Track founder's time: deep work vs admin
@@ -4474,7 +4476,7 @@ Steps:
 
 Result columns: question, why_now, what_it_unlocks
 
-<!-- page: desks/pages/governance.cost-control.md -->
+<!-- governance.cost-control.md -->
 ### governance.cost-control
 
 #### Token and API spend per agent vs budget
@@ -4522,7 +4524,7 @@ Steps:
 
 Result columns: saving, amount, quality_same, proof
 
-<!-- page: desks/pages/governance.learning-and-automation.md -->
+<!-- governance.learning-and-automation.md -->
 ### governance.learning-and-automation
 
 #### Spot repeated identical work and propose automating it
@@ -4593,7 +4595,7 @@ Steps:
 
 Result columns: file, before, after, kept, nothing_lost
 
-<!-- page: desks/pages/governance.ledger-and-rollback.md -->
+<!-- governance.ledger-and-rollback.md -->
 ### governance.ledger-and-rollback
 
 #### Append every action, decision and file change to the ledger
@@ -4639,7 +4641,7 @@ Steps:
 
 Result columns: file, from_snapshot, reason, approved, checked
 
-<!-- page: desks/pages/governance.permissions-and-safety.md -->
+<!-- governance.permissions-and-safety.md -->
 ### governance.permissions-and-safety
 
 #### Enforce each agent's allowed folders, tools and spend
@@ -4698,7 +4700,7 @@ Steps:
 
 Result columns: place, found, action, replaced
 
-<!-- page: desks/pages/governance.quality.md -->
+<!-- governance.quality.md -->
 ### governance.quality
 
 #### Second-agent check before anything leaves the company
@@ -4743,7 +4745,7 @@ Steps:
 
 Result columns: error, cause, fix, test_added
 
-<!-- page: desks/pages/legal-and-risk.contracts.md -->
+<!-- legal-and-risk.contracts.md -->
 ### legal-and-risk.contracts
 
 #### Draft contracts from templates (vendor, client, freelancer, NDA)
@@ -4825,7 +4827,7 @@ Steps:
 
 Result columns: contract, version, signer, power_ok, stamp_ok
 
-<!-- page: desks/pages/legal-and-risk.intellectual-property.md -->
+<!-- legal-and-risk.intellectual-property.md -->
 ### legal-and-risk.intellectual-property
 
 #### Trademark search and filing pack
@@ -4882,7 +4884,7 @@ Steps:
 
 Result columns: link, what_is_copied, proof, action
 
-<!-- page: desks/pages/legal-and-risk.policies.md -->
+<!-- legal-and-risk.policies.md -->
 ### legal-and-risk.policies
 
 #### Website terms, privacy policy, refund policy
@@ -4925,7 +4927,7 @@ Steps:
 
 Result columns: data, purpose, consent, kept_until, vendor
 
-<!-- page: desks/pages/legal-and-risk.risk.md -->
+<!-- legal-and-risk.risk.md -->
 ### legal-and-risk.risk
 
 #### Risk register: what could kill the business
@@ -4977,7 +4979,7 @@ Steps:
 
 Result columns: task, who_can_do_it, access, steps, tested
 
-<!-- page: desks/pages/marketing-and-growth.analytics.md -->
+<!-- marketing-and-growth.analytics.md -->
 ### marketing-and-growth.analytics
 
 #### Attribution: which channel brought which customer
@@ -5029,7 +5031,7 @@ Steps:
 
 Result columns: experiment, decision, reason, next
 
-<!-- page: desks/pages/marketing-and-growth.email-and-whatsapp.md -->
+<!-- marketing-and-growth.email-and-whatsapp.md -->
 ### marketing-and-growth.email-and-whatsapp
 
 #### Welcome, abandoned-cart and win-back flows
@@ -5079,7 +5081,7 @@ Steps:
 
 Result columns: contact, action, reason
 
-<!-- page: desks/pages/marketing-and-growth.paid-ads.md -->
+<!-- marketing-and-growth.paid-ads.md -->
 ### marketing-and-growth.paid-ads
 
 #### Campaign setup drafts (Meta, Google, marketplaces)
@@ -5169,7 +5171,7 @@ Steps:
 
 Result columns: from_campaign, to_campaign, amount, reason, risk
 
-<!-- page: desks/pages/marketing-and-growth.partnerships-and-pr.md -->
+<!-- marketing-and-growth.partnerships-and-pr.md -->
 ### marketing-and-growth.partnerships-and-pr
 
 #### Partner, collab and distributor prospecting
@@ -5239,7 +5241,7 @@ Steps:
 
 Result columns: rule, reward, cost_pct, abuse_check
 
-<!-- page: desks/pages/marketing-and-growth.search-and-listings.md -->
+<!-- marketing-and-growth.search-and-listings.md -->
 ### marketing-and-growth.search-and-listings
 
 #### SEO: keywords, on-page fixes, blog briefs
@@ -5305,7 +5307,7 @@ Steps:
 
 Result columns: assistant, question, answer, correct, source_shown, fix
 
-<!-- page: desks/pages/operations.delivery-and-logistics.md -->
+<!-- operations.delivery-and-logistics.md -->
 ### operations.delivery-and-logistics
 
 #### Book couriers and print labels
@@ -5383,7 +5385,7 @@ Steps:
 
 Result columns: courier, finding, amount, action
 
-<!-- page: desks/pages/operations.inventory-and-production.md -->
+<!-- operations.inventory-and-production.md -->
 ### operations.inventory-and-production
 
 #### Stock levels and reorder alerts
@@ -5455,7 +5457,7 @@ Steps:
 
 Result columns: batch, check, result, ok, checked_by
 
-<!-- page: desks/pages/operations.process.md -->
+<!-- operations.process.md -->
 ### operations.process
 
 #### Write and update standard operating procedures
@@ -5516,7 +5518,7 @@ Steps:
 
 Result columns: item, action, saving, by
 
-<!-- page: desks/pages/operations.service-delivery.md -->
+<!-- operations.service-delivery.md -->
 ### operations.service-delivery
 
 #### Client project plans and milestones (service businesses)
@@ -5591,7 +5593,7 @@ Steps:
 
 Result columns: item, delivered, accepted_by, accepted_on, open_point
 
-<!-- page: desks/pages/operations.sourcing-and-suppliers.md -->
+<!-- operations.sourcing-and-suppliers.md -->
 ### operations.sourcing-and-suppliers
 
 #### Supplier list with price, quality, lead time scores
@@ -5680,7 +5682,7 @@ Steps:
 
 Result columns: item, backup, price, lead_days, sample_ok, licence_ok
 
-<!-- page: desks/pages/people.hiring-and-freelancers.md -->
+<!-- people.hiring-and-freelancers.md -->
 ### people.hiring-and-freelancers
 
 #### Decide hire vs freelancer vs agent for a task
@@ -5746,7 +5748,7 @@ Steps:
 
 Result columns: job, brief_ok, accepted, pay, tax
 
-<!-- page: desks/pages/people.team-running.md -->
+<!-- people.team-running.md -->
 ### people.team-running
 
 #### Payroll computation
@@ -5863,7 +5865,7 @@ Steps:
 
 Result columns: item, amount, done, proof
 
-<!-- page: desks/pages/sales-and-customers.orders.md -->
+<!-- sales-and-customers.orders.md -->
 ### sales-and-customers.orders
 
 #### Order intake and confirmation
@@ -5921,7 +5923,7 @@ Steps:
 
 Result columns: order, risk, action, reason
 
-<!-- page: desks/pages/sales-and-customers.pipeline.md -->
+<!-- sales-and-customers.pipeline.md -->
 ### sales-and-customers.pipeline
 
 #### Capture every lead from every channel into one list
@@ -6030,7 +6032,7 @@ Steps:
 
 Result columns: part, text, number
 
-<!-- page: desks/pages/sales-and-customers.retention.md -->
+<!-- sales-and-customers.retention.md -->
 ### sales-and-customers.retention
 
 #### Review and rating requests after delivery
@@ -6122,7 +6124,7 @@ Steps:
 
 Result columns: group, count, worth, action
 
-<!-- page: desks/pages/sales-and-customers.support.md -->
+<!-- sales-and-customers.support.md -->
 ### sales-and-customers.support
 
 #### Answer FAQs instantly
@@ -6196,7 +6198,7 @@ Steps:
 
 Result columns: article, change, source, checked
 
-<!-- page: desks/pages/strategy.direction.md -->
+<!-- strategy.direction.md -->
 ### strategy.direction
 
 #### Set and review the yearly goal and quarterly targets
@@ -6289,7 +6291,7 @@ Steps:
 
 Result columns: part, text, source
 
-<!-- page: desks/pages/strategy.funding.md -->
+<!-- strategy.funding.md -->
 ### strategy.funding
 
 #### Cash runway and funding need forecast
@@ -6364,7 +6366,7 @@ Steps:
 
 Result columns: slide, claim, number, proof_file, checked
 
-<!-- page: desks/pages/strategy.market-and-competitors.md -->
+<!-- strategy.market-and-competitors.md -->
 ### strategy.market-and-competitors
 
 #### Track competitor prices, launches, offers
@@ -6443,7 +6445,7 @@ Steps:
 
 Result columns: opportunity, proof, first_test, cost, pass_mark
 
-<!-- page: desks/pages/strategy.pricing.md -->
+<!-- strategy.pricing.md -->
 ### strategy.pricing
 
 #### Unit cost and margin per product kept current
@@ -6512,7 +6514,7 @@ Steps:
 
 Result columns: offer, allowed, limit, reason
 
-<!-- page: desks/pages/tax-and-compliance.calendar.md -->
+<!-- tax-and-compliance.calendar.md -->
 ### tax-and-compliance.calendar
 
 #### Personalised compliance calendar from business type and state
@@ -6573,7 +6575,7 @@ Steps:
 
 Result columns: paper, ready, question, last_date
 
-<!-- page: desks/pages/tax-and-compliance.gst.md -->
+<!-- tax-and-compliance.gst.md -->
 ### tax-and-compliance.gst
 
 #### Sales register ready for GSTR-1 (if GST registered)
@@ -6693,7 +6695,7 @@ Steps:
 
 Result columns: point, facts, proof, law_checked, answer
 
-<!-- page: desks/pages/tax-and-compliance.income-tax-and-tds.md -->
+<!-- tax-and-compliance.income-tax-and-tds.md -->
 ### tax-and-compliance.income-tax-and-tds
 
 #### TDS deduction and deposit (if applicable)
@@ -6785,7 +6787,7 @@ Steps:
 
 Result columns: entry, reason, action, proof
 
-<!-- page: desks/pages/tax-and-compliance.registrations-and-licences.md -->
+<!-- tax-and-compliance.registrations-and-licences.md -->
 ### tax-and-compliance.registrations-and-licences
 
 #### Registration register: GST, Udyam, FSSAI, Shops Act, trade licence, IEC

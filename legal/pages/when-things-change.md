@@ -1,6 +1,8 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Duties any business may meet when it changes, has trouble or closes, stages 10 to 12
 
+**Look for a newer law before you advise on any duty here:** the steps are in point 1 of [README.md](README.md#newer-law). [New laws found today](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md).
+
 Duties here: 10. Stages 6 to 9 are in [after-starting.md](after-starting.md).
 
 ## 10. When something changes or grows

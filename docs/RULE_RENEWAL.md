@@ -23,6 +23,15 @@ with the source URL from the current rule. Remove a row when the rule is
 confirmed. A valid row records reachability evidence from the fetch run.
 See the [runbook sync acceptance criteria](../BUILD_BOARD.md), checked 2026-11-27.
 
+## New laws and the known list
+
+`python3 tools/new_laws.py show Maharashtra` prints Acts, Bills and Ordinances that are in the PRS lists and not in [legal/laws_known.txt](../legal/laws_known.txt), with the duties each name may change. The daily rules page prints the same for every State. To clear them:
+
+1. Read each law named against a duty. Correct the row in `legal/obligations.yaml` or `legal/state_pages.yaml`, with new words, source and date. Say whether a Bill has started.
+2. Run `python3 tools/pages.py`, then `python3 tools/new_laws.py accept`. It refuses if any list did not open. Never accept a law nobody has read against the duties: founders would stop being warned about it.
+
+A founder's AI may also send lines from `python3 mwid.py legal updates` as an issue. Open the source yourself before changing a row. The lists hold no rules, circulars or city orders, so step 1 of every duty is still its own search.
+
 ## Grouped expiry warnings
 
 The validator and daily heartbeat review flag more than five expiries in a seven-day window starting within fourteen days or already overdue. The review artifact lists the rule names, due dates and source URLs for grouped expiries. It also names the overdue rules held for Tax review, including sources that are reachable but still need a legal reading. Overdue profession tax decisions remain held for Tax until the operative sources are verified. See the [board requirement](../BUILD_BOARD.md), checked 2026-12-02 UTC.

@@ -1,6 +1,8 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Duties any business may meet before it sells, stages 1 to 3
 
+**Look for a newer law before you advise on any duty here:** the steps are in point 1 of [README.md](README.md#newer-law). [New laws found today](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md).
+
 Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.md). Answer the questions first. The words before each question are used under Applies to.
 
 ## Questions for the founder

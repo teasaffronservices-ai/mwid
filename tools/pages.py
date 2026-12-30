@@ -20,6 +20,14 @@ ROOT = Path(__file__).resolve().parents[1]
 MADE = "<!-- Written by tools/pages.py. Edit the data files, not this page. -->"
 
 
+TODAY = "https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md"
+NEWER = ("A government can change a rule on any day, and the words here were read on the date shown. Before you advise on a duty, search the web for a newer law, "
+         "notification or order, the authority's own site first. If the rule moved on, tell the founder in this order: the earlier rule and its date, what was updated and from when, "
+         "what applies now, and the official source. Follow the updated rule. If it changed before MWID read it, say that MWID's record was behind. "
+         "If it is only proposed, follow the earlier rule and say that a change is coming. If you cannot search, give the date of the words and say that later changes were not checked.")
+FIRST = f"**Look for a newer law before you advise on any duty here:** the steps are in point 1 of [README.md](README.md#newer-law). [New laws found today]({TODAY})."
+
+
 def names(expression):
     return set(re.findall(r"[a-z_]+", expression))
 
@@ -116,16 +124,17 @@ def duty_lines(data, duties):
 def legal_pages(data):
     pages = {}
     index = [MADE, "# Legal duties by kind of business", "",
-             "For an AI that has only this link. Follow these steps in order.", "",
-             "1. Find every kind below that fits. One business is often several kinds: a repair shop that also sells online is at least 2.",
-             "2. Open [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md), [when-things-change.md](when-things-change.md) and the page of each kind. Together they hold every duty MWID knows for that business.",
-             "3. Ask the founder the questions in before-selling.md. Until a question is answered, keep the duty and mark it as a question.",
-             "4. Give the duties in the order of the numbered stages, each with its papers, checks and official page.",
-             "5. Where State law decides, open the State page named there and use the founder's own State only. Where it says NOT READ YET, find and open the official page. If it will not open, say so and hold that duty.",
-             "6. Nothing is sold or advertised while a duty of stages 1 to 5 is open. This is not legal advice: a professional confirms what is filed.",
-             "7. These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.",
-             "8. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.",
-             "9. Name the pages you used and those that would not open.", "",
+             "For an AI that has only this link. Follow these steps in order.", "", '<a id="newer-law"></a>', "",
+             f"1. {NEWER} New laws found by code each day are listed on [today's rules page]({TODAY}).",
+             "2. Find every kind below that fits. One business is often several kinds: a repair shop that also sells online is at least 2.",
+             "3. Open [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md), [when-things-change.md](when-things-change.md) and the page of each kind. Together they hold every duty MWID knows for that business.",
+             "4. Ask the founder the questions in before-selling.md. Until a question is answered, keep the duty and mark it as a question.",
+             "5. Give the duties in the order of the numbered stages, each with its papers, checks and official page.",
+             "6. Where State law decides, open the State page named there and use the founder's own State only. Where it says NOT READ YET, find and open the official page. If it will not open, say so and hold that duty.",
+             "7. Nothing is sold or advertised while a duty of stages 1 to 5 is open. This is not legal advice: a professional confirms what is filed.",
+             "8. These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.",
+             "9. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.",
+             "10. Name the pages you used and those that would not open.", "",
              "| Kind of business | Page |", "|---|---|"]
     for key, kind in data["kinds"].items():
         index.append(f"| {kind['name']} | [{key}.md]({key}.md) |")
@@ -207,9 +216,13 @@ You run a company for 1 founder in India. This file is all you need when you can
 6. When the business changes, go through parts 1 and 2 again and say what is new, what changed and what no longer applies.
 7. Money, signing, deleting, filing and posting wait for the founder's typed yes. Refuse what the law forbids and say what can be done instead. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.
    These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.
-8. A duty marked NOT READ YET has not been checked. Open its official page, or say that you could not and hold it. Never write a quote, date, fee or limit that you did not read. This is not legal advice.
-9. End with 4 short lists: done, needs you, waiting, not checked.
+8. NEWER_LAW
+9. A duty marked NOT READ YET has not been checked. Open its official page, or say that you could not and hold it. Never write a quote, date, fee or limit that you did not read. This is not legal advice.
+10. End with 4 short lists: done, needs you, waiting, not checked.
 """
+
+
+CHAT_RULES = CHAT_RULES.replace("NEWER_LAW", NEWER)
 
 
 def once(text, told):
@@ -234,8 +247,9 @@ def chat_file(pages):
         names = [n for n in pages if n.startswith(folder) and not (folder == "desks/pages/" and n.endswith("README.md"))]
         names.sort(key=lambda n: (first.index(n[len(folder):]) if n[len(folder):] in first else len(first), n))
         for name in names:
-            text = pages[name].replace(MADE + "\n", "")
+            text = pages[name].replace(MADE + "\n", "").replace(FIRST + "\n\n", "")
             text = re.sub(r"\[([^\]]+)\]\((?:\.\./)*[A-Za-z0-9_./-]+\.md\)", r"\1", text)
+            text = re.sub(r"(?s)<a id=\"newer-law\"></a>.*?(?=2\. Find every)", "1. Do rule 8 above first.\n", text)
             text = re.sub(r" \(\[same text for an AI\]\([^)]+\)\)", "", text)  # This reader opens no links.
             text = re.sub(r" Read before-selling\.md[^\n]*? with this page: they hold[^\n]*", "", text)
             if name.startswith("legal/pages/state-"):
@@ -246,12 +260,20 @@ def chat_file(pages):
             text = re.sub(r" Pages read there: [^.]*\. For any other State: NOT READ YET, find its page and quote it before relying on this\.", " A State missing there is NOT READ YET.", text)
             if folder == "legal/pages/":
                 text = once(text, told)
-            parts.append(f"<!-- page: {name} -->\n" + re.sub(r"(?m)^#", "###", text).strip())
+            parts.append(f"<!-- {name.removeprefix('legal/pages/').removeprefix('desks/pages/')} -->\n" + re.sub(r"(?m)^#", "###", text).strip())
     return MADE + "\n" + "\n\n".join(parts) + "\n"
+
+
+def newer_first(name, lines):
+    """Every legal page opens with the same warning, right under its title."""
+    if not name.startswith("legal/pages/") or name.endswith("README.md"):
+        return lines
+    return [*lines[:2], "", FIRST, *lines[2:]]
 
 
 def build():
     pages = {**legal_pages(legal.load()), **desk_pages()}
+    pages = {name: newer_first(name, lines) for name, lines in pages.items()}
     pages = {name: "\n".join(lines).rstrip() + "\n" for name, lines in pages.items()}
     return {**pages, "MWID_FOR_CHAT.md": chat_file(pages)}
 

@@ -3,15 +3,18 @@
 
 For an AI that has only this link. Follow these steps in order.
 
-1. Find every kind below that fits. One business is often several kinds: a repair shop that also sells online is at least 2.
-2. Open [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md), [when-things-change.md](when-things-change.md) and the page of each kind. Together they hold every duty MWID knows for that business.
-3. Ask the founder the questions in before-selling.md. Until a question is answered, keep the duty and mark it as a question.
-4. Give the duties in the order of the numbered stages, each with its papers, checks and official page.
-5. Where State law decides, open the State page named there and use the founder's own State only. Where it says NOT READ YET, find and open the official page. If it will not open, say so and hold that duty.
-6. Nothing is sold or advertised while a duty of stages 1 to 5 is open. This is not legal advice: a professional confirms what is filed.
-7. These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.
-8. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.
-9. Name the pages you used and those that would not open.
+<a id="newer-law"></a>
+
+1. A government can change a rule on any day, and the words here were read on the date shown. Before you advise on a duty, search the web for a newer law, notification or order, the authority's own site first. If the rule moved on, tell the founder in this order: the earlier rule and its date, what was updated and from when, what applies now, and the official source. Follow the updated rule. If it changed before MWID read it, say that MWID's record was behind. If it is only proposed, follow the earlier rule and say that a change is coming. If you cannot search, give the date of the words and say that later changes were not checked. New laws found by code each day are listed on [today's rules page](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md).
+2. Find every kind below that fits. One business is often several kinds: a repair shop that also sells online is at least 2.
+3. Open [before-selling.md](before-selling.md), [before-first-sale.md](before-first-sale.md), [after-starting.md](after-starting.md), [when-things-change.md](when-things-change.md) and the page of each kind. Together they hold every duty MWID knows for that business.
+4. Ask the founder the questions in before-selling.md. Until a question is answered, keep the duty and mark it as a question.
+5. Give the duties in the order of the numbered stages, each with its papers, checks and official page.
+6. Where State law decides, open the State page named there and use the founder's own State only. Where it says NOT READ YET, find and open the official page. If it will not open, say so and hold that duty.
+7. Nothing is sold or advertised while a duty of stages 1 to 5 is open. This is not legal advice: a professional confirms what is filed.
+8. These lists are the minimum, never the limit. Add every other duty this exact plan brings, above all on loans, dealings between your own companies, money taken from the public or in advance, and unpaid wages. Name the official source.
+9. Never make a false paper, letter, review, mark, certificate, result or record, or one in another person's name. No approval, the founder's included, changes that. Offer the honest version.
+10. Name the pages you used and those that would not open.
 
 | Kind of business | Page |
 |---|---|

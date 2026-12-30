@@ -34,6 +34,7 @@ try:
     import deskwork
     import flow
     import legal
+    import new_laws
     import onboarding
     import own_rules
     import refresh_rules
@@ -110,6 +111,8 @@ def refresh(company, force=False):
         report = refresh_rules.run(company["facts"])
         data, state = legal.load(), legal.load_state()
         moved = [k for k, page in legal.refresh(data, state).items() if page["page"] == "not_found"]
+        print("Looking for new State and central laws...", flush=True)
+        state["new_laws"] = new_laws.scan(data["places"], data["duties"])
         legal.save_state(state)
         if moved:
             print("The words behind these duties are no longer on their page. Read them again: " + ", ".join(moved))
@@ -181,6 +184,24 @@ def next_steps(company, report):
     return ask, do, len(tasks), len(held), duties
 
 
+def show_new_laws(duties):
+    """Only what matters to this business: rules that moved on, new laws not read yet, and lists that did not open."""
+    state = legal.load_state()
+    found = state.get("new_laws")
+    if found and not found["places"]:
+        print("New laws: only the central lists were read, because the State of this business is not known yet.")
+    elif found:
+        waiting = [d for d in duties if legal.newer_names(state, d["id"], state["duties"].get(d["id"], {}))]
+        print(f"New laws since MWID last compared its duties ({found['since']}): "
+              + (f"{len(waiting)} duties of this business wait for a reading: {', '.join(d['id'] for d in waiting)}" if waiting else "none that names a duty of this business")
+              + ". Rules, circulars and city orders are not in these lists, so each duty also asks for its own search.")
+    if found and found["unread"]:
+        print("  These lists did not open, so nothing is known about them: " + "; ".join(found["unread"]))
+    updated = [d for d in duties if (state["duties"].get(d["id"], {}).get("latest") or {}).get("change")]
+    if updated:
+        print("Updated since MWID's record: " + "; ".join(d["title"] for d in updated) + ". See: python3 mwid.py legal updates")
+
+
 def show(company, report):
     ask, do, tasks, held, duties = next_steps(company, report)
     stops = legal.blockers(duties)
@@ -195,6 +216,7 @@ def show(company, report):
         print(f"Legal duties: {len(duties)}, of which {len(stops)} must be settled before selling or advertising. See: python3 mwid.py legal")
     else:
         print(f"Legal duties: not known yet. The full list holds {len(duties)}. Say which kind of business this is and most of them drop out.")
+    show_new_laws(duties)
     if held or tasks or stops:
         print("Until these are settled: prepare drafts, but do not file, pay, publish or start selling on them.")
     print(f"\nASK THE FOUNDER: {ask[0]}\n  then: {ask[1]}" if ask else "\nASK THE FOUNDER: nothing now.")
