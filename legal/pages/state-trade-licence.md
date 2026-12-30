@@ -1,6 +1,8 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Get the local trade licence: the law of each State
 
+> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. The questions: [ask the founder first](../../desks/pages/founder.md).
+
 **Look for a newer law before you advise on any duty here:** the steps are in point 1 of [README.md](README.md#newer-law). [New laws found today](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md).
 
 Use only the row of the founder's own State, never another State's. A State that is missing is NOT READ YET: find its official page, read it and quote it, or hold the duty.

@@ -14,6 +14,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import desk as desk_tools  # noqa: E402
 import plain  # noqa: E402
+import problem  # noqa: E402
 import work  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -121,7 +122,7 @@ def pick_task(text, rows):
     return next((spec for spec in rows if words(spec["task"]) == words(text)), None)
 
 
-def checklist(desk, catalogue=None, spec=None):
+def checklist(desk, catalogue=None, spec=None, first=()):
     """A known task uses its exact steps, closed at both ends by code. Anything else uses the playbook."""
     catalogue = catalogue or desks()
     if spec:
@@ -131,7 +132,7 @@ def checklist(desk, catalogue=None, spec=None):
     else:
         rows = [("playbook", step) for step in playbook_steps(catalogue[desk]["playbook"])]
     return [{"n": n, "kind": kind, "step": step, "result": None, "note": ""}
-            for n, (kind, step) in enumerate(rows + list(CORE), 1)]
+            for n, (kind, step) in enumerate([*first, *rows, *CORE], 1)]
 
 
 def start(path, text, desk=None, task=None):
@@ -152,7 +153,8 @@ def start(path, text, desk=None, task=None):
         raise ValueError(f"{chosen} has tasks 1 to {len(rows)}, or 0 for none of them")
     else:
         spec = rows[task - 1] if task else None
-    steps = checklist(chosen, catalogue, spec)
+    trouble = None if spec else problem.find(text)
+    steps = checklist(chosen, catalogue, spec, problem.steps(trouble) if trouble else [])
     for step in steps:
         step["step"] = step["step"].replace("NUMBER", work.next_id(path))
     row = work.open_request(path, chosen, text, steps, task=spec["task"] if spec else None)

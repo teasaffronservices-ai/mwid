@@ -114,5 +114,6 @@ market:
   - {id: sell_each, number: true, sources: 1, find: "What it costs to sell 1 {unit}: delivery, platform and payment fees, ads, and a share for returns."}
   - {id: tax, number: true, sources: 1, find: "The GST rate in percent, from an official page. 0 if none is charged."}
   - {id: first_batch, number: true, sources: 1, find: "The smallest number that can be made or bought at first. 0 for a service."}
+  - {id: capacity, number: true, sources: 0, find: "The most {unit}s that can be served or made in 1 month: seats x turns x open days, machines, or hours of work. 0 if nothing limits it."}
   - {id: fixed, number: true, sources: 0, find: "Costs that come every month even with no sale."}
   - {id: gap, sources: 0, find: "1 sentence: where a real complaint, the feeling the founder wants and what the founder is good at meet."}

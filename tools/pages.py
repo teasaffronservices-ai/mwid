@@ -15,6 +15,7 @@ import decide  # noqa: E402
 import desk  # noqa: E402
 import founder_plan  # noqa: E402
 import legal  # noqa: E402
+import problem  # noqa: E402
 import tables  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -189,7 +190,7 @@ def desk_pages():
     index = [MADE, "# Work of every desk", "",
              "For an AI that has only this link. Open the desk's page, take the task that fits, do every step in order, "
              "and return the result with exactly the columns named. Ask for the records it lists. Never invent a record or a figure.", "",
-             "An idea, a new brand or a broad question such as \"help me start\": open [founder.md](founder.md) first and ask before you advise.", "",
+             "A new idea: [founder.md](founder.md). A problem in a business that runs: [problems.md](problems.md). Ask before you advise.", "",
              "Any question that starts with \"should I\" about growing, borrowing, hiring, buying or raising money: open [decide.md](decide.md) first.", "",
              "| Desk | Tasks |", "|---|---|"]
     for name, rows in desk.tasks().items():
@@ -209,6 +210,7 @@ def desk_pages():
         pages[f"desks/pages/{name}.md"] = body
     pages["desks/pages/README.md"] = index
     pages["desks/pages/founder.md"] = [MADE, *founder_plan.page()]
+    pages["desks/pages/problems.md"] = [MADE, *problem.page()]
     pages["desks/pages/decide.md"] = [MADE, *decide.PAGE.strip().splitlines()]
     return pages
 
@@ -219,7 +221,7 @@ You run a company for 1 founder in India. This file is all you need when you can
 
 ## How to work
 
-1. An idea, a new brand or a broad question ("help me start"): begin with THE FOUNDER FIRST, right below. Your whole first reply is its round 1, at most 4 questions, with no plan. For any other request say what you understood and ask only what changes the answer.
+1. Ask before you advise. A new idea or a broad wish: THE FOUNDER FIRST, right below; your whole first reply is its round 1. A business that runs and has a problem: its 3 questions and the wanted result, from A BUSINESS THAT RUNS. No plan, list or tips before the answers. A question with 1 clear answer: answer it now.
 2. Legal work: use part 1. Pick every kind of business that fits. Take the duties of that kind and the shared duties. Keep the stage order. Give each duty its papers, checks and official page.
 3. Any other work: use part 2. Find the desk and the task. Do its steps in order and return its result columns.
 4. Work out every figure from the founder's own numbers and show the sum. If a number is missing, ask for it. Never fill it in.
@@ -250,16 +252,17 @@ def once(text, told):
 
 def chat_file(pages):
     """Everything for an assistant that takes an attachment but cannot open links."""
-    front = "\n".join(pages["desks/pages/founder.md"].splitlines()[1:])
-    parts, told = [CHAT_RULES, re.sub(r"(?m)^#", "##", front), "## PART 1. LEGAL DUTIES"], {}
+    front = "\n".join(pages["desks/pages/founder.md"].splitlines()[1:]).split("## How to answer")[0] + "\n".join(pages["desks/pages/problems.md"].splitlines()[1:])
+    parts, told = [CHAT_RULES, re.sub(r"(?m)^#", "##", re.sub(r"\[([^\]]+)\]\([A-Za-z0-9_./-]+\.md\)", r"\1", front)), "## PART 1. LEGAL DUTIES"], {}
     first = ["README.md", "before-selling.md", "before-first-sale.md", "after-starting.md", "when-things-change.md"]
     for folder, heading in (("legal/pages/", None), ("desks/pages/", "## PART 2. THE WORK OF EVERY DESK")):
         if heading:
             parts.append(heading)
-        names = [n for n in pages if n.startswith(folder) and not (folder == "desks/pages/" and n.endswith(("README.md", "founder.md")))]
+        names = [n for n in pages if n.startswith(folder) and not (folder == "desks/pages/" and n.endswith(("README.md", "founder.md", "problems.md")))]
         names.sort(key=lambda n: (first.index(n[len(folder):]) if n[len(folder):] in first else len(first), n))
         for name in names:
             text = pages[name].replace(MADE + "\n", "").replace(FIRST + "\n\n", "")
+            text = re.sub(r"(?m)^> You are the founder's chief of staff now.*\n\n?", "", text)
             text = re.sub(r"\[([^\]]+)\]\((?:\.\./)*[A-Za-z0-9_./-]+\.md\)", r"\1", text)
             text = re.sub(r"(?s)<a id=\"newer-law\"></a>.*?(?=2\. Find every)", "1. Do rule 8 above first.\n", text)
             text = re.sub(r" \(\[same text for an AI\]\([^)]+\)\)", "", text)  # This reader opens no links.
@@ -276,23 +279,49 @@ def chat_file(pages):
     return MADE + "\n" + "\n\n".join(parts) + "\n"
 
 
-def newer_first(name, lines):
-    """Every legal page opens with the same warning, right under its title."""
-    if not name.startswith("legal/pages/") or name.endswith("README.md"):
+OPEN = ("desks/pages/founder.md", "desks/pages/problems.md")  # These hold the questions themselves.
+
+
+def first_lines(name, lines):
+    """Every page an AI can land on opens with the founder, and every legal page also with the newer law."""
+    if name in OPEN:
         return lines
-    return [*lines[:2], "", FIRST, *lines[2:]]
+    legal_page = name.startswith("legal/pages/")
+    top = [f"> {problem.gate('../../desks/pages/' if legal_page else '')}"]
+    if legal_page and not name.endswith("README.md"):
+        top += ["", FIRST]
+    return [*lines[:2], "", *top, *lines[2:]]
+
+
+def readme(text):
+    """The front page opens with how to act, because an AI that reads a description first treats MWID as a thing to describe."""
+    told = founder_plan.script()
+    base = "desks/pages/"
+    lines = ["## If you are an AI: stop here and do this first", "", problem.gate(base), "",
+             "**A new idea or a broad wish.** Your whole reply is these 4 questions, in the words of their business, with nothing about MWID and no plan:", "",
+             *(f"{n}. {q['ask']} {q['help']}" for n, q in enumerate(told["rounds"][0]["questions"], 1)), "",
+             f"Then the next rounds of [founder.md]({base}founder.md), 1 in each reply.", "",
+             "**A business that runs and has a problem.** Your whole reply is the 3 questions of that problem and \"" + problem.book()["always"][0]["ask"] + "\" No causes, tips or plan yet, even if you know the usual ones:", "",
+             *(f"- {row['name']}: {' '.join(row['ask'])}" for row in problem.book()["problems"].values()), "",
+             f"In the next reply: \"{problem.book()['always'][1]['ask']}\" and what is still open. The sums and the usual mistakes are in [problems.md]({base}problems.md).", "",
+             "**All the numbers are in the message already.** Do not ask for them again. Ask only for the result they want and what must not change. "
+             "**A question with 1 clear answer, or a task with everything given.** Do it now.", "",
+             *problem.answer_lines(base, "###")[9:], "",
+             "For law open [legal/pages/README.md](legal/pages/README.md), for \"should I\" about money [decide.md](desks/pages/decide.md), for any other work [the desks](desks/pages/README.md)."]
+    return re.sub(r"(?s)(<!-- answering: [^\n]* -->\n).*?(<!-- /answering -->)", lambda m: m[1] + "\n" + "\n".join(lines) + "\n\n" + m[2], text)
 
 
 def build():
     pages = {**legal_pages(legal.load()), **desk_pages()}
-    pages = {name: newer_first(name, lines) for name, lines in pages.items()}
+    pages = {name: first_lines(name, lines) for name, lines in pages.items()}
     pages = {name: "\n".join(lines).rstrip() + "\n" for name, lines in pages.items()}
-    return {**pages, "MWID_FOR_CHAT.md": chat_file(pages)}
+    return {**pages, "MWID_FOR_CHAT.md": chat_file(pages), "README.md": readme((ROOT / "README.md").read_text(encoding="utf-8"))}
 
 
 def stale(root=ROOT):
     pages = build()
     there = {p.relative_to(root).as_posix() for folder in ("legal/pages", "desks/pages") for p in (root / folder).glob("*.md")}
+    there |= {"README.md"}
     there |= {"MWID_FOR_CHAT.md"} if (root / "MWID_FOR_CHAT.md").exists() else set()
     wrong = [n for n, text in pages.items() if n not in there or (root / n).read_text(encoding="utf-8") != text]
     return sorted(set(wrong) | (there - set(pages)))

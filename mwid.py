@@ -36,6 +36,7 @@ try:
     import founder_plan
     import legal
     import new_laws
+    import problem
     import onboarding
     import own_rules
     import refresh_rules
@@ -462,6 +463,9 @@ def run(args, company):
         item, ranked = flow.start(work.FILE, args.text, args.desk, args.task)
         for note in flow.cautions(args.text):
             print(f"CAREFUL {note}")
+        trouble = problem.find(args.text)
+        if trouble and not (item and item.get("task")):
+            problem.show(trouble)
         if re.search(r"\bshould (i|we)\b", args.text, re.I):
             print("First work out whether the money allows it: python3 mwid.py decide")
         if item is None and isinstance(ranked, dict):

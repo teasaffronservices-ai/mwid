@@ -4,6 +4,7 @@ import io
 from contextlib import redirect_stdout
 from pathlib import Path
 import sys
+from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
@@ -11,7 +12,9 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
 import founder_plan as plan  # noqa: E402
 import legal  # noqa: E402
+import flow  # noqa: E402
 import pages  # noqa: E402
+import problem  # noqa: E402
 
 SHOP = {"doing": "I want to start a clothing brand", "stage": "idea", "facts": {}, "answers": {}, "deferred": []}
 FIGURES = {"reach": 25, "price": 1499, "profit_each": 500, "income": 60000, "money_in": 150000, "money_lose": 50000, "hours": 15}
@@ -27,11 +30,11 @@ def told(company=SHOP, **figures):
     return state
 
 
-def looked(state, cost=520, sell=380, tax=5, batch=60, fixed=6000, prices="999,1299,1799,1999,2499"):
+def looked(state, cost=520, sell=380, tax=5, batch=60, fixed=6000, seats=0, prices="999,1299,1799,1999,2499"):
     plan.market(state, "rivals", "five shirts this man can buy", PAGES, prices=prices)
     plan.market(state, "complaints", "sleeves are short even in XXL", PAGES)
     plan.market(state, "demand", "people ask for it in forums", PAGES)
-    for name, value in (("cost_each", cost), ("sell_each", sell), ("tax", tax), ("first_batch", batch), ("fixed", fixed)):
+    for name, value in (("cost_each", cost), ("sell_each", sell), ("tax", tax), ("first_batch", batch), ("capacity", seats), ("fixed", fixed)):
         plan.market(state, name, "a quote read on the page", PAGES, figure=value)
     plan.market(state, "gap", "tall men and a calm shirt that reaches the wrist")
     return state
@@ -141,6 +144,16 @@ class Market(unittest.TestCase):
         self.assertIn("down to 728", ways["cost"])  # 1427.62 - 700
         self.assertIn("38 or fewer", ways["money_lose"])  # 20000 / 520
 
+    def test_a_place_that_is_too_small_is_told_to_change_what_it_sells(self, _):
+        """20 seats, 3 turns, 26 days are 1,560 sales. 82,000 a month at 49.86 each needs 1,645."""
+        rows, ways = plan.fit(looked(told(price=150, profit_each=50, income=42000), cost=60, sell=33, batch=0, fixed=40000, seats=1560, prices="120,150,180,200,250"))
+        said = {n: (v, w) for n, v, w in rows}
+        self.assertEqual(said["capacity"][0], "CLASH")
+        self.assertIn("1,645 sales a month are needed and 1,560", said["capacity"][1])
+        self.assertIn("must leave 53", dict(ways)["offer"])
+        rows, _ = plan.fit(looked(told(price=150, profit_each=50, income=42000), cost=60, sell=33, batch=0, fixed=40000, seats=2000, prices="120,150,180,200,250"))
+        self.assertNotIn("capacity", {n for n, _, _ in rows})
+
     def test_a_sale_that_loses_money_pays_no_income(self, _):
         rows, _ = plan.fit(looked(told(price=800)))
         self.assertEqual({n: v for n, v, _ in rows}["income"], "CLASH")
@@ -177,11 +190,31 @@ class Paths(unittest.TestCase):
             self.assertIn(words, self.faults(change))
 
 
+class Problems(unittest.TestCase):
+    def test_a_problem_is_known_by_the_words_people_use(self):
+        for said, key in (("members keep leaving after 2 or 3 months", "customers_leave"), ("should I take a loan for a new machine", "borrow_invest"),
+                          ("my reels get no views", "ads_content"), ("nothing is left at the end of the month", "no_profit"), ("I got a GST notice", "notice"),
+                          ("my worker resigned", "people"), ("should I raise my price", "price"), ("I need more customers", "too_few_customers")):
+            self.assertEqual(problem.find(said), key, said)
+        for said in ("file my GST return", "write an invoice for Ravi", "Which app should I use for billing", "zzz qqq"):
+            self.assertIsNone(problem.find(said), said)
+
+    def test_a_problem_cannot_be_closed_before_the_founder_was_heard(self):
+        with TemporaryDirectory() as folder:
+            item, _ = flow.start(Path(folder) / "work.jsonl", "members keep leaving after 2 months", "sales-and-customers.retention", 0)
+            kinds = [s["kind"] for s in item["steps"]]
+            self.assertEqual(kinds[:5], ["founder"] * 5)
+            self.assertIn("shape", kinds)
+            item, _ = flow.start(Path(folder) / "work.jsonl", "File my GST return", None, 3)
+            self.assertNotIn("founder", [s["kind"] for s in item["steps"]])
+
+
 class LinkOnly(unittest.TestCase):
     def test_an_ai_with_only_the_link_is_told_to_ask_first(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         first = plan.script()["rounds"][0]["questions"]
-        self.assertLess(readme.index("start here"), readme.index("## Try MWID"))
+        self.assertLess(readme.index("stop here and do this first"), readme.index("## For the founder"))
+        self.assertLess(readme.index("stop here and do this first"), 600, "an AI that reads a description first describes MWID instead of using it")
         for q in first:
             self.assertIn(q["ask"].split("?")[0].split(".")[0], readme)
         built = pages.build()
@@ -192,6 +225,26 @@ class LinkOnly(unittest.TestCase):
                 words = q["ask"].split("{unit}")[-1]
                 self.assertIn(words, page)
                 self.assertIn(words, chat)
+
+    def test_every_page_an_ai_can_land_on_sends_it_to_the_founder(self):
+        """On 30 Dec 2026 an AI came in through a playbook and advised at once."""
+        rule = "You are the founder's chief of staff now"
+        built = pages.build()
+        for name, text in built.items():
+            if name.startswith(("desks/pages/", "legal/pages/")) and name not in pages.OPEN:
+                self.assertIn(rule, text[:700], name)
+        for path in (ROOT / "playbooks").glob("*/*.md"):
+            text = path.read_text(encoding="utf-8")
+            self.assertIn(problem.gate("../../desks/pages/"), text[:700], path.name)
+        self.assertEqual(built["MWID_FOR_CHAT.md"].count(rule), 0, "the chat file says it once in its own words")
+
+    def test_every_problem_has_its_questions_on_the_front_page_and_in_the_file(self):
+        built = pages.build()
+        for row in problem.book()["problems"].values():
+            self.assertEqual(len(row["ask"]), 3, row["name"])
+            for ask in row["ask"]:
+                for name in ("README.md", "MWID_FOR_CHAT.md", "desks/pages/problems.md"):
+                    self.assertIn(ask, built[name])
 
     def test_an_updated_rule_stands_before_the_old_one(self):
         """On 30 Dec 2026 an AI read the old shop limit in Maharashtra because it was quoted first."""

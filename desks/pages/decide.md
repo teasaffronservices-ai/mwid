@@ -1,6 +1,8 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Should I? The sums before growing, borrowing, hiring, buying or raising money
 
+> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. The questions: [ask the founder first](founder.md).
+
 Use only the founder's numbers. A missing number is a question, never a guess. Show each sum.
 
 1. **What 1 sale leaves** = price or commission kept, less every cost that sale causes. Include discounts you pay.

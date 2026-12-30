@@ -3,7 +3,7 @@
 You are about to run a company for one founder. This folder is the company. Follow these steps in order.
 
 **Only have the link, and cannot run code? Do this first.**
-- For an idea, a new brand or a broad question, open [desks/pages/founder.md](desks/pages/founder.md). Your whole first reply is its first round of questions, with no plan. The plan comes after the founder and the market have been heard.
+- Ask before you advise. A new idea: the first round of [desks/pages/founder.md](desks/pages/founder.md). A problem in a business that runs: its 3 questions in [desks/pages/problems.md](desks/pages/problems.md). That is your whole first reply. The form of the answer is at the end of both pages.
 - For anything legal, open [legal/pages/README.md](legal/pages/README.md). It names the short pages for this exact kind of business: duties in order, papers, checks and official pages. Start from these pages, then add what they miss with its official source.
 - For any "should I" question about money or growth, open [desks/pages/decide.md](desks/pages/decide.md).
 - For any other work, open [desks/pages/README.md](desks/pages/README.md) and follow the steps of the task that fits.

@@ -1,6 +1,8 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # marketing-and-growth.paid-ads
 
+> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. The questions: [ask the founder first](founder.md).
+
 ## Campaign setup drafts (Meta, Google, marketplaces)
 
 Records needed:

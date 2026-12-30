@@ -24,6 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import yaml  # noqa: E402
 
 import legal  # noqa: E402
+import problem  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 FILE = ROOT / "founder/plan.json"
@@ -228,6 +229,11 @@ def fit(state):
             if hours:
                 text += f". That is {(hours * WEEKS * 60 / sales).quantize(Decimal('0.1'))} minutes of your time for each sale"
             rows.append(("income", "TEST", text + ". Reaching that many buyers is unproven until the first test"))
+            most = found.get("capacity")
+            if most and sales > most:
+                rows.append(("capacity", "CLASH", f"{rupees(sales)} sales a month are needed and {rupees(most)} are possible. More buyers cannot repair this: what is sold, or how it is charged, must change"))
+                ways.append(("offer", f"each of the {rupees(most)} possible sales must leave {rupees(up((wish['income'] + found['fixed']) / most))}, not {rupees(each)}: "
+                                      "charge for time, a place, a month or a set instead of 1 piece, or add something that takes no extra room"))
             ways.append(("income", f"start with a smaller first goal: {rupees(up((wish['income'] / 4 + found['fixed']) / each))} sales a month pays a quarter of it"))
     start = found["first_batch"] * found["cost_each"]
     for name, words in (("money_in", "the money you can put in"), ("money_lose", "what you can afford to lose")):
@@ -493,11 +499,9 @@ def page():
               "Show 1 table: what they want, what the market says, and FITS, STRETCH (needs proof) or CLASH. Use these sums:", "",
               "1. Left from 1 sale = price / (1 + GST rate) - cost to make - cost to sell. Compare it with the profit they want.",
               "2. Sales needed a month = (income they want + fixed costs) / what 1 sale leaves. Compare it with the people they can reach and their hours.",
-              "3. First money at risk = smallest first batch x cost to make. It must not be more than they can lose.",
-              "4. For every CLASH give the nearest ways out: a higher price, a smaller profit, a lower cost, or a smaller first goal. Never touch the 1 thing they said must not change.", "",
-              "## Then give 3 paths, the closest to their wishes first", "",
-              "For each path: 1 or 2 sentences to this founder in their own words; how it protects the 1 thing that must not change; what it keeps of each wish; what it gives up and what in the market forces it; price, profit from 1 sale, sales a month, money at risk; "
-              "a test with a number of days, a number to go on and a number to stop; and 3 first steps, the first possible today. Say which path is closest and why. "
-              "Leave out words that fit any business, such as high quality, target audience or stand out.", "",
-              "Ask which path they want. Only after their choice open the pages for law, money and work that this path needs, and tell them the few legal duties that come before the first sale."]
+              "3. The most that can be served or made in a month = seats x turns x open days, or machines, or hours. If more sales are needed than are possible, this is the first thing to say: "
+              "more buyers cannot repair it. Change what is sold or how it is charged: time, a place, a month, a set.",
+              "4. First money at risk = smallest first batch x cost to make. It must not be more than they can lose.",
+              "5. For every CLASH give the nearest ways out: a higher price, a smaller profit, a lower cost, or a smaller first goal. Never touch the 1 thing they said must not change.", "",
+              *problem.answer_lines("")]
     return lines

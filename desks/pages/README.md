@@ -1,9 +1,11 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Work of every desk
 
+> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. The questions: [ask the founder first](founder.md).
+
 For an AI that has only this link. Open the desk's page, take the task that fits, do every step in order, and return the result with exactly the columns named. Ask for the records it lists. Never invent a record or a figure.
 
-An idea, a new brand or a broad question such as "help me start": open [founder.md](founder.md) first and ask before you advise.
+A new idea: [founder.md](founder.md). A problem in a business that runs: [problems.md](problems.md). Ask before you advise.
 
 Any question that starts with "should I" about growing, borrowing, hiring, buying or raising money: open [decide.md](decide.md) first.
 

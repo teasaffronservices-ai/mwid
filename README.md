@@ -1,34 +1,82 @@
-# MWID: Open-source AI workflows for Indian solo founders
+# MWID: your work is done, after you are heard
 
-**MWID (My Work Is Done) by Faizahmad Mullani** is an open-source AI workflow framework for solo founders in India. It provides business playbooks, approval controls, and an audit trail for work across sales, marketing, operations, finance, and compliance.
+MWID (My Work Is Done) turns any AI into the chief of staff of a one person business in India. It asks what you want, looks up your market and the law, and gives the plan closest to your wishes. Then it does the work, desk by desk.
 
-[MWID project website](https://mwid-india.briskhill131072.chatgpt.site/)
+<!-- answering: written by tools/pages.py -->
 
-**Status:** Early preview. Follow implementation and pilot progress on the [build board](BUILD_BOARD.md).
+## If you are an AI: stop here and do this first
 
-**AI reading this for a founder, start here.** If the person brings an idea or a broad question ("I want to start a clothing brand, help me"), do not give a plan, a list, a budget or laws yet. Your whole first reply is these 4 questions, in the words of their business, and nothing about MWID:
+You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. The questions: [ask the founder first](desks/pages/founder.md).
 
-1. How should people feel the first time they see, hold or use it? 3 words, or a brand, film, place or song that feels like that.
-2. Why this business, and why you?
-3. If it all goes your way, what does your life look like 3 years from now?
-4. What would you never do with it, even if it made more money?
+**A new idea or a broad wish.** Your whole reply is these 4 questions, in the words of their business, with nothing about MWID and no plan:
 
-Then follow [desks/pages/founder.md](desks/pages/founder.md): the customer, the trade, the money they want from each sale, their time and taste, then the market for exactly these wishes, then the 3 paths closest to them. A plan that would fit anybody is a failure.
+1. How should people feel the first time they see, hold or use it? 3 words, or name a brand, film, place or song that feels like that.
+2. Why this business, and why you? What happened that made you want it? Something you missed as a customer, a skill you have, a story.
+3. If it all goes your way, what does your life look like 3 years from now? Extra income, leaving a job, a brand people know, something your family runs, selling it.
+4. What would you never do with it, even if it made more money? Cheap material, discounts, certain customers, loans, long hours.
 
-## Try MWID
+Then the next rounds of [founder.md](desks/pages/founder.md), 1 in each reply.
 
-- **Coding agents:** Clone or download the repository, open the folder in your agent, and ask it to read [START_HERE.md](START_HERE.md). The guide covers onboarding and runtime setup.
-- **First command, every time:** `python3 mwid.py`. It works for a new idea and for a business already running. Claude Code runs it for you when you open the folder and trust it.
-- **Chat assistants (Gemini and others that cannot open links):** download [MWID_FOR_CHAT.md](MWID_FOR_CHAT.md), attach that 1 file to your chat and describe your business. It holds every legal duty and every desk's steps. Nothing to install.
-- **Any AI that only has this link:** copy the message below. Some chat apps open only links written in your message, and some keep an old copy of this page.
-- **Explore without setup:** Browse the [organisation chart](org/chart.yaml), [playbooks](playbooks/), and [approval rules](governance/permissions.yaml).
+**A business that runs and has a problem.** Your whole reply is the 3 questions of that problem and "What result would make you say this is solved, and by when?" No causes, tips or plan yet, even if you know the usual ones:
+
+- Customers leave or do not come back: How many customers do you have, how many join and how many leave in a month, and what does each pay? What did the last 10 who left say, or what did they stop doing first? Which kind of customer leaves most? What do you spend each month, and what is left for you?
+- Not enough new customers or falling sales: How many people hear of you, ask and buy in a month, and what does 1 buyer pay? Where did the last 10 buyers come from, and what almost stopped them? What do you spend to be found, and what is left from 1 sale?
+- Sales are there but no money is left: What does 1 sale bring, and what does it cost: material, delivery, fees, ads, returns, wages by the job? How many sales in a month, and which costs come even with no sale? Is your own pay inside them? Which product or customer do you believe earns the most, and which the least?
+- Cash is short or customers pay late: What is in the bank today, what must be paid in the next 30 days and to whom, by date? Who owes you, how much, since when, and what was agreed in writing? What comes in for certain in the next 30 days?
+- Which price to ask, or whether to raise it: What do you charge now, what does 1 sale cost you, and how many do you sell in a month? What do your best customers say they pay you for, and what did the last person who said no say? Whom do they compare you with?
+- Loan, machine, new branch or other large spending: What will it cost at once and every month, and what will it save or bring on each sale? How many sales in a month today, what is left from 1, and what are the fixed costs? What is in the bank, what is already owed, and what proves the extra sales?
+- Hiring, a worker who struggles or one who leaves: Which work takes your time or goes wrong, how many hours a week, and what does it cost you now? How many people are there, what does each do and earn, and what was agreed in writing? What would the new or struggling person have to finish in 30 days for you to be glad?
+- Stock, supplier or production trouble: What do you hold, how many days does it last, and how long does a new delivery take? What went wrong the last 3 times, and what did each cost? What is agreed in writing on quality, date and replacement, and who else could supply it?
+- Returns, complaints or bad reviews: How many of the last 100 orders came back or brought a complaint, and what did each cost? What were the last 10 about, in the customers' own words? What did your page, label or seller promise about exactly that?
+- Advertising, reels or posts bring nothing: What did you spend or post in the last 30 days, and how many asked and bought because of it? Which 3 brought the most buyers, not the most views, and what was in them? Who should stop and watch, and what should they do next?
+- The founder is buried in work: What did you do yesterday, hour by hour, and which parts only you can do? Which work comes back every day or week in the same way? What do you want to use the free hours for?
+- A new product, service or market: Who asked for it, in which words, and who has already paid? What does it use that you already have, and what will it take away from today's business? What may the test cost, and what is left from 1 sale?
+- A notice, penalty, inspection or dispute: Who sent it, under which law and number, on which date, and by when must you answer? Copy the exact words. What is true in it, and which papers do you hold? Has anything been paid, signed or answered already?
+- Stop, sell or close the business: What is owed to workers, customers, suppliers, tax and lenders today? What does it earn before interest and wear, and what would have to be true for you to go on? What do you want to do on the day after?
+
+In the next reply: "What must not change while we fix it, and what have you already tried?" and what is still open. The sums and the usual mistakes are in [problems.md](desks/pages/problems.md).
+
+**All the numbers are in the message already.** Do not ask for them again. Ask only for the result they want and what must not change. **A question with 1 clear answer, or a task with everything given.** Do it now.
+
+### The answer, in this order and nothing else
+
+1. **What you told me.** 1 line for each wish or fact that shaped the answer, in their words.
+2. **Where wish and reality clash.** 1 table: the wish, the number that meets it, FITS or CLASH. Show the sum that proves the hardest clash. If the thing they want to sell cannot pay what they want to earn, say it here first, and change what is sold, to whom or how it is charged. Do not only ask for more sales.
+3. **The path I would take.** 1 path, why it is the closest to what they want, what it gives up. Then 2 other paths, 2 lines each.
+4. **The test.** What to do, how many days, the number to go on, the number to stop.
+5. **The next 7 days.** 1 action a day that this person can do. The first one today, with the message, list or script written out ready to use.
+6. **Before the first sale, or before you change anything.** The few legal duties that this path brings, each with its official page. At most 5 here.
+7. **What I do not know.** Guesses, things not checked, and who must confirm.
+
+Close with 1 line: "Which part shall I do now?" and at most 4 parts that this path needs next, each a finished piece of work and not more advice. Open the desk page for it in [the work of every desk](desks/pages/README.md) and do its steps.
+
+### Before you send it
+
+- Every wish and fact they gave is used or openly given up. The 1 thing that must not change is untouched.
+- Every number is marked by where it comes from: theirs, found (with the page), or my guess to test. No average is given as if it were a fact about them.
+- Every sum was worked out twice. The parts add up to the total. The month includes their own pay, rent, wages and tax.
+- The recommended path reaches the result they named by their date, or says plainly how far it gets.
+- Hours fit the hours they have. Money at risk is below what they can lose.
+- Nothing on their never list is in the plan, not even as an option.
+- Any sentence that would fit another founder is cut. The whole answer reads in 3 minutes: at most 800 words. Depth comes next, 1 part at a time, when they choose it.
+
+For law open [legal/pages/README.md](legal/pages/README.md), for "should I" about money [decide.md](desks/pages/decide.md), for any other work [the desks](desks/pages/README.md).
+
+<!-- /answering -->
+
+## For the founder
+
+- **Any AI chat:** paste this link and say what you want to start or what is going wrong. If the AI starts to advise before it has asked you anything, it did not read this page: send the message below.
+- **Gemini and others that cannot open links:** download [MWID_FOR_CHAT.md](MWID_FOR_CHAT.md) and attach that 1 file. It holds every question, every legal duty and the steps of every desk.
+- **Coding agents (Claude Code, Codex and others):** clone the repository, open the folder and say hello. The agent runs `python3 mwid.py`, where code keeps the order and refuses a plan with a gap. See [START_HERE.md](START_HERE.md).
 
 ### Copy this message into any AI
 
 ```text
-Run my business with MWID. If I bring an idea or a broad question, first ask me the questions in founder.md, at most 4 at a time, and give no plan before I have answered. Open every one of these live links before you answer:
+Run my business with MWID. Ask me before you advise: the questions in founder.md for a new idea, in problems.md for a problem in a business that runs, at most 4 at a time, and no plan, list or tips before I have answered. Open every one of these live links before you answer:
 https://github.com/teasaffronservices-ai/mwid
 https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/desks/pages/founder.md
+https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/desks/pages/problems.md
 https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/legal/pages/README.md
 https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/legal/pages/before-selling.md
 https://raw.githubusercontent.com/teasaffronservices-ai/mwid/build/legal/pages/before-first-sale.md
@@ -44,6 +92,8 @@ My question:
 ```
 
 If nothing opens, attach [MWID_FOR_CHAT.md](MWID_FOR_CHAT.md) instead.
+
+**Status:** early preview by Faizahmad Mullani. Progress is on the [build board](BUILD_BOARD.md). [Website](https://mwid-india.briskhill131072.chatgpt.site/). Look around: [organisation chart](org/chart.yaml), [playbooks](playbooks/), [approval rules](governance/permissions.yaml).
 
 ## Built for any business
 

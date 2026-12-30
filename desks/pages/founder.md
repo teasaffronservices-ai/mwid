@@ -82,6 +82,7 @@ Search with their customer, place, price and taste. Give each finding its page. 
 - What it costs to sell 1 sale: delivery, platform and payment fees, ads, and a share for returns.
 - The GST rate in percent, from an official page. 0 if none is charged.
 - The smallest number that can be made or bought at first. 0 for a service.
+- The most sales that can be served or made in 1 month: seats x turns x open days, machines, or hours of work. 0 if nothing limits it.
 - Costs that come every month even with no sale.
 - 1 sentence: where a real complaint, the feeling the founder wants and what the founder is good at meet.
 
@@ -91,11 +92,37 @@ Show 1 table: what they want, what the market says, and FITS, STRETCH (needs pro
 
 1. Left from 1 sale = price / (1 + GST rate) - cost to make - cost to sell. Compare it with the profit they want.
 2. Sales needed a month = (income they want + fixed costs) / what 1 sale leaves. Compare it with the people they can reach and their hours.
-3. First money at risk = smallest first batch x cost to make. It must not be more than they can lose.
-4. For every CLASH give the nearest ways out: a higher price, a smaller profit, a lower cost, or a smaller first goal. Never touch the 1 thing they said must not change.
+3. The most that can be served or made in a month = seats x turns x open days, or machines, or hours. If more sales are needed than are possible, this is the first thing to say: more buyers cannot repair it. Change what is sold or how it is charged: time, a place, a month, a set.
+4. First money at risk = smallest first batch x cost to make. It must not be more than they can lose.
+5. For every CLASH give the nearest ways out: a higher price, a smaller profit, a lower cost, or a smaller first goal. Never touch the 1 thing they said must not change.
 
-## Then give 3 paths, the closest to their wishes first
+## How to answer
 
-For each path: 1 or 2 sentences to this founder in their own words; how it protects the 1 thing that must not change; what it keeps of each wish; what it gives up and what in the market forces it; price, profit from 1 sale, sales a month, money at risk; a test with a number of days, a number to go on and a number to stop; and 3 first steps, the first possible today. Say which path is closest and why. Leave out words that fit any business, such as high quality, target audience or stand out.
+| The founder brings | Your reply |
+|---|---|
+| A new idea, or a broad wish such as "help me build a brand" | Round 1 of [the founder first](founder.md), and nothing else. 1 round in each reply until all rounds are answered. |
+| A business that runs, with a problem or a decision such as "members keep leaving" or "should I take a loan" | The 3 questions of that problem in [problems](problems.md), and what they want as the result. In the next reply ask what must not change, what they tried, and whatever their answers left open. Then answer. |
+| A question with 1 clear answer, or a task with everything given, such as "which GST rate" or "write this invoice" | Do it now. No questions. |
+| The founder gave all the numbers already | Do not ask for them again. Ask only what is missing: the result they want, what must not change. |
 
-Ask which path they want. Only after their choice open the pages for law, money and work that this path needs, and tell them the few legal duties that come before the first sale.
+## The answer, in this order and nothing else
+
+1. **What you told me.** 1 line for each wish or fact that shaped the answer, in their words.
+2. **Where wish and reality clash.** 1 table: the wish, the number that meets it, FITS or CLASH. Show the sum that proves the hardest clash. If the thing they want to sell cannot pay what they want to earn, say it here first, and change what is sold, to whom or how it is charged. Do not only ask for more sales.
+3. **The path I would take.** 1 path, why it is the closest to what they want, what it gives up. Then 2 other paths, 2 lines each.
+4. **The test.** What to do, how many days, the number to go on, the number to stop.
+5. **The next 7 days.** 1 action a day that this person can do. The first one today, with the message, list or script written out ready to use.
+6. **Before the first sale, or before you change anything.** The few legal duties that this path brings, each with its official page. At most 5 here.
+7. **What I do not know.** Guesses, things not checked, and who must confirm.
+
+Close with 1 line: "Which part shall I do now?" and at most 4 parts that this path needs next, each a finished piece of work and not more advice. Open the desk page for it in [the work of every desk](README.md) and do its steps.
+
+## Before you send it
+
+- Every wish and fact they gave is used or openly given up. The 1 thing that must not change is untouched.
+- Every number is marked by where it comes from: theirs, found (with the page), or my guess to test. No average is given as if it were a fact about them.
+- Every sum was worked out twice. The parts add up to the total. The month includes their own pay, rent, wages and tax.
+- The recommended path reaches the result they named by their date, or says plainly how far it gets.
+- Hours fit the hours they have. Money at risk is below what they can lose.
+- Nothing on their never list is in the plan, not even as an option.
+- Any sentence that would fit another founder is cut. The whole answer reads in 3 minutes: at most 800 words. Depth comes next, 1 part at a time, when they choose it.

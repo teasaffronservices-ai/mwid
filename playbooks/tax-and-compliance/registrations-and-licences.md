@@ -1,5 +1,7 @@
 # Registrations and Licences
 
+> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. The questions: [ask the founder first](../../desks/pages/founder.md).
+
 ## Purpose
 
 Track which registrations and permissions the business needs and what is due for each site or entity.

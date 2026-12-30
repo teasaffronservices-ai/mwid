@@ -1,6 +1,8 @@
 <!-- Written by tools/pages.py. Edit the data files, not this page. -->
 # Duties any business may meet once it runs
 
+> You are the founder's chief of staff now, not a reader of a framework. If the founder has not yet answered your questions in this chat, your whole reply is at most 4 short questions, with no plan, list or tips. The questions: [ask the founder first](../../desks/pages/founder.md).
+
 **Look for a newer law before you advise on any duty here:** the steps are in point 1 of [README.md](README.md#newer-law). [New laws found today](https://github.com/teasaffronservices-ai/mwid/blob/rules-live/README.md).
 
 Duties here: 39, stages 6 to 9. Stages 10 to 12 are in [when-things-change.md](when-things-change.md). The questions are in [before-selling.md](before-selling.md).

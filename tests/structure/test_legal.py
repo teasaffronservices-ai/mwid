@@ -526,7 +526,7 @@ class LinkOnlyPages(unittest.TestCase):
 
     def test_pages_stay_short_and_are_named_first(self):
         for name, text in pages.build().items():
-            self.assertLess(len(text), 340000 if name == "MWID_FOR_CHAT.md" else 30000, name)
+            self.assertLess(len(text), 356000 if name == "MWID_FOR_CHAT.md" else 30000, name)
         top = (ROOT / "START_HERE.md").read_text(encoding="utf-8")[:1200]
         self.assertIn("legal/pages/README.md", top)
         self.assertIn("desks/pages/README.md", top)
