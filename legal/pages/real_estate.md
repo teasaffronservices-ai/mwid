@@ -15,5 +15,5 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Register before advertising or dealing in a registered project. Print the registration number in every advertisement.
 - Papers: agent or project registration; client agreements
 - Check: each project's registration number is live
-- Law: Real Estate (Regulation and Development) Act 2016 sections 3 and 9. State Real Estate Regulatory Authority. [Official page](https://rera.mohua.gov.in/new-img-rera/FAQs-on-RERA.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "the promoter is required to register its project"
+- Law: Real Estate (Regulation and Development) Act, 2016, sections 3 and 9. State Real Estate Regulatory Authority. [Official page](https://indiacode.gov.in/items/57f8a0e3-5dbf-4bec-b1ca-7b423be488a8) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/57f8a0e3-5dbf-4bec-b1ca-7b423be488a8)) [Where to act or see the current text](https://rera.mohua.gov.in/new-img-rera/FAQs-on-RERA.pdf)
+- Page read 2026-12-30: "without obtaining registration under this section"

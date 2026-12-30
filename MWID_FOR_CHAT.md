@@ -200,8 +200,8 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Do: Use the owner's PAN for a sole owner. Get a separate PAN for a partnership, LLP or company. Get a TAN if tax will be deducted from payments.
 - Papers: PAN; TAN, if tax is deducted
 - Check: the name matches the bank and registrations exactly
-- Law: Income-tax Act 2025 section 262. Income Tax Department. [Official page](https://www.incometaxindia.gov.in/w/section-262-72)
-- Seen in a search extract only, open the page, 2026-12-30: "he is carrying on any business or profession whose total sales, turnover or gross receipts are or is likely to exceed"
+- Law: Income-tax Act, 2025, section 262 (Bill as passed by the Lok Sabha, copy held by PRS Legislative Research). Income Tax Department. [Copy of the text](https://prsindia.org/files/bills_acts/bills_parliament/2025/Bill_as_passed_by_LS_Income_Tax_%28No.2%29_Bill.pdf) [Where to act or see the current text](https://www.incometaxindia.gov.in/w/section-262-72)
+- Page read 2026-12-30: "he is carrying on any business or profession whose total sales, turnover"
 
 ##### Open a separate bank account
 
@@ -218,8 +218,8 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Do: Register on the official Udyam site. It is free. Keep turnover and investment figures current.
 - Papers: Udyam certificate
 - Check: the activity codes match the real work; the official site was used
-- Law: MSMED Act 2006. Ministry of MSME. [Official page](https://udyamregistration.gov.in/Important.aspx)
-- Seen in a search extract only, open the page, 2026-12-29: "MSME Registration is free, paperless"
+- Law: Micro, Small and Medium Enterprises Development Act, 2006, section 8. Ministry of MSME. [Official page](https://indiacode.gov.in/items/4fa227a0-cf0c-434d-8fbc-da5ea2dcfa9c) [Where to act or see the current text](https://udyamregistration.gov.in/)
+- Page read 2026-12-30: "free and voluntary filing of memorandum for registration of micro, small and medium enterprises"
 
 ##### Write and register the partnership deed
 
@@ -237,8 +237,8 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Do: Sign the LLP agreement and file it in Form 3 within 30 days of incorporation, and within 30 days of every change.
 - Papers: LLP agreement; filing receipt
 - Check: partners, shares and duties match what was filed
-- Law: LLP Act 2008. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/LLP//llp_eFiling_faq.html)
-- Seen in a search extract only, open the page, 2026-12-29: "within 30 days of incorporation of LLP"
+- Law: Limited Liability Partnership Rules, 2009, rule 21. Ministry of Corporate Affairs. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/2d22d59c-4f09-4529-9566-e261c9341d6a/content) [Where to act or see the current text](https://www.mca.gov.in/LLP//llp_eFiling_faq.html)
+- Page read 2026-12-30: "in Form 3 with the Registrar within thirty days of the date of incorporation"
 
 ##### Finish the first company filings
 
@@ -246,8 +246,8 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Do: File the declaration of commencement (INC-20A) within 180 days of incorporation, before any business or borrowing. The board appoints the first auditor within 30 days. Hold the first board meeting, issue share certificates and open statutory registers.
 - Papers: certificate of incorporation; commencement filing; auditor appointment; board minutes; share certificates; registers
 - Check: each first filing has a receipt and was made within its time limit
-- Law: Companies Act 2013. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "a declaration is filed by a director within a period of one hundred and eighty days"
+- Law: Companies Act, 2013, section 10A. Ministry of Corporate Affairs. [Official page](https://indiacode.gov.in/items/65bb845c-8432-4b88-a863-2f1aa550e653) [Where to act or see the current text](https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf)
+- Page read 2026-12-30: "a declaration is filed by a director within a period of one hundred and eighty days of the date of incorporation"
 
 ##### Decide whether GST registration is needed
 
@@ -255,8 +255,8 @@ Duties here: 24. Stages 4 and 5 are in before-first-sale.md. Answer the question
 - Do: Test turnover, kind of supply, states, online selling and compulsory categories against the current rules in rules/india/gst.yaml. A sale to another State or an export can need registration from the first rupee, so check section 24 before the turnover limit. Register, or record why not.
 - Papers: GST decision note; GST certificate, if registered
 - Check: goods and services are tested separately; every selling state is listed
-- Law: CGST Act 2017 sections 22 to 24. CBIC and State tax department. [Official page](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html)
-- Seen in a search extract only, open the page, 2026-12-29: "persons making any inter-State taxable supply"
+- Law: Central Goods and Services Tax Act, 2017, sections 22 to 24. CBIC and State tax department. [Official page](https://indiacode.gov.in/items/7cfc9ab0-1d77-458d-bc85-d342b8ada155) [Where to act or see the current text](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html)
+- Page read 2026-12-30: "persons making any inter-State taxable supply"
 
 ##### Get the importer exporter code
 
@@ -400,8 +400,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Choose registration or licence by turnover and activity, for each place where food is made, stored or sold. Use rules/india/business.yaml for the current limits.
 - Papers: food registration or licence for each place; food safety declaration; water and layout documents, if asked
 - Check: the number is active on the official site; the kind of business and address match; the end date is in the calendar
-- Law: Food Safety and Standards Act 2006 section 31. FSSAI and State food authority. [Official page](https://fssai.gov.in/business/registration)
-- Seen in a search extract only, open the page, 2026-12-29: "every Food Business Operator in the country is required to be licensed/registered"
+- Law: Food Safety and Standards Act, 2006, section 31. FSSAI and State food authority. [Official page](https://indiacode.gov.in/items/50fa4a05-ba80-4ce3-87c0-cd3dc78182d6) [Where to act or see the current text](https://fssai.gov.in/business/registration)
+- Page read 2026-12-30: "No person shall commence or carry on any food business except under a licence"
 
 ##### Run the kitchen or store to the hygiene schedule
 
@@ -409,8 +409,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Put the cleaning, water, pest, temperature and worker health checks of Schedule 4 on a daily sheet. Train the food handler.
 - Papers: daily hygiene record; worker medical fitness; training certificate, if required
 - Check: no day is blank; a failed check has an action
-- Law: Licensing and Registration Regulations 2011, Schedule 4. FSSAI. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "shall follow the basic hygiene and safety requirements provided in Part I of Schedule 4"
+- Law: Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations, 2011, Schedule 4 (first text: ask for later changes). FSSAI. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/271c8fca-57c4-4d05-b0fb-b23dbee0102e/content) [Where to act or see the current text](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf)
+- Page read 2026-12-30: "shall follow the basic hygiene and safety requirements provided in Part I of Schedule 4"
 
 ##### Check compulsory BIS certification
 
@@ -418,8 +418,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Search the current lists for the exact product. If covered, only certified goods from the certified factory may be made, imported, stored or sold.
 - Papers: BIS list search; licence or registration number; test report
 - Check: the number is live on the BIS site; the mark is on the product and pack; brand, model and factory match
-- Law: BIS Act 2016; the Quality Control Order for the product. BIS and the ordering ministry. [Official page](https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-i-mark-scheme/?lang=en)
-- Seen in a search extract only, open the page, 2026-12-29: "Safety of Toys"
+- Law: Bureau of Indian Standards Act, 2016, section 17; the Quality Control Order for the product. BIS and the ordering ministry. [Official page](https://indiacode.gov.in/items/6a72d8a0-33ba-48d2-8709-601daadf6b3f) [Where to act or see the current text](https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-i-mark-scheme/?lang=en)
+- Page read 2026-12-30: "without a Standard Mark, except under a valid licence"
 
 ##### Register as packer, maker or importer of packaged goods
 
@@ -445,8 +445,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in before-selling.md.
 - Do: Check your role, enterprise size and states on the central portal. Register, or keep proof of the exemption. Check banned single-use items and markings.
 - Papers: registration, or exemption note with Udyam certificate; packaging supplier registration
 - Check: thickness, recycling mark and registration details on the pack are checked
-- Law: Plastic Waste Management Rules 2016. Central or State Pollution Control Board. [Official page](https://eprplastic.cpcb.gov.in/epr-lms/faqs/)
-- Seen in a search extract only, open the page, 2026-12-29: "The Micro & Small category of Brandowners are exempted from fulfilling EPR obligation"
+- Law: Plastic Waste Management Rules, 2016 as changed in 2024. Central or State Pollution Control Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/2a89d349-1bc1-438e-9bc1-c7641af7d0ae/content) [Where to act or see the current text](https://eprplastic.cpcb.gov.in/)
+- Page read 2026-12-30: "Brand Owners including online platforms/marketplaces and supermarkets/retail chains other than micro and small enterprises"
 
 ##### Check whether the item may cross the border
 
@@ -629,7 +629,7 @@ Duties here: 39, stages 6 to 9. Stages 10 to 12 are in when-things-change.md. Th
 - Papers: bill sample
 - Check: the number on the bill matches the licence
 - Law: FSSAI order on declaring the number on bills. FSSAI. [Official page](https://fssai.gov.in/upload/uploadfiles/files/FAQs_Licensing_Registration_21_12_2022.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "it is mandatory to declare 14-digit FSSAI License or Registration number on cash receipts"
+- Seen (a stored copy of the page read by an AI on 29 December 2026, page itself not opened by code), 2026-12-29: "it is mandatory to declare 14-digit FSSAI License or Registration number on cash receipts"
 
 ##### Prove where second-hand goods came from
 
@@ -646,8 +646,8 @@ Duties here: 39, stages 6 to 9. Stages 10 to 12 are in when-things-change.md. Th
 - Do: Check with an accountant whether tax may be worked out on the margin between selling and purchase price. The rule asks for no input tax credit on the purchase and only minor processing.
 - Papers: purchase bill for each item; margin working; accountant note on the method
 - Check: no input tax credit was taken on items valued this way; repair or rebuilding did not change the nature of the goods
-- Law: CGST Rules 2017 rule 32(5). GST department. [Official page](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter4/rule32_v1.00.html)
-- Seen in a search extract only, open the page, 2026-12-29: "used goods as such or after such minor processing which does not change the nature of the goods"
+- Law: Central Goods and Services Tax Rules, 2017, rule 32(5). GST department. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/b0c73133-af81-4470-9820-75b0bb6acdba/content) [Where to act or see the current text](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter4/rule32_v1.00.html)
+- Page read 2026-12-30: "used goods as such or after such minor processing which does not change the nature of the goods"
 
 ##### Keep export papers and bring the money home
 
@@ -693,8 +693,8 @@ Duties here: 39, stages 6 to 9. Stages 10 to 12 are in when-things-change.md. Th
 - Do: Check the current limits on cash receipts, cash expenses and cash loans.
 - Papers: cash book
 - Check: no receipt is split to avoid the limit
-- Law: Income-tax Act 2025 section 186. Income Tax Department. [Official page](https://wm.incometaxindia.gov.in/web/guest/w/section-186-41)
-- Seen in a search extract only, open the page, 2026-12-30: "No person shall receive an amount of Rs. 200000 or more"
+- Law: Income-tax Act, 2025, section 186 (Bill as passed by the Lok Sabha, copy held by PRS Legislative Research). Income Tax Department. [Copy of the text](https://prsindia.org/files/bills_acts/bills_parliament/2025/Bill_as_passed_by_LS_Income_Tax_%28No.2%29_Bill.pdf) [Where to act or see the current text](https://wm.incometaxindia.gov.in/web/guest/w/section-186-41)
+- Page read 2026-12-30: "No person shall receive an amount of ₹ 200000 or more"
 
 ##### Sell only goods you can trace
 
@@ -1306,8 +1306,8 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: If any X-ray, dental X-ray or CT is used, get the approval, layout and safety checks before use.
 - Papers: approval; quality test; safety officer record, or a note that none is used
 - Check: staff wear dose badges where required
-- Law: Atomic Energy (Radiation Protection) Rules 2004. Atomic Energy Regulatory Board. [Official page](https://www.aerb.gov.in/english/regulatory-requirements-and-guidelines-for-upcoming-radiology-facility)
-- Seen in a search extract only, open the page, 2026-12-29: "No diagnostic X-ray equipment shall be operated for patient diagnosis unless Licence for operation is obtained"
+- Law: Atomic Energy (Radiation Protection) Rules, 2004, rule 3. Atomic Energy Regulatory Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/68f26be2-1bd8-4825-ac78-c21a0bed8448/content) [Where to act or see the current text](https://www.aerb.gov.in/)
+- Page read 2026-12-30: "or operate any radiation generating equipment except"
 
 #### 7. Before every advertisement or post
 
@@ -1458,8 +1458,8 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 - Do: Get the state licence before making cosmetics for sale, even from home or for another brand. If someone else makes it, keep their licence and an agreement.
 - Papers: cosmetic manufacturing licence; formula; test report; agreement with the maker, if any
 - Check: the licence covers this product type and address; ingredients meet the standard
-- Law: Drugs and Cosmetics Act 1940; Cosmetics Rules 2020 rule 23. State Licensing Authority and CDSCO. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "Application for grant of license or loan license to manufacture"
+- Law: Cosmetics Rules, 2020, rule 23. State Licensing Authority and CDSCO. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
+- Page read 2026-12-30: "Application for grant of license or loan license to manufacture cosmetics for sale"
 
 ##### Register imported cosmetics
 
@@ -1467,8 +1467,8 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 - Do: Get the import registration for each product, pack and factory before import.
 - Papers: import registration certificate
 - Check: pack sizes and factory match the certificate
-- Law: Cosmetics Rules 2020. CDSCO. [Official page](https://cdsco.gov.in/opencms/opencms/en/Cosmetics/cosmetics/)
-- Seen in a search extract only, open the page, 2026-12-29: "No cosmetic shall be imported into India unless the product is registered under the rules"
+- Law: Cosmetics Rules, 2020, rule 12. CDSCO. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/opencms/en/Cosmetics/cosmetics/)
+- Page read 2026-12-30: "No cosmetic shall be imported into India unless the product has been registered in accordance with these rules"
 
 ##### Approve the cosmetic label
 
@@ -1476,19 +1476,19 @@ Shared duties that surely apply to this kind: Register as packer, maker or impor
 - Do: Check the label items of the Cosmetics Rules and the packaged goods rules. Remove any cure or treatment claim.
 - Papers: approved label proof; claim support
 - Check: ingredients, batch, dates, maker, licence number and warnings are present
-- Law: Cosmetics Rules 2020 rule 34, as set out in the CDSCO guidance on cosmetics. CDSCO and Legal Metrology. [Official page](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/Guidance-Document-on-Registration-and-Import-of-cosmetics-into-India-converted.pdf)
-- Seen in a search extract only, open the page, 2026-12-30: "Name of the manufacturer and complete address of the premises of the manufacturer where the cosmetic has been manufactured"
+- Law: Cosmetics Rules, 2020, rule 34. CDSCO and Legal Metrology. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/Guidance-Document-on-Registration-and-Import-of-cosmetics-into-India-converted.pdf)
+- Page read 2026-12-30: "the name of the manufacturer and complete address of the premises of the manufacturer where the cosmetic has been manufactured"
 
 #### 6. On every sale
 
 ##### Keep cosmetic batch and test records
 
 - Applies to: cosmetic and maker
-- Do: Record materials, batch, test and release for every batch and keep the records for 3 years after the batch expires. Pay the licence retention fee when due.
+- Do: Record materials, batch, test and release for every batch. Keep the records for 3 years or until 6 months after the batch expires, whichever is later. Pay the licence retention fee when due.
 - Papers: batch record; test record; retention fee receipt
 - Check: every pack can be traced to a tested batch
-- Law: Cosmetics Rules 2020. State Licensing Authority. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
-- Seen in a search extract only, open the page, 2026-12-30: "such records shall be retained for a period of three years after the date of expiry of the batch"
+- Law: Cosmetics Rules, 2020, rule 26, as changed on 29 July 2025 by G.S.R. 513(E). The page below is the 2020 text and still shows the old period; the new period was seen in a search copy of the change. State Licensing Authority. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2025.07.29_G.S.R.%20513%28E%29_Certain%20amendments%20in%20Cosmetics%20Rule%202020.pdf)
+- Page read 2026-12-30: "The licensee shall keep record of the details of each batch of cosmetic manufactured by him and of the raw materials used therein"
 
 <!-- page: legal/pages/cosmetics_seller.md -->
 ### Sells beauty products made by others
@@ -1507,8 +1507,8 @@ Shared duties that surely apply to this kind: Remove cure and treatment claims; 
 - Do: Get the state licence before making cosmetics for sale, even from home or for another brand. If someone else makes it, keep their licence and an agreement.
 - Papers: cosmetic manufacturing licence; formula; test report; agreement with the maker, if any
 - Check: the licence covers this product type and address; ingredients meet the standard
-- Law: Drugs and Cosmetics Act 1940; Cosmetics Rules 2020 rule 23. State Licensing Authority and CDSCO. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "Application for grant of license or loan license to manufacture"
+- Law: Cosmetics Rules, 2020, rule 23. State Licensing Authority and CDSCO. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
+- Page read 2026-12-30: "Application for grant of license or loan license to manufacture cosmetics for sale"
 
 ##### Register imported cosmetics
 
@@ -1516,8 +1516,8 @@ Shared duties that surely apply to this kind: Remove cure and treatment claims; 
 - Do: Get the import registration for each product, pack and factory before import.
 - Papers: import registration certificate
 - Check: pack sizes and factory match the certificate
-- Law: Cosmetics Rules 2020. CDSCO. [Official page](https://cdsco.gov.in/opencms/opencms/en/Cosmetics/cosmetics/)
-- Seen in a search extract only, open the page, 2026-12-29: "No cosmetic shall be imported into India unless the product is registered under the rules"
+- Law: Cosmetics Rules, 2020, rule 12. CDSCO. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/opencms/en/Cosmetics/cosmetics/)
+- Page read 2026-12-30: "No cosmetic shall be imported into India unless the product has been registered in accordance with these rules"
 
 ##### Approve the cosmetic label
 
@@ -1525,19 +1525,19 @@ Shared duties that surely apply to this kind: Remove cure and treatment claims; 
 - Do: Check the label items of the Cosmetics Rules and the packaged goods rules. Remove any cure or treatment claim.
 - Papers: approved label proof; claim support
 - Check: ingredients, batch, dates, maker, licence number and warnings are present
-- Law: Cosmetics Rules 2020 rule 34, as set out in the CDSCO guidance on cosmetics. CDSCO and Legal Metrology. [Official page](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/Guidance-Document-on-Registration-and-Import-of-cosmetics-into-India-converted.pdf)
-- Seen in a search extract only, open the page, 2026-12-30: "Name of the manufacturer and complete address of the premises of the manufacturer where the cosmetic has been manufactured"
+- Law: Cosmetics Rules, 2020, rule 34. CDSCO and Legal Metrology. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/Guidance-Document-on-Registration-and-Import-of-cosmetics-into-India-converted.pdf)
+- Page read 2026-12-30: "the name of the manufacturer and complete address of the premises of the manufacturer where the cosmetic has been manufactured"
 
 #### 6. On every sale
 
 ##### Keep cosmetic batch and test records
 
 - Applies to: cosmetic and maker
-- Do: Record materials, batch, test and release for every batch and keep the records for 3 years after the batch expires. Pay the licence retention fee when due.
+- Do: Record materials, batch, test and release for every batch. Keep the records for 3 years or until 6 months after the batch expires, whichever is later. Pay the licence retention fee when due.
 - Papers: batch record; test record; retention fee receipt
 - Check: every pack can be traced to a tested batch
-- Law: Cosmetics Rules 2020. State Licensing Authority. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf)
-- Seen in a search extract only, open the page, 2026-12-30: "such records shall be retained for a period of three years after the date of expiry of the batch"
+- Law: Cosmetics Rules, 2020, rule 26, as changed on 29 July 2025 by G.S.R. 513(E). The page below is the 2020 text and still shows the old period; the new period was seen in a search copy of the change. State Licensing Authority. [Official page](https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2025.07.29_G.S.R.%20513%28E%29_Certain%20amendments%20in%20Cosmetics%20Rule%202020.pdf)
+- Page read 2026-12-30: "The licensee shall keep record of the details of each batch of cosmetic manufactured by him and of the raw materials used therein"
 
 <!-- page: legal/pages/courier.md -->
 ### Courier, delivery or warehousing
@@ -1743,8 +1743,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Check police, municipality, fire, traffic, food and entertainment permissions for the venue and date. Get written permission for any loudspeaker. It may not be used in the open from 10 pm to 6 am, unless the state has allowed that date.
 - Papers: permission list with receipts; venue contract; insurance
 - Check: loudspeaker times are followed; crowd limit and exits are set
-- Law: State police and municipal law; Noise Pollution Rules 2000. Police and municipality. [Official page](https://www.cpcb.nic.in/noise-pollution-rules/?page_id=noise-pollution-rules)
-- Seen in a search extract only, open the page, 2026-12-29: "shall not be used except after obtaining written permission from the authority"
+- Law: Noise Pollution (Regulation and Control) Rules, 2000, rule 5; State police and municipal law. Police and municipality. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/e0ac32ba-6b58-4647-826d-920e966b44fe/content) [Where to act or see the current text](https://www.cpcb.nic.in/noise-pollution-rules/?page_id=noise-pollution-rules)
+- Page read 2026-12-30: "obtaining written permission from the authority"
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -2029,8 +2029,8 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Check the turnover limit, district list and caratage. Register with BIS and hallmark before sale where covered.
 - Papers: BIS jeweller registration; hallmark record; purity bill
 - Check: each article's code is checked in the official app; weight and purity are on the bill
-- Law: BIS Act 2016; Hallmarking Regulations 2018. BIS. [Official page](https://www.bis.gov.in/hallmarking-jewellers/?lang=en)
-- Seen in a search extract only, open the page, 2026-12-29: "has to mandatorily get registered with BIS"
+- Law: Hallmarking Regulations, 2018, regulation 3. BIS. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/c3a542bb-a5f1-4aad-b54d-d5372f98ae23/content) [Where to act or see the current text](https://www.bis.gov.in/hallmarking-jewellers/?lang=en)
+- Page read 2026-12-30: "A jeweller shall apply for grant of certificate of registration to sell precious metal articles"
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -2119,8 +2119,8 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Get the sale registration, or the manufacturing or import licence for the device class.
 - Papers: registration certificate in Form MD-42, or licence; device class note
 - Check: the class of every device is recorded
-- Law: Medical Devices Rules 2017. State Licensing Authority and CDSCO. [Official page](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/MDfAq24.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "required to obtain Registration certificate in Form MD-42"
+- Law: Medical Devices Rules, 2017, rule 87A: the application form of the Goa drugs department. State Licensing Authority and CDSCO. [Official page](https://dfda.goa.gov.in/images/2022/FORM_-MD-41.pdf) [Where to act or see the current text](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/MDfAq24.pdf)
+- Page read 2026-12-30: "registration certificate to sell, stock, exhibit or offer for sale or distribute a medical device"
 
 <!-- page: legal/pages/medicine_seller.md -->
 ### Pharmacy or medicine sales
@@ -2139,8 +2139,8 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Get the retail or wholesale licence for the premises. A registered pharmacist must supervise prescription sales.
 - Papers: drug licence; pharmacist registration; purchase and sale registers
 - Check: prescription medicine is sold only against a valid prescription; expired stock is separated
-- Law: Drugs Rules 1945 rule 61. State drugs control department. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "licences to sell drugs"
+- Law: Drugs Rules, 1945, rule 61. State drugs control department. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/655d0cf8-b0c3-4a20-a703-224c832db910/content) [Where to act or see the current text](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf)
+- Page read 2026-12-30: "Forms of licences to sell drugs"
 
 #### 5. Before the first sale (settle before selling or advertising)
 
@@ -2304,8 +2304,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
 - Papers: approved label proof; ingredient and nutrition working
 - Check: name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
-- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "Every pre-packaged food shall be labeled with information as required under these regulations"
+- Law: Food Safety and Standards Act, 2006, section 23, with the Labelling and Display Regulations, 2020. FSSAI and Legal Metrology. [Official page](https://indiacode.gov.in/items/455d07bc-bbed-4e2a-aab2-7e24910423ee) [Where to act or see the current text](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
+- Page read 2026-12-30: "any packaged food products which are not marked and labelled in the manner as may be specified by regulations"
 
 <!-- page: legal/pages/packaged_water.md -->
 ### Packaged drinking water
@@ -2333,8 +2333,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
 - Papers: approved label proof; ingredient and nutrition working
 - Check: name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
-- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "Every pre-packaged food shall be labeled with information as required under these regulations"
+- Law: Food Safety and Standards Act, 2006, section 23, with the Labelling and Display Regulations, 2020. FSSAI and Legal Metrology. [Official page](https://indiacode.gov.in/items/455d07bc-bbed-4e2a-aab2-7e24910423ee) [Where to act or see the current text](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
+- Page read 2026-12-30: "any packaged food products which are not marked and labelled in the manner as may be specified by regulations"
 
 ##### Meet the testing rules for packaged water
 
@@ -2342,8 +2342,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: The BIS mark stopped being compulsory for packaged drinking and mineral water on 17 October 2024. FSSAI treats both as high risk and asks for its own testing scheme from 1 January 2026. Follow that scheme and check which licence applies.
 - Papers: certification or written position; test reports
 - Check: source water and finished water are both tested
-- Law: Food Safety and Standards Act 2006; BIS Act 2016. FSSAI and BIS. [Official page](https://fssai.gov.in/docs/whatsnew/advisories-orders/6944f19f64122Scheme%20of%20Testing%20PDW%20MW.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "no longer required for Packaged Drinking Water"
+- Law: Food Safety and Standards Act, 2006: Nagaland health department notice on the change of 17 October 2024. FSSAI and BIS. [Official page](https://ipr.nagaland.gov.in/node/16030) [Where to act or see the current text](https://fssai.gov.in/docs/whatsnew/advisories-orders/6944f19f64122Scheme%20of%20Testing%20PDW%20MW.pdf)
+- Page read 2026-12-30: "Food Business Operators manufacturing water does not need to obtain BIS Certification Mark"
 
 <!-- page: legal/pages/payments.md -->
 ### Collects, holds or moves other people's money
@@ -2451,8 +2451,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Register before advertising or dealing in a registered project. Print the registration number in every advertisement.
 - Papers: agent or project registration; client agreements
 - Check: each project's registration number is live
-- Law: Real Estate (Regulation and Development) Act 2016 sections 3 and 9. State Real Estate Regulatory Authority. [Official page](https://rera.mohua.gov.in/new-img-rera/FAQs-on-RERA.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "the promoter is required to register its project"
+- Law: Real Estate (Regulation and Development) Act, 2016, sections 3 and 9. State Real Estate Regulatory Authority. [Official page](https://indiacode.gov.in/items/57f8a0e3-5dbf-4bec-b1ca-7b423be488a8) [Where to act or see the current text](https://rera.mohua.gov.in/new-img-rera/FAQs-on-RERA.pdf)
+- Page read 2026-12-30: "without obtaining registration under this section"
 
 <!-- page: legal/pages/recycling.md -->
 ### Scrap, recycling or waste
@@ -2621,8 +2621,8 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Get the state licence, train guards and verify their records.
 - Papers: agency licence; guard training and verification
 - Check: each state of operation is covered
-- Law: Private Security Agencies (Regulation) Act 2005. State Controlling Authority. [Official page](https://psara.gov.in/statewiseAgency.aspx?id=8)
-- Seen in a search extract only, open the page, 2026-12-29: "Licence mandatory for carrying on"
+- Law: Private Security Agencies (Regulation) Act, 2005, section 4. State Controlling Authority. [Official page](https://indiacode.gov.in/items/49b31a60-5559-435e-9112-7e962edbc8b5)
+- Page read 2026-12-30: "unless he holds a licence issued under this Act"
 
 <!-- page: legal/pages/social_platform.md -->
 ### Community, social or video platform where users post
@@ -3081,8 +3081,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
 - Papers: approved label proof; ingredient and nutrition working
 - Check: name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
-- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "Every pre-packaged food shall be labeled with information as required under these regulations"
+- Law: Food Safety and Standards Act, 2006, section 23, with the Labelling and Display Regulations, 2020. FSSAI and Legal Metrology. [Official page](https://indiacode.gov.in/items/455d07bc-bbed-4e2a-aab2-7e24910423ee) [Where to act or see the current text](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
+- Page read 2026-12-30: "any packaged food products which are not marked and labelled in the manner as may be specified by regulations"
 
 ##### Check supplement ingredients and claims
 

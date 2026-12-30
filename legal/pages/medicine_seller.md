@@ -15,8 +15,8 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: Get the retail or wholesale licence for the premises. A registered pharmacist must supervise prescription sales.
 - Papers: drug licence; pharmacist registration; purchase and sale registers
 - Check: prescription medicine is sold only against a valid prescription; expired stock is separated
-- Law: Drugs Rules 1945 rule 61. State drugs control department. [Official page](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "licences to sell drugs"
+- Law: Drugs Rules, 1945, rule 61. State drugs control department. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/655d0cf8-b0c3-4a20-a703-224c832db910/content) [Where to act or see the current text](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf)
+- Page read 2026-12-30: "Forms of licences to sell drugs"
 
 ## 5. Before the first sale (settle before selling or advertising)
 

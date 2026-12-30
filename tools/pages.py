@@ -47,8 +47,9 @@ def duties_for(data, kind=None):
 
 def link(source):
     """India Code gives code the text at one address and people the page at another. Show both."""
+    source = source.replace("(", "%28").replace(")", "%29")  # A bracket would end a Markdown link early.
     page = legal.human_link(source)
-    return f"[Official page]({page})" + (f" ([same text for an AI]({source}))" if page != source else "")
+    return f"[{legal.page_name(source)}]({page})" + (f" ([same text for an AI]({source}))" if page != source else "")
 
 
 def law_lines(data, duty):
@@ -61,7 +62,9 @@ def law_lines(data, duty):
         return lines + ["- Good practice, not the wording of a law."]
     if not duty.get("quote"):
         return lines + ["- NOT READ YET. Open the page and quote it before relying on this."]
-    how = "Seen in a search extract only, open the page," if duty.get("seen_in") else "Page read"
+    if duty.get("act_at"):
+        lines[0] += f" [Where to act or see the current text]({duty['act_at'].replace('(', '%28').replace(')', '%29')})"
+    how = f"Seen ({duty['seen_in']})," if duty.get("seen_in") else "Page read"
     lines.append(f"- {how} {duty['seen']}: \"{duty['quote']}\"")
     lines += [f"- Also: {more['law']}. {link(more['source'])}: \"{more['quote']}\"" for more in duty.get("also", [])]
     if duty.get("states") == "some":

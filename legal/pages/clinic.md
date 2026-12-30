@@ -55,8 +55,8 @@ Shared duties that surely apply to this kind: Register the shop or office; Get t
 - Do: If any X-ray, dental X-ray or CT is used, get the approval, layout and safety checks before use.
 - Papers: approval; quality test; safety officer record, or a note that none is used
 - Check: staff wear dose badges where required
-- Law: Atomic Energy (Radiation Protection) Rules 2004. Atomic Energy Regulatory Board. [Official page](https://www.aerb.gov.in/english/regulatory-requirements-and-guidelines-for-upcoming-radiology-facility)
-- Seen in a search extract only, open the page, 2026-12-29: "No diagnostic X-ray equipment shall be operated for patient diagnosis unless Licence for operation is obtained"
+- Law: Atomic Energy (Radiation Protection) Rules, 2004, rule 3. Atomic Energy Regulatory Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/68f26be2-1bd8-4825-ac78-c21a0bed8448/content) [Where to act or see the current text](https://www.aerb.gov.in/)
+- Page read 2026-12-30: "or operate any radiation generating equipment except"
 
 ## 7. Before every advertisement or post
 

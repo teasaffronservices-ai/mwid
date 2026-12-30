@@ -12,7 +12,7 @@ Duties here: 39, stages 6 to 9. Stages 10 to 12 are in [when-things-change.md](w
 - Papers: bill sample
 - Check: the number on the bill matches the licence
 - Law: FSSAI order on declaring the number on bills. FSSAI. [Official page](https://fssai.gov.in/upload/uploadfiles/files/FAQs_Licensing_Registration_21_12_2022.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "it is mandatory to declare 14-digit FSSAI License or Registration number on cash receipts"
+- Seen (a stored copy of the page read by an AI on 29 December 2026, page itself not opened by code), 2026-12-29: "it is mandatory to declare 14-digit FSSAI License or Registration number on cash receipts"
 
 ### Prove where second-hand goods came from
 
@@ -29,8 +29,8 @@ Duties here: 39, stages 6 to 9. Stages 10 to 12 are in [when-things-change.md](w
 - Do: Check with an accountant whether tax may be worked out on the margin between selling and purchase price. The rule asks for no input tax credit on the purchase and only minor processing.
 - Papers: purchase bill for each item; margin working; accountant note on the method
 - Check: no input tax credit was taken on items valued this way; repair or rebuilding did not change the nature of the goods
-- Law: CGST Rules 2017 rule 32(5). GST department. [Official page](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter4/rule32_v1.00.html)
-- Seen in a search extract only, open the page, 2026-12-29: "used goods as such or after such minor processing which does not change the nature of the goods"
+- Law: Central Goods and Services Tax Rules, 2017, rule 32(5). GST department. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/b0c73133-af81-4470-9820-75b0bb6acdba/content) [Where to act or see the current text](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter4/rule32_v1.00.html)
+- Page read 2026-12-30: "used goods as such or after such minor processing which does not change the nature of the goods"
 
 ### Keep export papers and bring the money home
 
@@ -76,8 +76,8 @@ Duties here: 39, stages 6 to 9. Stages 10 to 12 are in [when-things-change.md](w
 - Do: Check the current limits on cash receipts, cash expenses and cash loans.
 - Papers: cash book
 - Check: no receipt is split to avoid the limit
-- Law: Income-tax Act 2025 section 186. Income Tax Department. [Official page](https://wm.incometaxindia.gov.in/web/guest/w/section-186-41)
-- Seen in a search extract only, open the page, 2026-12-30: "No person shall receive an amount of Rs. 200000 or more"
+- Law: Income-tax Act, 2025, section 186 (Bill as passed by the Lok Sabha, copy held by PRS Legislative Research). Income Tax Department. [Copy of the text](https://prsindia.org/files/bills_acts/bills_parliament/2025/Bill_as_passed_by_LS_Income_Tax_%28No.2%29_Bill.pdf) [Where to act or see the current text](https://wm.incometaxindia.gov.in/web/guest/w/section-186-41)
+- Page read 2026-12-30: "No person shall receive an amount of ₹ 200000 or more"
 
 ### Sell only goods you can trace
 

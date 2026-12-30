@@ -95,6 +95,11 @@ def scan(page):
     return f"PDF page {page}, image transcription" if page else ""
 
 
+def page_name(source):
+    """A copy kept by a research body is never called the official page."""
+    return "Copy of the text" if re.search(r"//(www\.)?(prsindia|ielrc)\.org/", source) else "Official page"
+
+
 def blank():
     return {"kinds": [], "facts": {}, "duties": {}}
 
@@ -406,10 +411,10 @@ def show_path(data, rows, questions):
         print(f"\nDO NEXT: python3 mwid.py legal show {todo['id']}")
 
 
-def show_law(law, source, quote, seen_in=False, day=None):
-    print(f"  Law: {law}\n  Official page: {human_link(source)}" + (f"\n  Same text for code and AI: {source}" if human_link(source) != source else ""))
+def show_law(law, source, quote, seen_in="", day=None):
+    print(f"  Law: {law}\n  {page_name(source)}: {human_link(source)}" + (f"\n  Same text for code and AI: {source}" if human_link(source) != source else ""))
     if quote:
-        print(f"  Words seen {'in a search copy of that page' if seen_in else 'there'}{f' on {day}' if day else ''}: \"{quote}\"")
+        print(f"  Words seen {f'({seen_in})' if seen_in else 'there'}{f' on {day}' if day else ''}: \"{quote}\"")
 
 
 def show_duty(data, row, record):
@@ -426,6 +431,8 @@ def show_duty(data, row, record):
         show_law(row["example"]["law"], row["example"]["source"], row["example"]["quote"])
     else:
         show_law(row["law"], row["source"], row.get("quote"), row.get("seen_in"), row.get("seen"))
+        if row.get("act_at"):
+            print(f"  Where to act, or see the current text (it may not open for code): {row['act_at']}")
         if row.get("unread_states"):
             print(f"  NOT READ YET for {', '.join(row['unread_states'])}. Find that State's own page too.")
         elif not row.get("quote") and not row.get("practice"):

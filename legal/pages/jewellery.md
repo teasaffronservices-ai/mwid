@@ -15,8 +15,8 @@ Shared duties that surely apply to this kind: Sell only goods you can trace.
 - Do: Check the turnover limit, district list and caratage. Register with BIS and hallmark before sale where covered.
 - Papers: BIS jeweller registration; hallmark record; purity bill
 - Check: each article's code is checked in the official app; weight and purity are on the bill
-- Law: BIS Act 2016; Hallmarking Regulations 2018. BIS. [Official page](https://www.bis.gov.in/hallmarking-jewellers/?lang=en)
-- Seen in a search extract only, open the page, 2026-12-29: "has to mandatorily get registered with BIS"
+- Law: Hallmarking Regulations, 2018, regulation 3. BIS. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/c3a542bb-a5f1-4aad-b54d-d5372f98ae23/content) [Where to act or see the current text](https://www.bis.gov.in/hallmarking-jewellers/?lang=en)
+- Page read 2026-12-30: "A jeweller shall apply for grant of certificate of registration to sell precious metal articles"
 
 ## 5. Before the first sale (settle before selling or advertising)
 

@@ -102,7 +102,7 @@ class Coverage(unittest.TestCase):
                 self.assertIn(duty["stage"], DATA["stages"])
                 self.assertTrue(duty["documents"] and duty["checks"] and duty["law"])
                 host = urlsplit(duty["source"]).hostname
-                self.assertTrue(host.endswith((".gov.in", ".nic.in", ".org.in", "crsbis.in")), host)
+                self.assertTrue(host.endswith((".gov.in", ".nic.in", ".org.in", "crsbis.in")) or host == "prsindia.org" and "copy held by PRS" in duty["law"], host)
                 if duty["when"] != "*":
                     text = duty["when"].replace("!", " not ").replace("&", " and ").replace("|", " or ").strip()
                     used = {n.id for n in ast.walk(ast.parse(text, mode="eval")) if isinstance(n, ast.Name)}
@@ -291,6 +291,25 @@ class StateLaw(unittest.TestCase):
     def test_every_duty_has_words_from_a_page_or_is_marked_practice(self):
         self.assertEqual([d["id"] for d in DATA["duties"] if not d.get("quote") and not d.get("practice")], [])
 
+    def test_words_code_did_not_read_say_so(self):
+        """On 30 Dec 2026 a search copy still showed an old period for keeping batch records. Copies stay the exception."""
+        copies = [d for d in DATA["duties"] if d.get("seen_in")]
+        self.assertLessEqual(len(copies), 1)
+        for duty in copies:
+            self.assertIn("not opened by code", duty["seen_in"])
+            self.assertIn(duty["seen_in"], self.shown(DATA, duty["id"]))
+
+    def test_a_research_copy_is_not_called_official(self):
+        said = self.shown(DATA, "cash_limit")
+        self.assertIn("Copy of the text: https://prsindia.org", said)
+        self.assertNotIn("Official page", said)
+
+    def test_the_place_to_act_is_shown_beside_the_law(self):
+        for duty in DATA["duties"]:
+            if duty.get("act_at"):
+                self.assertNotEqual(duty["act_at"], duty["source"], duty["id"])
+                self.assertIn(duty["act_at"], self.shown(DATA, duty["id"]))
+
     def test_the_founders_own_state_is_used(self):
         row = self.status(self.at("Kerala"))
         self.assertEqual(row["status"], "open")
@@ -371,7 +390,7 @@ class LinkOnlyPages(unittest.TestCase):
 
     def test_pages_stay_short_and_are_named_first(self):
         for name, text in pages.build().items():
-            self.assertLess(len(text), 330000 if name == "MWID_FOR_CHAT.md" else 30000, name)
+            self.assertLess(len(text), 340000 if name == "MWID_FOR_CHAT.md" else 30000, name)
         top = (ROOT / "START_HERE.md").read_text(encoding="utf-8")[:1200]
         self.assertIn("legal/pages/README.md", top)
         self.assertIn("desks/pages/README.md", top)

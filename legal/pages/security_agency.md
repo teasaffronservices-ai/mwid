@@ -15,5 +15,5 @@ Shared duties that surely apply to this kind: Publish terms, refund and delivery
 - Do: Get the state licence, train guards and verify their records.
 - Papers: agency licence; guard training and verification
 - Check: each state of operation is covered
-- Law: Private Security Agencies (Regulation) Act 2005. State Controlling Authority. [Official page](https://psara.gov.in/statewiseAgency.aspx?id=8)
-- Seen in a search extract only, open the page, 2026-12-29: "Licence mandatory for carrying on"
+- Law: Private Security Agencies (Regulation) Act, 2005, section 4. State Controlling Authority. [Official page](https://indiacode.gov.in/items/49b31a60-5559-435e-9112-7e962edbc8b5) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/49b31a60-5559-435e-9112-7e962edbc8b5))
+- Page read 2026-12-30: "unless he holds a licence issued under this Act"

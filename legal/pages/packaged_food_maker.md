@@ -24,5 +24,5 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
 - Papers: approved label proof; ingredient and nutrition working
 - Check: name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
-- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "Every pre-packaged food shall be labeled with information as required under these regulations"
+- Law: Food Safety and Standards Act, 2006, section 23, with the Labelling and Display Regulations, 2020. FSSAI and Legal Metrology. [Official page](https://indiacode.gov.in/items/455d07bc-bbed-4e2a-aab2-7e24910423ee) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/455d07bc-bbed-4e2a-aab2-7e24910423ee)) [Where to act or see the current text](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
+- Page read 2026-12-30: "any packaged food products which are not marked and labelled in the manner as may be specified by regulations"

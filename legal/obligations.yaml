@@ -68,11 +68,11 @@
   checks:
   - the name matches the bank and registrations exactly
   authority: Income Tax Department
-  law: Income-tax Act 2025 section 262
-  source: https://www.incometaxindia.gov.in/w/section-262-72
-  quote: he is carrying on any business or profession whose total sales, turnover or gross receipts are or is likely to exceed
+  law: Income-tax Act, 2025, section 262 (Bill as passed by the Lok Sabha, copy held by PRS Legislative Research)
+  source: https://prsindia.org/files/bills_acts/bills_parliament/2025/Bill_as_passed_by_LS_Income_Tax_(No.2)_Bill.pdf
+  act_at: https://www.incometaxindia.gov.in/w/section-262-72
+  quote: he is carrying on any business or profession whose total sales, turnover
   seen: '2026-12-30'
-  seen_in: search extract of the official page, page itself not opened by code
 - id: bank
   when: '*'
   stage: set_up
@@ -98,11 +98,11 @@
   - the activity codes match the real work
   - the official site was used
   authority: Ministry of MSME
-  law: MSMED Act 2006
-  source: https://udyamregistration.gov.in/Important.aspx
-  quote: MSME Registration is free, paperless
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Micro, Small and Medium Enterprises Development Act, 2006, section 8
+  source: https://indiacode.gov.in/server/api/core/items/4fa227a0-cf0c-434d-8fbc-da5ea2dcfa9c
+  act_at: https://udyamregistration.gov.in/
+  quote: free and voluntary filing of memorandum for registration of micro, small and medium enterprises
+  seen: '2026-12-30'
 - id: partnership_deed
   when: partnership
   stage: set_up
@@ -135,11 +135,11 @@
   checks:
   - partners, shares and duties match what was filed
   authority: Ministry of Corporate Affairs
-  law: LLP Act 2008
-  source: https://www.mca.gov.in/LLP//llp_eFiling_faq.html
-  quote: within 30 days of incorporation of LLP
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Limited Liability Partnership Rules, 2009, rule 21
+  source: https://indiacode.gov.in/server/api/core/bitstreams/2d22d59c-4f09-4529-9566-e261c9341d6a/content
+  act_at: https://www.mca.gov.in/LLP//llp_eFiling_faq.html
+  quote: in Form 3 with the Registrar within thirty days of the date of incorporation
+  seen: '2026-12-30'
 - id: company_start
   when: company
   stage: set_up
@@ -156,11 +156,11 @@
   checks:
   - each first filing has a receipt and was made within its time limit
   authority: Ministry of Corporate Affairs
-  law: Companies Act 2013
-  source: https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf
-  quote: a declaration is filed by a director within a period of one hundred and eighty days
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Companies Act, 2013, section 10A
+  source: https://indiacode.gov.in/server/api/core/items/65bb845c-8432-4b88-a863-2f1aa550e653
+  act_at: https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf
+  quote: a declaration is filed by a director within a period of one hundred and eighty days of the date of incorporation
+  seen: '2026-12-30'
 - id: gst
   when: '*'
   stage: set_up
@@ -174,11 +174,11 @@
   - goods and services are tested separately
   - every selling state is listed
   authority: CBIC and State tax department
-  law: CGST Act 2017 sections 22 to 24
-  source: https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html
+  law: Central Goods and Services Tax Act, 2017, sections 22 to 24
+  source: https://indiacode.gov.in/server/api/core/items/7cfc9ab0-1d77-458d-bc85-d342b8ada155
+  act_at: https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html
   quote: persons making any inter-State taxable supply
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  seen: '2026-12-30'
 - id: shops
   when: premises
   stage: place
@@ -336,11 +336,11 @@
   - the kind of business and address match
   - the end date is in the calendar
   authority: FSSAI and State food authority
-  law: Food Safety and Standards Act 2006 section 31
-  source: https://fssai.gov.in/business/registration
-  quote: every Food Business Operator in the country is required to be licensed/registered
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Food Safety and Standards Act, 2006, section 31
+  source: https://indiacode.gov.in/server/api/core/items/50fa4a05-ba80-4ce3-87c0-cd3dc78182d6
+  act_at: https://fssai.gov.in/business/registration
+  quote: No person shall commence or carry on any food business except under a licence
+  seen: '2026-12-30'
 - id: food_hygiene
   when: food
   stage: product
@@ -354,11 +354,11 @@
   - no day is blank
   - a failed check has an action
   authority: FSSAI
-  law: Licensing and Registration Regulations 2011, Schedule 4
-  source: https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf
+  law: 'Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations, 2011, Schedule 4 (first text: ask for later changes)'
+  source: https://indiacode.gov.in/server/api/core/bitstreams/271c8fca-57c4-4d05-b0fb-b23dbee0102e/content
+  act_at: https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf
   quote: shall follow the basic hygiene and safety requirements provided in Part I of Schedule 4
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  seen: '2026-12-30'
 - id: food_test
   when: food_packed
   stage: product
@@ -389,11 +389,11 @@
   checks:
   - name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
   authority: FSSAI and Legal Metrology
-  law: Labelling and Display Regulations 2020
-  source: https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf
-  quote: Every pre-packaged food shall be labeled with information as required under these regulations
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Food Safety and Standards Act, 2006, section 23, with the Labelling and Display Regulations, 2020
+  source: https://indiacode.gov.in/server/api/core/items/455d07bc-bbed-4e2a-aab2-7e24910423ee
+  act_at: https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf
+  quote: any packaged food products which are not marked and labelled in the manner as may be specified by regulations
+  seen: '2026-12-30'
 - id: food_bill
   when: food
   stage: each_sale
@@ -408,7 +408,7 @@
   source: https://fssai.gov.in/upload/uploadfiles/files/FAQs_Licensing_Registration_21_12_2022.pdf
   quote: it is mandatory to declare 14-digit FSSAI License or Registration number on cash receipts
   seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  seen_in: a stored copy of the page read by an AI on 29 December 2026, page itself not opened by code
 - id: food_recall
   when: food
   stage: trouble
@@ -468,11 +468,11 @@
   checks:
   - source water and finished water are both tested
   authority: FSSAI and BIS
-  law: Food Safety and Standards Act 2006; BIS Act 2016
-  source: https://fssai.gov.in/docs/whatsnew/advisories-orders/6944f19f64122Scheme%20of%20Testing%20PDW%20MW.pdf
-  quote: no longer required for Packaged Drinking Water
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: 'Food Safety and Standards Act, 2006: Nagaland health department notice on the change of 17 October 2024'
+  source: https://ipr.nagaland.gov.in/node/16030
+  act_at: https://fssai.gov.in/docs/whatsnew/advisories-orders/6944f19f64122Scheme%20of%20Testing%20PDW%20MW.pdf
+  quote: Food Business Operators manufacturing water does not need to obtain BIS Certification Mark
+  seen: '2026-12-30'
 - id: alcohol_licence
   when: alcohol
   stage: product
@@ -520,11 +520,11 @@
   - the licence covers this product type and address
   - ingredients meet the standard
   authority: State Licensing Authority and CDSCO
-  law: Drugs and Cosmetics Act 1940; Cosmetics Rules 2020 rule 23
-  source: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf
-  quote: Application for grant of license or loan license to manufacture
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Cosmetics Rules, 2020, rule 23
+  source: https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf
+  act_at: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf
+  quote: Application for grant of license or loan license to manufacture cosmetics for sale
+  seen: '2026-12-30'
 - id: cosmetic_import
   when: cosmetic & imports
   stage: product
@@ -535,11 +535,11 @@
   checks:
   - pack sizes and factory match the certificate
   authority: CDSCO
-  law: Cosmetics Rules 2020
-  source: https://cdsco.gov.in/opencms/opencms/en/Cosmetics/cosmetics/
-  quote: No cosmetic shall be imported into India unless the product is registered under the rules
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Cosmetics Rules, 2020, rule 12
+  source: https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf
+  act_at: https://cdsco.gov.in/opencms/opencms/en/Cosmetics/cosmetics/
+  quote: No cosmetic shall be imported into India unless the product has been registered in accordance with these rules
+  seen: '2026-12-30'
 - id: cosmetic_label
   when: cosmetic
   stage: product
@@ -551,11 +551,11 @@
   checks:
   - ingredients, batch, dates, maker, licence number and warnings are present
   authority: CDSCO and Legal Metrology
-  law: Cosmetics Rules 2020 rule 34, as set out in the CDSCO guidance on cosmetics
-  source: https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/Guidance-Document-on-Registration-and-Import-of-cosmetics-into-India-converted.pdf
-  quote: Name of the manufacturer and complete address of the premises of the manufacturer where the cosmetic has been manufactured
+  law: Cosmetics Rules, 2020, rule 34
+  source: https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf
+  act_at: https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/Guidance-Document-on-Registration-and-Import-of-cosmetics-into-India-converted.pdf
+  quote: the name of the manufacturer and complete address of the premises of the manufacturer where the cosmetic has been manufactured
   seen: '2026-12-30'
-  seen_in: search extract of the official page, page itself not opened by code
 - id: ayush_licence
   when: ayush
   stage: product
@@ -587,11 +587,11 @@
   - prescription medicine is sold only against a valid prescription
   - expired stock is separated
   authority: State drugs control department
-  law: Drugs Rules 1945 rule 61
-  source: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf
-  quote: licences to sell drugs
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Drugs Rules, 1945, rule 61
+  source: https://indiacode.gov.in/server/api/core/bitstreams/655d0cf8-b0c3-4a20-a703-224c832db910/content
+  act_at: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/drug_rules/Drugs%20Rules%201945_2024%2009.pdf
+  quote: Forms of licences to sell drugs
+  seen: '2026-12-30'
 - id: medicine_online
   when: medicine & online
   stage: first_sale
@@ -621,11 +621,11 @@
   checks:
   - the class of every device is recorded
   authority: State Licensing Authority and CDSCO
-  law: Medical Devices Rules 2017
-  source: https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/MDfAq24.pdf
-  quote: required to obtain Registration certificate in Form MD-42
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: 'Medical Devices Rules, 2017, rule 87A: the application form of the Goa drugs department'
+  source: https://dfda.goa.gov.in/images/2022/FORM_-MD-41.pdf
+  act_at: https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/MDfAq24.pdf
+  quote: registration certificate to sell, stock, exhibit or offer for sale or distribute a medical device
+  seen: '2026-12-30'
 - id: clinic_reg
   when: health_service
   stage: place
@@ -699,11 +699,11 @@
   - the mark is on the product and pack
   - brand, model and factory match
   authority: BIS and the ordering ministry
-  law: BIS Act 2016; the Quality Control Order for the product
-  source: https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-i-mark-scheme/?lang=en
-  quote: Safety of Toys
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Bureau of Indian Standards Act, 2016, section 17; the Quality Control Order for the product
+  source: https://indiacode.gov.in/server/api/core/items/6a72d8a0-33ba-48d2-8709-601daadf6b3f
+  act_at: https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-i-mark-scheme/?lang=en
+  quote: without a Standard Mark, except under a valid licence
+  seen: '2026-12-30'
 - id: electronics_crs
   when: electronics
   stage: product
@@ -800,11 +800,11 @@
   - each article's code is checked in the official app
   - weight and purity are on the bill
   authority: BIS
-  law: BIS Act 2016; Hallmarking Regulations 2018
-  source: https://www.bis.gov.in/hallmarking-jewellers/?lang=en
-  quote: has to mandatorily get registered with BIS
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Hallmarking Regulations, 2018, regulation 3
+  source: https://indiacode.gov.in/server/api/core/bitstreams/c3a542bb-a5f1-4aad-b54d-d5372f98ae23/content
+  act_at: https://www.bis.gov.in/hallmarking-jewellers/?lang=en
+  quote: A jeweller shall apply for grant of certificate of registration to sell precious metal articles
+  seen: '2026-12-30'
 - id: aml_jewel
   when: jewellery
   stage: each_sale
@@ -1027,11 +1027,11 @@
   - no input tax credit was taken on items valued this way
   - repair or rebuilding did not change the nature of the goods
   authority: GST department
-  law: CGST Rules 2017 rule 32(5)
-  source: https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter4/rule32_v1.00.html
+  law: Central Goods and Services Tax Rules, 2017, rule 32(5)
+  source: https://indiacode.gov.in/server/api/core/bitstreams/b0c73133-af81-4470-9820-75b0bb6acdba/content
+  act_at: https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter4/rule32_v1.00.html
   quote: used goods as such or after such minor processing which does not change the nature of the goods
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  seen: '2026-12-30'
 - id: vehicle_trade
   when: vehicles_sale
   stage: product
@@ -1122,11 +1122,11 @@
   checks:
   - thickness, recycling mark and registration details on the pack are checked
   authority: Central or State Pollution Control Board
-  law: Plastic Waste Management Rules 2016
-  source: https://eprplastic.cpcb.gov.in/epr-lms/faqs/
-  quote: The Micro & Small category of Brandowners are exempted from fulfilling EPR obligation
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Plastic Waste Management Rules, 2016 as changed in 2024
+  source: https://indiacode.gov.in/server/api/core/bitstreams/2a89d349-1bc1-438e-9bc1-c7641af7d0ae/content
+  act_at: https://eprplastic.cpcb.gov.in/
+  quote: Brand Owners including online platforms/marketplaces and supermarkets/retail chains other than micro and small enterprises
+  seen: '2026-12-30'
 - id: iec
   when: exports | (goods & imports)
   stage: set_up
@@ -1425,11 +1425,11 @@
   checks:
   - no receipt is split to avoid the limit
   authority: Income Tax Department
-  law: Income-tax Act 2025 section 186
-  source: https://wm.incometaxindia.gov.in/web/guest/w/section-186-41
-  quote: No person shall receive an amount of Rs. 200000 or more
+  law: Income-tax Act, 2025, section 186 (Bill as passed by the Lok Sabha, copy held by PRS Legislative Research)
+  source: https://prsindia.org/files/bills_acts/bills_parliament/2025/Bill_as_passed_by_LS_Income_Tax_(No.2)_Bill.pdf
+  act_at: https://wm.incometaxindia.gov.in/web/guest/w/section-186-41
+  quote: No person shall receive an amount of ₹ 200000 or more
   seen: '2026-12-30'
-  seen_in: search extract of the official page, page itself not opened by code
 - id: service_contract
   when: services
   stage: first_sale
@@ -1704,11 +1704,11 @@
   - loudspeaker times are followed
   - crowd limit and exits are set
   authority: Police and municipality
-  law: State police and municipal law; Noise Pollution Rules 2000
-  source: https://www.cpcb.nic.in/noise-pollution-rules/?page_id=noise-pollution-rules
-  quote: shall not be used except after obtaining written permission from the authority
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Noise Pollution (Regulation and Control) Rules, 2000, rule 5; State police and municipal law
+  source: https://indiacode.gov.in/server/api/core/bitstreams/e0ac32ba-6b58-4647-826d-920e966b44fe/content
+  act_at: https://www.cpcb.nic.in/noise-pollution-rules/?page_id=noise-pollution-rules
+  quote: obtaining written permission from the authority
+  seen: '2026-12-30'
 - id: performer_rules
   when: performer
   stage: first_sale
@@ -1990,11 +1990,11 @@
   checks:
   - each project's registration number is live
   authority: State Real Estate Regulatory Authority
-  law: Real Estate (Regulation and Development) Act 2016 sections 3 and 9
-  source: https://rera.mohua.gov.in/new-img-rera/FAQs-on-RERA.pdf
-  quote: the promoter is required to register its project
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Real Estate (Regulation and Development) Act, 2016, sections 3 and 9
+  source: https://indiacode.gov.in/server/api/core/items/57f8a0e3-5dbf-4bec-b1ca-7b423be488a8
+  act_at: https://rera.mohua.gov.in/new-img-rera/FAQs-on-RERA.pdf
+  quote: without obtaining registration under this section
+  seen: '2026-12-30'
 - id: construct
   when: construction
   stage: first_sale
@@ -2171,11 +2171,10 @@
   checks:
   - each state of operation is covered
   authority: State Controlling Authority
-  law: Private Security Agencies (Regulation) Act 2005
-  source: https://psara.gov.in/statewiseAgency.aspx?id=8
-  quote: Licence mandatory for carrying on
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Private Security Agencies (Regulation) Act, 2005, section 4
+  source: https://indiacode.gov.in/server/api/core/items/49b31a60-5559-435e-9112-7e962edbc8b5
+  quote: unless he holds a licence issued under this Act
+  seen: '2026-12-30'
 - id: cleaning_rules
   when: cleaning
   stage: first_sale
@@ -2780,8 +2779,8 @@
   when: cosmetic & maker
   stage: each_sale
   title: Keep cosmetic batch and test records
-  do: Record materials, batch, test and release for every batch and keep the records for 3 years after the batch expires. Pay the licence retention fee
-    when due.
+  do: Record materials, batch, test and release for every batch. Keep the records for 3 years or until 6 months after the batch expires, whichever is later.
+    Pay the licence retention fee when due.
   documents:
   - batch record
   - test record
@@ -2789,11 +2788,12 @@
   checks:
   - every pack can be traced to a tested batch
   authority: State Licensing Authority
-  law: Cosmetics Rules 2020
-  source: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/cos_rules/Cosmetics%20Rules%202020.pdf
-  quote: such records shall be retained for a period of three years after the date of expiry of the batch
+  law: Cosmetics Rules, 2020, rule 26, as changed on 29 July 2025 by G.S.R. 513(E). The page below is the 2020 text and still shows the old period; the
+    new period was seen in a search copy of the change
+  source: https://www.thc.nic.in/Central%20Governmental%20Rules/e%20Cosmetics%20Rules,%202020.pdf
+  act_at: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadGazette_NotificationsFiles/2025.07.29_G.S.R.%20513(E)_Certain%20amendments%20in%20Cosmetics%20Rule%202020.pdf
+  quote: The licensee shall keep record of the details of each batch of cosmetic manufactured by him and of the raw materials used therein
   seen: '2026-12-30'
-  seen_in: search extract of the official page, page itself not opened by code
 - id: hallmark_show
   when: jewellery
   stage: first_sale
@@ -2877,11 +2877,11 @@
   checks:
   - staff wear dose badges where required
   authority: Atomic Energy Regulatory Board
-  law: Atomic Energy (Radiation Protection) Rules 2004
-  source: https://www.aerb.gov.in/english/regulatory-requirements-and-guidelines-for-upcoming-radiology-facility
-  quote: No diagnostic X-ray equipment shall be operated for patient diagnosis unless Licence for operation is obtained
-  seen: '2026-12-29'
-  seen_in: search extract of the official page, page itself not opened by code
+  law: Atomic Energy (Radiation Protection) Rules, 2004, rule 3
+  source: https://indiacode.gov.in/server/api/core/bitstreams/68f26be2-1bd8-4825-ac78-c21a0bed8448/content
+  act_at: https://www.aerb.gov.in/
+  quote: or operate any radiation generating equipment except
+  seen: '2026-12-30'
 - id: ayush_gmp
   when: ayush
   stage: product

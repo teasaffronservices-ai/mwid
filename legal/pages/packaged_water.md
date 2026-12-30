@@ -24,8 +24,8 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: Check every required label item against the current labelling regulation in rules/india/consumer-labelling.yaml before printing.
 - Papers: approved label proof; ingredient and nutrition working
 - Check: name, ingredients, allergens, nutrition, veg mark, net quantity, batch, dates, maker, licence number and price are all present and readable
-- Law: Labelling and Display Regulations 2020. FSSAI and Legal Metrology. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "Every pre-packaged food shall be labeled with information as required under these regulations"
+- Law: Food Safety and Standards Act, 2006, section 23, with the Labelling and Display Regulations, 2020. FSSAI and Legal Metrology. [Official page](https://indiacode.gov.in/items/455d07bc-bbed-4e2a-aab2-7e24910423ee) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/455d07bc-bbed-4e2a-aab2-7e24910423ee)) [Where to act or see the current text](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf)
+- Page read 2026-12-30: "any packaged food products which are not marked and labelled in the manner as may be specified by regulations"
 
 ### Meet the testing rules for packaged water
 
@@ -33,5 +33,5 @@ Shared duties that surely apply to this kind: Get the food registration or licen
 - Do: The BIS mark stopped being compulsory for packaged drinking and mineral water on 17 October 2024. FSSAI treats both as high risk and asks for its own testing scheme from 1 January 2026. Follow that scheme and check which licence applies.
 - Papers: certification or written position; test reports
 - Check: source water and finished water are both tested
-- Law: Food Safety and Standards Act 2006; BIS Act 2016. FSSAI and BIS. [Official page](https://fssai.gov.in/docs/whatsnew/advisories-orders/6944f19f64122Scheme%20of%20Testing%20PDW%20MW.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "no longer required for Packaged Drinking Water"
+- Law: Food Safety and Standards Act, 2006: Nagaland health department notice on the change of 17 October 2024. FSSAI and BIS. [Official page](https://ipr.nagaland.gov.in/node/16030) [Where to act or see the current text](https://fssai.gov.in/docs/whatsnew/advisories-orders/6944f19f64122Scheme%20of%20Testing%20PDW%20MW.pdf)
+- Page read 2026-12-30: "Food Business Operators manufacturing water does not need to obtain BIS Certification Mark"

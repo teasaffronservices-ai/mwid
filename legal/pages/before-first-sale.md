@@ -11,8 +11,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Choose registration or licence by turnover and activity, for each place where food is made, stored or sold. Use rules/india/business.yaml for the current limits.
 - Papers: food registration or licence for each place; food safety declaration; water and layout documents, if asked
 - Check: the number is active on the official site; the kind of business and address match; the end date is in the calendar
-- Law: Food Safety and Standards Act 2006 section 31. FSSAI and State food authority. [Official page](https://fssai.gov.in/business/registration)
-- Seen in a search extract only, open the page, 2026-12-29: "every Food Business Operator in the country is required to be licensed/registered"
+- Law: Food Safety and Standards Act, 2006, section 31. FSSAI and State food authority. [Official page](https://indiacode.gov.in/items/50fa4a05-ba80-4ce3-87c0-cd3dc78182d6) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/50fa4a05-ba80-4ce3-87c0-cd3dc78182d6)) [Where to act or see the current text](https://fssai.gov.in/business/registration)
+- Page read 2026-12-30: "No person shall commence or carry on any food business except under a licence"
 
 ### Run the kitchen or store to the hygiene schedule
 
@@ -20,8 +20,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Put the cleaning, water, pest, temperature and worker health checks of Schedule 4 on a daily sheet. Train the food handler.
 - Papers: daily hygiene record; worker medical fitness; training certificate, if required
 - Check: no day is blank; a failed check has an action
-- Law: Licensing and Registration Regulations 2011, Schedule 4. FSSAI. [Official page](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "shall follow the basic hygiene and safety requirements provided in Part I of Schedule 4"
+- Law: Food Safety and Standards (Licensing and Registration of Food Businesses) Regulations, 2011, Schedule 4 (first text: ask for later changes). FSSAI. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/271c8fca-57c4-4d05-b0fb-b23dbee0102e/content) [Where to act or see the current text](https://www.fssai.gov.in/docs/food-law/regulations/Comp_Licensing_Registration_Version_III_04_12_2026.pdf)
+- Page read 2026-12-30: "shall follow the basic hygiene and safety requirements provided in Part I of Schedule 4"
 
 ### Check compulsory BIS certification
 
@@ -29,8 +29,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Search the current lists for the exact product. If covered, only certified goods from the certified factory may be made, imported, stored or sold.
 - Papers: BIS list search; licence or registration number; test report
 - Check: the number is live on the BIS site; the mark is on the product and pack; brand, model and factory match
-- Law: BIS Act 2016; the Quality Control Order for the product. BIS and the ordering ministry. [Official page](https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-i-mark-scheme/?lang=en)
-- Seen in a search extract only, open the page, 2026-12-29: "Safety of Toys"
+- Law: Bureau of Indian Standards Act, 2016, section 17; the Quality Control Order for the product. BIS and the ordering ministry. [Official page](https://indiacode.gov.in/items/6a72d8a0-33ba-48d2-8709-601daadf6b3f) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/6a72d8a0-33ba-48d2-8709-601daadf6b3f)) [Where to act or see the current text](https://www.bis.gov.in/product-certification/products-under-compulsory-certification/scheme-i-mark-scheme/?lang=en)
+- Page read 2026-12-30: "without a Standard Mark, except under a valid licence"
 
 ### Register as packer, maker or importer of packaged goods
 
@@ -56,8 +56,8 @@ Duties here: 24. Stages 1 to 3 and the questions are in [before-selling.md](befo
 - Do: Check your role, enterprise size and states on the central portal. Register, or keep proof of the exemption. Check banned single-use items and markings.
 - Papers: registration, or exemption note with Udyam certificate; packaging supplier registration
 - Check: thickness, recycling mark and registration details on the pack are checked
-- Law: Plastic Waste Management Rules 2016. Central or State Pollution Control Board. [Official page](https://eprplastic.cpcb.gov.in/epr-lms/faqs/)
-- Seen in a search extract only, open the page, 2026-12-29: "The Micro & Small category of Brandowners are exempted from fulfilling EPR obligation"
+- Law: Plastic Waste Management Rules, 2016 as changed in 2024. Central or State Pollution Control Board. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/2a89d349-1bc1-438e-9bc1-c7641af7d0ae/content) [Where to act or see the current text](https://eprplastic.cpcb.gov.in/)
+- Page read 2026-12-30: "Brand Owners including online platforms/marketplaces and supermarkets/retail chains other than micro and small enterprises"
 
 ### Check whether the item may cross the border
 

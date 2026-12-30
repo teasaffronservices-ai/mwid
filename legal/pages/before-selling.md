@@ -87,8 +87,8 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Use the owner's PAN for a sole owner. Get a separate PAN for a partnership, LLP or company. Get a TAN if tax will be deducted from payments.
 - Papers: PAN; TAN, if tax is deducted
 - Check: the name matches the bank and registrations exactly
-- Law: Income-tax Act 2025 section 262. Income Tax Department. [Official page](https://www.incometaxindia.gov.in/w/section-262-72)
-- Seen in a search extract only, open the page, 2026-12-30: "he is carrying on any business or profession whose total sales, turnover or gross receipts are or is likely to exceed"
+- Law: Income-tax Act, 2025, section 262 (Bill as passed by the Lok Sabha, copy held by PRS Legislative Research). Income Tax Department. [Copy of the text](https://prsindia.org/files/bills_acts/bills_parliament/2025/Bill_as_passed_by_LS_Income_Tax_%28No.2%29_Bill.pdf) [Where to act or see the current text](https://www.incometaxindia.gov.in/w/section-262-72)
+- Page read 2026-12-30: "he is carrying on any business or profession whose total sales, turnover"
 
 ### Open a separate bank account
 
@@ -105,8 +105,8 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Register on the official Udyam site. It is free. Keep turnover and investment figures current.
 - Papers: Udyam certificate
 - Check: the activity codes match the real work; the official site was used
-- Law: MSMED Act 2006. Ministry of MSME. [Official page](https://udyamregistration.gov.in/Important.aspx)
-- Seen in a search extract only, open the page, 2026-12-29: "MSME Registration is free, paperless"
+- Law: Micro, Small and Medium Enterprises Development Act, 2006, section 8. Ministry of MSME. [Official page](https://indiacode.gov.in/items/4fa227a0-cf0c-434d-8fbc-da5ea2dcfa9c) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/4fa227a0-cf0c-434d-8fbc-da5ea2dcfa9c)) [Where to act or see the current text](https://udyamregistration.gov.in/)
+- Page read 2026-12-30: "free and voluntary filing of memorandum for registration of micro, small and medium enterprises"
 
 ### Write and register the partnership deed
 
@@ -124,8 +124,8 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Sign the LLP agreement and file it in Form 3 within 30 days of incorporation, and within 30 days of every change.
 - Papers: LLP agreement; filing receipt
 - Check: partners, shares and duties match what was filed
-- Law: LLP Act 2008. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/LLP//llp_eFiling_faq.html)
-- Seen in a search extract only, open the page, 2026-12-29: "within 30 days of incorporation of LLP"
+- Law: Limited Liability Partnership Rules, 2009, rule 21. Ministry of Corporate Affairs. [Official page](https://indiacode.gov.in/server/api/core/bitstreams/2d22d59c-4f09-4529-9566-e261c9341d6a/content) [Where to act or see the current text](https://www.mca.gov.in/LLP//llp_eFiling_faq.html)
+- Page read 2026-12-30: "in Form 3 with the Registrar within thirty days of the date of incorporation"
 
 ### Finish the first company filings
 
@@ -133,8 +133,8 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: File the declaration of commencement (INC-20A) within 180 days of incorporation, before any business or borrowing. The board appoints the first auditor within 30 days. Hold the first board meeting, issue share certificates and open statutory registers.
 - Papers: certificate of incorporation; commencement filing; auditor appointment; board minutes; share certificates; registers
 - Check: each first filing has a receipt and was made within its time limit
-- Law: Companies Act 2013. Ministry of Corporate Affairs. [Official page](https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf)
-- Seen in a search extract only, open the page, 2026-12-29: "a declaration is filed by a director within a period of one hundred and eighty days"
+- Law: Companies Act, 2013, section 10A. Ministry of Corporate Affairs. [Official page](https://indiacode.gov.in/items/65bb845c-8432-4b88-a863-2f1aa550e653) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/65bb845c-8432-4b88-a863-2f1aa550e653)) [Where to act or see the current text](https://www.mca.gov.in/content/dam/mca/pdf/CompaniesAct2013.pdf)
+- Page read 2026-12-30: "a declaration is filed by a director within a period of one hundred and eighty days of the date of incorporation"
 
 ### Decide whether GST registration is needed
 
@@ -142,8 +142,8 @@ Duties here: 24. Stages 4 and 5 are in [before-first-sale.md](before-first-sale.
 - Do: Test turnover, kind of supply, states, online selling and compulsory categories against the current rules in rules/india/gst.yaml. A sale to another State or an export can need registration from the first rupee, so check section 24 before the turnover limit. Register, or record why not.
 - Papers: GST decision note; GST certificate, if registered
 - Check: goods and services are tested separately; every selling state is listed
-- Law: CGST Act 2017 sections 22 to 24. CBIC and State tax department. [Official page](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html)
-- Seen in a search extract only, open the page, 2026-12-29: "persons making any inter-State taxable supply"
+- Law: Central Goods and Services Tax Act, 2017, sections 22 to 24. CBIC and State tax department. [Official page](https://indiacode.gov.in/items/7cfc9ab0-1d77-458d-bc85-d342b8ada155) ([same text for an AI](https://indiacode.gov.in/server/api/core/items/7cfc9ab0-1d77-458d-bc85-d342b8ada155)) [Where to act or see the current text](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html)
+- Page read 2026-12-30: "persons making any inter-State taxable supply"
 
 ### Get the importer exporter code
 
