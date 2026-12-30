@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "at": "2026-12-30T05:43:04.779906+00:00",
+ "at": "2026-12-30T08:37:02.642776+00:00",
  "facts": {},
  "rules": [
   {
@@ -122,12 +122,12 @@
    "applies_to": "E-commerce entities selling imported products; Legal Metrology Rule 6(10A)",
    "checked": "2026-11-26",
    "next_check": "2027-02-14",
-   "page": "reread",
-   "note": "every recorded figure is still on the page",
-   "state": "current",
-   "hold": false,
-   "proof": "code found the words",
-   "why": "every recorded figure is still on the page"
+   "page": "unread",
+   "note": "page did not open (HTTP 0)",
+   "state": "to_read",
+   "hold": true,
+   "proof": null,
+   "why": "page did not open (HTTP 0). Last verified 2026-11-26. Open the page with your own browser"
   },
   {
    "rule": "GST goods registration exemption",

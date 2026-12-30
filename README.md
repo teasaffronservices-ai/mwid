@@ -1,8 +1,8 @@
-# MWID rules, re-read 2026-12-30 05:43 UTC
+# MWID rules, re-read 2026-12-30 08:37 UTC
 
 Written by code (tools/refresh_rules.py), not by a person or an AI. It opened every official page behind the shared India rules. It does not renew a rule and it is not legal advice.
 
-77 rules. 42 still carry their recorded words or figures and are inside their review date. 35 are on hold.
+77 rules. 41 still carry their recorded words or figures and are inside their review date. 36 are on hold.
 
 AI: keep only the rules that touch this founder's business. For each one on hold, open its source yourself, look for later notifications and quote what you read. Until then, do not file, pay or publish on it. Then answer the questions in tools/own_rules.py for this exact business.
 
@@ -12,6 +12,7 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 |---|---|---|---|
 | FSSAI turnover categories | Food businesses classified by turnover under FSSAI order dated 2026-03-13 | page did not open (HTTP 502). Last verified 2026-12-13. Open the page with your own browser | https://www.fssai.gov.in/docs/food-law/advisory/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf |
 | FSSAI food labelling and display | Pre-packaged food; Food Safety and Standards (Labelling and Display) Regulations 2020, with applicable amendments and category exceptions | page did not open (HTTP 502). Last verified 2026-12-13. Open the page with your own browser | https://fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf |
+| Imported product origin filter | E-commerce entities selling imported products; Legal Metrology Rule 6(10A) | page did not open (HTTP 0). Last verified 2026-11-26. Open the page with your own browser | https://consumeraffairs.gov.in/public/upload/files/2026.02.13%20PCR%201st%20COO%20Filter%20on%20e-commerce%20websites_1771231030.pdf |
 | E-way bill Rule 138 threshold | Goods movement subject to CGST Rule 138; Tax must verify state notifications and exemptions | page did not open (HTTP 403). Last verified 2026-12-13. Open the page with your own browser | https://docs.ewaybillgst.gov.in/html/faq_new.html |
 | E-way bill ordinary cargo validity | Regular cargo transport; not over-dimensional or other special categories | page did not open (HTTP 403). Last verified 2026-12-13. Open the page with your own browser | https://docs.ewaybillgst.gov.in/html/faq_new.html |
 | GSTR-3B late fee caps | June 2021 onwards, Notification 19/2021, central component | code did not find the recorded words on the page. Open the page, read what it says now and record it | https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-19-central-tax-english-2021.pdf |
@@ -56,7 +57,6 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | FSSAI food advertising and claims | Food labels, product names, captions, creator scripts and listings; Food Safety and Standards (Advertising and Claims) Regulations 2018 | 2027-02-04 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2022681 |
 | CCPA misleading advertisements and endorsements | Goods and services advertisements; Guidelines for Prevention of Misleading Advertisements and Endorsements for Misleading Advertisements 2022 | 2026-12-30 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=1897389 |
 | CCPA dark patterns | Digital offers and interfaces; Guidelines for Prevention and Regulation of Dark Patterns 2023 | 2027-02-09 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146813 |
-| Imported product origin filter | E-commerce entities selling imported products; Legal Metrology Rule 6(10A) | 2027-02-14 | https://consumeraffairs.gov.in/public/upload/files/2026.02.13%20PCR%201st%20COO%20Filter%20on%20e-commerce%20websites_1771231030.pdf |
 | GST goods registration exemption | Exclusive goods suppliers who meet Notification 10/2019 conditions | 2027-01-20 | https://www.gstcouncil.gov.in/en/node/4096 |
 | GST registration base thresholds | Suppliers subject to section 22 of the CGST Act | 2027-01-21 | https://indiacode.gov.in/server/api/core/bitstreams/ab59ae7d-dcb8-40e1-83c5-4e1ccc46821b/content |
 | Quarterly GST return baseline | Registered taxpayers validly filing under QRMP | 2027-01-28 | https://tutorial.gst.gov.in/offlineutilities/returns/QRMP_Advisory.pdf |
@@ -101,6 +101,22 @@ Names from the lists of PRS Legislative Research, read by code. A name says that
 
 ## Duties by kind of business
 
-251 recorded readings of official pages were due today, from legal/obligations.yaml and 1 in 7 of the State pages. Code saw 250 of them again. The rest are listed here: read each at its source before relying on it.
+251 recorded readings of official pages were due today, from legal/obligations.yaml and 1 in 7 of the State pages. Code saw 234 of them again. The rest are listed here: read each at its source before relying on it.
 
 - food_bill: page did not open (HTTP 502)
+- electronics_crs: page did not open (HTTP 0)
+- pack_reg: page did not open (HTTP 0)
+- iec: page did not open (HTTP 403)
+- import_docs (also): page did not open (HTTP 0)
+- site_disclosures: page did not open (HTTP 0)
+- site_2027: page did not open (HTTP 0)
+- grievance: page did not open (HTTP 0)
+- market_seller: page did not open (HTTP 0)
+- market_owner: page did not open (HTTP 0)
+- policies: page did not open (HTTP 0)
+- ev_charging: page did not open (HTTP 302)
+- rental_rules: page did not open (HTTP 0)
+- direct_rules: page did not open (HTTP 0)
+- posh: page did not open (HTTP 0)
+- posh_small: page did not open (HTTP 0)
+- overseas_jobs: page did not open (HTTP 403)
