@@ -1,8 +1,8 @@
-# MWID rules, re-read 2026-12-30 08:37 UTC
+# MWID rules, re-read 2026-12-31 08:34 UTC
 
 Written by code (tools/refresh_rules.py), not by a person or an AI. It opened every official page behind the shared India rules. It does not renew a rule and it is not legal advice.
 
-77 rules. 41 still carry their recorded words or figures and are inside their review date. 36 are on hold.
+77 rules. 40 still carry their recorded words or figures and are inside their review date. 37 are on hold.
 
 AI: keep only the rules that touch this founder's business. For each one on hold, open its source yourself, look for later notifications and quote what you read. Until then, do not file, pay or publish on it. Then answer the questions in tools/own_rules.py for this exact business.
 
@@ -12,9 +12,11 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 |---|---|---|---|
 | FSSAI turnover categories | Food businesses classified by turnover under FSSAI order dated 2026-03-13 | page did not open (HTTP 502). Last verified 2026-12-13. Open the page with your own browser | https://www.fssai.gov.in/docs/food-law/advisory/69b4054bb6cd6Order%20dated%2013thMarch2026_Revised%20Turnover%20threshold.pdf |
 | FSSAI food labelling and display | Pre-packaged food; Food Safety and Standards (Labelling and Display) Regulations 2020, with applicable amendments and category exceptions | page did not open (HTTP 502). Last verified 2026-12-13. Open the page with your own browser | https://fssai.gov.in/docs/food-law/regulations/Comp_Labelling_Display_Version_IX_04_12_2026.pdf |
+| CCPA misleading advertisements and endorsements | Goods and services advertisements; Guidelines for Prevention of Misleading Advertisements and Endorsements for Misleading Advertisements 2022 | review was due 2026-12-30. Open the page and look for later notifications | https://www.pib.gov.in/PressReleasePage.aspx?PRID=1897389 |
 | Imported product origin filter | E-commerce entities selling imported products; Legal Metrology Rule 6(10A) | page did not open (HTTP 0). Last verified 2026-11-26. Open the page with your own browser | https://consumeraffairs.gov.in/public/upload/files/2026.02.13%20PCR%201st%20COO%20Filter%20on%20e-commerce%20websites_1771231030.pdf |
 | E-way bill Rule 138 threshold | Goods movement subject to CGST Rule 138; Tax must verify state notifications and exemptions | page did not open (HTTP 403). Last verified 2026-12-13. Open the page with your own browser | https://docs.ewaybillgst.gov.in/html/faq_new.html |
 | E-way bill ordinary cargo validity | Regular cargo transport; not over-dimensional or other special categories | page did not open (HTTP 403). Last verified 2026-12-13. Open the page with your own browser | https://docs.ewaybillgst.gov.in/html/faq_new.html |
+| Composition service alternative | Eligible intra-state suppliers under Notification 02/2019 Central Tax (Rate) | review was due 2026-12-30. Open the page and look for later notifications | https://gstcouncil.gov.in/sites/default/files/2024-02/gstc-news-letter-april2019.pdf |
 | GSTR-3B late fee caps | June 2021 onwards, Notification 19/2021, central component | code did not find the recorded words on the page. Open the page, read what it says now and record it | https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-19-central-tax-english-2021.pdf |
 | Composition credit and collection restriction | Composition taxpayers under CGST section 10(4) | page did not open (HTTP 0). Last verified 2026-11-26. Open the page with your own browser | https://tgct.gov.in/tgportal/GST/GstHandbook/Composition_GST_%28Feb%2026%29.pdf |
 | Resident contractor TDS | Section 393(1) Table 6(i), designated payer and resident contractor | page did not open (HTTP 403). Last verified 2026-12-13. Open the page with your own browser | https://www.incometaxindia.gov.in/documents/20117/42998/Section-393_2026-03-27_10-53-24_00f77b_en.pdf/e3e175fc-b0b9-b1b1-b533-083cff93fcbd?t=1774632229010&version=12.0 |
@@ -35,7 +37,6 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Assam profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-23. Open the page and look for later notifications | https://tax.assam.gov.in/circular/circular/apt/act/ch1.pdf |
 | Bihar profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-26. Open the page and look for later notifications | https://indiacode.gov.in/server/api/core/bitstreams/20aee8db-9c12-445a-810a-487ed89a50aa/content |
 | Gujarat profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-29. Open the page and look for later notifications | https://commercialtax.gujarat.gov.in/vatwebsite/download/rule/Ptact.pdf |
-| Kerala profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | page did not open (HTTP 0). Last verified 2026-11-26. Open the page with your own browser | https://lsgd.kerala.gov.in/wp-content/uploads/2024/08/kerala__municipality__act_1994.pdf |
 | Madhya Pradesh profession tax evidence routing | Employer onboarding evidence screening only | page did not open (HTTP 0). Last verified 2026-12-29. Open the page with your own browser | https://mptax.mp.gov.in/mpvatweb/download/act/pdf/PTACTRules.pdf |
 | Sikkim profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-22. Open the page and look for later notifications | https://www.sikkimtax.gov.in/wp-content/uploads/2011/08/PT-RULES.pdf |
 | Telangana profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | page did not open (HTTP 0). Last verified 2026-11-26. Open the page with your own browser | https://ptax.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx |
@@ -55,7 +56,6 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Company books retention section 128 | Companies under Companies Act 2013 section 128(5), not automatically sole proprietors | 2027-02-24 | https://indiacode.gov.in/server/api/core/bitstreams/95902c38-5947-4457-a431-5062e234cab0/content |
 | Legal Metrology packaged commodity declarations | Pre-packaged retail commodities in India; Legal Metrology (Packaged Commodities) Rules 2011, subject to product and package exemptions | 2027-01-14 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602472 |
 | FSSAI food advertising and claims | Food labels, product names, captions, creator scripts and listings; Food Safety and Standards (Advertising and Claims) Regulations 2018 | 2027-02-04 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2022681 |
-| CCPA misleading advertisements and endorsements | Goods and services advertisements; Guidelines for Prevention of Misleading Advertisements and Endorsements for Misleading Advertisements 2022 | 2026-12-30 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=1897389 |
 | CCPA dark patterns | Digital offers and interfaces; Guidelines for Prevention and Regulation of Dark Patterns 2023 | 2027-02-09 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146813 |
 | GST goods registration exemption | Exclusive goods suppliers who meet Notification 10/2019 conditions | 2027-01-20 | https://www.gstcouncil.gov.in/en/node/4096 |
 | GST registration base thresholds | Suppliers subject to section 22 of the CGST Act | 2027-01-21 | https://indiacode.gov.in/server/api/core/bitstreams/ab59ae7d-dcb8-40e1-83c5-4e1ccc46821b/content |
@@ -67,7 +67,6 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | QRMP monthly payment baseline | QRMP first and second months of quarter | 2027-01-12 | https://tutorial.gst.gov.in/offlineutilities/returns/QRMP_Advisory.pdf |
 | QRMP jurisdiction groups | Quarterly GSTR-3B filers, Rule 61 | 2027-01-17 | https://cbic-gst.gov.in/pdf/10112020_CGST-Rules-2017_Part-A_Rules.pdf |
 | Composition turnover limits | Eligible section 10 registered persons; preceding financial year aggregate turnover | 2027-01-22 | https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-14-central-tax-english-2019.pdf |
-| Composition service alternative | Eligible intra-state suppliers under Notification 02/2019 Central Tax (Rate) | 2026-12-30 | https://gstcouncil.gov.in/sites/default/files/2024-02/gstc-news-letter-april2019.pdf |
 | Composition filing calendar | Valid composition taxpayers under Rule 62 | 2027-01-19 | https://gstcouncil.gov.in/sites/default/files/2024-09/central-tax-12-2024-11072024.pdf |
 | GSTR-3B daily late fee | Delayed GSTR-3B, Notification 76/2018; corresponding State levy separately verified | 2027-01-05 | https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-76-central-tax-english-2018.pdf |
 | GST delayed payment interest | Section 50(1) delayed payment | 2027-02-02 | https://www.gstcouncil.gov.in/sites/default/files/2024-04/notfctn-13-central-tax-english.pdf |
@@ -88,6 +87,7 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Nagaland profession tax screening | Onboarding screening for employers | 2027-02-23 | https://nagaland.gov.in/storage/actRules/A9AmtfE27n6JFe0dptN1Uof7p9NCNJLnJY5NArC5.pdf |
 | Chennai profession tax slabs | Chennai local body; do not apply throughout Tamil Nadu | 2027-01-18 | https://chennaicorporation.gov.in/gcc/department/revenue/ |
 | Tamil Nadu shops registration workflow | Covered Tamil Nadu establishments; Chennai reseller fixture | 2027-01-23 | https://labour.tn.gov.in/pdf/Shop_Act_Registration_procedure.pdf |
+| Kerala profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | 2027-02-04 | https://lsgd.kerala.gov.in/wp-content/uploads/2024/08/kerala__municipality__act_1994.pdf |
 | Meghalaya profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | 2027-03-04 | https://megpns.gov.in/gazette/2023/03/02-03-23-IIA.pdf |
 | Delhi profession tax local-body screening | Delhi employer onboarding evidence collection, including Cantonment workplaces | 2027-03-05 | https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2025/03/20250313722768798.pdf |
 | Rajasthan profession tax notification rescission | Rajasthan current employer onboarding; historical periods require separate review | 2027-01-29 | https://indiacode.gov.in/server/api/core/bitstreams/d961681a-f41c-4e11-9f30-74e8540905da/content |
@@ -101,10 +101,9 @@ Names from the lists of PRS Legislative Research, read by code. A name says that
 
 ## Duties by kind of business
 
-251 recorded readings of official pages were due today, from legal/obligations.yaml and 1 in 7 of the State pages. Code saw 234 of them again. The rest are listed here: read each at its source before relying on it.
+251 recorded readings of official pages were due today, from legal/obligations.yaml and 1 in 7 of the State pages. Code saw 239 of them again. The rest are listed here: read each at its source before relying on it.
 
 - food_bill: page did not open (HTTP 502)
-- electronics_crs: page did not open (HTTP 0)
 - pack_reg: page did not open (HTTP 0)
 - iec: page did not open (HTTP 403)
 - import_docs (also): page did not open (HTTP 0)
@@ -114,9 +113,5 @@ Names from the lists of PRS Legislative Research, read by code. A name says that
 - market_seller: page did not open (HTTP 0)
 - market_owner: page did not open (HTTP 0)
 - policies: page did not open (HTTP 0)
-- ev_charging: page did not open (HTTP 302)
-- rental_rules: page did not open (HTTP 0)
 - direct_rules: page did not open (HTTP 0)
-- posh: page did not open (HTTP 0)
-- posh_small: page did not open (HTTP 0)
 - overseas_jobs: page did not open (HTTP 403)

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "at": "2026-12-30T08:37:02.642776+00:00",
+ "date": "2026-12-31",
+ "at": "2026-12-31T08:34:58.336239+00:00",
  "facts": {},
  "rules": [
   {
@@ -96,10 +96,10 @@
    "next_check": "2026-12-30",
    "page": "reread",
    "note": "recorded words are still on the page",
-   "state": "current",
-   "hold": false,
-   "proof": "code found the words",
-   "why": "recorded words are still on the page"
+   "state": "to_read",
+   "hold": true,
+   "proof": null,
+   "why": "review was due 2026-12-30. Open the page and look for later notifications"
   },
   {
    "rule": "CCPA dark patterns",
@@ -306,10 +306,10 @@
    "next_check": "2026-12-30",
    "page": "reread",
    "note": "every recorded figure is still on the page",
-   "state": "current",
-   "hold": false,
-   "proof": "code found the words",
-   "why": "every recorded figure is still on the page"
+   "state": "to_read",
+   "hold": true,
+   "proof": null,
+   "why": "review was due 2026-12-30. Open the page and look for later notifications"
   },
   {
    "rule": "Composition filing calendar",
@@ -878,12 +878,12 @@
    "applies_to": "Employer onboarding evidence screening only; not a payroll calculation",
    "checked": "2026-11-26",
    "next_check": "2027-02-04",
-   "page": "unread",
-   "note": "page did not open (HTTP 0)",
-   "state": "to_read",
-   "hold": true,
-   "proof": null,
-   "why": "page did not open (HTTP 0). Last verified 2026-11-26. Open the page with your own browser"
+   "page": "reread",
+   "note": "every recorded figure is still on the page",
+   "state": "current",
+   "hold": false,
+   "proof": "code found the words",
+   "why": "every recorded figure is still on the page"
   },
   {
    "rule": "Madhya Pradesh profession tax evidence routing",
