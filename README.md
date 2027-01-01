@@ -1,8 +1,8 @@
-# MWID rules, re-read 2026-12-31 08:34 UTC
+# MWID rules, re-read 2027-01-01 08:56 UTC
 
 Written by code (tools/refresh_rules.py), not by a person or an AI. It opened every official page behind the shared India rules. It does not renew a rule and it is not legal advice.
 
-77 rules. 40 still carry their recorded words or figures and are inside their review date. 37 are on hold.
+77 rules. 39 still carry their recorded words or figures and are inside their review date. 38 are on hold.
 
 AI: keep only the rules that touch this founder's business. For each one on hold, open its source yourself, look for later notifications and quote what you read. Until then, do not file, pay or publish on it. Then answer the questions in tools/own_rules.py for this exact business.
 
@@ -38,6 +38,7 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Bihar profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-26. Open the page and look for later notifications | https://indiacode.gov.in/server/api/core/bitstreams/20aee8db-9c12-445a-810a-487ed89a50aa/content |
 | Gujarat profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-29. Open the page and look for later notifications | https://commercialtax.gujarat.gov.in/vatwebsite/download/rule/Ptact.pdf |
 | Madhya Pradesh profession tax evidence routing | Employer onboarding evidence screening only | page did not open (HTTP 0). Last verified 2026-12-29. Open the page with your own browser | https://mptax.mp.gov.in/mpvatweb/download/act/pdf/PTACTRules.pdf |
+| Meghalaya profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | page did not open (HTTP 0). Last verified 2026-11-27. Open the page with your own browser | https://megpns.gov.in/gazette/2023/03/02-03-23-IIA.pdf |
 | Sikkim profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-22. Open the page and look for later notifications | https://www.sikkimtax.gov.in/wp-content/uploads/2011/08/PT-RULES.pdf |
 | Telangana profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | page did not open (HTTP 0). Last verified 2026-11-26. Open the page with your own browser | https://ptax.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx |
 | Tripura profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-21. Open the page and look for later notifications | https://taxes.tripura.gov.in/sites/default/files/2024-04/The%20Tripura%20Professions%20Act.pdf |
@@ -88,7 +89,6 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Chennai profession tax slabs | Chennai local body; do not apply throughout Tamil Nadu | 2027-01-18 | https://chennaicorporation.gov.in/gcc/department/revenue/ |
 | Tamil Nadu shops registration workflow | Covered Tamil Nadu establishments; Chennai reseller fixture | 2027-01-23 | https://labour.tn.gov.in/pdf/Shop_Act_Registration_procedure.pdf |
 | Kerala profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | 2027-02-04 | https://lsgd.kerala.gov.in/wp-content/uploads/2024/08/kerala__municipality__act_1994.pdf |
-| Meghalaya profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | 2027-03-04 | https://megpns.gov.in/gazette/2023/03/02-03-23-IIA.pdf |
 | Delhi profession tax local-body screening | Delhi employer onboarding evidence collection, including Cantonment workplaces | 2027-03-05 | https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2025/03/20250313722768798.pdf |
 | Rajasthan profession tax notification rescission | Rajasthan current employer onboarding; historical periods require separate review | 2027-01-29 | https://indiacode.gov.in/server/api/core/bitstreams/d961681a-f41c-4e11-9f30-74e8540905da/content |
 | Mizoram profession tax evidence routing | Mizoram employer onboarding | 2027-01-30 | https://indiacode.gov.in/server/api/core/bitstreams/94855ff4-16ca-4c14-9807-3fe1243a0d7b/content |
@@ -101,7 +101,7 @@ Names from the lists of PRS Legislative Research, read by code. A name says that
 
 ## Duties by kind of business
 
-251 recorded readings of official pages were due today, from legal/obligations.yaml and 1 in 7 of the State pages. Code saw 239 of them again. The rest are listed here: read each at its source before relying on it.
+251 recorded readings of official pages were due today, from legal/obligations.yaml and 1 in 7 of the State pages. Code saw 232 of them again. The rest are listed here: read each at its source before relying on it.
 
 - food_bill: page did not open (HTTP 502)
 - pack_reg: page did not open (HTTP 0)
@@ -113,5 +113,12 @@ Names from the lists of PRS Legislative Research, read by code. A name says that
 - market_seller: page did not open (HTTP 0)
 - market_owner: page did not open (HTTP 0)
 - policies: page did not open (HTTP 0)
+- subscription: page opened with no readable rule text
+- subscription (also): page opened with no readable rule text
+- coaching_reg (also): page did not open (HTTP 0)
+- lend: page opened with no readable rule text
+- loan_use: page opened with no readable rule text
+- loan_use (also): page opened with no readable rule text
+- pay_auth: page opened with no readable rule text
 - direct_rules: page did not open (HTTP 0)
 - overseas_jobs: page did not open (HTTP 403)

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "at": "2026-12-31T08:34:58.336239+00:00",
+ "date": "2027-01-01",
+ "at": "2027-01-01T08:56:23.602786+00:00",
  "facts": {},
  "rules": [
   {
@@ -906,12 +906,12 @@
    "applies_to": "Employer onboarding evidence screening only; not a payroll calculation",
    "checked": "2026-11-27",
    "next_check": "2027-03-04",
-   "page": "reread",
-   "note": "recorded words are still on the page",
-   "state": "current",
-   "hold": false,
-   "proof": "code found the words",
-   "why": "recorded words are still on the page"
+   "page": "unread",
+   "note": "page did not open (HTTP 0)",
+   "state": "to_read",
+   "hold": true,
+   "proof": null,
+   "why": "page did not open (HTTP 0). Last verified 2026-11-27. Open the page with your own browser"
   },
   {
    "rule": "Sikkim profession tax evidence routing",
