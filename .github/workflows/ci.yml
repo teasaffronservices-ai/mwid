@@ -18,7 +18,7 @@ jobs:
             printf '::error::CI rejected a forced build update or a missing force-push flag. Previous tip: %s. New tip: %s.\n' "$PUSH_BEFORE" "$PUSH_AFTER"
             exit 1
           fi
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, fetched 2026-11-22
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v4, fetched 2026-11-22
         with:
           fetch-depth: 0
           persist-credentials: false
@@ -64,7 +64,7 @@ jobs:
     steps:
       - name: Preserve repository line endings for evidence checks
         run: git config --global core.autocrlf false
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           fetch-depth: 0
           persist-credentials: false
