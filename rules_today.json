@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "at": "2027-01-01T08:56:23.602786+00:00",
+ "date": "2027-01-02",
+ "at": "2027-01-02T08:28:43.891789+00:00",
  "facts": {},
  "rules": [
   {
@@ -781,11 +781,11 @@
    "checked": "2026-11-26",
    "next_check": "2027-01-28",
    "page": "unread",
-   "note": "page did not open (HTTP 401)",
+   "note": "page did not open (HTTP 404)",
    "state": "to_read",
    "hold": true,
    "proof": null,
-   "why": "page did not open (HTTP 401). Last verified 2026-11-26. Open the page with your own browser"
+   "why": "page did not open (HTTP 404). Last verified 2026-11-26. Open the page with your own browser"
   },
   {
    "rule": "Haryana no profession tax",
@@ -906,12 +906,12 @@
    "applies_to": "Employer onboarding evidence screening only; not a payroll calculation",
    "checked": "2026-11-27",
    "next_check": "2027-03-04",
-   "page": "unread",
-   "note": "page did not open (HTTP 0)",
-   "state": "to_read",
-   "hold": true,
-   "proof": null,
-   "why": "page did not open (HTTP 0). Last verified 2026-11-27. Open the page with your own browser"
+   "page": "reread",
+   "note": "recorded words are still on the page",
+   "state": "current",
+   "hold": false,
+   "proof": "code found the words",
+   "why": "recorded words are still on the page"
   },
   {
    "rule": "Sikkim profession tax evidence routing",

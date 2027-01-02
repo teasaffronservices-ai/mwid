@@ -1,8 +1,8 @@
-# MWID rules, re-read 2027-01-01 08:56 UTC
+# MWID rules, re-read 2027-01-02 08:28 UTC
 
 Written by code (tools/refresh_rules.py), not by a person or an AI. It opened every official page behind the shared India rules. It does not renew a rule and it is not legal advice.
 
-77 rules. 39 still carry their recorded words or figures and are inside their review date. 38 are on hold.
+77 rules. 40 still carry their recorded words or figures and are inside their review date. 37 are on hold.
 
 AI: keep only the rules that touch this founder's business. For each one on hold, open its source yourself, look for later notifications and quote what you read. Until then, do not file, pay or publish on it. Then answer the questions in tools/own_rules.py for this exact business.
 
@@ -30,7 +30,7 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Manipur profession tax screening | Employer onboarding evidence screening only | review was due 2026-12-14. Open the page and look for later notifications | https://manipurtaxes.gov.in/media/filer_public/aa/ef/aaef5eab-6718-4167-8c39-c9462ee25f64/4_pt_5th_amendment.pdf |
 | Karnataka profession tax routing | Bengaluru freelancer and employers operating in Karnataka | page did not open (HTTP 0). Last verified 2026-11-26. Open the page with your own browser | https://ptax.karnataka.gov.in/faq |
 | Karnataka profession tax online applications | Karnataka registration and enrolment applications | page did not open (HTTP 0). Last verified 2026-12-13. Open the page with your own browser | https://gst.kar.nic.in/latestupdates/PTProceedng10225.pdf |
-| Karnataka shops registration baseline | Covered Karnataka establishments, subject to exemptions and later amendments | page did not open (HTTP 401). Last verified 2026-11-26. Open the page with your own browser | https://indiacode.gov.in/server/api/core/bitstreams/dffe7b32-c693-4a90-9bdd-3a6a412a28b5/content |
+| Karnataka shops registration baseline | Covered Karnataka establishments, subject to exemptions and later amendments | page did not open (HTTP 404). Last verified 2026-11-26. Open the page with your own browser | https://indiacode.gov.in/server/api/core/bitstreams/dffe7b32-c693-4a90-9bdd-3a6a412a28b5/content |
 | Haryana no profession tax | Haryana employers and employees; non-levy list entry | page did not open (HTTP 0). Last verified 2026-12-13. Open the page with your own browser | https://www.skill.haryana.gov.in/content/pdfs/Professional%20Tax-%20Haryana.pdf |
 | Odisha profession tax repeal | Odisha periods from 2026-04-01, with ordinance continuity verification | page did not open (HTTP 0). Last verified 2026-12-03. Open the page with your own browser | https://finance.odisha.gov.in/sites/default/files/2026-11/PT%20Repeal%20Act%202026.pdf |
 | Andhra Pradesh profession tax evidence routing | Employer onboarding evidence screening only | code did not find the recorded words on the page. Open the page, read what it says now and record it | https://indiacode.gov.in/server/api/core/bitstreams/18924406-a7b4-4407-aefd-530796f1c9f3/content |
@@ -38,7 +38,6 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Bihar profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-26. Open the page and look for later notifications | https://indiacode.gov.in/server/api/core/bitstreams/20aee8db-9c12-445a-810a-487ed89a50aa/content |
 | Gujarat profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-29. Open the page and look for later notifications | https://commercialtax.gujarat.gov.in/vatwebsite/download/rule/Ptact.pdf |
 | Madhya Pradesh profession tax evidence routing | Employer onboarding evidence screening only | page did not open (HTTP 0). Last verified 2026-12-29. Open the page with your own browser | https://mptax.mp.gov.in/mpvatweb/download/act/pdf/PTACTRules.pdf |
-| Meghalaya profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | page did not open (HTTP 0). Last verified 2026-11-27. Open the page with your own browser | https://megpns.gov.in/gazette/2023/03/02-03-23-IIA.pdf |
 | Sikkim profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-22. Open the page and look for later notifications | https://www.sikkimtax.gov.in/wp-content/uploads/2011/08/PT-RULES.pdf |
 | Telangana profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | page did not open (HTTP 0). Last verified 2026-11-26. Open the page with your own browser | https://ptax.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx |
 | Tripura profession tax evidence routing | Employer onboarding evidence screening only | review was due 2026-12-21. Open the page and look for later notifications | https://taxes.tripura.gov.in/sites/default/files/2024-04/The%20Tripura%20Professions%20Act.pdf |
@@ -89,6 +88,7 @@ AI: keep only the rules that touch this founder's business. For each one on hold
 | Chennai profession tax slabs | Chennai local body; do not apply throughout Tamil Nadu | 2027-01-18 | https://chennaicorporation.gov.in/gcc/department/revenue/ |
 | Tamil Nadu shops registration workflow | Covered Tamil Nadu establishments; Chennai reseller fixture | 2027-01-23 | https://labour.tn.gov.in/pdf/Shop_Act_Registration_procedure.pdf |
 | Kerala profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | 2027-02-04 | https://lsgd.kerala.gov.in/wp-content/uploads/2024/08/kerala__municipality__act_1994.pdf |
+| Meghalaya profession tax evidence routing | Employer onboarding evidence screening only; not a payroll calculation | 2027-03-04 | https://megpns.gov.in/gazette/2023/03/02-03-23-IIA.pdf |
 | Delhi profession tax local-body screening | Delhi employer onboarding evidence collection, including Cantonment workplaces | 2027-03-05 | https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2025/03/20250313722768798.pdf |
 | Rajasthan profession tax notification rescission | Rajasthan current employer onboarding; historical periods require separate review | 2027-01-29 | https://indiacode.gov.in/server/api/core/bitstreams/d961681a-f41c-4e11-9f30-74e8540905da/content |
 | Mizoram profession tax evidence routing | Mizoram employer onboarding | 2027-01-30 | https://indiacode.gov.in/server/api/core/bitstreams/94855ff4-16ca-4c14-9807-3fe1243a0d7b/content |
@@ -104,6 +104,7 @@ Names from the lists of PRS Legislative Research, read by code. A name says that
 251 recorded readings of official pages were due today, from legal/obligations.yaml and 1 in 7 of the State pages. Code saw 232 of them again. The rest are listed here: read each at its source before relying on it.
 
 - food_bill: page did not open (HTTP 502)
+- electronics_crs: page did not open (HTTP 0)
 - pack_reg: page did not open (HTTP 0)
 - iec: page did not open (HTTP 403)
 - import_docs (also): page did not open (HTTP 0)
@@ -113,12 +114,11 @@ Names from the lists of PRS Legislative Research, read by code. A name says that
 - market_seller: page did not open (HTTP 0)
 - market_owner: page did not open (HTTP 0)
 - policies: page did not open (HTTP 0)
-- subscription: page opened with no readable rule text
-- subscription (also): page opened with no readable rule text
-- coaching_reg (also): page did not open (HTTP 0)
-- lend: page opened with no readable rule text
-- loan_use: page opened with no readable rule text
-- loan_use (also): page opened with no readable rule text
-- pay_auth: page opened with no readable rule text
+- subscription: code did not find the recorded words on the page
+- subscription (also): code did not find the recorded words on the page
+- lend: code did not find the recorded words on the page
+- loan_use: code did not find the recorded words on the page
+- loan_use (also): code did not find the recorded words on the page
+- pay_auth: code did not find the recorded words on the page
 - direct_rules: page did not open (HTTP 0)
 - overseas_jobs: page did not open (HTTP 403)
